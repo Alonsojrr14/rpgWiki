@@ -1,12 +1,12 @@
 # Lecas: Justiça, Ordem, Equilíbrio
 
-Lecas é a deusa da justiça, da ordem e do equilíbrio. Enquanto os outros deuses traziam a terra, o céu, a guerra, a festa e o fim da vida, o mundo precisava de quem garantisse que nenhum poder prevalecesse sozinho, que houvesse medida, proporção e reparo. Lecas não surgiu no mesmo instante da criação; emergiu quando o primeiro conflito entre divindades ameaçou desfazer o que todas tinham construído. Ela é a árbitra: a que pesa as ações e restaura o equilíbrio. Não é vingativa, a justiça que representa é a da equivalência. Quem distorce a justiça para benefício próprio ofende Lecas; quem defende o equilíbrio mesmo contra o próprio interesse recebe o seu respeito.
+Lecas é a deusa da justiça, da ordem e do equilíbrio. Enquanto os outros deuses traziam a terra, o céu, a guerra, a festa e o fim da vida, o mundo precisava de quem garantisse que nenhum poder prevalecesse sozinho, que houvesse medida, proporção e reparo. Lecas **sempre existiu**, desde o Nada, ao lado de Desty; o que não existia ainda era o desequilíbrio que a chamaria. Ela só se manifestou quando o primeiro conflito entre divindades ameaçou desfazer o que todas tinham construído, e é por isso que tantos relatos a tomam por tardia. Ela é a árbitra: a que pesa as ações e restaura o equilíbrio. Não é vingativa, a justiça que representa é a da equivalência. Quem distorce a justiça para benefício próprio ofende Lecas; quem defende o equilíbrio mesmo contra o próprio interesse recebe o seu respeito.
 
 ---
 
 ## Origem e criação
 
-Lecas não foi convocada por Desty na primeira leva da criação. O mundo já tinha terra, céu, águas, luz, noite, conflito, armas, sabedoria, amor e o ciclo da morte. Então veio o primeiro conflito entre divindades, não importa qual; as lendas variam, e o que tinha sido construído ameaçou desmoronar. **Lecas** emergiu nesse instante: a que pesa as ações e restaura o equilíbrio. Nenhum poder deveria prevalecer sozinho; era preciso medida, proporção e reparo. Desde então ela é a árbitra do panteão e da ordem que os mortais chamam de lei.
+Lecas estava lá desde o Nada, mas não foi convocada por Desty na primeira leva da criação: enquanto cada deus moldava o seu domínio sem esbarrar em ninguém, a balança ficou parada e não houve por que se manifestar. O mundo já tinha terra, céu, águas, luz, noite, conflito, armas, sabedoria, amor e o ciclo da morte quando veio a **Discórdia dos Domínios**, a guerra que as lendas contam de tantas maneiras quantos são os povos que a sofreram, e o que tinha sido construído ameaçou desmoronar. **Lecas** se manifestou nesse instante: a que pesa as ações e restaura o equilíbrio. Não nasceu ali, apareceu ali. Nenhum poder deveria prevalecer sozinho; era preciso medida, proporção e reparo. Desde então ela é a árbitra do panteão e da ordem que os mortais chamam de lei.
 
 ---
 
@@ -24,7 +24,7 @@ Diz-se que Lecas mantém uma balança invisível sobre o mundo e que os atos de 
 
 ### O primeiro conflito entre deuses
 
-As versões do primeiro conflito entre divindades variam: alguns dizem que foi entre Rowan e Tyriër (a guerra que devasta a terra); outros, entre Solaris e Serenity (luz e noite); outros ainda falam de uma disputa pelo favor dos mortais. O que todas as versões compartilham é que, quando o conflito ameaçou desfazer o que tinha sido construído, Lecas emergiu e impôs um equilíbrio, não a vitória de um lado, mas um acordo ou um limite que permitiu ao mundo seguir. Desde então, quando os deuses discordam, Lecas é a que pode ser invocada para pesar e restaurar a medida.
+O nome dele é **Discórdia dos Domínios**, e é o único conflito entre deuses que houve. As versões variam: alguns dizem que foi entre Rowan e Tyriër (a guerra que devasta a terra); outros, entre Solaris e Serenity (luz e noite); outros ainda falam de uma disputa pelo favor dos mortais. ✦ Todas estão certas: foi tudo isso ao mesmo tempo, e cada povo guarda o pedaço que caiu sobre a sua terra. O que as versões compartilham é o fecho, e o fecho é o que importa: quando o conflito ameaçou desfazer o que tinha sido construído, Lecas se manifestou e impôs um equilíbrio, não a vitória de um lado, mas o **Acordo da Balança**, o limite que permitiu ao mundo seguir. Desde então, quando os deuses discordam, Lecas é a que pode ser invocada para pesar e restaurar a medida. O relato completo está no Livro I, cap. 8.
 
 ### O Parlamento de Surass
 
@@ -38,7 +38,7 @@ Lecas não é vingativa. A justiça que ela representa exige que o mal causado s
 
 ## Culto, lugares e seguidores
 
-Juízes, legisladores, guardiões da lei e todos os que buscam um veredicto justo invocam Lecas. Cidades e reinos que se fundam na ordem erguem tribunais e balanças em sua honra. **Last Hope** e outras cidades principais mantêm templos onde sacerdotes interpretam a "vontade da balança" em casos difíceis, não como oráculo que substitui o juiz, mas como ritual que lembra que a justiça deve ser equilibrada. Oferendas: pesos e medidas corretos, documentos de leis, e em alguns ritos a água que "nivelaria" dois pratos de uma balança simbólica.
+Juízes, legisladores, guardiões da lei e todos os que buscam um veredicto justo invocam Lecas. Cidades e reinos que se fundam na ordem erguem tribunais e balanças em sua honra. **Lasthope** e outras cidades principais mantêm templos onde sacerdotes interpretam a "vontade da balança" em casos difíceis, não como oráculo que substitui o juiz, mas como ritual que lembra que a justiça deve ser equilibrada. Oferendas: pesos e medidas corretos, documentos de leis, e em alguns ritos a água que "nivelaria" dois pratos de uma balança simbólica.
 
 ---
 
@@ -66,6 +66,6 @@ O Parlamento de Surass e os tribunais dos reinos que se reconstruíram após a G
 
 ## Fecho
 
-Lecas é a deusa da justiça, da ordem e do equilíbrio. Emergiu quando o primeiro conflito entre divindades ameaçou a criação; desde então é a árbitra que pesa as ações e restaura a medida. Trabalha em sintonia com Wisz e, na nova era, com Elrond. Não é vingativa, a justiça que representa é a da equivalência e do reparo. Quem defende o equilíbrio mesmo contra o próprio interesse recebe o seu respeito.
+Lecas é a deusa da justiça, da ordem e do equilíbrio. Existe desde o Nada e se manifestou quando a Discórdia dos Domínios ameaçou a criação; desde então é a árbitra que pesa as ações e restaura a medida. Trabalha em sintonia com Wisz e, na nova era, com Elrond. Não é vingativa, a justiça que representa é a da equivalência e do reparo. Quem defende o equilíbrio mesmo contra o próprio interesse recebe o seu respeito.
 
 **Domínio:** Justiça, Ordem, Equilíbrio.

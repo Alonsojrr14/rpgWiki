@@ -1,6 +1,6 @@
 # Livro IV: A Guerra Esquecida
 
-**Período:** 1650 a 1652 EC · **Capítulos:** 11
+**Período:** 1650 a 1652 EC · **Capítulos:** 13
 **Fontes:** `Personagens - Guerreiros da guerra esquecida/batalha - guerra esquecida`, as 6 fichas
 de guerreiros, `arquivos de sessoes/Sessão 2.docx`, `LORE.md` §6
 
@@ -133,14 +133,79 @@ Cria-se o **Parlamento** para reconstruir o que sobrou.
 
 É por isso que ela se chama Guerra Esquecida.
 
+## Capítulo 12: Quem era Edward ✦
+
+O material nunca deu ficha ao antagonista. Esta é a que escrevi, e ela existe para explicar três
+coisas que já estavam no texto sem explicação: por que ele é chamado de príncipe, por que
+**Eilimoor** entra na guerra do lado dele, e de onde veio o cristal.
+
+✦ **Edward Talbot era o segundo filho do rei de Eilimoor.** Segundo filho é o cargo mais inútil de
+um reino e o mais perigoso de dar a alguém inteligente: herda o sobrenome, não herda a coroa, e tem
+a vida toda livre para estudar. Foi o que ele fez. Saiu de casa cedo, viajou com as caravanas
+comerciais que ligam Eilimoor a Surass e a Haubergeron, e foi nesse período, como um estudioso
+qualquer que ninguém associava a uma corte, que ele conversava com uma órfã na biblioteca de
+**Ushgar**, ✦ aldeia agrícola do vale baixo de Haubergeron. O nome da órfã era **Dalila Moira**.
+
+Foi aceito como aprendiz por **Merlin**, o que naquele tempo era a maior honra disponível a um
+mago vivo, e foi ali que aprendeu o bastante para depois virar problema. Criou **Norki Teiko** como
+filho. Nada disso é a biografia de um vilão, e é justamente esse o ponto: o material inteiro trata
+Edward como alguém que **virou** o que virou.
+
+✦ **A guerra fria com Eilimoor deixa de ser coincidência.** Quando Edward sequestra Khaleesi, o
+exército de Eilimoor não se alia a um mago estrangeiro: fecha atrás do próprio príncipe. É por isso
+que a corte de Eilimoor nunca desmentiu nada, é por isso que o reino inteiro carregou a culpa
+pública da guerra, e é por isso que os registros de 1650 a 1652 no Salão das Atas Vazias estão
+datados, assinados e vazios. Não foi o *Wish* de Merlin que esvaziou aquelas atas: alguém as
+esvaziou antes, à mão.
+
+✦ **O cristal.** Edward soube que seus três amores iam morrer e foi procurar poder onde há poder de
+verdade neste mundo: **Montehara**. Não roubou o Cristal Vermelho, ninguém rouba o Cristal Vermelho.
+Negociou com os anões de **Doherimm** um **fragmento** dele, pela regra que vale na montanha desde o
+primeiro capítulo dos Séculos Silenciosos: cristal não se explora, cristal se negocia. O que Edward
+não entendeu na hora é o que o fragmento faz.
+
+O Vermelho é o cristal da imortalidade **e do sofrimento**, e os dois não são domínios separados: a
+dor é o que ancora o feitiço. Cravado no peito, o fragmento o regenera de qualquer ferida, e cobra
+em dor contínua, sem descanso, sem fim. **O poder que enlouqueceu Edward não é uma metáfora: é uma
+pedra que dói.** Ele passou anos sendo consertado por um objeto que não parava de machucá-lo, e o
+homem que aparece na colina de 1652 é o resultado.
+
+Isso fecha o círculo do material: **Aurora** arranca esse fragmento do peito dele e o crava no peito
+de **Olivia**, e é o mesmo fragmento que, fora do tempo, Edward coloca no peito de uma filha
+recém-nascida, onde ele passa a se chamar **Coração de Bessemer**. A pedra que o destruiu é a pedra
+que salvou a filha dele.
+
+⚠️ O que continua sem resposta é **quem são os três amores** que ele sabia que iriam morrer.
+
+## Capítulo 13: O que foi feito dos que sobraram ✦
+
+Três dos onze atravessaram a guerra e sumiram do material. Não sumiram do mundo.
+
+**Hendrick virou pirata.** O comandante de fato do campo de batalha acabou capitão de um navio, e
+ficou conhecido no continente inteiro por esse nome de mar. O nome verdadeiro, o primeiro, quase
+ninguém sabe: **Atreus Endrick**. ⚠️ A coincidência com o nome do paladino da campanha atual está
+registrada de propósito, e não foi explicada em mesa.
+
+**Alasther virou bibliotecário de Surass**, e autor. O aprendiz novo de Merlin passou o resto da
+vida entre livros e escreveu os que hoje estão no acervo: é o **Alaster Crowley** que aparece como
+autor in-universe, o mesmo homem, e é por isso que só o acervo o menciona. Quem lê a biblioteca de
+Surass está lendo um sobrevivente da guerra que o mundo esqueceu, escrevendo para um mundo que não
+podia lembrar.
+
+**Aurora virou dona de armas em Surass.** A guerreira rúnica que arrancou o cristal do peito de
+Edward abriu uma loja de armas na capital portuária e foi viver do ofício.
+
 ---
 
 ## Fios soltos
 
-- **⚠️ lacuna**: **quem é Edward**, afinal. Príncipe de qual reino? Aprendiz de Merlin, pai de
-  criação de Norki, pai das gêmeas com Desty, mas não há ficha nem origem escrita em lugar nenhum.
+- **✦ resolvido**: **quem é Edward.** Ver o capítulo 12, escrito para responder isto.
 - **✦ resolvido**: **Talbot é o sobrenome de Edward.** O nome completo do antagonista é **Edward
   Talbot**, e ele também opera sob **Talewdbardot**, anagrama do próprio nome. Os experimentos que
   formaram a horda eram obra dele, não de um aliado.
-- **⚠️ lacuna**: o que aconteceu com **Hendrick**, **Alasther** e **Aurora** depois da guerra.
-- **⚠️ lacuna**: como Edward obteve o cristal que carregava no peito.
+- **✦ resolvido**: o **Talewdbardot** que as crônicas mostram como jovem estudioso viajando com a
+  caravana de Surass **é o mesmo Edward** príncipe e aprendiz de Merlin. Não são duas pessoas, são
+  duas fases da mesma: o rapaz que conversava com uma órfã na biblioteca de Haubergeron e o homem da
+  colina de 1652 estão separados por décadas e por um cristal.
+- **✦ resolvido**: o destino dos três sobreviventes que faltavam, no capítulo 13.
+- **✦ resolvido**: como Edward obteve o cristal do peito, no capítulo 12.

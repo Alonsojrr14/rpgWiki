@@ -14,7 +14,7 @@ Quando Desty convocou o panteão, o mundo já tinha forma, luz, noite, conflito,
 
 ## O papel na criação do mundo
 
-Sem Örm, a morte seria caos. Funerais, ritos de passagem e memória dos antepassados estão sob a sua proteção. Os reinos do norte (**Chammonix**, **Aurora**, **Argus**) e os que lidam com minério e forja (**Ambare**, **Von Born**, **Haubergeon**) invocam-na junto a Bessemer ou a Serenity, o fogo da forja e a escuridão da noite tocam o seu domínio. Örm não é a morte como inimiga; é a guardiã do umbral. Quem morre em paz é recebido por ela; quem morre em dívida com o mundo pode demorar mais a encontrar descanso. Os que tentam fugir da morte ou profanar os mortos atraem o seu desagrado; os que honram os que partiram mantêm com Örm uma aliança antiga e silenciosa.
+Sem Örm, a morte seria caos. Funerais, ritos de passagem e memória dos antepassados estão sob a sua proteção. Os reinos do norte (**Chammonix**, **Aurora**, **Argus**) e os que lidam com minério e forja (**Ambare**, **Von Born**, **Haubergeron**) invocam-na junto a Bessemer ou a Serenity, o fogo da forja e a escuridão da noite tocam o seu domínio. Örm não é a morte como inimiga; é a guardiã do umbral. Quem morre em paz é recebido por ela; quem morre em dívida com o mundo pode demorar mais a encontrar descanso. Os que tentam fugir da morte ou profanar os mortos atraem o seu desagrado; os que honram os que partiram mantêm com Örm uma aliança antiga e silenciosa.
 
 ---
 

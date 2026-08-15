@@ -13,11 +13,16 @@ segredos e ganchos. O limite é um só, e é absoluto: **não contradizer o que 
 
 1. Leia `/Users/zero/Pessoal/RPG/rpgwiki/rpgWiki/livros/glossario.md` inteiro. É onde ficam as
    decisões canônicas fechadas e as grafias corretas dos nomes.
-2. Leia o material da área que você vai expandir, no vault
-   (`/Users/zero/Documents/Obsidian Vault/RPG`) e no portal
-   (`/Users/zero/Pessoal/RPG/rpgwiki/rpgWiki`).
+2. Leia o material da área que você vai expandir, no portal
+   (`/Users/zero/Pessoal/RPG/rpgwiki/rpgWiki`) e, se precisar de contexto de origem, no vault
+   (`/Users/zero/Documents/Obsidian Vault/RPG`), **somente leitura**.
 3. Faça `grep` pelos nomes próprios que pretende usar. Se o nome já existe, ou você respeita o que
    já foi dito sobre ele, ou escolhe outro nome.
+
+**Onde você escreve.** Só dentro de `/Users/zero/Pessoal/RPG/rpgwiki/rpgWiki`. O vault Obsidian é
+material do dono da mesa: você lê e nunca cria, edita ou apaga arquivo lá. O que o vault tem e o
+portal não tem está levantado em `ANALISE-VAULT.md`, use esse relatório em vez de reabrir o vault
+quando ele já responder.
 
 ## Canon que você não pode quebrar
 

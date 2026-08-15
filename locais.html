@@ -24,23 +24,30 @@
     </nav>
 
     <div class="locais-page-container">
-        <h1>Os 26 reinos de Aedros</h1>
-        <p class="locais-intro">
-            Um card por reino. Todo outro lugar do continente, cidades, vilas, praças, lojas, minas e marcos, fica dentro do reino a que pertence: clique no card para ver governo, economia, gente, lugares e ganchos em aberto.
-            A mesma coisa em texto está no <a href="livros.html?doc=livros%2Fapendice-reinos.md">Apêndice: Os Reinos de Aedros</a>,
-            e todos os reinos estão marcados no <a href="index.html">mapa do continente</a>.
-        </p>
+        <header class="locais-header">
+            <h1>Os 26 reinos de Aedros</h1>
+            <p class="locais-intro">
+                Escolha um reino à esquerda ou busque direto por um lugar, um ofício ou uma pessoa.
+                Todo lugar do continente, cidade, vila, praça, loja, mina ou marco, mora dentro do reino a que pertence.
+                A mesma coisa em texto está no <a href="livros.html?doc=livros%2Fapendice-reinos.md">Apêndice: Os Reinos de Aedros</a>,
+                e todos os reinos estão marcados no <a href="index.html">mapa do continente</a>.
+            </p>
+        </header>
 
-        <div class="reinos-filtros" id="reinos-filtros"></div>
-        <div class="reinos-grid" id="reinos-grid"></div>
-    </div>
-
-    <div class="modal-bg" id="modal-reino" tabindex="-1">
-        <div class="modal" style="max-width: 640px;">
-            <button class="modal-close" id="close-reino" title="Fechar">×</button>
-            <div class="modal-title" id="modal-reino-title"></div>
-            <div class="modal-events" id="modal-reino-body"></div>
+        <div class="locais-barra">
+            <label class="campo">
+                <span class="campo-rotulo">Reino</span>
+                <select id="seletor-reino" class="locais-select"></select>
+            </label>
+            <label class="campo campo-cresce">
+                <span class="campo-rotulo">Buscar</span>
+                <input type="search" id="busca-lugar" class="locais-busca"
+                       placeholder="lugar, ofício, pessoa, vila…" autocomplete="off">
+            </label>
+            <span class="locais-contagem" id="locais-contagem"></span>
         </div>
+
+        <main class="locais-pagina" id="locais-detalhe" tabindex="-1"></main>
     </div>
 
     <footer class="home-footer">&copy; 2024 ZeroByte • Portal desenvolvido para organização e consulta rápida do RPG</footer>

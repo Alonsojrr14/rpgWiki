@@ -6,7 +6,7 @@ Rowan é o deus da guerra e da destruição. Quando Desty o convocou, o mundo j�
 
 ## Origem e criação
 
-Depois que o mundo ganhou terra, céu, águas, luz e noite, Desty convocou aquele que traria o conflito. **Rowan** respondeu. Não como inimigo da criação, mas como a força que faria do mundo um lugar de prova. Sem conflito não haveria coragem, nem honra no campo, nem a necessidade de forja e estratégia, Rowan não substitui Bessemer nem Wisz; ele exige que as armas e a tática sejam usadas. Trouxe o choque, a disputa e a violência; com eles vieram a glória e a devastação. Os reinos que honram o combate e as cidades que vivem da forja e do minério (Haubergeon, Ambare, Von Born, Rysengard) o invocam.
+Depois que o mundo ganhou terra, céu, águas, luz e noite, Desty convocou aquele que traria o conflito. **Rowan** respondeu. Não como inimigo da criação, mas como a força que faria do mundo um lugar de prova. Sem conflito não haveria coragem, nem honra no campo, nem a necessidade de forja e estratégia, Rowan não substitui Bessemer nem Wisz; ele exige que as armas e a tática sejam usadas. Trouxe o choque, a disputa e a violência; com eles vieram a glória e a devastação. Os reinos que honram o combate e as cidades que vivem da forja e do minério (Haubergeron, Ambare, Von Born, Rysengard) o invocam.
 
 ---
 
@@ -24,7 +24,7 @@ Na **Guerra Esquecida**, a batalha final entre Surass e as forças de Edward foi
 
 ### O rei orc e a forja
 
-**Haubergeon**, o reino orc que exporta minério e vive da forja, honra Rowan junto a Bessemer. A guerra e as armas andam juntas: Bessemer forja, Rowan usa. **Varok Dranosh**, rei orc de Haubergeon, e figuras como **Holgar Korgul** em Erebor representam o mundo onde o conflito é parte da ordem. Rowan não exige que toda guerra seja "justa", exige que seja guerra: enfrentamento, estratégia, destruição com propósito. Escravidão e traição podem atrair o desprezo de outros deuses; a batalha em si é o domínio de Rowan.
+**Haubergeron**, o reino orc que exporta minério e vive da forja, honra Rowan junto a Bessemer. A guerra e as armas andam juntas: Bessemer forja, Rowan usa. **Varok Dranosh**, rei orc de Haubergeron, e figuras como **Holgar Korgul** em Erebor representam o mundo onde o conflito é parte da ordem. Rowan não exige que toda guerra seja "justa", exige que seja guerra: enfrentamento, estratégia, destruição com propósito. Escravidão e traição podem atrair o desprezo de outros deuses; a batalha em si é o domínio de Rowan.
 
 ### A honra no campo
 
@@ -38,7 +38,7 @@ Em **Erebor** e nas regiões que viveram a Guerra Esquecida e as batalhas poster
 
 ## Culto, lugares e seguidores
 
-Guerreiros, generais, soldados e reinos que vivem do minério e da forja (Ambare, Von Born, Haubergeon, Rysengard) invocam Rowan. Templos erguidos em campos de batalha antigos ou em fortalezas; oferendas: armas quebradas, escudos furados, e em algumas tradições o primeiro sangue derramado em combate (simbólico). Antes da batalha, guerreiros pedem coragem e ferocidade; após a vitória, alguns oferecem ao deus um fragmento do espólio para que a próxima batalha não os abandone.
+Guerreiros, generais, soldados e reinos que vivem do minério e da forja (Ambare, Von Born, Haubergeron, Rysengard) invocam Rowan. Templos erguidos em campos de batalha antigos ou em fortalezas; oferendas: armas quebradas, escudos furados, e em algumas tradições o primeiro sangue derramado em combate (simbólico). Antes da batalha, guerreiros pedem coragem e ferocidade; após a vitória, alguns oferecem ao deus um fragmento do espólio para que a próxima batalha não os abandone.
 
 ---
 
@@ -60,7 +60,7 @@ Com **Bessemer** há aliança: ela forja as armas, ele rege o uso. Com **Wisz** 
 
 ## Nos tempos de Aedros
 
-A Guerra Esquecida e as batalhas da Era da Redenção deixaram marcas. Haubergeon, Erebor, Surass e os reinos que reconstruíram após o conflito conhecem o peso de Rowan. O deus não desapareceu; adormeceu entre uma guerra e outra. Os que honram o combate e a honra no campo seguem invocando-o. Os que desejam paz sabem que ele ainda existe, e que a melhor forma de honrá-lo, às vezes, é não convocá-lo.
+A Guerra Esquecida e as batalhas da Era da Redenção deixaram marcas. Haubergeron, Erebor, Surass e os reinos que reconstruíram após o conflito conhecem o peso de Rowan. O deus não desapareceu; adormeceu entre uma guerra e outra. Os que honram o combate e a honra no campo seguem invocando-o. Os que desejam paz sabem que ele ainda existe, e que a melhor forma de honrá-lo, às vezes, é não convocá-lo.
 
 ---
 

@@ -14,7 +14,7 @@ Ela é **irmã gêmea de Marceline**, filha de **Desty** e **Edward**. As duas n
 
 ## O papel na criação do mundo
 
-Bessemer não declara guerras nem as encerra; fornece o que é necessário para trabalhar e para lutar. Ferreiros e armeiros existem porque ela criou o ofício. As reinos que vivem do minério, **Ambare**, **Von Born**, **Haubergeon**, **Rysengard**: dependem simbolicamente dela: o minério sai da terra (Tyriër), é transformado no fogo (Bessemer) e usado na guerra (Rowan) ou no trabalho. O fogo que ela rege não é o fogo da destruição cega (que toca Örm na transformação), é o fogo controlado, o que tempera e dá forma.
+Bessemer não declara guerras nem as encerra; fornece o que é necessário para trabalhar e para lutar. Ferreiros e armeiros existem porque ela criou o ofício. As reinos que vivem do minério, **Ambare**, **Von Born**, **Haubergeron**, **Rysengard**: dependem simbolicamente dela: o minério sai da terra (Tyriër), é transformado no fogo (Bessemer) e usado na guerra (Rowan) ou no trabalho. O fogo que ela rege não é o fogo da destruição cega (que toca Örm na transformação), é o fogo controlado, o que tempera e dá forma.
 
 ---
 
@@ -40,7 +40,7 @@ Depois que Bessemer sumiu do mundo conhecido, **Olivia**: a maga que na batalha 
 
 ## Culto, lugares e seguidores
 
-Ferreiros, armeiros, artesãos do metal e reinos que vivem do minério (Ambare, Von Born, Haubergeon, Rysengard) reverenciam Bessemer. Templos costumam ter uma forja acesa dia e noite; o fogo não pode apagar-se. Oferendas: metal não trabalhado (minério, barras), ferramentas antigas aposentadas, e em algumas tradições o primeiro objeto forjado pelo aprendiz. Nos reinos do norte (Chammonix, Aurora, Argus) ela é invocada junto a Örm e Serenity, o fogo da forja e a escuridão das minas tocam os três.
+Ferreiros, armeiros, artesãos do metal e reinos que vivem do minério (Ambare, Von Born, Haubergeron, Rysengard) reverenciam Bessemer. Templos costumam ter uma forja acesa dia e noite; o fogo não pode apagar-se. Oferendas: metal não trabalhado (minério, barras), ferramentas antigas aposentadas, e em algumas tradições o primeiro objeto forjado pelo aprendiz. Nos reinos do norte (Chammonix, Aurora, Argus) ela é invocada junto a Örm e Serenity, o fogo da forja e a escuridão das minas tocam os três.
 
 ---
 
@@ -62,7 +62,7 @@ Com **Rowan** há a divisão clara: ela forja, ele usa; a guerra não existe sem
 
 ## Nos tempos de Aedros
 
-Os reinos de minério e forja continuam honrando Bessemer. Haubergeon, o reino orc, Ambare, Von Born e Rysengard mantêm altares e forjas sagradas. A ausência física da deusa, ela sumiu após os eventos ligados a Marceline, não apagou o culto; os ferreiros sabem que o fogo da forja ainda queima e que a arte do metal ainda está sob o seu signo. Olivia, no corpo que era de Bessemer, segue no mundo; o que isso significa para o panteão permanece um mistério.
+Os reinos de minério e forja continuam honrando Bessemer. Haubergeron, o reino orc, Ambare, Von Born e Rysengard mantêm altares e forjas sagradas. A ausência física da deusa, ela sumiu após os eventos ligados a Marceline, não apagou o culto; os ferreiros sabem que o fogo da forja ainda queima e que a arte do metal ainda está sob o seu signo. Olivia, no corpo que era de Bessemer, segue no mundo; o que isso significa para o panteão permanece um mistério.
 
 ---
 

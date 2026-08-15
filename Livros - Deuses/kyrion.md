@@ -28,7 +28,7 @@ Há quem diga que Kyrion habita um palácio nas profundezas, feito de coral e os
 
 ### Surass e as rotas portuárias
 
-**Surass**, a reino portuário que se tornou potência após a Guerra Esquecida e a reconstrução, vive sob o signo de Kyrion. As rotas comerciais que passam por Surass, Thalassa, Potámis, Agnath, Persoutěž, Hikaän, Kahayopan e outros reinos portuários dependem do humor do deus das águas. Os navegantes rezam antes de zarpar; oferendas são lançadas ao mar na partida e na chegada. Diz-se que Kyrion protege quem honra o mar e que os que profanam as águas, envenenando rios ou saqueando navios naufragados sem respeito, atraem tempestades ou calmarias que os prendem no meio do oceano.
+**Surass**, a reino portuário que se tornou potência após a Guerra Esquecida e a reconstrução, vive sob o signo de Kyrion. As rotas comerciais que passam por Surass, Thalassa, Pótamis, Agnath, Persoutéz, Hikåån, Kahayopan e outros reinos portuários dependem do humor do deus das águas. Os navegantes rezam antes de zarpar; oferendas são lançadas ao mar na partida e na chegada. Diz-se que Kyrion protege quem honra o mar e que os que profanam as águas, envenenando rios ou saqueando navios naufragados sem respeito, atraem tempestades ou calmarias que os prendem no meio do oceano.
 
 ### O minério do plano feérico
 
@@ -42,7 +42,7 @@ A shinju **lendária** de Kyrion é o **Kraken**: tentáculos que agarram e arre
 
 ## Culto, lugares e seguidores
 
-Marinheiros, pescadores, comerciantes portuários e todos os que dependem das águas invocam Kyrion. As reinos listados no LORE (Potámis, Thalassa, Surass, Agnath, Persoutěž, Hikaän, Kahayopan) erguem templos à beira-mar ou à margem dos rios. Oferendas: flores e frutos lançados à água, pequenos barcos em miniatura, pérolas e conchas. Em algumas regiões, o primeiro peixe do dia é devolvido ao mar em nome de Kyrion antes de a pesca continuar. Rituais de passagem, viagens, casamentos, tratados, frequentemente incluem um gesto em direção à água: um gole de água do mar ou do rio local, ou o toque da mão na superfície.
+Marinheiros, pescadores, comerciantes portuários e todos os que dependem das águas invocam Kyrion. As reinos listados no LORE (Pótamis, Thalassa, Surass, Agnath, Persoutéz, Hikåån, Kahayopan) erguem templos à beira-mar ou à margem dos rios. Oferendas: flores e frutos lançados à água, pequenos barcos em miniatura, pérolas e conchas. Em algumas regiões, o primeiro peixe do dia é devolvido ao mar em nome de Kyrion antes de a pesca continuar. Rituais de passagem, viagens, casamentos, tratados, frequentemente incluem um gesto em direção à água: um gole de água do mar ou do rio local, ou o toque da mão na superfície.
 
 ---
 

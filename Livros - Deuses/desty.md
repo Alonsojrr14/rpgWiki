@@ -44,7 +44,7 @@ Nos tempos que levaram à Era da Redenção, fragmentos de profecias antigas fal
 
 ## Culto, lugares e seguidores
 
-Oráculos, profetas, astrólogos e todos os que leem sinais do tempo invocam Desty. Em **Last Hope**, a capital, há um templo onde sacerdotisas tecem mantos sem fim, cada nó representa uma prece ou uma pergunta; dizem que em noites de eclipse Desty toca esses teares e que os fios mudam de cor. As cidades do deserto (Eddimos, Waddis, Salar) e as rotas de caravanas honram-na, pois no deserto o tempo e o destino pesam de outro modo: quem perde o caminho perde o futuro. Peregrinos sobem a montanhas sagradas para passar a noite em vigília e pedir um sonho; Desty não promete resposta, mas muitos voltam com a sensação de que uma encruzilhada ficou mais clara.
+Oráculos, profetas, astrólogos e todos os que leem sinais do tempo invocam Desty. Em **Lasthope**, a capital, há um templo onde sacerdotisas tecem mantos sem fim, cada nó representa uma prece ou uma pergunta; dizem que em noites de eclipse Desty toca esses teares e que os fios mudam de cor. As cidades do deserto (Edimos, Waddis, Salar) e as rotas de caravanas honram-na, pois no deserto o tempo e o destino pesam de outro modo: quem perde o caminho perde o futuro. Peregrinos sobem a montanhas sagradas para passar a noite em vigília e pedir um sonho; Desty não promete resposta, mas muitos voltam com a sensação de que uma encruzilhada ficou mais clara.
 
 Oferendas comuns: fios coloridos entrelaçados, ampulhetas de areia, livros em branco nos quais o suplicante escreve uma única pergunta e deixa sobre o altar para que o vento ou o acaso "respondam" ao virar a página.
 

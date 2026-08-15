@@ -62,8 +62,9 @@ Ezequiel, aos 27, acorda e encontra **Arthur II e Diana mortos ao lado de sua ca
 Não há suspeito, não há investigação registrada, não há explicação. O herdeiro de um segredo que
 protege a família acorda com a família morta ao lado dele.
 
-**⚠️ lacuna, não há resposta no material sobre quem os matou.** É o mistério em aberto mais
-antigo do mundo atual.
+**Mistério intencional.** Não há resposta no material porque não deve haver: quem matou Arthur II e
+Diana é uma pergunta que o mestre responde na mesa, quando quiser, e é o mistério em aberto mais
+antigo do mundo atual. Não invente um culpado aqui.
 
 ## Capítulo 8: O reino que restou (1735 EC)
 
@@ -80,12 +81,14 @@ que encontrou alguma coisa.
 
 ## Fios soltos
 
-- **⚠️ lacuna (L-09)**: o assassinato de Arthur II e Diana continua sem autor.
-- **⚠️ lacuna**: quem é o pai de **Arthur II e de Mia**, os dois filhos de Khaleesi. É a mesma
-  *pessoa desconhecida* da segunda geração da [Linhagem](glossario.md#a-linhagem-de-arthur-heith-ao-panteao),
-  e a resposta importa mais do que parecia: dela descendem duas deusas do panteão.
-  Khaleesi disse "filho de um rei" e nunca mais tocou no
-  assunto.
-- **⚠️ lacuna**: onde Khaleesi esteve entre 1660 e 1671, e depois de 1691.
+- **Mistério intencional (L-09)**: o assassinato de Arthur II e Diana fica **sem autor**, por
+  decisão de mesa. É pergunta viva, não pendência de escrita.
+- **Mistério intencional**: quem é o pai de **Arthur II e de Mia**, os dois filhos de Khaleesi, a
+  *pessoa desconhecida* da segunda geração da
+  [Linhagem](glossario.md#a-linhagem-de-arthur-heith-ao-panteao). Dela descendem duas deusas do
+  panteão, e Khaleesi disse "filho de um rei" e nunca mais tocou no assunto. Fica assim de
+  propósito: **ninguém escreve esse nome sem ser você**.
+- **Mistério intencional**: onde Khaleesi esteve entre 1660 e 1671, e depois de 1691. O sumiço é
+  parte da personagem.
 - **Nota de consistência:** a longevidade de Khaleesi (viva e mãe de nova criança em 1746, mais de
   um século depois de nascer) é explicada pelo **sangue feérico** da linhagem.

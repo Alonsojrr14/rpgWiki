@@ -60,7 +60,7 @@ Com **Solaris** divide o ciclo dia-noite; um traz a luz, ela traz o repouso. Com
 
 ## Nos tempos de Aedros
 
-Os reinos do norte e as que cultivam o segredo continuam honrando Serenity. A noite sobre Surass, Last Hope e todo o continente ainda pertence à deusa. Os que fazem pactos à noite ou que buscam repouso e inspiração sob o luar seguem sob o seu signo. A lua que nasce toda noite é o lembrete de que há um tempo para a luz e um tempo para o que a luz não deve ver, e que Serenity guarda.
+Os reinos do norte e as que cultivam o segredo continuam honrando Serenity. A noite sobre Surass, Lasthope e todo o continente ainda pertence à deusa. Os que fazem pactos à noite ou que buscam repouso e inspiração sob o luar seguem sob o seu signo. A lua que nasce toda noite é o lembrete de que há um tempo para a luz e um tempo para o que a luz não deve ver, e que Serenity guarda.
 
 ---
 

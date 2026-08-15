@@ -32,7 +32,7 @@ Os mortais sabem: o ar que respiram é um empréstimo de Laxus. No fim da vida, 
 
 ### A capital do continente
 
-**Last Hope**, a capital do continente, é consagrada entre outros a Laxus. Lá o céu é observado por astrólogos e navegantes; as tempestades são lidas como sinais. Diz-se que nas noites de temporal Laxus cruza o firmamento montado em relâmpagos e que os pássaros migratórios seguem ordens que ele deixou gravadas no vento. Quem nasce em Last Hope aprende cedo: o céu não pede permissão; aprende-se a conviver com ele.
+**Lasthope**, a capital do continente, é consagrada entre outros a Laxus. Lá o céu é observado por astrólogos e navegantes; as tempestades são lidas como sinais. Diz-se que nas noites de temporal Laxus cruza o firmamento montado em relâmpagos e que os pássaros migratórios seguem ordens que ele deixou gravadas no vento. Quem nasce em Lasthope aprende cedo: o céu não pede permissão; aprende-se a conviver com ele.
 
 ---
 
@@ -42,7 +42,7 @@ A shinju **lendária** de Laxus é o **Dragão**: voo, sopro destruidor, escudo 
 
 ## Culto, lugares e seguidores
 
-Navegantes, pilotos de naus, camponeses que dependem da chuva e da seca, e todos os que leem o tempo invocam Laxus. Em Last Hope e em reinos portuários há templos com torres altas e altares ao ar livre, onde se queimam ervas cuja fumaça sobe "para o deus". Oferendas comuns: penas de pássaros migratórios, pequenos moinhos de vento, e em tempestades, deixar uma janela aberta para que Laxus "entre e veja a casa". Os camponeses temem a tempestade que pode destruir a colheita, mas também sabem que sem a chuva de Laxus não há crescimento; por isso honram-no com respeito e um pouco de medo.
+Navegantes, pilotos de naus, camponeses que dependem da chuva e da seca, e todos os que leem o tempo invocam Laxus. Em Lasthope e em reinos portuários há templos com torres altas e altares ao ar livre, onde se queimam ervas cuja fumaça sobe "para o deus". Oferendas comuns: penas de pássaros migratórios, pequenos moinhos de vento, e em tempestades, deixar uma janela aberta para que Laxus "entre e veja a casa". Os camponeses temem a tempestade que pode destruir a colheita, mas também sabem que sem a chuva de Laxus não há crescimento; por isso honram-no com respeito e um pouco de medo.
 
 ---
 
@@ -64,7 +64,7 @@ Com **Tyriër** e **Kyrion** completa o trio dos elementos naturais: terra, águ
 
 ## Nos tempos de Aedros
 
-Last Hope permanece o centro do culto ao céu. As tempestades que se seguiram ao fim da Saga das Duplicatas, terremotos e anomalias climáticas mencionadas nas crônicas, foram por alguns atribuídas à agitação dos elementos quando o Multiverso deixou de existir; Laxus, dizem, não causou o caos, mas o céu refletiu o que acontecera. O continente segue sob o mesmo firmamento que ele ergueu no início; o ar que os mortais respiram continua sendo o empréstimo que um dia será devolvido.
+Lasthope permanece o centro do culto ao céu. As tempestades que se seguiram ao fim da Saga das Duplicatas, terremotos e anomalias climáticas mencionadas nas crônicas, foram por alguns atribuídas à agitação dos elementos quando o Multiverso deixou de existir; Laxus, dizem, não causou o caos, mas o céu refletiu o que acontecera. O continente segue sob o mesmo firmamento que ele ergueu no início; o ar que os mortais respiram continua sendo o empréstimo que um dia será devolvido.
 
 ---
 

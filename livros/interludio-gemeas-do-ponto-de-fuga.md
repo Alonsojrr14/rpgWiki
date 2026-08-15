@@ -22,7 +22,10 @@ Edward sabia que **seus três amores iriam morrer**.
 Foi isso que o pôs a caminho: buscou poder para impedir a morte deles. Encontrou o poder. E o poder
 o enlouqueceu, o homem que aparece na colina de 1652 já não é o homem que começou a procurar.
 
-**⚠️ lacuna**: quem são os três amores nunca é dito. Desty é um deles?
+**⚠️ lacuna**: quem são os três amores nunca é dito, nem no material do portal nem no do vault, e o
+mestre também não lembra de ter fechado isso em mesa. Fica em aberto de verdade. A pergunta que
+interessa continua sendo se **Desty** é um deles: se for, ele foi buscar poder para salvar a mulher
+que teria as filhas dele, e falhou antes de começar.
 
 ## Capítulo 2: O parto fora do tempo
 
@@ -64,12 +67,44 @@ Em algum momento, alguma coisa muda.
 
 E **Desty deixa de conseguir ver o futuro**.
 
+✦ **O que mudou.** Ela olhou uma vez a mais.
+
+Ver o futuro, para Desty, nunca foi olhar um caminho: era olhar todos, o que acontece e o que
+poderia acontecer, e é por isso que ela nunca precisou escolher. Quando escondeu as filhas de
+Edward, escondeu **de si mesma** também: para separar as gêmeas de um pai que sabia procurar, teve
+que tirar as duas do fio, e um fio que não pode ser visto por Edward não pode ser visto por ninguém.
+A deusa do destino cortou do próprio campo de visão as duas únicas pessoas que ela queria ver.
+
+O resto veio junto. Um fio puxado leva a tapeçaria inteira, foi a primeira coisa que **Zoe** lhe
+ensinou, muito antes: destino é tecido, não é lista. Ao arrancar dois fios do meio do pano, Desty
+abriu um buraco por onde o futuro passou a escapar inteiro. Ela ainda vê o que vai acontecer com
+reinos, guerras e deuses. Não vê mais o que vai acontecer com as filhas, e não vê mais o que vai
+acontecer com ela.
+
+✦ **É por isso que Desty pôde ser surpreendida na Saga das Duplicatas**, e é por isso que a deusa do
+destino precisou de aventureiros para resolver o próprio problema. O preço de esconder duas crianças
+foi ficar tão cega quanto qualquer mãe.
+
+E note a simetria, que é a coisa mais amarga do material: o fio das **filhas** ela cortou de
+propósito e perdeu de vista; o fio do **pai** ela nunca perdeu de vista e nunca pôde tocar. Desty
+sabia da maldição de James desde antes de ela ser lançada, e não podia desfazê-la sem desfazer o
+mundo. Ver [Livro VII, cap. 9](livro-07-saga-das-duplicatas.md).
+
 ---
 
 ## Fios soltos
 
-- **⚠️ lacuna**: quando, na cronologia dos mortais, Edward e Desty se encontram. O Ponto de Fuga
-  torna a pergunta tecnicamente sem sentido, mas Edward tem uma vida datável (morre em 1652).
-- **⚠️ lacuna**: o que exatamente mudou para Desty perder a visão do futuro.
-- **Nota de consistência:** Örm é chamada de **vovó** por Marceline, o que implica que Örm é mãe de
-  Desty. Nenhum texto afirma isso literalmente.
+- **✦ resolvido**: **quando Edward e Desty se encontram**, na cronologia dos mortais. Duas vezes, e
+  são pessoas diferentes nas duas.
+  - A **primeira** é datável e está no Livro IV, cap. 12: Edward ainda é um estudioso viajando com
+    as caravanas, e **Dalila Moira** ainda é uma órfã mortal na biblioteca de uma aldeia de
+    Haubergeron. Isso é antes de 1650, antes do cristal, antes de tudo. Ele não sabe que ela vai
+    ascender; ela não sabe que ele vai virar o que virou.
+  - A **segunda** é o encontro que gera as gêmeas, e essa **não tem data**, porque acontece no Ponto
+    de Fuga. Perguntar quando é o mesmo erro de perguntar onde. ✦ Pela vida datável de Edward, ele
+    chega lá em algum ponto entre o cristal e a colina de 1652, já sendo consumido: é a mesma
+    urgência que o levou a Montehara que o leva ao lugar sem tempo.
+- **✦ resolvido**: o que mudou para Desty perder a visão do futuro está no capítulo 4. Ela escondeu
+  as filhas de Edward escondendo-as do próprio destino, e não conseguiu se excluir do feitiço.
+- **✦ resolvido**: **Örm é mãe de Desty**, sim, confirmado pelo mestre. O *vovó* de Marceline é
+  literal e não é apelido carinhoso. Ver [A Linhagem](glossario.md#a-linhagem-de-arthur-heith-ao-panteao).

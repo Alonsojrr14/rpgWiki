@@ -12,7 +12,7 @@ Quando Desty convocou o panteão, Tyriër já tinha moldado a terra, Laxus o cé
 
 ## O papel na criação do mundo
 
-Solaris trouxe a luz e o dia. O nascer do sol é a sua bênção diária sobre o mundo. Os reinos que valorizam a honra e a vitória em campo aberto o cultuam: Last Hope, reinos da agricultura (Ager, Venturielli, Montehara, Eilimoor, Växtz, Lantbruk, Zigwa) e da conquista. Ele não tolera traição à luz: combate em campo aberto, decisões à vista de todos e a recusa da covardia são valores solares. A escuridão que ele rejeita não é a noite de Serenity, é a mentira, a emboscada sem necessidade e a maldade que se esconde.
+Solaris trouxe a luz e o dia. O nascer do sol é a sua bênção diária sobre o mundo. Os reinos que valorizam a honra e a vitória em campo aberto o cultuam: Lasthope, reinos da agricultura (Ager, Venturielli, Montehara, Eilimoor, Växtz, Lantbruk, Zigwa) e da conquista. Ele não tolera traição à luz: combate em campo aberto, decisões à vista de todos e a recusa da covardia são valores solares. A escuridão que ele rejeita não é a noite de Serenity, é a mentira, a emboscada sem necessidade e a maldade que se esconde.
 
 ---
 
@@ -38,7 +38,7 @@ Os heróis que buscaram as shinjus e enfrentaram Edward e as ameaças ao contine
 
 ## Culto, lugares e seguidores
 
-Guerreiros, paladinos, agricultores e todos os que dependem da luz e da honra em campo aberto invocam Solaris. Last Hope e as reinos da agricultura e da conquista erguem templos orientados para o nascer do sol. Oferendas: espadas ou lanças em miniatura, trigo e frutos dourados, velas acesas ao meio-dia. O nascer do sol é o momento da prece mais comum; guerreiros antes da batalha viram o rosto para o leste e pedem clareza e coragem.
+Guerreiros, paladinos, agricultores e todos os que dependem da luz e da honra em campo aberto invocam Solaris. Lasthope e as reinos da agricultura e da conquista erguem templos orientados para o nascer do sol. Oferendas: espadas ou lanças em miniatura, trigo e frutos dourados, velas acesas ao meio-dia. O nascer do sol é o momento da prece mais comum; guerreiros antes da batalha viram o rosto para o leste e pedem clareza e coragem.
 
 ---
 
@@ -60,7 +60,7 @@ Com **Serenity** divide o ciclo do dia e da noite; um traz a luz, a outra o repo
 
 ## Nos tempos de Aedros
 
-A Chastiefol e os escolhidos de Solaris (Helinoor, Endrick) permanecem na memória do continente. A Era da Redenção e a batalha final contra Edward colocaram a lança e a redoma de luz no centro dos eventos. O sol continua nascendo sobre Last Hope, Växtz, Montehara e todas as terras que honram o deus. Quem avança em vez de fugir, sob a luz do dia, segue sob o signo de Solaris.
+A Chastiefol e os escolhidos de Solaris (Helinoor, Endrick) permanecem na memória do continente. A Era da Redenção e a batalha final contra Edward colocaram a lança e a redoma de luz no centro dos eventos. O sol continua nascendo sobre Lasthope, Växtz, Montehara e todas as terras que honram o deus. Quem avança em vez de fugir, sob a luz do dia, segue sob o signo de Solaris.
 
 ---
 

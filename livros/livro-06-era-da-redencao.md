@@ -4,7 +4,8 @@
 **Protagonistas:** Lorian, Marceline, **Ezio** (rei de Gawic), Helinoor, Lathliss, Garruck
 **Fontes:** `arquivos de sessoes/`, Sessões 1 a 11, Sessão 20, Sessão final pt 1 e pt 2, e a
 [Quest da criança](../arquivos%20de%20sessoes/Quest%20da%20criança.docx), aventura avulsa desta campanha
-(**⚠️ lacuna**: não foi encaixada em capítulo: não há registro de quando ela aconteceu na linha do tempo).
+que acontece **perto de Surass, por volta da Sessão 2**, entre a cabine de Hendrick e a chegada à
+capital.
 
 > Para que serve este livro: é a primeira campanha jogada, e é onde o mundo antigo volta a se mexer.
 > Cada capítulo abaixo corresponde a uma sessão real, e o título de cada um **linka o `.docx`
@@ -25,7 +26,8 @@ chamando no convés.
 
 ## Capítulo 2: A verdade de Hendrick · [*Sessão 2*](../arquivos%20de%20sessoes/Sessão%202.docx)
 
-Na cabine de **Hendrick**: o mesmo Hendrick que lutou na colina, o grupo recebe a história inteira:
+Na cabine de **Hendrick**: o mesmo Hendrick que lutou na colina, agora **capitão do próprio navio**,
+que é o que ele virou depois da guerra, o grupo recebe a história inteira:
 Arthur Heith, a rainha das fadas, o nascimento de **Khaleesi**, a profecia feérica sobre o sangue
 dela e dos descendentes, e a traição do melhor amigo do rei que explodiu a Guerra Esquecida.
 
@@ -42,6 +44,20 @@ que se apaga cinco segundos depois de ser lida:
 
 > *"Soube que estão procurando pelas shinjus. Sei a localização de uma e estou aqui para ajudar.
 > Vão para Montehara e procurem por Sauron, ele irá ajudar vocês. Z"*
+
+**Z é Zoe Hurt**, a psiônica dos onze da Guerra Esquecida, e é a mesma que assina as cartas
+encontradas na mina de **Koryng**. Ela sobreviveu à colina de 1652 e continua ativa oitenta e quatro
+anos depois, ajudando de longe e sem se apresentar.
+
+✦ A carta se apaga cinco segundos depois de lida porque não é magia e nem chegou a ser carta: Zoe
+**planta a mensagem na cabeça de quem lê**, e o papel some do entendimento do leitor porque nunca
+teve nada escrito. É a assinatura psiônica dela, e a razão de nenhum mago do grupo conseguir
+identificar o efeito.
+
+✦ E o anonimato tem motivo: **Merlin** apagou a guerra da memória do mundo e poupou os
+sobreviventes. Zoe é uma das poucas pessoas vivas que lembram, e apresentar-se significaria explicar
+como sabe o que sabe, num continente onde nada disso aconteceu. Ela ajuda pelo único canal que
+sobrou: iniciais, instruções enigmáticas e uma chave mágica na hora certa.
 
 ## Capítulo 4: Chastiefol · [*Sessão 3*](../arquivos%20de%20sessoes/Sessão%203.docx)
 
@@ -67,6 +83,11 @@ As crianças são levadas de volta a Koryng. A moça da taverna entrega uma cest
 Numa vila ao pé das montanhas, uma coruja traz uma carta, uma pena e cinco moedas estranhas:
 *"Tem uma moeda para cada, não tentem entrar todos de uma vez. Z"*
 
+**A coruja é a prova.** **Zoe Hurt** é ligada a **Aysha**, a coruja que ela encontrou ferida sob uma
+árvore quando criança e cujo nome quer dizer *a que vive*. A ave que entrega esta carta é a mesma, e
+é o único momento em que Z aparece com corpo. Ninguém no grupo tinha como saber disso: em 1736,
+quase ninguém no continente sabe que houve uma guerra, quanto mais quem lutou nela.
+
 A pena flutua e guia o grupo até um buraco na rocha. Dentro, uma dungeon em penumbra e a estátua de
 um velho encapuzado, com armas espalhadas pelo chão:
 
@@ -79,7 +100,7 @@ um velho encapuzado, com armas espalhadas pelo chão:
 colina em 1652. Quando a irmã morreu, Adam seguiu os passos dela, treinou até se tornar líder da
 **Liga das Sombras**, e criou a neta desde criança para herdar o posto.
 
-Ela conta que **Eddimos** já se chamou **Garganta do Diabo**, séculos antes da colonização, e que
+Ela conta que **Edimos** já se chamou **Garganta do Diabo**, séculos antes da colonização, e que
 talvez o grupo encontre algo lá. E pede um favor: procurar **Marco**, um dos seus melhores, infiltrado
 como órfão na vila de **Fowr** investigando o sumiço de crianças.
 
@@ -90,6 +111,34 @@ identificar.
 
 A investigação em Fowr leva a uma base subterrânea e a um confronto com **homens-rato**. Crianças
 desaparecidas, um orfanato usado como fachada e um rastro que não leva a nenhum culpado óbvio.
+
+### Os túneis, mapeados até o fim ✦
+
+Os homens-rato não cavaram aquilo. ✦ A rede sob Fowr é **muito mais antiga que o orfanato**, feita
+com escoramento de pedra e respiros a intervalos regulares, obra de gente que sabia o que estava
+fazendo. É uma **rede da Liga das Sombras**, aberta no tempo de **Carlisle Al-Ghul**, abandonada
+havia gerações e ocupada por quem encontrou o buraco vazio. Isso explica de uma vez por que **Marco**
+estava infiltrado ali: a Liga não mandou um agente atrás de crianças desaparecidas por caridade,
+mandou porque as crianças estavam desaparecendo **dentro de uma coisa que era dela**.
+
+O mapa completo tem quatro ramos, e todos foram percorridos até o fim:
+
+- **Ramo do orfanato**, o mais curto: sobe direto para o porão do casarão. É o único que os
+  homens-rato construíram, e dá para ver a diferença na hora, escora de madeira torta contra pedra
+  cortada.
+- **Ramo leste**, o das crianças: quatro horas de caminhada até uma saída de alçapão no meio do
+  campo, longe de qualquer casa, onde há marca de roda de carroça esperando. Era por aqui que elas
+  saíam de Fowr, e era para uma carroça, não para um covil. **Holkar comprava, e alguém entregava.**
+- **Ramo de Fyzer**: termina numa despensa das **Casas de Conserva**, do outro lado do reino. A
+  parede foi fechada por dentro, com tijolo novo, em algum momento das últimas duas décadas. Quem
+  fechou estava do lado de Fyzer.
+- **Ramo fundo**, o mais antigo e o mais longo: desce, corre reto por quase um dia e termina numa
+  **porta de pedra que a Liga nunca abriu**, com a marca de Carlisle Al-Ghul cortada na verga e a
+  mesma frase da estátua da dungeon das moedas. ✦ Está trancada **por fora**, o que significa que
+  quem a fechou queria manter alguma coisa dentro, e não gente de fora.
+
+⚠️ O que há atrás da porta do ramo fundo não foi aberto em mesa, e não vou inventar: é o único ponto
+da rede que continua fechado.
 
 ## Capítulo 9: "Não somos licantropos, somos experimentos" · [*Sessão 6*](../arquivos%20de%20sessoes/Sessão%206.docx) e [*8*](../arquivos%20de%20sessoes/Sessão%208.docx)
 
@@ -113,7 +162,7 @@ Na floresta a caminho de Montehara, passos apressados nos arbustos: um gnoll che
 feridas abertas salta na frente do grupo e desmaia.
 
 É **Shenzi**, e ele precisa de ajuda para libertar o irmão, prisioneiro de **Varok Dranosh**, o rei
-orc de **Haubergeon**.
+orc de **Haubergeron**.
 
 ## Capítulo 12: Montehara e o reino sob a montanha · [*Sessão 9*](../arquivos%20de%20sessoes/Sessão%209.docx)
 
@@ -141,7 +190,7 @@ Um dos jogadores é um rapaz de cabelos roxos. Depois da partida, **Timonthe** s
 ## Capítulo 14: O irmão gêmeo · [*Sessão 11*](../arquivos%20de%20sessoes/Sessão%2011.docx)
 
 A casa de **Sauron**, acessível apenas por voo. No sofá, uma figura conhecida, não é Holkar, é
-**Holgar Korgul**, o irmão gêmeo, inimigo declarado da tirania de **Varok Dranosh** em Haubergeon.
+**Holgar Korgul**, o irmão gêmeo, inimigo declarado da tirania de **Varok Dranosh** em Haubergeron.
 
 ## Capítulo 15: O lobisomem no litoral · [*Sessão 11*](../arquivos%20de%20sessoes/Sessão%2011.docx)
 
@@ -154,10 +203,10 @@ Travessia aérea sobre o continente, montados no bisão, e uma batalha no ar con
 Espinhos**.
 
 Uma mensagem de **Olivia** convoca Sauron de volta a Erebor com urgência: ele deixa o grupo no
-deserto, avisando que seguindo pelo sul chegam a Eddimos em um dia e meio. Passam pela vila de
+deserto, avisando que seguindo pelo sul chegam a Edimos em um dia e meio. Passam pela vila de
 **LostOásis** e por monstros na areia.
 
-## Capítulo 17: Eddimos · [*Sessão 11*](../arquivos%20de%20sessoes/Sessão%2011.docx)
+## Capítulo 17: Edimos · [*Sessão 11*](../arquivos%20de%20sessoes/Sessão%2011.docx)
 
 A cidade-cratera: pontes que funcionam como estradas entre prédios, escadas que descem por
 quilômetros de profundidade e largura.
@@ -183,8 +232,8 @@ A casa de Carlisle tem uma passagem secreta sob a escada e uma porta com quatro 
 tocar, um traço a completar sem tirar o dedo da areia, e uma sequência a decifrar
 `1, 11, 21, 1211, 111221…`
 
-> **⚠️ lacuna (L-11)**: as Sessões 12 a 19 se perderam. Este capítulo vem da Sessão 20, e a sua
-> posição exata na campanha não pôde ser confirmada.
+> **Lacuna definitiva (L-11)**: as Sessões 12 a 19 se perderam, e o registro não existe mais. Este
+> capítulo vem da Sessão 20, e a sua posição exata na campanha não pôde ser confirmada.
 
 ## Capítulo 19: O submundo · [*Sessão final, pt 1*](../arquivos%20de%20sessoes/Sessão%20final%20pt%201.docx)
 
@@ -229,14 +278,22 @@ A Era da Redenção termina com a **ascensão de Marceline como Deusa do Multive
 
 ## Fios soltos
 
-- **⚠️ lacuna (L-11)**: Sessões 12 a 19 perdidas. O trecho entre Eddimos e o submundo não tem
-  registro.
+- **Lacuna definitiva (L-11)**: as Sessões 12 a 19 estão **perdidas**, o registro não existe mais.
+  Confirmado com o mestre: o trecho entre Edimos e o submundo fica em branco e **não vai ser
+  preenchido por invenção**. É buraco de arquivo, não pendência de escrita.
 - **✦ resolvido (L-13)**: a lista completa das **shinjus** foi fornecida e está no
   [Apêndice: Compêndio das Shinjus](apendice-shinjus.md) (58 no total). Vistas em cena até
   aqui: Hydra, urso, rinoceronte (Holkar).
 - **Nomes do desfecho:** **Elira** é tia de Lathliss. **Amber** é uma das filhas de Lorian.
   **Grimmor, Porunga, Necro, Aslam e Vexen** são personagens de outra mesa, convocados pela crise
   multiversal, não pertencem à cronologia de Aedros.
-- **⚠️ lacuna**: quem é **Murcus**, citada na Sessão 3.
-- **⚠️ lacuna**: o destino de **Lathliss** e de **Lorian** ao fim da campanha (Lorian reaparece
-  como **Lorian Prime** no Livro VII).
+- **✦ resolvido**: **Murcus é um NPC**, não um lugar nem uma organização. O saquinho que leva o nome
+  dela é dela. ⚠️ O que ela fez para o saquinho parar nas mãos do grupo continua sem registro.
+- **✦ resolvido**: **Lathliss e Lorian ficaram viajando.** Nenhum dos dois se fixou em reino, corte
+  ou cargo ao fim da campanha; os dois seguiram em estrada, e é assim que Lorian está disponível
+  para reaparecer na Saga das Duplicatas.
+- **✦ resolvido**: **Lorian e Lorian Prime são a mesma pessoa**, e ao mesmo tempo não são um só.
+  Ao saltar no **Ponto de Fuga**, Lorian passou a existir em cópias: **vários Lorians**, em tempos
+  diferentes e em linhas do tempo diferentes do multiverso. *Prime* é o que a Saga das Duplicatas
+  encontra, não um sucessor nem um duplicata no sentido de Marceline: é ele mesmo, por outro
+  caminho. Ver Livro VII.

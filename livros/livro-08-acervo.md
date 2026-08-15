@@ -11,7 +11,7 @@
 
 ## Capítulo 1: Diário de Marceline
 
-**Autoria:** desconhecida (formato de diário) · **Cronologia:** 01/01 a 20/10 de **1740 EC**
+**Autoria:** **Marceline**, ela mesma · **Cronologia:** 01/01 a 20/10 de **1740 EC**
 **PDF:** `assets/books/diarioDeMarceline.pdf`
 
 A criação de Emma vista por dentro, dia após dia. Marceline enfrenta um vazio existencial, trabalha
@@ -68,6 +68,15 @@ vê a cidade ruir depois de um ataque
 mágico que mata seu pai e faz o irmão desaparecer. Parte em segredo pelo plano material atrás de
 justiça, respostas e da restauração de Rosalith.
 
+**Quem derrubou Rosalith.** O ataque mágico foi obra do **irmão de Josh**, o outro filho do rei, e o
+motivo era poder. Não houve inimigo externo, não houve exército: a cidade caiu por dentro, pela mão
+de quem tinha direito a ela. O irmão não desapareceu no ataque, **desapareceu depois dele**, que é
+uma frase completamente diferente.
+
+Isso muda a leitura do livro inteiro. Josh passa a vida procurando justiça, respostas e a
+restauração da cidade, e a resposta é o irmão. ⚠️ Se ele sabe disso, e desde quando, o material não
+diz.
+
 Ele foi **companheiro de viagem** dos protagonistas, e é o mesmo Josh que Marceline salvou
 transformando-o no cristal que hoje bate no peito de Emma (Livro VII, cap. 10). Quem lê o PDF
 entende de quem é a voz que a chama pelo nome.
@@ -78,9 +87,15 @@ entende de quem é a voz que a chama pelo nome.
 
 ## Fios soltos
 
-- **⚠️ lacuna**: a autoria do *Diário de Marceline* é declarada desconhecida no acervo, embora o
-  conteúdo seja inequivocamente dela. Isso é intencional?
-- **⚠️ lacuna**: o que foi o **ataque mágico** que derrubou Rosalith, e quando. *(Onde ficava já
-  está resolvido: Rosalith era uma cidade de **Montehara**, no passado; não existe mais no presente.)*
-- **⚠️ lacuna**: o acervo é o único lugar do portal que menciona **Alaster Crowley** e **A.A.
-  Wolff** como autores in-universe. Vale decidir se são personagens do mundo.
+- **✦ resolvido**: o *Diário de Marceline* **é de Marceline**. A autoria desconhecida do acervo não
+  era um mistério proposital, era falta de crédito, e está corrigida.
+- **✦ resolvido**: o **ataque mágico** que derrubou Rosalith foi do **irmão de Josh**, por poder.
+  Ver capítulo 4.
+- **✦ resolvido**: **Alaster Crowley e A.A. Wolff são personagens do mundo**, autores de verdade
+  dentro de Aedros, e não nomes decorativos na capa.
+  - **Alaster Crowley** é **Alasther**, o aprendiz novo de Merlin, um dos onze da Guerra Esquecida.
+    Sobreviveu à colina, virou bibliotecário de Surass e passou a escrever. Ver Livro IV, cap. 13.
+    Quem lê a biografia de Josh Rosfield está lendo um sobrevivente escrevendo sobre um mundo que
+    foi proibido de lembrar.
+  - ⚠️ **A.A. Wolff**, autor da biografia de Zoe, continua sem identidade. Que ele exista já está
+    decidido; **quem** ele é, não.

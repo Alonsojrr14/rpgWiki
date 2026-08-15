@@ -8,6 +8,11 @@ material do portal.
 tem cosmologia e mito fundador que o portal não tem; o portal tem geografia, regras e a Linhagem que o
 vault não tem. Cada um responde perguntas que o outro deixa em aberto.
 
+**Regra de escopo:** o vault é **fonte de leitura**, nunca destino de escrita. Tudo que sair desta
+análise vira mudança **neste repositório** (`livros/`, `Livros - Deuses/`, `LORE.md`, os `.js` e os
+`.html`). Nenhum arquivo do vault é criado, editado ou apagado, nem por mim nem pelos agentes
+`analista-aedros` e `criador-aedros`.
+
 ---
 
 ## 1. O que existe só no vault
@@ -89,31 +94,42 @@ Desty. O loop está fechado: a filha ensinou, através de Zoe, a própria mãe.
 
 ## 3. Contradições entre os dois materiais
 
-| # | Vault | Portal | Observação |
-|---|-------|--------|------------|
-| 1 | Edward é **Talewdbardot**, jovem estudioso da caravana de Surass | Edward é príncipe, mago e alquimista, aprendiz de Merlin | Podem ser a mesma pessoa em fases diferentes, mas ninguém diz isso |
-| 2 | Party atual tem **6**: Endrick, Khrogan, Emma, Rudy, James, Alain | Portal lista 5, sem Rudy | Rudy não existe no portal |
-| 3 | Saga das Duplicatas é a **campanha atual**, sessão "Chegada a Mensdier" | Saga **encerrada**, Realidade Única | O vault parece estar no meio da campanha |
-| 4 | Ezequiel é "adolescente" em 1733 | Ezequiel tem **27 anos** em 1733 | O portal está certo pela conta: nasceu em 1706 |
-| 5 | Duplicatas nascem do Evento Fundador, por volta de 913 antes de EC | Duplicatas são o projeto de Marceline, em 1740 | O vault marca como "a definir" |
+**Todas resolvidas pelo mestre em 14/08/2026.** O portal já está atualizado.
+
+| # | A contradição | Decisão |
+|---|---------------|---------|
+| 1 | Talewdbardot estudioso × Edward príncipe aprendiz de Merlin | **Mesma pessoa, fases diferentes.** Ele é ✦ segundo filho do rei de Eilimoor, e o rapaz da biblioteca de Haubergeron é o mesmo homem da colina de 1652. |
+| 2 | Party de 6 no vault × 5 no portal | **São 6: Rudy é o sexto.** Corrigido no portal. |
+| 3 | Saga em curso no vault × encerrada no portal | **Encerrada.** A Realidade Única vale. |
+| 4 | Ezequiel adolescente × 27 anos em 1733 | **27 anos.** O portal estava certo pela conta: nasceu em 1706. |
+| 5 | Duplicatas do Evento Fundador × projeto de Marceline | **Nascem do Evento Fundador** (−913 EC). Marceline usa o mecanismo em 1740, não o cria. |
 
 ---
 
 ## 4. Contradições internas do vault
 
+*(Resolvidas: 2 em parte, 3, 5, 6 e 7. Ver as decisões no
+[glossário](livros/glossario.md#decisoes-canonicas-contradicoes-resolvidas).)*
+
 1. **Cristal Vermelho**: a nota diz que os cristais "surgiram em 0 EC", mas Kaila prende Ananya nele
    em 913 antes de EC. A Linha do Tempo concilia dizendo que ele **cresceu** em 0 EC.
 2. **Kaila morreu quando?** Uma nota diz "logo após criar o feitiço" (915 antes de EC), outra a mostra
-   agindo em 913.
-3. **Kaila é viajante?** A mesma nota a exclui da facção e a lista como membro.
+   agindo em 913. **⚠️ continua em aberto**: a resposta do mestre não decidiu a data.
+3. **Kaila é viajante?** A mesma nota a exclui da facção e a lista como membro. **Resolvido: sim, é.**
+   Bruxa de formação, Viajante de facção, o que explica ser noiva de Sebastian e ter criado o feitiço.
 4. **Viajantes**: existem desde 1200 antes de EC com esse nome, mas o nome viria da maldição de 910
-   antes de EC.
+   antes de EC. **Resolvido:** o nome vem da **magia do viajante**, criada na dissidência de −1200. A
+   maldição de −910 é outra coisa: **condenou-os a nunca mais se reunir**, e as técnicas de
+   passageiros são a resposta deles a isso, não a origem do nome.
 5. **Duas origens para Desty**: o Prólogo diz que ela surgiu do nada; o Capítulo 1 diz que era a mortal
    Dalila Moira. **A regra do Ponto de Fuga, que está no portal, resolve isso**, e o vault não sabe
    que ela existe.
-6. **Örm** aparece como 2ª, como 8ª e como "fora da sequência", dependendo da nota.
+6. **Örm** aparece como 2ª, como 8ª e como "fora da sequência", dependendo da nota. **Resolvido:** a
+   ordem canônica é de **manifestação**, e nela Örm é a **12ª**, a última. Quem a põe em segundo está
+   contando a existência dela, não a manifestação.
 7. **Lecas** é o 13º deus por tabela e **não existe por narrativa**: não aparece no mito, nas crônicas,
-   nem é linkado por ninguém.
+   nem é linkado por ninguém. **Resolvido: Lecas sempre existiu**, desde o Nada, e agora tem narrativa:
+   é ela que encerra a **Discórdia dos Domínios** com o Acordo da Balança (Livro I, cap. 8).
 
 ---
 
@@ -137,14 +153,24 @@ Desty. O loop está fechado: a filha ensinou, através de Zoe, a própria mãe.
 
 ## 6. Fios narrativos em aberto (dos dois lados)
 
-- Sebastian escolheu a cura ou virou pedra em Moon Island?
-- Quem é a **mulher de cabelos roxos** que aparece na morte de Dalila?
+**Mistérios intencionais**, fechados como perguntas de mesa em 14/08/2026. Não devem ganhar resposta
+escrita, nem minha nem de ninguém, até o mestre querer:
+
+- Sebastian escolheu a cura ou virou pedra em Moon Island? E ainda está lá?
 - Quem matou **Arthur II e Diana**?
 - Quem é o pai de **Arthur II e de Mia**, a pessoa desconhecida da Linhagem?
-- Quem é **"Z"** das cartas de Koryng?
-- Onde **Khaleesi** esteve entre 1660 e 1671?
+- Onde **Khaleesi** esteve entre 1660 e 1671, e depois de 1691?
+
+**Ainda sem resposta**, e estes valem perguntar de novo:
+
+- Quem é a **mulher de cabelos roxos** que aparece na morte de Dalila?
+- ~~Quem é **"Z"** das cartas de Koryng?~~ **Respondido: é Zoe Hurt.**
 - Qual a relação entre **Talewdbardot** e **Örm**, já que ele nomeia os infernos dela?
-- O que aconteceu com **Edward** depois de conhecer Dalila mortal, e como ele vira o antagonista?
+- Quem são os **três amores** de Edward.
+
+**Respondido:** o que aconteceu com Edward entre a biblioteca e a colina está no Livro IV, cap. 12:
+✦ segundo filho do rei de Eilimoor, aprendiz de Merlin, e um fragmento do Cristal Vermelho comprado
+em Doherimm que o regenera e o faz sofrer sem parar.
 
 ---
 
@@ -169,7 +195,7 @@ E o vault levanta sozinho a hipótese que **a sua Linhagem confirma**:
 > tornou-se Talewdbardot. A confirmar.
 
 Com a Linhagem, deixa de ser hipótese: Edward e Dalila **têm duas filhas juntos**. O jovem estudioso
-da biblioteca de Haubergeon é o pai de Marceline e de Bessemer. O que ainda falta é **o caminho entre
+da biblioteca de Haubergeron é o pai de Marceline e de Bessemer. O que ainda falta é **o caminho entre
 as duas coisas**: como o rapaz que a defendia vira o homem que sequestra Khaleesi e comanda uma horda.
 
 Os **seis juramentos de Mendacium** também estão na ficha dele, provisoriamente, e são de um humor

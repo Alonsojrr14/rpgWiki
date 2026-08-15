@@ -4,7 +4,6 @@ const timelineSections = [
         events: [
             ["Antes do tempo:", "No início, tudo era o nada. Surge Desty, deusa do destino e do tempo, que reúne o panteão. Antes de ascender ela se chamava Dalila, filha de Mia e James: a primeira a existir também nasceu, séculos depois, de uma linhagem mortal."],
             ["Antes do tempo:", "Tyriër, deusa da terra, molda o mundo e cria os animais."],
-            ["Antes do tempo:", "Lecas, deusa da justiça e da ordem, estabelece o equilíbrio entre os domínios do panteão."],
             ["Antes do tempo:", "Laxus, deus dos céus, cria os ventos, tempestades e o firmamento."],
             ["Antes do tempo:", "Kyrion, deus dos mares, cria os oceanos e as águas do mundo."],
             ["Antes do tempo:", "Solaris, deus do sol, traz a luz, o dia e a vida."],
@@ -12,9 +11,11 @@ const timelineSections = [
             ["Antes do tempo:", "Rowan, deus da guerra, traz o conflito e o progresso."],
             ["Antes do tempo:", "Bessemer, deusa da forja, cria armas e ferramentas, a mesma que só nasceria no século XVII EC, filha de Desty (Paradoxo do Ponto de Fuga: quem nasce fora do tempo pode existir antes de ter nascido)."],
             ["Antes do tempo:", "Wisz, deusa da sabedoria, guia a justiça e a estratégia."],
+            ["Antes do tempo:", "Lecas, deusa da justiça, sempre existiu, desde o Nada: o que chega depois é a necessidade dela. Só se manifesta quando há o que equilibrar."],
             ["Antes do tempo:", "Elrond, na era do Multiverso chamado Verus, deus mensageiro, garante a verdade e os contratos."],
             ["Antes do tempo:", "Pahrs, deusa da festa, inspira o amor e a celebração."],
             ["Antes do tempo:", "Örm, deusa do submundo, guarda o ciclo da vida e da morte. Nome mortal: Mia, a órfã que Ezio adotou, filha de Khaleesi e mãe de Dalila/Desty."],
+            ["Antes do tempo:", "A Discórdia dos Domínios, a única guerra entre deuses: Rowan tenta fazer do conflito a lei de tudo, Solaris e Serenity se recusam a alternar, e a terra de Tyriër vira campo de batalha. Lecas se manifesta e impõe o Acordo da Balança. Os primeiros mortos do mundo são desta guerra."],
             ["Antes do tempo:", "O panteão é formado. Desty orienta os deuses a moldarem o destino do mundo."]
         ]
     },
@@ -36,9 +37,9 @@ const timelineSections = [
             ["-1200 EC", "Nascimento dos Viajantes: Ramo dissidente dos bruxos. Desenvolvem a magia do viajante."],
             ["-950 EC", "Nascimento de Sebastian: Kaila e Ananya, Triângulo amoroso entre um Viajante (Sebastian), sua noiva poderosa (Kaila) e a bruxa da magia animal (Ananya)."],
             ["-915 EC", "Feitiço da Imortalidade: Kaila cria o feitiço. Sebastian e Ananya consomem a Maçã da Imortalidade secretamente."],
-            ["-913 EC", "Traição Descoberta: Kaila petrifica Ananya e aprisiona sua essência no Cristal Vermelho. Sebastian é preso em Moon Island."],
-            ["-910 EC", "Maldição dos Viajantes: Bruxas amaldiçoam os Viajantes. Nascem as técnicas de passageiros e a magia do sofrimento."],
-            ["-870 EC", "Primeira visita ao Cristal Vermelho: Descoberta do poder do sofrimento como âncora."]
+            ["-913 EC", "Traição Descoberta, o Evento Fundador: Kaila petrifica Ananya e aprisiona sua essência no Cristal Vermelho. Sebastian é preso em Moon Island. Do desequilíbrio nascem as duplicatas: as faces dos dois passam a reaparecer em pessoas diferentes ao longo dos séculos."],
+            ["-910 EC", "Maldição dos Viajantes: as bruxas os condenam a nunca mais poder se reunir. A resposta deles são as técnicas de passageiros, ocupar o corpo de outra pessoa, e delas nasce a magia do sofrimento."],
+            ["-870 EC", "Primeira visita ao Cristal Vermelho, por Viajantes recém-amaldiçoados atrás de um jeito de quebrar a própria maldição. Voltam sem Ananya e com a descoberta do sofrimento como âncora."]
         ]
     },
     {
@@ -64,9 +65,13 @@ const timelineSections = [
             ["~300 EC", "Os anões não sobem a montanha: entram nela. Funda-se Doherimm, cidade das forjas e primeiro assentamento do reino anão escondido em Montehara."],
             ["~500 EC", "Ao sul, uma cratera de profundidade desconhecida ganha o nome de Garganta do Diabo. Ninguém a coloniza; caravanas desviam semanas para não margeá-la."],
             ["~700 EC", "Kyrion favorece uma enseada de águas calmas na costa oeste: o ancoradouro de pescadores vira entreposto, e o entreposto vira Surass."],
-            ["~900 EC", "No leste mineiro, os clãs orcs param de matar por veios e passam a matar por quem manda em todos eles. Nasce Haubergeon, reino orc de Rowan e Örm: quem toma, tem."],
+            ["~720 EC", "Famílias saem de Surass e fundam Eilimoor terra adentro, convencidas de que quem vive de porto vive do que os outros decidem mandar. As duas casas fundadoras são a mesma família."],
+            ["~750 EC", "O calendário EC é negociado, não decretado: conta a partir de Montehara porque foi o único acontecimento que todo o continente viu ao mesmo tempo. Nasce com 750 anos de atraso."],
+            ["~900 EC", "No leste mineiro, os clãs orcs param de matar por veios e passam a matar por quem manda em todos eles. Nasce Haubergeron, reino orc de Rowan e Örm: quem toma, tem."],
+            ["~1000 EC", "O Ano Sem Colheita dura catorze meses. As caravanas de sobreviventes param no cruzamento das estradas do centro do continente e dão ao acampamento o nome do que ele era: Lasthope, a última esperança."],
             ["~1100 EC", "Carlisle Al-Ghul funda a Liga das Sombras, a irmandade de ladrões que séculos depois treinaria Adalind Evans."],
             ["~1200 EC", "A maldição cai sobre os Viajantes; amaldiçoados, espalham-se pelo continente e entram na clandestinidade."],
+            ["~1250 a 1350 EC", "Fundam-se os reinos do norte: Chammonix, dos guias que mantinham as trilhas do minério abertas no inverno; Argus, fortaleza erguida depois de caravanas inteiras sumirem no extremo norte; e Aurora, colônia de astrônomos que enterrou tanta gente no primeiro inverno que astronomia e luto viraram o mesmo ofício."],
             ["~1400 EC", "Estabelecem-se os primeiros pactos com as cortes feéricas, sob o deus dos contratos, então chamado Verus, hoje Elrond."],
             ["1500 a 1650 EC", "A casa Heith consolida Surass como potência comercial. Arthur Heith se apaixona pela rainha das fadas; nasce Khaleesi. O segredo é confiado a poucos, um deles é o melhor amigo do rei."]
         ]
@@ -107,13 +112,13 @@ const timelineSections = [
             ["1738 EC", "Entrada em Montehara e contato com o reino secreto dos anões. Visão de Tyriër para Garruck. Aliança entre os protagonistas e Garruck. Encontro com criaturas e obtenção de novas shinjus."],
             ["1736 a 1739 EC", "Jornada ao reino de Garruck, um domínio anão escondido em Montehara. Garruck revela segredos sobre as Shinjus."],
             ["1736 a 1739 EC", "Investigação do desaparecimento de crianças em uma vila e confronto com homens-rato em uma base subterrânea."],
-            ["1736 a 1739 EC", "Primeiro contato com um gnoll chamado Shenzi, que pede ajuda para libertar seu irmão prisioneiro de Varok Dranosh. (Rei Orc de Haubergeon)"],
+            ["1736 a 1739 EC", "Primeiro contato com um gnoll chamado Shenzi, que pede ajuda para libertar seu irmão prisioneiro de Varok Dranosh. (Rei Orc de Haubergeron)"],
             ["1736 a 1739 EC", "Conquista da shinjus de urso"],
             ["1736 a 1739 EC", "Timonthe se junta ao grupo depois de jogar uma partida de Formas e cores com o grupo em uma taverna de Erebor."],
-            ["1738 a 1739 EC", "Aventura em Erebor. Holgar Korgul (irmão gêmeo) revela ser oposição a Haubergeon. Batalha contra Helinoor transformada em lobisomem. Batalha aérea contra o Diabo dos Espinhos."],
+            ["1738 a 1739 EC", "Aventura em Erebor. Holgar Korgul (irmão gêmeo) revela ser oposição a Haubergeron. Batalha contra Helinoor transformada em lobisomem. Batalha aérea contra o Diabo dos Espinhos."],
             ["1736 a 1739 EC", "Helinoor perde o controle no litoral onde eles estão descansando e vira lobisomem; é curada por Solaris em um evento celestial."],
             ["1736 a 1739 EC", "Batalha aérea contra o Diabo dos Espinhos durante travessia aérea entre regiões do continente."],
-            ["1739 EC", "Missão investigativa em Eddimos. Descoberta sobre os portais antigos relacionados à profecia. Interações com Solaris, visões dos deuses e evolução de poderes dos protagonistas."],
+            ["1739 EC", "Missão investigativa em Edimos. Descoberta sobre os portais antigos relacionados à profecia. Interações com Solaris, visões dos deuses e evolução de poderes dos protagonistas."],
             ["1736 a 1739 EC", "Recuperação da segunda parte da profecia escondida sobre Khaleesi, a pedido do rei de Surass."],
             ["1736 a 1739 EC", "Interação com Sauron, que envia mensagem urgente para Erebor e deixa o grupo em missão independente."],
             ["1736 a 1739 EC", "Grupo se encontra com Olivia, que revela novas pistas e a ameaça crescente de Edward."],
@@ -125,11 +130,14 @@ const timelineSections = [
     {
         title: '🌑 Saga das Duplicatas (Campanha Atual, 1746 EC)',
         events: [
-            ["1746 EC", "Protagonistas: Emma (constructo de Marceline), Endrick (paladino de Ezio), James (bardo, pai de Dalila/Desty com Mia/Örm), Khrogan (bárbaro), Alain (ladino/bardo)."],
+            ["Antes de 1740", "Mia, filha adotiva de Ezio, engravida de James, o bardo que tocava para o rei de vez em quando. Ezio soube de tudo e amaldiçoou James em duas partes: ser teleportado de lugar em lugar, sem criar raiz, e esquecer a relação e a filha. É por isso que ele não sabe que é pai de Dalila até ela mesma contar."],
+            ["1746 EC", "Nem Ezio sabia da maldição: o feitiço se fechou sobre o autor junto com a vítima, e o rei conviveu anos com James sem reconhecer nele o pai da neta que criou. Quem descobre são os personagens da Era da Redenção, junto com James e o resto do grupo, todos ao mesmo tempo."],
+            ["Fora do tempo", "Mia criou Dalila sozinha achando que o bardo a tinha abandonado, e levou essa mágoa errada para dentro da própria divindade: o domínio de Örm é o fim, não o destino, e deusa do fim não enxerga intenção nem fio. Ela descobre a maldição junto com todo mundo, no mesmo instante que James."],
+            ["1746 EC", "Protagonistas: Emma (constructo de Marceline), Endrick (paladino de Ezio), James (bardo, pai de Dalila/Desty com Mia/Örm), Khrogan (bárbaro), Alain (ladino/bardo) e Rudy, o sexto."],
             ["1746 EC", "Morte de Marceline (sacrifício). 8 meses depois: ritual mensal, preces às 16:27, balões às 20:02 formam auroras no céu. Olivia segue no corpo de Bessemer; Bessemer e a irmã sumiram. Terremotos recorrentes."],
             ["1746 EC", "Ordem da Flor de Lis (líder Adalind Evans II, neta de Adam). Faróis e braceletes de teletransporte por Lorian Prime. Convocação urgente de Ezio; reunião na Ordem; James desaparece, busca pelo portal (plano de Caronte, altar, “Siga a maré”)."],
-            ["1746 EC", "Endrick: 10ª configuração da Chastiefol (Fusão espiritual). Emma: cristal no peito com Josh; Ordem da Flor de Lis. James: encontro com Desty/Dalila (Mia). Khrogan: taverna em Last Hope."],
-            ["1746 EC", "Cenário “Ecos no Milharal” (Hollowfield): busca por Kael, Espantalho da Colheita."],
+            ["1746 EC", "Endrick: 10ª configuração da Chastiefol (Fusão espiritual). Emma: cristal no peito com Josh; Ordem da Flor de Lis. James: encontro com Desty/Dalila (Mia). Khrogan: taverna em Lasthope."],
+            ["1746 EC", "Cenário “Ecos no Milharal”, em Hollowfield, vila de Ager: busca por Kael, Espantalho da Colheita. O sol parou no entardecer e o espírito da colheita virou contra a colheita, no reino que cultua Solaris e Tyriër ao ar livre."],
             ["1746 EC", "Encerramento: protagonistas vão ao Ponto de Fuga (lugar sem tempo nem espaço), escrevem no Livro do Destino seu futuro e são teleportados para a batalha final de Marceline e pt contra Edward."],
             ["1746 EC", "Estado final: Alain é rei; Emma anda com os amigos de Emily; Marceline ainda está viva; não existe mais Multiverso. Depois de tudo, cada uma volta ao próprio corpo, Olivia à Olivia, Bessemer à Bessemer."],
             ["Presente", "O presente canônico é posterior a tudo isto, já na Realidade Única."],

@@ -12,7 +12,7 @@ Quando Desty convocou o panteão, depois que o conflito (Rowan) e as armas (Bess
 
 ## O papel na criação do mundo
 
-Wisz guia a justiça e a estratégia. As reinos que valorizam o conhecimento e o planejamento, **Last Hope**, **Montehara**, **Växtz**, **Eilimoor**, **Zigwa** e outros ligados à agricultura e à ordem, erguem bibliotecas e escolas em seu nome. Ela trabalha em sintonia com **Lecas** (justiça e equilíbrio) e com **Desty** (o destino que pode ser lido e, às vezes, desviado). Diz-se que os livros mais antigos do mundo foram ditados por ela em sonhos e que quem estuda com humildade recebe, em momentos de necessidade, um lampejo da sua claridade.
+Wisz guia a justiça e a estratégia. As reinos que valorizam o conhecimento e o planejamento, **Lasthope**, **Montehara**, **Växtz**, **Eilimoor**, **Zigwa** e outros ligados à agricultura e à ordem, erguem bibliotecas e escolas em seu nome. Ela trabalha em sintonia com **Lecas** (justiça e equilíbrio) e com **Desty** (o destino que pode ser lido e, às vezes, desviado). Diz-se que os livros mais antigos do mundo foram ditados por ela em sonhos e que quem estuda com humildade recebe, em momentos de necessidade, um lampejo da sua claridade.
 
 ---
 
@@ -28,7 +28,7 @@ Um juiz enfrentou um caso em que a lei escrita condenaria um inocente e absolver
 
 ### As bibliotecas e os sonhos
 
-Diz-se que as bibliotecas mais antigas de Last Hope e Montehara foram fundadas por sábios que afirmavam ter recebido em sonho a lista dos livros que deviam ser copiados e guardados. Wisz não ditou o conteúdo palavra por palavra, ditou a ordem, os temas e a necessidade de preservar o conhecimento. Em **Surass**, a biblioteca administrada pelo senhor de samue guarda livros sobre o reino, a economia, a guerra e os outros planos; os que estudam com humildade às vezes encontram, em momentos de necessidade, a página certa aberta ou um lampejo de compreensão que atribuem à deusa.
+Diz-se que as bibliotecas mais antigas de Lasthope e Montehara foram fundadas por sábios que afirmavam ter recebido em sonho a lista dos livros que deviam ser copiados e guardados. Wisz não ditou o conteúdo palavra por palavra, ditou a ordem, os temas e a necessidade de preservar o conhecimento. Em **Surass**, a biblioteca administrada pelo senhor de samue guarda livros sobre o reino, a economia, a guerra e os outros planos; os que estudam com humildade às vezes encontram, em momentos de necessidade, a página certa aberta ou um lampejo de compreensão que atribuem à deusa.
 
 ### A Era da Redenção e as shinjus
 
@@ -38,7 +38,7 @@ Nos tempos da **Era da Redenção**, os heróis que decifraram profecias e busca
 
 ## Culto, lugares e seguidores
 
-Conselheiros, generais, mestres, sábios, juízes e todos os que tomam decisões que afetam muitos invocam Wisz. Last Hope, Montehara, Växtz, Eilimoor, Zigwa e reinos ligados à agricultura e à ordem erguem bibliotecas e escolas em seu nome. Oferendas: livros, mapas, peças de xadrez ou jogos de estratégia; em algumas tradições, o primeiro texto escrito por um aprendiz é queimado simbolicamente "para que a fumaça suba até Wisz". Rituais antes de batalhas ou de julgamentos incluem um momento de silêncio e estudo, não para que a deusa decida, mas para que o suplicante esteja aberto ao discernimento.
+Conselheiros, generais, mestres, sábios, juízes e todos os que tomam decisões que afetam muitos invocam Wisz. Lasthope, Montehara, Växtz, Eilimoor, Zigwa e reinos ligados à agricultura e à ordem erguem bibliotecas e escolas em seu nome. Oferendas: livros, mapas, peças de xadrez ou jogos de estratégia; em algumas tradições, o primeiro texto escrito por um aprendiz é queimado simbolicamente "para que a fumaça suba até Wisz". Rituais antes de batalhas ou de julgamentos incluem um momento de silêncio e estudo, não para que a deusa decida, mas para que o suplicante esteja aberto ao discernimento.
 
 ---
 
@@ -60,7 +60,7 @@ Com **Lecas** trabalha em sintonia: Lecas restaura o equilíbrio, Wisz ilumina o
 
 ## Nos tempos de Aedros
 
-Last Hope, Montehara e os reinos que valorizam conhecimento e planejamento mantêm o culto a Wisz. A biblioteca de Surass e as escolas e conselhos dos reinos seguem sob o seu signo. Quem estuda com humildade e quem toma decisões que afetam muitos continua invocando a deusa da sabedoria e da estratégia.
+Lasthope, Montehara e os reinos que valorizam conhecimento e planejamento mantêm o culto a Wisz. A biblioteca de Surass e as escolas e conselhos dos reinos seguem sob o seu signo. Quem estuda com humildade e quem toma decisões que afetam muitos continua invocando a deusa da sabedoria e da estratégia.
 
 ---
 

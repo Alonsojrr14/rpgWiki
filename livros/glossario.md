@@ -17,10 +17,14 @@ Quem é o quê está no [apêndice](apendice-reinos.md).
 cristais. O **presente canônico** é posterior a 1746 EC, já na Realidade Única.
 
 **Viajantes**: ramo dissidente dos bruxos (−1200 EC), criadores da magia do viajante. Amaldiçoados
-em −910 EC; da maldição nascem as **técnicas de passageiros** e a **magia do sofrimento**.
+em −910 EC, e a maldição tem forma específica: foram **condenados a nunca mais poder se reunir**.
+As **técnicas de passageiros**, ocupar o corpo de outra pessoa e viajar nela, são a **resposta**
+deles à maldição, o jeito que acharam de estar na mesma sala sem estar nos próprios corpos. Daí
+nasce também a **magia do sofrimento**. **Kaila** conta como Viajante, apesar da formação de bruxa.
 
 **Cristais de Montehara**: cinco, nascidos em 0 EC: **Vermelho** (imortalidade e sofrimento, contém
 a essência de Ananya), **Roxo** (mente), **Azul** (necromancia), **Cinza** (água), **Preto** (vida).
+Todos **existem**; o Cinza e o Preto nunca entraram em cena, o que é diferente de não existir.
 
 **Coração de Bessemer**: o cristal que Edward colocou na filha recém-nascida no Ponto de Fuga.
 É **o mesmo cristal** que ele carregava no peito na batalha de 1652, arrancado por Aurora e cravado
@@ -50,8 +54,11 @@ Unicórnio. Vistas em cena até aqui: **Hydra** (base das Duplicatas de Marcelin
 **Hydra**/Tyriër, **Kraken**/Kyrion.
 Regras completas de cada uma: [Apêndice: Compêndio das Shinjus](apendice-shinjus.md).
 
-**Duplicatas**: projeto de Marceline: replicar a magia da Shinju da Hydra para criar cópias de si
-mesma que ocupassem seu lugar no multiverso. Dá nome à última campanha.
+**Duplicatas**: **mecanismo de equilíbrio do universo**, nascido no Evento Fundador (−913 EC) como
+contrapeso à imortalidade de Sebastian e Ananya: as faces dos dois **reaparecem em pessoas
+diferentes** ao longo dos séculos. O **projeto de Marceline** (1740), replicar a magia da Shinju da
+Hydra para criar cópias de si mesma, é o primeiro uso deliberado desse mecanismo, não a origem dele.
+Dá nome à última campanha.
 
 **Multiverso**: existiu até o encerramento da Saga das Duplicatas. Os protagonistas reescreveram o
 destino no Ponto de Fuga e, no estado final, **não existe mais Multiverso**.
@@ -82,7 +89,7 @@ Cinco gerações ligam o trono de Surass a duas deusas do panteão, e a uma terc
 seguinte.
 
 - **Arthur Heith**, rei de Surass, com **a princesa das fadas**
-  - **Khaleesi**, com uma **pessoa desconhecida** ⚠️
+  - **Khaleesi**, com uma **pessoa desconhecida** (mistério intencional)
     - **Arthur II**, que segue a linha do trono
       - **Ezequiel (Ez)**
     - **Mia**, que ascende como **Örm**, com **James**
@@ -106,8 +113,9 @@ linha do tempo, e por isso a mãe pode vir depois da filha sem que nada disso se
   **Ezequiel** é sobrinho de Örm.
 - O **sangue feérico** que explica a longevidade de Khaleesi está na origem da linha inteira.
 
-**⚠️ em aberto.** Quem é a *pessoa desconhecida* da segunda geração, pai de Arthur II e de Mia.
-Khaleesi disse apenas "filho de um rei" e nunca mais tocou no assunto.
+**Mistério intencional.** Quem é a *pessoa desconhecida* da segunda geração, pai de Arthur II e de
+Mia. Khaleesi disse apenas "filho de um rei" e nunca mais tocou no assunto. **Fica em branco de
+propósito**, por decisão do mestre: não é pendência de escrita, é um nome que só ele pode preencher.
 
 ---
 
@@ -132,14 +140,36 @@ Khaleesi disse apenas "filho de um rei" e nunca mais tocou no assunto.
 | 15 | Elira, Amber | **Elira** é tia de Lathliss. **Amber** é uma das filhas de Lorian. |
 | 16 | Organização dos reinos | Cada reino tem **verbete próprio**, mesmo quando divide o eixo econômico com outros, ver [Apêndice: Os Reinos de Aedros](apendice-reinos.md). |
 | 17 | Reinos no mapa | **Todos** os reinos do apêndice estão marcados no mapa (`assets/images/map.jpg`). |
-| 18 | Sessões 12 a 19 | **Perdidas, e ficam sem dados.** A lacuna entre Eddimos e o submundo é definitiva, não pendência. |
-| 19 | Contagens de reinos por eixo | **⚠️ aberta**: faltam 4 nomes (1 minério, 2 portuários, 1 norte); o eixo agrícola tem um nome além do declarado. Tabela no fim do apêndice. |
-| 20 | Reino × cidade × vila | **Aedros tem 26 reinos**: a lista de `locais/reinos`. Todo outro topônimo citado nas sessões (Koryng, Erebor, Doherimm, Fowr…) é **assentamento dentro de um desses reinos**, e a escala é **reino → cidade → vila**, por tamanho. A atribuição de cada um está na tabela do fim do [apêndice](apendice-reinos.md). |
+| 18 | Sessões 12 a 19 | **Perdidas, e ficam sem dados.** A lacuna entre Edimos e o submundo é definitiva, não pendência. |
+| 19 | Contagens de reinos por eixo | **Fechada.** A lista oficial tem **26 nomes** e é ela que vale; os números entre parênteses do material original (5/7/9/3/4/1) eram estimativa e foram descartados. Distribuição real: 4 minério, 8 agricultura, 7 portuário, 3 deserto, 3 norte, 1 capital. Tabela no fim do apêndice. |
+| 20 | Reino × cidade × vila | **Aedros tem 26 reinos**: a [lista oficial](apendice-reinos.md#a-lista-oficial-dos-26-reinos) no fim do apêndice, que substitui o rascunho de `locais/reinos`. Todo outro topônimo citado nas sessões (Koryng, Erebor, Doherimm, Fowr…) é **assentamento dentro de um desses reinos**, e a escala é **reino → cidade → vila**, por tamanho. A atribuição de cada um está na tabela do fim do [apêndice](apendice-reinos.md). |
 | 21 | Lista das shinjus (L-13) | **Fornecida e transcrita** em [apendice-shinjus.md](apendice-shinjus.md): 58 shinjus, com as pendências de fonte marcadas no fim do arquivo. |
 | 22 | Quem é **Dalila** | **É o nome de Desty antes da ascensão.** Mesma pessoa em dois pontos da própria existência, e, enquanto houve viagem no tempo e multiverso, as duas podiam **se encontrar e coexistir**: é o que acontece no Livro VII, cap. 9. |
 | 23 | Örm é mãe de Desty? | **Sim.** Örm, de nome mortal **Mia**, é mãe de Dalila/Desty. O *vovó* que Marceline usa é literal. |
 | 24 | Quem é **Mia** | **É Örm antes da ascensão**: filha de Khaleesi, órfã adotada por Ezio, irmã de Arthur II. **Não é filha de James**, como o material antigo do portal chegou a dizer. |
 | 25 | De quem James é pai | De **Dalila/Desty**, com **Mia/Örm**. Ele não sabe disso quando ela o agradece. |
+| 26 | Lecas surgiu depois? | **Não. Lecas sempre existiu**, desde o Nada. O que surgiu no primeiro conflito foi a necessidade dela. Relatos que dizem "emergiu" descrevem a primeira manifestação. |
+| 27 | Conflito entre deuses | Houve um, e é um só: a **Discórdia dos Domínios** (Livro I, cap. 8). As versões divergentes de `lecas.md` são pedaços da mesma guerra. Fecha no **Acordo da Balança**. |
+| 28 | Ordem do panteão · posição de Örm | A ordem é de **manifestação**, não de existência: Desty, Tyriër, Laxus, Kyrion, Solaris, Serenity, Rowan, Bessemer, Wisz, Lecas, Pahrs e **Örm em 12º**, a última. **Elrond/Verus** fica fora da contagem. |
+| 29 | Quem é Edward | ✦ **Segundo filho do rei de Eilimoor**, o que explica Eilimoor entrar na guerra do lado dele. Ver Livro IV, cap. 12. |
+| 30 | Talewdbardot × Edward príncipe | **Mesma pessoa, fases diferentes.** O estudioso da caravana de Surass, que conheceu Dalila mortal em Haubergeron, é o mesmo Edward Talbot aprendiz de Merlin. |
+| 31 | O cristal do peito de Edward | ✦ **Fragmento do Cristal Vermelho**, negociado com os anões de Doherimm. Regenera e dói: é a dor que ancora o feitiço, e é ela que o enlouquece. Vira o **Coração de Bessemer**. |
+| 32 | Origem das duplicatas | **Evento Fundador (−913 EC)**, como contrapeso à imortalidade de Sebastian e Ananya. O projeto de Marceline (1740) usa o mecanismo, não o cria. |
+| 33 | Cristal Preto e Cristal Cinza | **Existem.** Nunca entraram em cena. |
+| 34 | Maldição dos Viajantes | Foram **condenados a nunca mais se reunir**. As técnicas de passageiros são a contramedida deliberada contra isso, não um efeito colateral. **Kaila conta como Viajante.** |
+| 35 | Sobreviventes da Guerra Esquecida | **Hendrick** virou pirata e capitão de navio; o nome verdadeiro dele é **Atreus Endrick**. **Alasther** virou bibliotecário de Surass e autor, e é o **Alaster Crowley** do acervo. **Aurora** virou dona de armas em Surass. |
+| 36 | Autores in-universe | **Alaster Crowley** e **A.A. Wolff** são personagens do mundo. Crowley é Alasther. ⚠️ Quem é Wolff continua em aberto. |
+| 37 | Diário de Marceline | A autoria é de **Marceline**. O "desconhecida" do acervo era falta de crédito, não mistério. |
+| 38 | Queda de Rosalith | Ataque mágico do **irmão de Josh Rosfield**, o filho mais velho do rei, atrás de poder. Ele desapareceu **depois** do ataque, não nele. |
+| 39 | Lorian × Lorian Prime | **A mesma pessoa**, em cópias: ao saltar no Ponto de Fuga, Lorian passou a existir em vários tempos e várias linhas do multiverso. *Prime* é o que a Saga encontra. |
+| 40 | Terremotos da Saga das Duplicatas | Era o **multiverso colapsando**. Pararam com a Realidade Única. |
+| 41 | Sexto PC | **Rudy** é o sexto protagonista da Saga das Duplicatas, ao lado de Emma, Endrick, James, Khrogan e Alain. |
+| 42 | Hollowfield | ✦ É **vila de Ager**, o reino do grão. A escolha é temática: Ager cultua Solaris e Tyriër ao ar livre, e em Hollowfield o sol parou no entardecer e o espírito da colheita se corrompeu. |
+| 43 | Mia, James e Ezio | **Mia foi adotada por Ezio** e criada como filha em Gawic. **James** era um bardo que tocava para Ezio de vez em quando; conheceu Mia ali e a engravidou. Ezio soube de tudo e **amaldiçoou James** em duas partes: ser **teleportado** de lugar em lugar, sem raiz, e **esquecer** a relação e a filha. **Nem Ezio sabia da maldição**: ✦ o feitiço se fechou sobre o autor também, e ele conviveu anos com James sem saber o que tinha feito. Quem descobre são os **personagens da Era da Redenção**, junto com James e o resto do grupo, todos ao mesmo tempo. |
+| 44 | Örm sabia da maldição? | **Não.** ✦ Ascender não dá onisciência: cada deus vê dentro do próprio domínio, e o de Örm é o fim, não o destino. Ela julgou James por abandono a vida inteira e **descobriu junto com todo mundo**, na mesma conversa em que ele descobriu que era pai. |
+| 45 | Desty sabia da maldição? | **Sabia, e não podia desfazer.** ✦ A maldição é um dos fios que sustentam a existência dela: sem James ser levado, Dalila não vive a vida que a leva a morrer, refazer o caminho e ascender, e sem a ascensão não há Desty nem quem reúna o panteão. Desfazê-la custaria a criação inteira. Em vez disso, ela preparou o **único ponto do pano** em que pai e filha podiam se encontrar, que é a cena do Livro VII, cap. 9. |
+| 46 | Quem é **"Z"** | **Zoe Hurt.** As cartas de Koryng e a carta que se apaga cinco segundos depois de lida, que manda o grupo a Montehara procurar Sauron, são dela. ✦ A carta se apaga porque é psiônica: ela planta a mensagem em quem lê, e o papel nunca teve nada escrito. Continua anônima por escolha: num mundo que Merlin fez esquecer a guerra, quem lembra não pode se apresentar. |
+| 47 | Mistérios que ficam em aberto **de propósito** | Quem matou **Arthur II e Diana**; quem é o **pai de Arthur II e de Mia**; onde **Khaleesi** esteve nos anos sumidos; se **Sebastian** ainda está em Moon Island. São perguntas de mesa, não pendências de escrita: **não invente resposta para nenhuma delas**. |
 
 ---
 
@@ -149,9 +179,9 @@ Khaleesi disse apenas "filho de um rei" e nunca mais tocou no assunto.
 |---|---|
 | **Chastiefol** | Chastifol |
 | **Eilimoor** | Eiilimoor |
-| **Eddimos** | Edimos |
+| **Edimos** | Eddimos |
 | **Växtz** | Vaxtz |
-| **Last Hope** | Lasthope |
+| **Lasthope** | Last Hope |
 | **Tyriër** | Tyrier |
 | **Khaleesi** (apelido *Kha* só em fala) | Khalessi |
 | **Diana** | Dianna |
@@ -159,16 +189,20 @@ Khaleesi disse apenas "filho de um rei" e nunca mais tocou no assunto.
 | **Garruck** | Garruk |
 | **Marceline Abadeer** |, |
 | **Elrond** | Verus (nome antigo, usar só em contexto histórico) |
-| **Haubergeon** | Haubergeron |
+| **Haubergeron** | Haubergeon |
+| **Hikåån** | Hikaän, Hikaan |
+| **Persoutéz** | Persoutěž, Persoutez |
+| **Pótamis** | Potámis, Potamis |
 | **Helinoor** | Hellinoor |
 | **Mönch** (cidade de Montehara) | Monch |
 | **Adalind Evans** / **Adalind Evans II** | Adalind, Ada (só como apelido em fala) |
 
 **Cuidado com os pares homônimos:**
 - **Holkar** (aliado de Edward, shinju de rinoceronte) × **Holgar Korgul** (irmão gêmeo, opositor de
-  Haubergeon), pessoas diferentes.
+  Haubergeron), pessoas diferentes.
 - **Ez / Ezequiel** (rei de Surass) × **Ezio** (rei de Gawic), pessoas diferentes.
-- **Lorian** (Era da Redenção) × **Lorian Prime** (Saga das Duplicatas), **⚠️ relação a confirmar.**
+- **Lorian** (Era da Redenção) × **Lorian Prime** (Saga das Duplicatas): **a mesma pessoa**, em
+  cópias nascidas do salto no Ponto de Fuga. Ver decisão 39.
 
 **Cuidado com os pares que são a mesma pessoa:**
 - **Dalila** = **Desty**, antes e depois da ascensão. Podiam coexistir na mesma cena.
@@ -181,30 +215,37 @@ Khaleesi disse apenas "filho de um rei" e nunca mais tocou no assunto.
 
 | Nome | |
 |------|---|
-| **Edward Talbot** | Príncipe, mago e alquimista; aprendiz de Merlin, pai de criação de Norki, pai das gêmeas com Dalila/Desty. Opera sob o anagrama **Talewdbardot**. Antes de tudo isso foi um **jovem estudioso** que conhecia Dalila quando ela ainda era mortal, em Haubergeon. Antagonista das duas guerras. |
+| **Edward Talbot** | Príncipe, mago e alquimista; aprendiz de Merlin, pai de criação de Norki, pai das gêmeas com Dalila/Desty. Opera sob o anagrama **Talewdbardot**. Antes de tudo isso foi um **jovem estudioso** que conhecia Dalila quando ela ainda era mortal, em Haubergeron. Antagonista das duas guerras. |
 | **Merlin** | Mago mestre; mestre de Edward e de Alasther. Sacrifica-se com *Wish* para apagar a memória do mundo. |
 | **Khaleesi** | Filha de Arthur Heith com a princesa das fadas; motivo da Guerra Esquecida; mãe de **Arthur II** e de **Mia**, com pai desconhecido. Avó de Desty, bisavó das gêmeas. |
 | **Ezequiel (Ez)** | Rei de Surass durante a Era da Redenção; filho de Arthur II e Diana. |
-| **Ezio** | Rei de Gawic; protagonista da Era da Redenção; treina Endrick e adota Mia. |
+| **Ezio** | Rei de Gawic; protagonista da Era da Redenção; treina Endrick e adota Mia. É ele quem **amaldiçoa James** ao descobrir a gravidez da filha adotiva: teleporte perpétuo e esquecimento. **Não sabia disso**: o feitiço apagou o próprio ato dele também, e ele só descobre junto com todo mundo. |
 | **Marceline Abadeer** | Filha de Dalila/Desty e Edward, irmã gêmea de Bessemer, neta de Mia/Örm e de James, bisneta de Khaleesi. Deusa do Multiverso; criadora de Emma. Viva. |
 | **Bessemer** | Deusa da forja e das armas; irmã gêmea de Marceline, e da mesma linhagem. Forja na criação do mundo e nasce no século XVII EC. |
 | **Olivia** | Maga dos onze guerreiros; morre e ressurge pelo cristal em 1652; sacrifica-se de novo em 1739. |
 | **Norki Teiko** | Meio-elfo alquimista; pernas paralisadas pela ferida necrótica. |
-| **Zoe Hurt** | Psiônica; a coruja Aysha; reaparece na Era da Redenção como aliada enigmática. |
+| **Zoe Hurt** | Psiônica dos onze da Guerra Esquecida; a coruja **Aysha**, cujo nome quer dizer *a que vive*; reaparece na Era da Redenção como aliada enigmática. **É ela quem assina "Z"**: as cartas de Koryng e a carta que se apaga em Surass. Ensinou a Desty que destino é tecido, não lista. |
 | **Adalind Evans II** | Neta de Adam; líder da Liga das Sombras e da Ordem da Flor de Lis. |
 | **Emma (M01)** | Constructo criado por Marceline a partir da energia vital de Emily; carrega o cristal de Josh. |
 | **Josh Rosfield** | Mago, companheiro de viagem; transformado em cristal por Marceline para ser salvo. |
 | **Emily** | Elfa druida amaldiçoada com uma eternidade de sofrimento; origem de Emma. |
-| **Mia** | Filha de Khaleesi, órfã adotada por Ezio, irmã de Arthur II. **Ascende como Örm.** Com James, mãe de Dalila/Desty. |
+| **Mia** | Filha de Khaleesi, órfã adotada por Ezio e criada como filha em Gawic, irmã de Arthur II. **Ascende como Örm.** Com James, mãe de Dalila/Desty. ✦ Criou a filha sozinha achando que James a tinha abandonado, e carregou essa mágoa errada por toda a divindade: o domínio dela é o fim, não o destino, e deusa do fim não enxerga intenção nem fio. **Descobre a maldição junto com todo mundo**, no mesmo instante que James e os personagens da Era da Redenção. |
 | **Dalila** | Nome de **Desty** antes da ascensão. Filha de Mia/Örm e de **James**; com Edward, mãe de Marceline e Bessemer. |
-| **James** | Bardo da Saga das Duplicatas; pai de **Dalila/Desty** com Mia/Örm, o que ele descobre pela boca da própria filha. |
+| **James** | Bardo da Saga das Duplicatas; tocava para Ezio de vez em quando, e foi assim que conheceu **Mia**. Pai de **Dalila/Desty**, o que ele só descobre pela boca da própria filha, porque a **maldição de Ezio** apagou dele a relação e a existência da criança, e o mantém sendo teleportado de lugar em lugar. A maldição em si só vem à tona depois, e ninguém a conhecia, nem quem a lançou. |
 | **Örm** | Deusa do submundo, do fogo e dos mortos; **Mia** antes da ascensão. Mãe de Desty, avó das gêmeas. |
 | **Desty** | Deusa do destino, do tempo e das profecias; **Dalila** antes da ascensão. A primeira a surgir do Nada, e ainda assim filha de Mia e James. |
 | **Elira** | Tia de Lathliss. |
 | **Amber** | Uma das filhas de Lorian. |
 | **Grimmor, Porunga, Necro, Aslam, Vexen** | Personagens de **outra mesa**, convocados pela crise multiversal. Não pertencem à cronologia de Aedros. |
-| **Varok Dranosh** | Rei orc de Haubergeon. |
+| **Varok Dranosh** | Rei orc de Haubergeron. |
 | **Garruck** | Rei do reino anão escondido em Montehara. |
 | **Thadeus Foster** | Rei de Växtz. |
 | **Talbot** | **É o sobrenome de Edward.** O nome completo do antagonista é **Edward Talbot**, e os experimentos que formaram a horda de 1652 eram obra dele mesmo, não de um terceiro. |
 | **Talewdbardot** | Nome sob o qual Edward Talbot opera, e **anagrama de "Edward Talbot"**. É o nome que batiza a cosmologia do submundo: os 9 Infernos de Talewdbardot. |
+| **Hendrick** / **Atreus Endrick** | O comandante de campo da Guerra Esquecida. Depois dela virou **pirata e capitão de navio**, e é por esse nome de mar que o continente o conhece; **Atreus Endrick** é o nome verdadeiro, que quase ninguém sabe. É na cabine dele que a Era da Redenção começa. ⚠️ A coincidência com o nome do paladino **Endrick** nunca foi explicada em mesa. |
+| **Alasther** / **Alaster Crowley** | Aprendiz novo de Merlin e um dos onze de 1652. Sobreviveu, virou **bibliotecário de Surass** e **autor**: os livros assinados por *Alaster Crowley* no acervo são dele. |
+| **Aurora Astrid** | Guerreira rúnica dos onze; arrancou o cristal do peito de Edward. Depois da guerra virou **dona de armas em Surass**. |
+| **Rudy** | **Sexto protagonista** da Saga das Duplicatas. |
+| **Ushgar** | ✦ Aldeia agrícola do vale baixo de **Haubergeron**, onde fica a biblioteca de quarenta livros em que **Edward Talbot**, ainda estudioso de caravana, conversava com a órfã **Dalila Moira**. O nome é meu; o material só dizia "uma aldeia de Haubergeron". |
+| **Murcus** | NPC da Era da Redenção; o saquinho que o grupo carrega na Sessão 3 é dela. ⚠️ O resto não tem registro. |
+| **A.A. Wolff** | Autor in-universe da biografia de Zoe Hurt. É personagem do mundo. ⚠️ Quem ele é, em aberto. |

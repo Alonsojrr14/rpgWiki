@@ -28,7 +28,7 @@ Um comerciante selou um pacto com um rival em nome de Elrond: nenhum dos dois ve
 
 ### Os portos e o deserto
 
-Os reinos portuários (**Surass**, **Agnath**, **Persoutěž**, **Thalassa**, **Hikaän**, **Kahayopan**) e as do deserto (**Eddimos**, **Waddis**, **Salar**) honram Elrond, onde a palavra e o acordo sustentam o comércio e a sobrevivência, o deus da verdade e dos contratos é invocado. Em Last Hope e no norte (**Chammonix**, **Aurora**, **Argus**) há templos onde mensageiros e diplomatas juram em seu nome antes de partir. Elrond não escolhe lado entre reinos; garante que o que for acordado e o que for enviado como mensagem tenha um guardião.
+Os reinos portuários (**Surass**, **Agnath**, **Persoutéz**, **Thalassa**, **Hikåån**, **Kahayopan**) e as do deserto (**Edimos**, **Waddis**, **Salar**) honram Elrond, onde a palavra e o acordo sustentam o comércio e a sobrevivência, o deus da verdade e dos contratos é invocado. Em Lasthope e no norte (**Chammonix**, **Aurora**, **Argus**) há templos onde mensageiros e diplomatas juram em seu nome antes de partir. Elrond não escolhe lado entre reinos; garante que o que for acordado e o que for enviado como mensagem tenha um guardião.
 
 ### O diálogo com Lecas e Wisz
 
@@ -60,7 +60,7 @@ Elrond não faz parte do panteão primordial; é o novo deus da era pós-Multive
 
 ## Nos tempos de Aedros
 
-O continente vive na realidade única. Surass, Last Hope, os reinos portuários e do deserto mantêm o culto a Elrond. Os tratados pós-Guerra Esquecida e pós-Saga das Duplicatas são muitas vezes selados em seu nome. Mensageiros que cruzam reinos e comerciantes que dependem de acordos honram o novo deus. Ele não apaga a memória do que existiu antes, o Multiverso que acabou, os deuses antigos que seguem no panteão, mas desde o fim do Multiverso Elrond é aquele que garante a verdade e os contratos no mundo que restou.
+O continente vive na realidade única. Surass, Lasthope, os reinos portuários e do deserto mantêm o culto a Elrond. Os tratados pós-Guerra Esquecida e pós-Saga das Duplicatas são muitas vezes selados em seu nome. Mensageiros que cruzam reinos e comerciantes que dependem de acordos honram o novo deus. Ele não apaga a memória do que existiu antes, o Multiverso que acabou, os deuses antigos que seguem no panteão, mas desde o fim do Multiverso Elrond é aquele que garante a verdade e os contratos no mundo que restou.
 
 ---
 

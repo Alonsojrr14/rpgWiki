@@ -12,7 +12,7 @@ Quando Desty convocou o panteão, cada deus e deusa trouxe um aspecto da criaç�
 
 ## O papel na criação do mundo
 
-Pahrs não governa a colheita (Tyriër, Solaris) nem a fermentação como química, governa o que o vinho e a festa representam: a partilha, a alegria e o vínculo. O primeiro brinde de uma aliança, a primeira noite de núpcias e o primeiro gole de vinho após a colheita são oferendas a ela. Os reinos portuários e as que vivem do comércio e do encontro entre povos, **Surass**, **Thalassa**, **Persoutěž**, **Hikaän**, **Kahayopan**: e as do deserto onde a água e a sombra são motivo de festa, **Eddimos**, **Waddis**, **Salar**: a invocam. Last Hope e outras cidades principais também honram Pahrs nos festivais e nas tavernas.
+Pahrs não governa a colheita (Tyriër, Solaris) nem a fermentação como química, governa o que o vinho e a festa representam: a partilha, a alegria e o vínculo. O primeiro brinde de uma aliança, a primeira noite de núpcias e o primeiro gole de vinho após a colheita são oferendas a ela. Os reinos portuários e as que vivem do comércio e do encontro entre povos, **Surass**, **Thalassa**, **Persoutéz**, **Hikåån**, **Kahayopan**: e as do deserto onde a água e a sombra são motivo de festa, **Edimos**, **Waddis**, **Salar**: a invocam. Lasthope e outras cidades principais também honram Pahrs nos festivais e nas tavernas.
 
 ---
 

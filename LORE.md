@@ -16,7 +16,7 @@ Cinco gerações ligam o trono de Surass ao panteão. É a chave que amarra quas
 documento.
 
 - **Arthur Heith**, rei de Surass, com **a princesa das fadas**
-  - **Khaleesi**, com uma **pessoa desconhecida** (⚠️ em aberto)
+  - **Khaleesi**, com uma **pessoa desconhecida** (mistério intencional)
     - **Arthur II**, que segue a linha do trono
       - **Ezequiel (Ez)**
     - **Mia**, a órfã adotada por Ezio, que ascende como **Örm**, com **James**
@@ -40,7 +40,7 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 
 - **Multiverso**: Existiu até o encerramento da **Saga das Duplicatas**; os protagonistas reescreveram o destino no **Ponto de Fuga** e, no estado final, **não existe mais Multiverso**. O portal e a lore ainda fazem referência ao que houve no passado. **Elrond** é o novo deus (mensageiro, verdade, contratos) na realidade única pós-Multiverso.
 - **Continente**: **Aedros**: mapa disponível no portal (mapa do continente).
-- **Reinos citados**: Surass (porto que se torna potência), Montehara (montanha e cristais), Växtz, Eddimos, Haubergeon (reino orc). **Cidades e vilas dentro deles**: Doherimm e o reino anão em Montehara, as sete vilas da cadeia (Erebor entre elas), Koryng em Surass, Fowr e Fyzer em Växtz, Hollowfield, além de outros vilarejos e dungeons. **Fora dos reinos**: Moon Island, Garganta do Diabo, plano feérico, Ponto de Fuga.
+- **Reinos citados**: Surass (porto que se torna potência), Montehara (montanha e cristais), Växtz, Edimos, Haubergeron (reino orc). **Cidades e vilas dentro deles**: Doherimm e o reino anão em Montehara, as sete vilas da cadeia (Erebor entre elas), Koryng em Surass, Fowr e Fyzer em Växtz, Hollowfield em Ager, além de outros vilarejos e dungeons. **Fora dos reinos**: Moon Island, Garganta do Diabo, plano feérico, Ponto de Fuga.
 
 ---
 
@@ -76,7 +76,13 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 - **Bessemer** cria armas e ferramentas.
 - **Wisz** guia a justiça e a estratégia.
 - **Pahrs** inspira o amor e a celebração.
-- **Örm** guarda o ciclo da vida e da morte.
+- **Örm** guarda o ciclo da vida e da morte, e é a **décima segunda**, a última a se manifestar.
+- **Lecas** **sempre existiu**, desde o Nada, mas só se manifesta quando há o que equilibrar. Esta é
+  a ordem de **manifestação**, não de existência.
+- **A Discórdia dos Domínios**: a única guerra entre deuses. Rowan tenta fazer do conflito a lei de
+  tudo, Solaris e Serenity se recusam a alternar, a terra de Tyriër vira campo de batalha. Lecas se
+  manifesta e impõe o **Acordo da Balança**: nenhum domínio existe sem limite. Os primeiros mortos
+  do mundo são desta guerra, e é aí que o serviço de Örm começa.
 - O panteão é formado; Desty orienta os deuses a moldarem o destino do mundo.
 
 ---
@@ -86,9 +92,9 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 - **-1200 EC**: Nascimento dos **Viajantes**: ramo dissidente dos bruxos; desenvolvem a magia do viajante.
 - **-950 EC**: Nascimento de **Sebastian**, **Kaila** e **Ananya**: triângulo amoroso entre um Viajante (Sebastian), sua noiva poderosa (Kaila) e a bruxa da magia animal (Ananya).
 - **-915 EC**: **Feitiço da Imortalidade**: Kaila cria o feitiço; Sebastian e Ananya consomem a Maçã da Imortalidade em segredo.
-- **-913 EC**: **Traição descoberta**: Kaila petrifica Ananya e aprisiona sua essência no **Cristal Vermelho**. Sebastian é preso em **Moon Island**.
-- **-910 EC**: **Maldição dos Viajantes**: As bruxas amaldiçoam os Viajantes; nascem as técnicas de passageiros e a magia do sofrimento.
-- **-870 EC**: Primeira visita ao Cristal Vermelho, descoberta do poder do sofrimento como âncora.
+- **-913 EC**: **Traição descoberta** (o **Evento Fundador**): Kaila petrifica Ananya e aprisiona sua essência no **Cristal Vermelho**. Sebastian é preso em **Moon Island**. É deste desequilíbrio que nascem as **duplicatas**: o universo passa a fazer as faces dos dois reaparecerem em pessoas diferentes ao longo dos séculos, como contrapeso à imortalidade dos dois. O projeto de Marceline, em 1740, usa esse mecanismo; não o inventa.
+- **-910 EC**: **Maldição dos Viajantes**: as bruxas os condenam a **nunca mais poder se reunir**. A resposta deles são as **técnicas de passageiros**, ocupar o corpo de outra pessoa para poder estar na mesma sala sem estar no próprio corpo, e delas nasce também a **magia do sofrimento**.
+- **-870 EC**: Primeira visita ao Cristal Vermelho, por **Viajantes recém-amaldiçoados** atrás de um jeito de quebrar a própria maldição. Voltam sem Ananya e com a descoberta do poder do sofrimento como âncora. ✦
 
 ---
 
@@ -107,7 +113,7 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 
 - A **gestação de Desty** foi complicada. **Edward** sabia que **seus três amores** iam morrer; por isso buscou poder, mas o poder **o enlouqueceu**.
 - O **parto** de Desty ocorreu no **Ponto de Fuga** (lugar onde não existe tempo nem espaço). **Marceline** e **Bessemer** nasceram **doentes**.
-- Edward encontrou um **cristal** que mais tarde seria apelidado de **Coração de Bessemer** e o colocou na filha Bessemer. Em **Marceline**, ele colocou uma **filactéria** no coração. Assim as duas sobreviveram.
+- Edward negociou com os anões de Doherimm um **fragmento do Cristal Vermelho**, que o regenerava e o fazia sofrer sem parar, e é esse cristal, mais tarde apelidado de **Coração de Bessemer**, que ele colocou na filha Bessemer. ✦ Em **Marceline**, ele colocou uma **filactéria** no coração. Assim as duas sobreviveram.
 - O poder que Edward procurara **o consumiu**. **Desty** decidiu **separar as irmãs** e **escondê-las de Edward**.
 
 ---
@@ -115,7 +121,7 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 ## 6. A Guerra Esquecida (1650 a 1652 EC)
 
 - **Causa**: a **causa real** foi o segredo de **Khaleesi** (filha do rei com a rainha das fadas) e a traição do melhor amigo do rei, uma das poucas pessoas que sabiam. A **versão pública**, que o continente repete até hoje, é a madeira que Surass exportava sem que ninguém soubesse a origem.
-- **1650 EC**: O príncipe **Edward** sequestra **Khaleesi**. Começa uma guerra de grandes proporções; diversos guerreiros iniciam jornadas e missões; início de uma era sombria.
+- **1650 EC**: O príncipe **Edward**, ✦ segundo filho do rei de **Eilimoor** e aprendiz de Merlin, sequestra **Khaleesi**. É por isso que Eilimoor entra na guerra do lado dele: o reino fecha atrás do próprio príncipe. Começa uma guerra de grandes proporções; diversos guerreiros iniciam jornadas e missões; início de uma era sombria.
 - **1652 EC**: Batalha final devastadora. Morrem: **Arthur**, a rainha, **Adalind Evans**, **Melinda** e **Ishtar**. O mago **Merlin** se sacrifica (feitiço *Wish*) para **apagar a memória de todos**, exceto dos guerreiros sobreviventes. O **Parlamento** é criado para reconstrução e organização política após o caos.
 
 ### 6.1 A Batalha Final (resumo)
@@ -130,13 +136,13 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 
 - **Melinda**: Guerreira de duas espadas; luta ao lado de Timonthe na batalha final, onde morre.
 - **Ishtar**: Curandeira do grupo; é ela quem tenta, sem sucesso, fechar a ferida necrótica de Norki. Último dos onze a morrer, pela mão de Edward.
-- **Hendrick**: Comandante de fato no campo: organiza quem socorre quem. Sobrevive; reaparece na Era da Redenção contando a história inteira ao novo grupo.
-- **Alasther**: Discípulo de Merlin, o aprendiz novo. Sobrevive; anos depois ajuda a organizar os registros das shinjus na biblioteca de Surass.
+- **Hendrick**: Comandante de fato no campo: organiza quem socorre quem. Sobrevive; depois da guerra vira **pirata e capitão de navio**, e é assim que o continente passa a conhecê-lo. Nome verdadeiro, que quase ninguém sabe: **Atreus Endrick**. Reaparece na Era da Redenção contando a história inteira ao novo grupo, na cabine do próprio navio.
+- **Alasther**: Discípulo de Merlin, o aprendiz novo. Sobrevive; vira **bibliotecário de Surass** e **autor**, e é ele o **Alaster Crowley** que assina livros do acervo. Anos depois ajuda a organizar os registros das shinjus na biblioteca.
 - **Merlin**: Mago mestre, o mais poderoso do continente e antigo mestre de Edward. Executa Edward e se sacrifica com *Wish*.
 
 - **Zoe Hurt**: Psiônica, 18 anos. Órfã da guerra (pais mortos em emboscada de Edward), criada pela avó com o irmão Zenon. Primeira manifestação dos poderes aos 3 anos. Ligada à coruja **Aysha** (“a que vive”). Entra na jornada para servir no lugar da avó doente (dívida antiga ao rei). Na batalha final, enfrenta Edward e transmite a todos a informação do cristal; vinga os pais.
 - **Adalind Evans (Evans)**: Ladra profissional, 18 anos. Prefere ser chamada Evans. Família em dificuldade (irmãos Adam e Evan, mãe doente); treinou na liga dos 11 aos 18, especialista em arco e flecha, destreza e persuasão. Entrou na guerra para proteger os seus. Morre na batalha final ao ser atravessada pela espada necrótica de Edward.
-- **Aurora Astrid**: Guerreira rúnica, 18 anos. Nome: amanhecer + força. Família de monges; perdeu a melhor amiga (soldada rúnica) em um ataque e ganhou cicatriz no rosto. Monta o cavalo **Ajax**. Chega a Surass a pedido do rei Arthur. Na batalha, fere Edward, arranca o cristal e tenta salvar Olivia; luta em dupla com Evans.
+- **Aurora Astrid**: Guerreira rúnica, 18 anos. Nome: amanhecer + força. Família de monges; perdeu a melhor amiga (soldada rúnica) em um ataque e ganhou cicatriz no rosto. Monta o cavalo **Ajax**. Chega a Surass a pedido do rei Arthur. Na batalha, fere Edward, arranca o cristal e tenta salvar Olivia; luta em dupla com Evans. Depois da guerra, vira **dona de armas em Surass**.
 - **Norki Teiko**: Meio-elfo, alquimista. Criado pela mãe; amizade com um “velho viajante” alquimista que deixou o **Guia do conhecimento da alquimia** (mapas, códigos, receitas). Viajou o mundo vendendo poções e buscando sabedoria. Foi como um filho para Edward, mas escolheu o lado de Surass. Na batalha é ferido pelas costas pela espada de Edward (pernas paralisadas); perdoa Edward antes da execução.
 - **Olivia**: Maga, 17 anos. Família de magos, treino desde nova. Muito reservada; motivos e origem pouco conhecidos. Na batalha recebe a bola de fogo destinada a Zoe, fica com o corpo incinerado; é “revivida” pelo cristal no peito (Aurora crava o cristal) e volta para incinerar Edward e a horda. Recebe o grimório de Merlin.
 - **Timonthe Norha**: Druida. Infância com a mãe (pai caçador/vendedor de animais mágicos). Mãe morre aos 5 anos; aos 7 o pai o leva à floresta, atrai lobos ao bater no filho; Timonthe se esconde e é acolhido por **Anhangás** (cervos brancos mágicos). Passa a viver na floresta; cabelos e olhos ficam roxo/lilás por uvas mágicas. Líder dos Anhangás (figura paterna) era druida e lhe passou os poderes antes de morrer. Na batalha luta como urso ao lado de Melinda; é ferido por Edward. Dá o golpe final simbólico no peito de Edward (“por Nicolaas, por tudo”).
@@ -151,14 +157,14 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 
 - **Ambare**: fundição: recebe minério bruto, devolve peça pronta.
 - **Von Born**: cidade das famílias de ferreiros; arma os dois lados de qualquer guerra.
-- **Haubergeon**: reino orc (~900 EC), rei **Varok Dranosh**; sucessão pela força.
+- **Haubergeron**: reino orc (~900 EC), rei **Varok Dranosh**; sucessão pela força.
 - **Rysengard**: extração pura, no alto e no frio; a mais devota de Örm.
 
 **Eixo da agricultura** (Tyriër, Solaris, Serenity, Wisz)
 
 - **Ager**: o celeiro do continente, sem muro e sem exército.
-- **Venturielli**: vinhedo e festa; abastece Surass e Last Hope.
-- **Montehara**: a montanha dos cristais; abriga **Doherimm** e o reino anão de **Garruck**. Suas vilas no presente, uma por montanha: **Matterhorn**, **Denali**, **Eiger**, **Elbrus**, **Mönch**, **Kailash** e **Erebor**. No passado teve também a cidade de **Rosalith**, de Josh Rosfield, derrubada por um ataque mágico.
+- **Venturielli**: vinhedo e festa; abastece Surass e Lasthope.
+- **Montehara**: a montanha dos cristais; abriga **Doherimm** e o reino anão de **Garruck**. Suas vilas no presente, uma por montanha: **Matterhorn**, **Denali**, **Eiger**, **Elbrus**, **Mönch**, **Kailash** e **Erebor**. No passado teve também a cidade de **Rosalith**, de Josh Rosfield, derrubada pelo ataque mágico do **irmão de Josh**, que queria o poder.
 - **Eilimoor**: rival histórica de Surass; lado de Edward na Guerra Esquecida.
 - **Gawic**: comércio; reino de **Ezio**.
 - **Växtz**: Festival da Colheita; rei **Thadeus Foster**. Vilas: **Fowr** (a maior, forte no comércio) e **Fyzer** (agrícola, vive do comércio alimentício).
@@ -168,16 +174,16 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 **Eixo portuário** (Kyrion, Elrond, Pahrs)
 
 - **Surass**: o porto que virou potência; casa Heith, Parlamento, minério feérico; rei **Ezequiel**. Vila de **Koryng**, onde fica uma das entradas para a sede da Ordem da Flor de Lis.
-- **Potámis**: porto de rio, ligação com o interior.
+- **Pótamis**: porto de rio, ligação com o interior.
 - **Thalassa**: mar aberto; maior templo de Kyrion.
 - **Agnath**: estaleiros do continente.
-- **Persoutěž**: reino dos torneios.
-- **Hikaän**: pesca de altura e conserva.
+- **Persoutéz**: reino dos torneios.
+- **Hikåån**: pesca de altura e conserva.
 - **Kahayopan**: o porto fora da rota, onde se vende o que Surass recusa.
 
 **Eixo do deserto** (Elrond, Pahrs, Wisz, Desty)
 
-- **Eddimos**: os portais antigos e a profecia (1739 EC).
+- **Edimos**: os portais antigos e a profecia (1739 EC).
 - **Waddis**: o poço no meio do nada; parada das caravanas.
 - **Salar**: erguida sobre um mar seco; enterra os mortos no sal.
 
@@ -189,9 +195,9 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 
 **A capital** (Laxus, Solaris, Desty, Wisz)
 
-- **Last Hope**: o reino-capital: torres de astrólogos, templo de Desty, maior culto a Wisz; taverna de Khrogan.
+- **Lasthope**: o reino-capital: torres de astrólogos, templo de Desty, maior culto a Wisz; taverna de Khrogan.
 
-**⚠️ Em aberto**: as contagens do material original não fecham: faltam 4 nomes de reino (1 do minério, 2 portuárias, 1 do norte) e o eixo agrícola tem um nome além do declarado.
+**Lista fechada**: são estes **26 reinos** e só estes. Os números entre parênteses do material original (5 minério, 7 agrícolas, 9 portuários, 3 deserto, 4 norte, 1 capital) eram estimativa; a contagem que vale é a de nomes: 4, 8, 7, 3, 3 e 1.
 
 ---
 
@@ -246,21 +252,21 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 - Investigação da Guerra Esquecida, cristais, viajantes e duplicatas.
 - Escolta com **Norki**, que revela ligação com Edward e ativa criações antigas (gorila mecânico, hipogrifos).
 - Revelações sobre a **lança de Solaris (Chastiefol)** e vínculo com Helinoor; profecia decifrada com pistas sobre as **shinjus**.
-- Mina em **Koryng** (vila do reino de Surass, onde fica uma das entradas da sede da Ordem da Flor de Lis): orcs escravizando crianças; cartas enigmáticas de **"Z"**.
+- Mina em **Koryng** (vila do reino de Surass, onde fica uma das entradas da sede da Ordem da Flor de Lis): orcs escravizando crianças; cartas enigmáticas de **"Z"**, que é **Zoe Hurt**, a psiônica dos onze da Guerra Esquecida.
 - **Adalind Evans II** revela ser neta da guerreira **Ada**.
-- **Zoe** reaparece e auxilia com chave mágica e instruções enigmáticas.
+- **Zoe** reaparece e auxilia com chave mágica e instruções enigmáticas. É ela quem assina **"Z"**: as cartas de Koryng e a carta que se apaga cinco segundos depois de lida são dela. ✦ A carta que se apaga é psiônica, não mágica: Zoe não escreve o papel, planta a mensagem na cabeça de quem lê, e o papel some porque nunca teve nada escrito.
 - Dungeon das moedas com coruja mágica; artefatos raros.
 - **Växtz**: Festival da Colheita; rei **Thadeus Foster**.
 - Experimentos com **licantropos artificiais**; segredos de **Fowr**, a maior vila de Växtz, onde **Jader** (irmão de **Janna**, licantropo rato) foi morto.
 - **1738 EC**: Entrada em **Montehara**; reino secreto dos anões; visão de Tyriër para Garruck; aliança; novas shinjus.
 - Jornada ao reino anão de **Garruck** em Montehara; segredos sobre as Shinjus.
 - Desaparecimento de crianças; confronto com homens-rato em base subterrânea.
-- **Shenzi** (gnoll) pede ajuda para libertar o irmão, prisioneiro de **Varok Dranosh** (Rei Orc de Haubergeon).
+- **Shenzi** (gnoll) pede ajuda para libertar o irmão, prisioneiro de **Varok Dranosh** (Rei Orc de Haubergeron).
 - Conquista da shinju de urso.
 - **Timonthe** junta-se ao grupo após partida de Formas e Cores em taverna de Erebor.
-- **1738 a 1739 EC**: Aventura em **Erebor**. **Holgar Korgul** (irmão gêmeo) se opõe a Haubergeon. Batalha contra Helinoor transformada em lobisomem. Batalha aérea contra o **Diabo dos Espinhos**.
+- **1738 a 1739 EC**: Aventura em **Erebor**. **Holgar Korgul** (irmão gêmeo) se opõe a Haubergeron. Batalha contra Helinoor transformada em lobisomem. Batalha aérea contra o **Diabo dos Espinhos**.
 - Helinoor perde o controle no litoral e vira lobisomem; é curada por **Solaris** em evento celestial.
-- **1739 EC**: Missão em **Eddimos**; portais antigos e profecia; interações com Solaris; visões dos deuses; evolução de poderes.
+- **1739 EC**: Missão em **Edimos**; portais antigos e profecia; interações com Solaris; visões dos deuses; evolução de poderes.
 - Recuperação da segunda parte da profecia sobre Khaleesi (pedido do rei de Surass).
 - **Sauron** envia mensagem urgente para Erebor; grupo em missão independente.
 - **Olivia** revela novas pistas e a ameaça crescente de Edward.
@@ -272,7 +278,7 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 
 ## 13. Saga das Duplicatas (1746 EC): Campanha encerrada
 
-**Protagonistas**: **Emma** (constructo/robô de Marceline), **Endrick** (paladino de Ezio), **James** (bardo; descobre ser pai de **Dalila**, que ascende como **Desty**; a mãe é **Mia**, a órfã que Ezio adotou, que ascende como **Örm** e é filha de Khaleesi), **Khrogan** (bárbaro), **Alain** (ladino/bardo).
+**Protagonistas**: **Emma** (constructo/robô de Marceline), **Endrick** (paladino de Ezio), **James** (bardo; descobre ser pai de **Dalila**, que ascende como **Desty**; a mãe é **Mia**, a órfã que Ezio adotou, que ascende como **Örm** e é filha de Khaleesi), **Khrogan** (bárbaro), **Alain** (ladino/bardo) e **Rudy**, o sexto.
 
 ### 13.1 Morte de Marceline e 8 meses depois
 
@@ -291,9 +297,9 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 ### 13.3 Protagonistas (pós-batalha)
 
 - **Endrick**: Ezio passou a treiná-lo pessoalmente; Endrick via-se distante do juramento inicial. Jurou proteger e honrar Ezio. Ezio o ensinou a manusear a lança espiritual; depois passou o treinamento para **Helinoor**. Ela o fez treinar até desbloquear a **décima configuração da Chastiefol**: **Fusão espiritual**: o portador absorve a lança e funde com o espírito, e todas as configurações são reimaginadas nele. Endrick conseguiu fazer a redoma de Solaris ficar ao seu redor, movendo-se com ele. Helinoor achou surpreendente ele conseguir com tão pouca habilidade.
-- **James**: Após Emma “blimpá-lo”, apareceu ao lado de **Desty** e de **Dalila**, a mesma pessoa antes e depois da ascensão, coexistindo graças à viagem no tempo e ao multiverso. Quem fala é Dalila: ela é filha dele com **Mia** (a futura Örm), e ele não sabia. Ela agradece por ele ter sido um pai incrível mesmo sem saber que era pai. Conta sua história, que só soube de tudo depois que morreu e teve que fazer tudo de novo; encontrou um jeito de salvar quem ama. Diz que o final já está escrito e ele é importante para que ocorra. Abraça e diz: *“Eu dou minha vida por você, pai, pois você me deu a vida.”* Ele volta ao lado de Emma; já havia passado 1 mês. Ficam na **Ordem da Flor de Lis**; a amizade com Emma cresceu. Emma o blimpou outras vezes mas ele não voltou mais ao plano de Desty e Dalila.
+- **James**: bardo que tocava para **Ezio** de vez em quando, e foi assim que conheceu **Mia**, filha adotiva do rei. Quando ela engravidou, Ezio soube de tudo e o **amaldiçoou** em duas partes: ser **teleportado** de lugar em lugar, sem nunca criar raiz, e **esquecer** a relação e a existência da filha. ✦ O feitiço se fechou também sobre quem o lançou: **nem Ezio sabia da maldição**, e conviveu anos com James sem reconhecer nele o pai da neta que criou. A maldição só vem à tona quando os **personagens da Era da Redenção** a descobrem, junto com James e o resto do grupo. Após Emma “blimpá-lo”, apareceu ao lado de **Desty** e de **Dalila**, a mesma pessoa antes e depois da ascensão, coexistindo graças à viagem no tempo e ao multiverso. Quem fala é Dalila: ela é filha dele com **Mia** (a futura Örm), e ele não sabia porque a maldição tinha tirado isso dele. Ela agradece por ele ter sido um pai incrível mesmo sem saber que era pai. Conta sua história, que só soube de tudo depois que morreu e teve que fazer tudo de novo; encontrou um jeito de salvar quem ama. Diz que o final já está escrito e ele é importante para que ocorra. Abraça e diz: *“Eu dou minha vida por você, pai, pois você me deu a vida.”* Ele volta ao lado de Emma; já havia passado 1 mês. Ficam na **Ordem da Flor de Lis**; a amizade com Emma cresceu. Emma o blimpou outras vezes mas ele não voltou mais ao plano de Desty e Dalila.
 - **Emma**: Abalada pelo sacrifício de Marceline. Primeira semana: adaptar-se a um **cristal enorme no peito**, pesadelos, memórias que não pareciam suas, espasmos e magias sem controle. Ouviu *“Emma?”* e reconheceu a voz de **Josh**: Marceline o salvou transformando-o naquele cristal. A magia dele emana em Emma, permitindo conjurar certos feitiços. Ezio a enviou à **Ordem da Flor de Lis** (onde há seres de magia incomum). James apareceu no dormitório dela; a amizade fortaleceu. **Josh** passou a se materializar como **espectro** (consome um pouco da energia de Emma).
-- **Khrogan**: Após a batalha, desolado pelo caos que causou ao tentar controlar a nova arma. Passou dias sem lutar, apenas ministrando sua **taverna em Last Hope**. Ouviu histórias de um homem que vencia todos os torneios sem nunca ter demonstrado capacidade física antes.
+- **Khrogan**: Após a batalha, desolado pelo caos que causou ao tentar controlar a nova arma. Passou dias sem lutar, apenas ministrando sua **taverna em Lasthope**. Ouviu histórias de um homem que vencia todos os torneios sem nunca ter demonstrado capacidade física antes.
 
 ### 13.4 Reunião na Ordem da Flor de Lis
 
@@ -302,7 +308,7 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 
 ### 13.5 Cenário de sessão: “Ecos no Milharal”
 
-- **Hollowfield**: vilarejo cercado por campos de trigo e milho, névoa leve, vento nos talos, sol raramente completo (sempre entardecer).
+- **Hollowfield**: ✦ **vila de Ager**, o reino do grão. Vilarejo cercado por campos de trigo e milho, névoa leve, vento nos talos, sol raramente completo (sempre entardecer). Num reino que cultua Solaris e Tyriër ao ar livre, ali o sol parou no meio do caminho e o espírito da colheita azedou.
 - A party chega em busca de **Kael**, o arqueiro, visto pela última vez seguindo uma caravana ao norte. Hospedou-se na **Taverna do Espantalho**; saiu à noite para investigar barulhos ao sul e não voltou.
 - Investigação: quarto de Kael (flecha quebrada, bilhete: *“O espantalho observa mesmo sem olhos”*), dono da taverna (gritos e asas no campo), pegadas até um **espantalho crucificado** no milharal. Os espantalhos dos arredores viram-se para o grupo. **Boss: Espantalho da Colheita** (criatura maldita/espírito agrário corrompido; Terror do Milharal, Garras de Palha Ardente, Reconstituir-se; fraqueza: fogo e ataques sagrados). Kael aparece ferido, preso por cipós, parte do grupo pode salvá-lo enquanto outros enfrentam o espantalho.
 
@@ -337,7 +343,7 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 
 ### Josh Rosfield
 - **Autor**: Alaster Crowley (não identificado no modal).
-- **Sinopse**: Josh Rosfield, mago e segundo filho do rei de **Rosalith** (cidade de Montehara, no passado), vê a cidade ruir após ataque mágico que mata seu pai e faz o irmão desaparecer. Parte em segredo pelo plano material em busca de justiça, respostas e restauração de Rosalith.
+- **Sinopse**: Josh Rosfield, mago e segundo filho do rei de **Rosalith** (cidade de Montehara, no passado), vê a cidade ruir após o ataque mágico do **próprio irmão**, o filho mais velho, que mata o pai deles e some depois do ataque. Parte em segredo pelo plano material em busca de justiça, respostas e restauração de Rosalith.
 - **Temas**: Herança, dever e honra; luto e reconstrução; magia ancestral; traição e justiça; jornada do herói em mundo fragmentado.
 
 ### Guia do Usuário: Manual do Projeto M01 (Emma)
@@ -354,7 +360,7 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 - **Cristais**: Vermelho (imortalidade/sofrimento/Ananya), Roxo (mente), Azul (necromancia), Cinza (água), Preto (vida); Montehara como centro.
 - **Shinjus**: Poderes/artefatos ligados à profecia e às jornadas (ex.: Hydra, urso, etc.).
 - **Parlamento**: Órgão político pós-Guerra Esquecida; cria e cuida de Arthur II em Surass.
-- **Duplicatas**: Projeto de Marceline (Shinju da Hydra). **Saga das Duplicatas** (encerrada): protagonistas Emma, Endrick, James, Khrogan, Alain. Encerramento: **Ponto de Fuga** (lugar sem tempo nem espaço) → escrevem no **Livro do Destino** o futuro → teleportados para a batalha final de Marceline vs Edward. **Estado final**: Alain rei; Emma com os amigos de Emily; **Marceline viva**; **não existe mais Multiverso**. Ordem da Flor de Lis, faróis (Lorian Prime). Mia: filha de Khaleesi, órfã adotada por Ezio, irmã de Arthur II. Ascende como Örm; com James, mãe de Dalila/Desty.
+- **Duplicatas**: mecanismo de equilíbrio nascido no **Evento Fundador** (−913 EC), contrapeso à imortalidade de Sebastian e Ananya: as faces dos dois reaparecem em pessoas diferentes ao longo dos séculos. O **projeto de Marceline** (Shinju da Hydra) é o primeiro uso deliberado dele. **Saga das Duplicatas** (encerrada): protagonistas Emma, Endrick, James, Khrogan, Alain e Rudy. Encerramento: **Ponto de Fuga** (lugar sem tempo nem espaço) → escrevem no **Livro do Destino** o futuro → teleportados para a batalha final de Marceline vs Edward. **Estado final**: Alain rei; Emma com os amigos de Emily; **Marceline viva**; **não existe mais Multiverso**. Ordem da Flor de Lis, faróis (Lorian Prime). Mia: filha de Khaleesi, órfã adotada por Ezio e criada como filha em Gawic, irmã de Arthur II. Ascende como Örm; com James, mãe de Dalila/Desty. Foi por essa gravidez que Ezio amaldiçoou James, e nem ele sabia disso: o feitiço apagou o próprio ato do autor, e a descoberta só vem depois, pelos personagens da Era da Redenção junto com James e os outros. ✦ Mia criou Dalila sozinha achando que o bardo a tinha abandonado, e carregou essa mágoa errada mesmo depois de ascender: o domínio de Örm é o fim, não o destino, e por isso nem a divindade lhe mostrou o que tinha acontecido. **Ela descobre junto com todo mundo**, no mesmo instante que James. ✦ **Desty sabia da maldição e não podia desfazê-la**: ela é um dos fios que sustentam a própria existência da deusa, porque sem James ser levado, Dalila não vive a vida que a leva a morrer, refazer o caminho e ascender, e sem a ascensão não há Desty nem quem reúna o panteão. Em vez de desfazer, Desty preparou o único ponto do pano em que pai e filha podiam se encontrar, que é a cena em que James descobre que é pai.
 - **Marceline**: Filha de **Dalila/Desty** e **Edward**, neta de **Mia/Örm** e de **James**, bisneta de Khaleesi; **irmã gêmea de Bessemer**; nasceu doente no Ponto de Fuga e foi salva por uma **filactéria** que Edward colocou no seu coração (essa filactéria integra o Núcleo Arcano de Emma/M01). Foi Deusa do Multiverso e criadora de Emma (M01); no Diário (1740) relata a tentativa de salvar Emily, a intervenção de **Örm** (a quem chama **vovó**) no ritual e o nascimento de Emma. Na Saga das Duplicatas houve um sacrifício e 8 meses de ritual dos balões (16:27 → 20:02); o grupo reescreveu o destino no Ponto de Fuga. **Hoje Marceline está viva** e **o Multiverso não existe mais**. Desty escondeu as gêmeas de Edward quando o poder o consumiu. Criou uma **espingarda** que Emma pode absorver em modo combate.
 - **Bessemer**: Deusa da forja e das armas; **irmã gêmea de Marceline** (filha de Dalila/Desty e Edward), da mesma linhagem. Nasceu doente no Ponto de Fuga; foi salva pelo cristal que Edward colocou nela, o **Coração de Bessemer**. Sumiu; Olivia permanece no corpo que era de Bessemer.
 - **Origem das gêmeas**: Gestação de Desty complicada; Edward sabia que seus três amores iriam morrer, buscou poder e o poder o enlouqueceu. Parto no Ponto de Fuga; Marceline e Bessemer nasceram doentes. Edward salvou Bessemer com o cristal (Coração de Bessemer) e Marceline com uma **filactéria** no coração. O poder consumiu Edward; Desty separou as irmãs e escondeu ambas dele.
