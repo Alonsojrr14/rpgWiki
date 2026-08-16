@@ -11823,6 +11823,15 @@ de **Zoe Hurt**, e onde fica uma das entradas para a sede da Ordem da Flor de Li
   *O que faz:* Sobreviveu à ocupação orc de Koryng e ficou; hoje a vila recorre a ela para tudo,
     inclusive para o que o feitor de mina devia resolver.
   *Gancho:* Foi na casa dela que as cartas de **"Z"** ficaram guardadas antes de serem achadas.
+- **Wilma Bosc** *(Dona da taverna A Cesta)*
+  *Aparência:* Trinta e oito anos, baixa e de braços fortes, cabelo castanho preso num nó no alto
+    com um lápis de conta, avental de taverna sobre vestido de trabalho, e uma cesta de vime
+    pendurada atrás do balcão que ela nunca usa e nunca tira dali.
+  *Jeito:* Dá fruta de graça a toda criança que entra, e faz isso desde o dia das sete que voltaram.
+  *O que faz:* Filha de Ferrina, era moça quando entregou a cesta de frutas ao grupo que trouxe as
+    crianças de volta da mina, e o apelido pegou e virou o nome da casa.
+  *Gancho:* Ela nunca conseguiu lembrar o nome antigo da própria taverna, e isso a incomoda mais do
+    que ela admite.
 
 **Núcleo**
 
