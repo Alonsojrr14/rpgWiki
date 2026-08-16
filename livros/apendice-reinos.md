@@ -11792,7 +11792,7 @@ alto, mais antigo o dinheiro.
 
 #### Koryng · *Vila*
 
-**Região.** Serra a nordeste, dois dias da capital
+**Região.** Base do Monte Koryng, na serra a nordeste, dois dias da capital
 
 **População.** ~800
 
@@ -11803,10 +11803,11 @@ alto, mais antigo o dinheiro.
 **Cultura.** Marcada pela ocupação orc e pelo sumiço das crianças: ninguém dorme sozinho num quarto,
 nem pagando a mais.
 
-**Arquitetura.** Uma rua só, casas de madeira e a casa de pouso no meio.
+**Arquitetura.** Uma rua só, encaixada entre o sopé da montanha e o carreiro da mina, casas de
+madeira dos dois lados e a casa de pouso no meio. A vila inteira cabe na face sul do monte.
 
-**Relação com o reino.** Abastece as forjas da capital e guarda uma das entradas da Ordem da Flor de
-Lis.
+**Relação com o reino.** Abastece as forjas da capital, e a montanha em cuja base ela foi construída
+guarda uma das entradas da Ordem da Flor de Lis.
 
 **Nas sessões.** Onde a party encontrou orcs escravizando crianças e as cartas de **"Z"**, que são
 de **Zoe Hurt**, e onde fica uma das entradas para a sede da Ordem da Flor de Lis.
@@ -11836,23 +11837,14 @@ de **Zoe Hurt**, e onde fica uma das entradas para a sede da Ordem da Flor de Li
 **Núcleo**
 
 - **Mina de Koryng** *(Mina, Importante)*: Onde a party encontrou orcs escravizando crianças e as
-  cartas de **"Z"**. ✦ A extração continua, agora sob vigilância do Parlamento, e os mineiros
-  trabalham sabendo que uma das galerias não é galeria.
+  cartas de **"Z"**. ✦ A extração continua, agora sob vigilância do Parlamento, e as duas frentes
+  param ao pôr do sol, porque ninguém em Koryng trabalha no escuro desde o que aconteceu com as
+  crianças.
   *Onde fica:* Encosta atrás da vila
   *Quem responde:* ✦ **Feitor de mina Duarte Sil**, nomeado pelo Parlamento depois da retomada, que
     conta os mineiros na entrada e na saída, um por um.
   *Gancho:* **Z é Zoe Hurt**, a psiônica dos onze da Guerra Esquecida. As cartas continuam
     guardadas, e ninguém em Koryng sabe que foram escritas por alguém que lutou em 1652.
-- **Entrada da Flor de Lis** *(Local secreto, Especial)*: Uma das entradas escondidas para a sede da
-  **Ordem da Flor de Lis**, liderada por **Adalind Evans II**, onde se reúnem seres de magia
-  incomum. ✦ Abre para quem sabe a ordem das batidas, e a ordem muda toda estação.
-  *Onde fica:* Galeria lateral da mina, atrás de uma parede de escora
-  *Quem responde:* **Adalind Evans II**, líder da Ordem, que muda a ordem das batidas toda estação e
-    só a informa pessoalmente.
-  *Reputação:* A vila inteira sabe que existe alguma coisa ali e ninguém comenta, o que em Koryng é
-    uma forma de lealdade.
-  *Segredo:* ✦ A escora que esconde a passagem é feita de madeira que não cresce deste lado do plano
-    feérico.
 - **Casa de Pouso dos Mineiros** *(Estalagem, Comum)*: ✦ Dormitório coletivo, refeitório e balcão,
   tudo num prédio de madeira. Depois do que aconteceu com as crianças, a casa mantém uma regra
   estranha e absoluta: ninguém dorme sozinho num quarto, nem pagando a mais.
@@ -11882,9 +11874,34 @@ de **Zoe Hurt**, e onde fica uma das entradas para a sede da Ordem da Flor de Li
 
 **Arredores**
 
-- **Serra dos Ecos** *(Local natural, Comum)*: ✦ Cristas de rocha onde o som volta com clareza
-  incomum, usadas pelos mineiros para se comunicar entre bocas distantes. Cada família de Koryng tem
-  um grito próprio, herdado, que funciona como sobrenome sonoro.
+- **Entrada da Flor de Lis** *(Local secreto, Especial)*: Uma das entradas escondidas para a sede da
+  **Ordem da Flor de Lis**, liderada por **Adalind Evans II**, onde se reúnem seres de magia
+  incomum. ✦ Uma fenda de rocha no flanco da montanha, fechada por uma parede de escoras. Abre para
+  quem sabe a ordem das batidas, e a ordem muda toda estação. ✦ O caminho até lá sai da trilha antes
+  da vila e sobe pelo lado que não se vê da rua: quem vai à Ordem nunca entra em Koryng.
+  *Onde fica:* Face norte do Monte Koryng, a duas horas da vila, do lado oposto à mina
+  *Distância:* Duas horas da vila, subindo pela face norte
+  *Quem responde:* **Adalind Evans II**, líder da Ordem, que muda a ordem das batidas toda estação e
+    só a informa pessoalmente.
+  *Reputação:* ✦ A vila inteira sabe que gente sobe a face norte e não desce para a rua, e ninguém
+    comenta, o que em Koryng é uma forma de lealdade.
+  *Segredo:* ✦ A escora que esconde a passagem é feita de madeira que não cresce deste lado do plano
+    feérico.
+- **Monte Koryng** *(Local natural, Relevante)*: ✦ A montanha que deu nome à vila, e não o
+  contrário. Face sul aberta e habitada, onde ficam a rua e a mina; face norte de rocha lisa e sem
+  trilha marcada, que da vila não se vê. Os mineiros a chamam de **o Surdo**, porque a montanha
+  engole som: um grito na face sul morre em vinte passos, e é por isso que a Serra dos Ecos, onde
+  acontece o contrário, é tratada como coisa de outro mundo.
+  *Distância:* A vila fica na base, o cume a meio dia de subida
+  *Quem responde:* ✦ **Ferrina Bosc**, no sentido em que alguém responde por uma montanha: é ela
+    quem diz a forasteiro por onde não subir, e quem conta quem subiu.
+  *Reputação:* Ninguém de Koryng sobe a face norte, e ninguém explica por quê a forasteiro.
+  *Segredo:* ✦ O Surdo engolir som é o motivo de a Ordem ter escolhido esta montanha: dá para
+    entrar, sair e discutir do lado de fora da porta sem que a vila ouça nada.
+- **Serra dos Ecos** *(Local natural, Comum)*: ✦ Cristas de rocha na encosta leste do Monte Koryng,
+  e o único ponto da montanha onde o som volta em vez de morrer. Usadas pelos mineiros para se
+  comunicar entre bocas distantes. Cada família de Koryng tem um grito próprio, herdado, que
+  funciona como sobrenome sonoro.
   *Distância:* Uma hora acima da vila
   *Quem responde:* ✦ **Ferrina Bosc**, que ensina o grito às crianças da vila, inclusive às que não
     têm família.
