@@ -66,14 +66,34 @@ acima.
 **Gente daqui.** **Orbara Vend**, mestra de pesos e presidente do Conselho; **Edda Vend**, guardiã
 da chama.
 
+**Gente**
+
+- **Orbara Vend** *(Mestra de pesos e presidente do Conselho)*
+  *Aparência:* Sessenta e dois anos, baixa e sólida como um bloco de bronze, cabelo grisalho cortado
+    na altura da orelha, casaco de couro escuro sem enfeite e um jogo de pesos de aferição preso ao
+    cinto que ela usa mais para bater na mesa do que para pesar.
+  *Jeito:* Pesa a barra antes de olhar na cara de quem trouxe.
+  *O que faz:* Preside o Conselho de Ambare e responde pelo selo que faz o metal do reino valer em
+    qualquer porto: um selo dela vale mais que a palavra de um rei.
+  *Gancho:* Ela recusou selar três carregamentos no último ano e não explicou nenhum dos três.
+- **Edda Vend** *(Guardiã da chama)*
+  *Aparência:* Quarenta e quatro anos, alta e magra, sobrancelhas queimadas de tanto se aproximar do
+    fogo, cabelo preso sob capuz de couro cru, e as mãos com marcas de brasa que ela não trata e não
+    esconde.
+  *Jeito:* Não dorme fora do alcance da fornalha e conta o tempo em turnos, não em dias.
+  *O que faz:* É quem responde pela Fornalha Comum, acesa desde a fundação, e quem escolhe os quatro
+    que a alimentam em cada turno da noite.
+  *Gancho:* Numa noite do inverno passado a chama baixou até quase morrer, e Edda apagou o registro
+    do turno.
+
 **Núcleo**
 
-- **A Fornalha Comum** *(Templo de Bessemer)*: Acesa dia e noite desde a fundação. Apagá-la é o pior
-  agouro que um ambarense conhece, e o único crime que o Conselho pune com exílio. ✦
+- **A Fornalha Comum** *(Templo de Bessemer, Especial)*: Acesa dia e noite desde a fundação. Apagá-
+  la é o pior agouro que um ambarense conhece, e o único crime que o Conselho pune com exílio. ✦
   *Quem responde:* ✦ **Guardiã da chama Edda Vend**, prima da mestra de pesos, cujo único ofício é
     que a fornalha não apague. Dorme ao lado dela.
-- **Pátio das Barras** *(Mercado)*: Onde o metal é pesado e selado. O selo de Ambare vale como
-  garantia em qualquer porto. ✦
+- **Pátio das Barras** *(Mercado, Importante)*: Onde o metal é pesado e selado. O selo de Ambare
+  vale como garantia em qualquer porto. ✦
   *Quem responde:* ✦ **Feitor de pátio Onno Grall**, que abre ao amanhecer e fecha quando a última
     barra é selada, nem um minuto antes.
 - **Casa de Pesagem** *(Instituição, Importante)*: Onde a barra é pesada, ensaiada e recebe o selo.
@@ -163,6 +183,26 @@ vila sabe disso e negocia mal, porque nunca aprendeu a negociar.
 **Gente daqui.** ✦ **Mestra de coivara Rina Toll**, que decide qual mata queima na estação; **Velho
 Brasa**, carvoeiro cego que reconhece o ponto do carvão pelo cheiro.
 
+**Gente**
+
+- **Rina Toll** *(Mestra de coivara)*
+  *Aparência:* Quarenta e dois anos, alta e seca, pele curtida de fumaça, cabelo preto preso sob um
+    pano que já foi vermelho, roupa impregnada de cheiro de carvão e uma faca de marcar tronco presa
+    na bota.
+  *Jeito:* Marca a árvore que vai cair um ano antes e não muda de ideia.
+  *O que faz:* Decide qual mata queima em cada estação, o que sustenta toda a fundição de Ambare e,
+    ao mesmo tempo, decide o que vai existir daqui a trinta anos.
+  *Gancho:* Ela recusou queimar um talhão inteiro e não diz o que há nele.
+- **Velho Brasa** *(Carvoeiro)*
+  *Aparência:* Setenta e um anos, cego dos dois olhos há vinte, pequeno e nodoso, barba branca
+    amarelada de fumaça, camisa aberta sobre peito coberto de cicatrizes de brasa e um cajado curto
+    com que ele tateia a beira das coivaras.
+  *Jeito:* Cheira o carvão, diz o ponto e vai embora sem esperar confirmação.
+  *O que faz:* Reconhece o ponto do carvão pelo cheiro e nunca errou; a coivara de Fumo Alto só é
+    aberta depois que ele passa.
+  *Gancho:* Ele disse que uma fornada cheirava a coisa que não era madeira e ninguém quis ouvir o
+    resto.
+
 **Núcleo**
 
 - **Taverna Fogo Abafado** *(Taverna, Comum)*: ✦ Única da vila, e funciona em turno invertido: enche
@@ -214,6 +254,27 @@ metal aqui, e a vila continua pesando.
 **Gente daqui.** ✦ **Barqueira-mor Zilda Prás**, que fecha frete para meio continente; **Onno
 Grall**, o feitor do pátio, tem um sobrinho aqui que ele finge não ter.
 
+**Gente**
+
+- **Zilda Prás** *(Barqueira-mor)*
+  *Aparência:* Cinquenta e um anos, larga e de voz de comando, cabelo castanho grisalho preso com
+    uma tira de couro, casaco de oleado escuro e um jogo de pesos comprado em Zigwa que ela carrega
+    numa caixa própria.
+  *Jeito:* Diz o preço uma vez e repete a mesma frase, palavra por palavra, se você discutir.
+  *O que faz:* Fecha frete para meio continente e decide a ordem da fila de barcaças no vau,
+    cobrando de quem quer adiantar.
+  *Gancho:* Ela comprou os pesos em Zigwa justamente para poder dizer não a Ambare, e ainda não usou
+    esse não.
+- **Onno Grall** *(Feitor do pátio)*
+  *Aparência:* Quarenta e oito anos, atarracado e de pescoço grosso, cabelo preto rente, casaco de
+    couro com o selo de Ambare costurado no peito e um punção de conferência que ele gira entre os
+    dedos ao esperar.
+  *Jeito:* Confere o selo do carregamento sem olhar para quem o trouxe.
+  *O que faz:* Responde pelo pátio de transbordo, por onde desce tudo que Ambare sela e sobe tudo
+    que chega bruto.
+  *Gancho:* Tem um sobrinho trabalhando no vau que ele finge não ter, e a carga desse sobrinho nunca
+    é conferida duas vezes.
+
 **Núcleo**
 
 - **Cais de Barcaças** *(Porto fluvial, Importante)*: ✦ Onde a barra selada de Ambare vira carga de
@@ -243,6 +304,685 @@ Grall**, o feitor do pátio, tem um sobrinho aqui que ele finge não ter.
   *Quem responde:* ✦ **Barqueira-mor Zilda Prás**, que decide quem espera na ilhota e quem espera
     ancorado.
 
+#### Fornalha Nova · *Vila*
+
+**Região.** Encosta norte, uma hora acima da cidade
+
+**População.** ~700
+
+**Origem.** ✦ Fundada há quarenta anos por duas casas fundidoras que não couberam nas Sete Bocas e
+decidiram acender fornalha própria fora do controle do Conselho.
+
+**Economia.** ✦ Fundição independente, mais barata e sem selo oficial.
+
+**Cultura.** ✦ Vila de dissidentes com orgulho disso. Chamam a cidade de *as Sete Velhas* e cobram
+menos por peça de qualidade equivalente.
+
+**Arquitetura.** Duas fornalhas grandes e um vilarejo funcional em volta, tudo construído em
+quarenta anos e sem nenhuma pretensão estética.
+
+**Relação com o reino.** ✦ O Conselho não a reconhece e não consegue fechá-la, porque metade do
+reino compra dela.
+
+**Gente daqui.** ✦ **Mestra fundidora Ivara Grall**, irmã do feitor do pátio, que saiu da cidade
+batendo a porta; ✦ **Contador Belo**, que emite um selo próprio que vale menos e é aceito assim
+mesmo.
+
+**Gente**
+
+- **Ivara Grall** *(Mestra fundidora)*
+  *Aparência:* Quarenta e cinco anos, alta e de queixo erguido, cabelo preto curto e irregular
+    cortado por ela mesma, avental de couro sem brasão nenhum e uma cicatriz de metal derramado
+    subindo do pulso ao cotovelo esquerdo.
+  *Jeito:* Nunca diz o nome da cidade, diz sempre *lá*.
+  *O que faz:* Irmã do feitor do pátio, saiu de Ambare batendo a porta e fundou uma fundição
+    independente que vende mais barato e sem selo oficial.
+  *Gancho:* O metal dela é bom, e isso é exatamente o problema que a cidade não sabe como resolver.
+- **Contador Belo** *(Emissor do selo próprio)*
+  *Aparência:* Cinquenta e sete anos, magro e cordial, casaco marrom de bom corte já surrado nos
+    cotovelos, óculos de aro fino, cabelo grisalho penteado com esmero e um carimbo de latão que ele
+    guarda no bolso do colete.
+  *Jeito:* Chama o próprio selo de *selo honesto* com um sorriso, toda vez.
+  *O que faz:* Emite um selo que vale menos que o de Ambare e é aceito assim mesmo, o que constitui
+    a primeira rachadura real no monopólio da capital.
+  *Gancho:* Alguém está comprando o selo dele em quantidade que a Fornalha Nova não produz.
+
+**Núcleo**
+
+- **As Duas Novas** *(Ferraria, Importante)*: ✦ Duas fornalhas construídas fora do controle do
+  Conselho das Sete Fornalhas, que produzem barra de qualidade equivalente e a vendem 20% mais
+  barata, sem selo oficial. É a maior ameaça institucional que Ambare já enfrentou, e veio de
+  dentro.
+  *Quem responde:* ✦ **Mestra fundidora Ivara Grall**, irmã do feitor do pátio, que saiu da cidade
+    batendo a porta e não se falam há doze anos.
+  *Oferta:* Barra sem selo 4 po, contra 5 po com selo; peça acabada, sob encomenda, sempre mais
+    barata que na cidade.
+  *Gancho:* Se um comprador grande aceitar publicamente o selo de Belo, o monopólio da Casa de
+    Pesagem acaba naquele dia. ✦
+- **Selo de Belo** *(Instituição, Relevante)*: ✦ Um selo alternativo, cravado a frio, que garante
+  peso e liga sem ter valor oficial nenhum. Vale menos, é aceito assim mesmo em meio continente, e
+  sua existência é considerada afronta na Casa de Pesagem.
+  *Quem responde:* ✦ **Contador Belo**, que inventou o selo, o registra num caderno e nunca errou
+    uma pesagem.
+  *Oferta:* Selagem alternativa 2% do valor, contra os 5% da cidade.
+
+**Arredores**
+
+- **Mata de Carvão Próprio** *(Floresta, Comum)*: ✦ A vila comprou a própria mata para não depender
+  do carvão de Fumo Alto, e faz coivara em escala pequena e desorganizada. Rende pouco e queima mata
+  rápido, e a mestra de coivara de Fumo Alto já mandou recado dizendo que eles vão acabar com a
+  floresta em vinte anos.
+  *Distância:* Quarenta minutos acima
+  *Quem responde:* ✦ **Ivara Grall**, que sabe que o recado está certo e ainda não achou solução.
+  *Gancho:* Fornalha Nova precisa do carvão de Fumo Alto e não pode admitir isso em público. ✦
+
+#### Minério Parado · *Aldeia*
+
+**Região.** Junto à estrada de Rysengard, no ponto de descarga
+
+**População.** ~200
+
+**Origem.** ✦ Formou-se onde os trenós de Rysengard param no verão e a carga espera carroça.
+
+**Economia.** ✦ Estocagem de minério bruto e o conserto de trenó e de carroça.
+
+**Cultura.** ✦ Aldeia que vive de tempo de espera e cujo humor gira todo em torno de atraso alheio.
+
+**Arquitetura.** Um pátio de descarga cercado de galpões abertos, com casas atrás.
+
+**Relação com o reino.** ✦ Se a aldeia parar, o minério de Rysengard fica na estrada e as Sete Bocas
+esfriam em duas semanas.
+
+**Gente daqui.** ✦ **Pátria Sela Vend**, sobrinha da mestra de pesos, encarregada da descarga.
+
+**Gente**
+
+- **Sela Vend** *(Pátria da aldeia)*
+  *Aparência:* Cinquenta e sete anos, larga e de voz seca, cabelo grisalho preso num nó no alto,
+    casaco de couro forrado e um martelo de conserto de trenó que ela carrega enfiado no cinto como
+    quem carrega insígnia.
+  *Jeito:* Chama toda carga parada de hóspede e cobra por dia de hospedagem.
+  *O que faz:* Manda na aldeia onde o minério bruto espera vez de subir para a fundição, o que faz
+    dela quem decide a ordem da fila.
+  *Gancho:* Há uma pilha parada há dois anos e o dono nunca apareceu para pagar.
+
+**Núcleo**
+
+- **Pátio de Espera** *(Armazém, Relevante)*: ✦ Onde o minério bruto de Rysengard espera carroça no
+  verão e trenó no inverno. Montanhas de pedra escura cobertas de lona, numeradas por lote e por dia
+  de chegada, com um livro de entrada que a mestra de pesos confere de surpresa.
+  *Quem responde:* ✦ **Pátria Sela Vend**, sobrinha da mestra de pesos, que anota tudo e nunca
+    perdeu um lote.
+  *Oferta:* Estocagem 3 pp por lote e semana; carregamento 1 po.
+- **Oficina de Trenós** *(Oficina, Comum)*: ✦ Conserta trenó de Rysengard e carroça de Ambare, que
+  são veículos completamente diferentes e chegam quebrados pelos mesmos motivos. O mestre da oficina
+  é a única pessoa do reino que sabe consertar os dois.
+  *Quem responde:* ✦ **Carpinteiro Frode Lim**, filho do mestre caieiro, que aprendeu trenó subindo
+    até Rysengard por três invernos.
+  *Oferta:* Conserto de patim de trenó 3 po; eixo de carroça 6 po; roda nova 4 po.
+
+**Arredores**
+
+- **Curva do Tombo** *(Local perigoso, Comum)*: ✦ A curva onde a Descida do Bruto vira para o pátio,
+  com inclinação e cascalho solto na medida exata para virar carroça carregada. Tomba uma por ano,
+  em média, e há uma pilha de destroços no barranco que ninguém recolhe.
+  *Distância:* Vinte minutos estrada acima
+  *Quem responde:* ✦ **Frode Lim**, que recolhe o que serve para a oficina e deixa o resto como
+    aviso.
+
+#### Sete Fornos · *Distrito industrial*
+
+**Região.** Encosta média, acima do pátio
+
+**População.** ~1.200
+
+**Origem.** ✦ Bairro-satélite que virou distrito próprio quando as fundições cresceram para fora dos
+muros.
+
+**Economia.** Fundição pesada e carvoejamento de apoio.
+
+**Cultura.** Trabalha-se em três turnos e ninguém dorme mais de seis horas.
+
+**Arquitetura.** Galpões de pedra sem janela, com chaminés altas que despejam fumaça acima do nível
+da cidade, e ruas largas o bastante para duas carroças de carvão passarem lado a lado.
+
+**Relação com o reino.** É a fumaça que a cidade vê da janela.
+
+**Gente daqui.** **Feitor Odo Vend**, que controla os turnos das três fornalhas maiores.
+
+**Gente**
+
+- **Odo Vend** *(Feitor das fornalhas maiores)*
+  *Aparência:* Cinquenta e um anos, largo de tronco e curto de pernas, barba curta chamuscada de um
+    lado só, avental de couro tacheado sobre camisa aberta e um apito de bronze que ele usa em vez
+    de gritar.
+  *Jeito:* Fala em números de turno e se irrita quando alguém responde com nome de dia.
+  *O que faz:* Controla os turnos das três fornalhas maiores do distrito, o que na prática decide
+    quanto metal Ambare entrega por estação.
+  *Gancho:* Ele vem estendendo o turno da terceira fornalha sem lançar no livro, e alguém já notou a
+    diferença no carvão.
+
+**Núcleo**
+
+- **Torre dos Foles** *(Oficina, Relevante)*: ✦ Três foles gigantes movidos por roda de contrapeso,
+  que insuflam as fornalhas maiores. O rangido é o relógio do distrito: quando o fole para, todo
+  mundo sabe que algo deu errado.
+  *Quem responde:* **Feitor Odo Vend**, que controla os turnos das três fornalhas maiores.
+
+#### Barra Fria · *Aldeia*
+
+**Região.** Sopé norte, junto ao depósito de rejeito
+
+**População.** ~180
+
+**Origem.** ✦ Cresceu onde a barra reprovada é despejada e reaproveitada.
+
+**Economia.** Recuperação de metal reprovado e refundição miúda.
+
+**Cultura.** Gente teimosa que vive do erro alheio e não tem vergonha disso.
+
+**Arquitetura.** Casebres de pedra encaixados no próprio rejeito, telhados de chapa recuperada e um
+forno pequeno a céu aberto no meio do arruado.
+
+**Relação com o reino.** O Conselho finge que a aldeia não existe.
+
+**Gente daqui.** **Recuperadora Tila Grall**, prima da mestra de Fornalha Nova.
+
+**Gente**
+
+- **Tila Grall** *(Recuperadora de metal)*
+  *Aparência:* Quarenta e três anos, magra e de mãos queimadas em pontos, cabelo preto curto e
+    desigual, avental de couro leve e uma bandeja de barras reprovadas que ela mantém sempre à
+    mostra na porta.
+  *Jeito:* Mostra a barra reprovada antes de dizer o preço, para que não digam que escondeu.
+  *O que faz:* Prima da mestra fundidora, refunde o metal que Ambare reprova e devolve barra menor e
+    honesta.
+  *Gancho:* Uma barra reprovada que chegou às mãos dela tinha selo bom, e ela guardou o pedaço com o
+    selo.
+
+**Núcleo**
+
+- **Pilha das Reprovadas** *(Depósito, Relevante)*: ✦ Montanha de barras rejeitadas por defeito de
+  liga, guardadas por lote e por ano. Ninguém joga fora: um dia o preço do metal sobe e a pilha vira
+  fortuna.
+  *Quem responde:* **Recuperadora Tila Grall**, prima da mestra de Fornalha Nova.
+
+#### Alto do Fole · *Vila*
+
+**Região.** Crista da encosta, onde o vento é constante
+
+**População.** ~400
+
+**Origem.** ✦ Fundada por causa do vento: ali o tiro natural das fornalhas dispensa fole.
+
+**Economia.** Fundição de peça fina e ourivesaria de bronze.
+
+**Cultura.** Vila de artesão que trabalha metal pequeno e despreza quem faz barra.
+
+**Arquitetura.** Casas altas e estreitas, de pedra e madeira, viradas todas para o mesmo lado por
+causa do vento, com foles pendurados na fachada como quem pendura tabuleta.
+
+**Relação com o reino.** Fornece a peça delicada que Ambare não sabia fazer.
+
+**Gente daqui.** **Ourives Sela Tern**, filha do taverneiro do Contrato Longo.
+
+**Gente**
+
+- **Sela Tern** *(Ourives de bronze)*
+  *Aparência:* Trinta e quatro anos, pequena e de dedos finíssimos, cabelo castanho preso em coque
+    baixo com um estilete de gravação, lupa de joalheira presa a uma armação na testa e avental de
+    couro claro para enxergar a limalha que cai.
+  *Jeito:* Fecha um olho e mede a peça alheia com o polegar antes de elogiar.
+  *O que faz:* Filha do taverneiro do Contrato Longo, faz peça fina e ourivesaria de bronze para as
+    casas que querem ostentar sem parecer que ostentam.
+  *Gancho:* Ela recebeu uma encomenda de peça pequena com um encaixe que não serve para joia
+    nenhuma.
+
+**Núcleo**
+
+- **Bancadas do Vento** *(Oficina, Relevante)*: ✦ Oficinas abertas para o lado da crista, onde a
+  corrente de ar constante mantém a chama estável sem fole. Trabalha-se agasalhado o ano inteiro.
+  *Quem responde:* **Ourives Sela Tern**, filha do taverneiro do Contrato Longo.
+
+#### Vale das Ferrarias · *Vila*
+
+**Região.** Vale a leste, ao longo do riacho
+
+**População.** ~500
+
+**Origem.** ✦ Ferreiros que precisavam de água corrente e não couberam na cidade.
+
+**Economia.** Ferramenta agrícola e ferragem de construção.
+
+**Cultura.** Vila barulhenta e cooperativa, onde as forjas compartilham carvão.
+
+**Arquitetura.** Fila de oficinas de pedra baixa ao longo do riacho, cada uma com sua roda d'água e
+uma bigorna posta na porta como marco de propriedade.
+
+**Relação com o reino.** Faz a ferramenta que o eixo agrícola compra.
+
+**Gente daqui.** **Ferreiro Bruno Lim**, irmão do mestre caieiro.
+
+**Gente**
+
+- **Bruno Lim** *(Ferreiro de ferramenta)*
+  *Aparência:* Cinquenta anos, largo e de barba curta grisalha, avental de couro rachado, camisa sem
+    manga em qualquer estação e um martelo de cabo curto que ele deixa sempre na mesma posição na
+    bancada.
+  *Jeito:* Repara na ferramenta que você carrega antes de olhar seu rosto.
+  *O que faz:* Irmão do mestre caieiro, forja ferramenta agrícola e ferragem de construção, que é o
+    que Ambare vende em volume quando não vende barra.
+  *Gancho:* Ele forjou trinta enxadas idênticas para um comprador que não quis dizer para qual
+    campo.
+
+**Núcleo**
+
+- **Forjas do Riacho** *(Ferraria, Relevante)*: ✦ Nove forjas em fila ao longo do riacho, com roda
+  d'água cada uma, produzindo enxada, foice e cravo para meio continente.
+  *Quem responde:* **Ferreiro Bruno Lim**, irmão do mestre caieiro.
+
+#### Cinza Alta · *Aldeia*
+
+**Região.** Platô acima das coivaras de Fumo Alto
+
+**População.** ~120
+
+**Origem.** ✦ Assentamento de carvoeiros que subiram atrás de mata nova.
+
+**Economia.** Carvão vegetal de mata alta, o mais quente do reino.
+
+**Cultura.** Isolada e supersticiosa: não se apaga fogo com água, nunca.
+
+**Arquitetura.** Cabanas de madeira sobre estacas para escapar da cinza, telhado de tábua e um
+cheiro de fumaça impregnado até nas paredes internas.
+
+**Relação com o reino.** Fumo Alto a considera dissidente.
+
+**Gente daqui.** **Coivareiro Velho Fuligem**, que veio de Fumo Alto e não fala com a mestra de
+coivara.
+
+**Gente**
+
+- **Velho Fuligem** *(Coivareiro)*
+  *Aparência:* Sessenta e nove anos, pequeno e preto de fuligem impregnada na pele, olhos muito
+    claros no rosto escuro, camisa que já não tem cor e um chapéu de aba mole queimado em três
+    pontos.
+  *Jeito:* Dorme ao lado da coivara acesa e acorda no instante em que o som muda.
+  *O que faz:* Faz o carvão de mata alta, o mais quente do reino, reservado às fornalhas que
+    precisam de temperatura de fundição fina.
+  *Gancho:* Ele diz que a mata alta está queimando mais rápido do que queimava, e ninguém mediu
+    isso.
+
+**Núcleo**
+
+- **Coivaras Altas** *(Recurso, Relevante)*: ✦ Seis coivaras num platô ventoso, onde a queima é mais
+  rápida e mais perigosa. O carvão daqui vale um terço a mais e mata mais gente.
+  *Quem responde:* **Coivareiro Velho Fuligem**, que veio de Fumo Alto e não fala com a mestra de
+    coivara.
+
+#### Ponte Escura · *Aldeia*
+
+**Região.** Travessia do rio, na Estrada das Barras
+
+**População.** ~90
+
+**Origem.** ✦ Nasceu ao redor da ponte de escória que dá nome ao lugar.
+
+**Economia.** Pedágio, ferraria de emergência e estalagem.
+
+**Cultura.** Todo mundo ali tem a mesma tosse e o mesmo humor.
+
+**Arquitetura.** Uma ponte de pedra escura e uma dúzia de construções agarradas às duas cabeceiras,
+com a estalagem ocupando o vão do arco central.
+
+**Relação com o reino.** É o meio do caminho entre a cidade e o rio.
+
+**Gente daqui.** **Pontoneiro Vasco Grall**, que cobra pedágio e conserta roda.
+
+**Gente**
+
+- **Vasco Grall** *(Pontoneiro)*
+  *Aparência:* Quarenta e oito anos, atarracado e de sobrancelhas grossas, cabelo preto ralo, casaco
+    de couro com bolso de moedas costurado por dentro e um livro de pedágio que ele consulta sem
+    precisar abrir.
+  *Jeito:* Cobra o pedágio antes de deixar o animal pisar na ponte, sem exceção.
+  *O que faz:* Cobra a passagem, mantém a ferraria de emergência e hospeda quem chega tarde demais
+    para seguir.
+  *Gancho:* Ele isenta uma carroça específica do pedágio há um ano e não lança isso em livro.
+
+**Núcleo**
+
+- **Ponte de Escória** *(Ponte, Relevante)*: ✦ Uma ponte feita de blocos de escória vitrificada,
+  preta e lisa, que os ambarenses acham normal e que deixa forasteiro desconfortável.
+  *Quem responde:* **Pontoneiro Vasco Grall**, que cobra pedágio e conserta roda.
+
+#### Forno Velho · *Ruína habitada*
+
+**Região.** Meia encosta, a oeste
+
+**População.** ~60
+
+**Origem.** ✦ A primeira fornalha do reino, apagada há duzentos anos, hoje ocupada por famílias sem
+terra.
+
+**Economia.** Catação de metal antigo e biscate nas fundições.
+
+**Cultura.** Comunidade pobre que mora dentro de um monumento.
+
+**Arquitetura.** O primeiro forno de Ambare, apagado e semidesabado, com casas construídas dentro da
+estrutura, aproveitando as paredes que ainda ficam de pé.
+
+**Relação com o reino.** O Conselho debate expulsá-los desde sempre.
+
+**Gente daqui.** **Mãe Sula**, da Escória, que também responde por aqui.
+
+**Gente**
+
+- **Mãe Sula** *(Anciã dos catadores)*
+  *Aparência:* Setenta e dois anos, curvada e miúda, cabelo branco emaranhado preso com arame, xale
+    de lã cheio de furos de brasa e um saco de catação a tiracolo que pesa mais que ela.
+  *Jeito:* Divide o que a aldeia cata em porções iguais e come por último, todo dia.
+  *O que faz:* Lidera os que vivem nas ruínas do primeiro forno de Ambare, catando metal antigo e
+    pegando biscate nas fundições novas.
+  *Gancho:* Ela cata, no fundo do forno velho, peças que não deviam existir na primeira geração de
+    Ambare. ✦
+
+**Núcleo**
+
+- **Boca do Forno Velho** *(Ruína, Relevante)*: ✦ A boca de tijolo refratário da primeira fornalha
+  de Ambare, ainda de pé, com a marca da família fundadora entalhada na verga.
+  *Quem responde:* **Mãe Sula**, da Escória, que também responde por aqui.
+
+#### Pátio dos Moldes · *Vila*
+
+**Região.** Junto à cidade, do lado sul
+
+**População.** ~350
+
+**Origem.** ✦ Onde se fazem os moldes de areia para peça fundida.
+
+**Economia.** Moldagem em areia e modelos de madeira.
+
+**Cultura.** Ofício de precisão: um molde ruim estraga uma fundição inteira.
+
+**Arquitetura.** Galpões compridos de teto baixo, secos por dentro por obsessão, com prateleiras de
+modelos de madeira que vão do chão ao telhado.
+
+**Relação com o reino.** Trabalha sob encomenda das Sete Bocas.
+
+**Gente daqui.** **Moldadora Ivone Tern**, que guarda quatrocentos modelos catalogados.
+
+**Gente**
+
+- **Ivone Tern** *(Moldadora)*
+  *Aparência:* Quarenta e sete anos, baixa e coberta de pó de areia fina que lhe embranquece as
+    sobrancelhas, cabelo castanho preso sob touca, avental com bolsos de espátulas e um caderno de
+    catálogo preso ao cinto por corrente.
+  *Jeito:* Chama cada molde pelo número e nunca pelo nome da peça.
+  *O que faz:* Guarda quatrocentos modelos de madeira catalogados, o que significa que Ambare
+    consegue refundir qualquer peça já feita nos últimos oitenta anos.
+  *Gancho:* Faltam três modelos do catálogo e as fichas deles foram arrancadas, não apagadas.
+
+**Núcleo**
+
+- **Galpão dos Modelos** *(Arquivo, Relevante)*: ✦ Quatrocentos modelos de madeira, um por peça já
+  fundida no reino, pendurados por categoria. É o catálogo industrial de Ambare.
+  *Quem responde:* **Moldadora Ivone Tern**, que guarda quatrocentos modelos catalogados.
+
+#### Água Preta · *Aldeia*
+
+**Região.** Riacho abaixo das fundições
+
+**População.** ~140
+
+**Origem.** ✦ Formou-se onde a água industrial é decantada antes de voltar ao rio.
+
+**Economia.** Decantação, lavagem de minério e olaria.
+
+**Cultura.** Gente que vive do que os outros sujam, e sabe o valor disso.
+
+**Arquitetura.** Tanques de decantação escavados em degraus na margem, casas de barro cozido acima
+da cota de cheia e um forno de olaria queimando quase sempre.
+
+**Relação com o reino.** Ambare depende dela para não envenenar o próprio rio.
+
+**Gente daqui.** **Decantadora Nara Lim**, que mede a água e reclama por escrito.
+
+**Gente**
+
+- **Nara Lim** *(Decantadora)*
+  *Aparência:* Trinta e nove anos, baixa e forte, cabelo castanho preso sob touca encharcada, braços
+    pretos até o cotovelo de lama de decantação e botas de couro engordurado até o joelho.
+  *Jeito:* Prova a água com a ponta da língua e cospe, e diz o que veio de cima.
+  *O que faz:* Irmã do ferreiro do Vale das Ferrarias, comanda a lavagem e a decantação do minério,
+    e sabe o que cada fundição está jogando no rio.
+  *Gancho:* A água veio escura de um jeito novo neste ano e ela guardou uma amostra.
+
+**Núcleo**
+
+- **Tanques de Decantação** *(Obra, Relevante)*: ✦ Sete tanques em cascata onde a água das fundições
+  larga o que carrega antes de voltar ao rio. O último tanque tem peixe, e isso é o certificado.
+  *Quem responde:* **Decantadora Nara Lim**, que mede a água e reclama por escrito.
+
+#### Mirante das Barras · *Posto*
+
+**Região.** Curva alta da Estrada das Barras
+
+**População.** ~40
+
+**Origem.** ✦ Posto de vigia de carga, criado depois do caso das barras ocas.
+
+**Economia.** Conferência de comboio e vigia de estrada.
+
+**Cultura.** Quatro famílias em turnos, entediadas e atentas.
+
+**Arquitetura.** Torre baixa de pedra com plataforma coberta, um curral para os animais dos
+conferentes e um mastro de sinal fincado na rocha.
+
+**Relação com o reino.** Existe por causa de uma fraude que ninguém resolveu.
+
+**Gente daqui.** **Vigia Kell Vend**, sobrinho da mestra de pesos.
+
+**Gente**
+
+- **Kell Vend** *(Vigia de estrada)*
+  *Aparência:* Trinta e três anos, magro e de olhos fundos de dormir pouco, cabelo louro escuro
+    raspado nas laterais, capa de vigia com o selo de Ambare desbotado e um corno de aviso preso ao
+    ombro.
+  *Jeito:* Confere o comboio pela contagem de eixos e não pela declaração.
+  *O que faz:* Sobrinho da mestra de pesos, confere comboio no mirante e avisa a capital antes que a
+    carga chegue.
+  *Gancho:* Ele contou eixos a mais em dois comboios do último trimestre e reportou o número certo
+    assim mesmo.
+
+**Núcleo**
+
+- **Guarita da Curva** *(Posto de guarda, Relevante)*: ✦ Uma guarita de pedra na curva onde se vê a
+  estrada inteira, com um livro de passagem que registra cada carroça desde o caso das barras ocas.
+  *Quem responde:* **Vigia Kell Vend**, sobrinho da mestra de pesos.
+
+#### Sopé Verde · *Fazenda*
+
+**Região.** Vale sul, terra boa
+
+**População.** ~200
+
+**Origem.** ✦ A única agricultura do reino, criada para alimentar as fundições.
+
+**Economia.** Horta, porco e cerveja de fabrico local.
+
+**Cultura.** Fazendeiros que se consideram estrangeiros num reino de fuligem.
+
+**Arquitetura.** Casa-grande de pedra com telhado de telha vermelha, celeiro maior que a casa,
+pocilga afastada e uma cervejaria no anexo dos fundos.
+
+**Relação com o reino.** Alimenta os três turnos das fornalhas.
+
+**Gente daqui.** **Fazendeira Corina Tern**, que vende direto às cantinas.
+
+**Gente**
+
+- **Corina Tern** *(Fazendeira)*
+  *Aparência:* Cinquenta e um anos, roliça e de riso alto, cabelo ruivo escuro preso com fita,
+    avental sobre saia de trabalho e um caneco de cerveja de fabrico próprio que ela oferece antes
+    de qualquer negócio.
+  *Jeito:* Não aceita conversa de negócio antes que o visitante beba.
+  *O que faz:* Alimenta as fornalhas com porco, horta e cerveja, e é a única casa do reino onde
+    fundidor come coisa que não vem de fora.
+  *Gancho:* Ela vem recebendo pagamento em barra sem selo e aceita sem perguntar.
+
+**Núcleo**
+
+- **Cantina do Sopé** *(Restaurante, Relevante)*: ✦ Serve mil refeições por dia para os turnos das
+  fundições, em três horários, com comida da própria fazenda.
+  *Quem responde:* **Fazendeira Corina Tern**, que vende direto às cantinas.
+
+#### Salgueiro · *Aldeia*
+
+**Região.** Margem do rio, acima do Vau
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia de barqueiros pequenos que fazem o trecho que barcaça grande não faz.
+
+**Economia.** Transporte miúdo, pesca e cestaria de salgueiro.
+
+**Cultura.** Vive do que a barcaça grande não quer.
+
+**Arquitetura.** Casas de madeira sobre estacas na margem, cercadas de salgueirais podados, com
+canoas viradas na frente de cada porta.
+
+**Relação com o reino.** Complementa o Vau do Lingote e briga com ele por frete.
+
+**Gente daqui.** **Barqueiro Nio Prás**, primo da barqueira-mor.
+
+**Gente**
+
+- **Nio Prás** *(Barqueiro e cesteiro)*
+  *Aparência:* Quarenta e cinco anos, magro e de mãos cortadas de vime, cabelo castanho preso com
+    barbante, camisa remendada com retalhos de três cores e uma canoa pequena amarrada ao pé de
+    casa.
+  *Jeito:* Trança cesto enquanto conversa e não olha para as mãos uma vez sequer.
+  *O que faz:* Primo da barqueira-mor, faz transporte miúdo pelo rio e a cestaria de salgueiro em
+    que o carvão de Ambare viaja.
+  *Gancho:* Ele levou uma carga de noite sem cesto e sem registro, e não fala do assunto.
+
+**Núcleo**
+
+- **Ancoradouro Miúdo** *(Porto, Relevante)*: ✦ Doze botes amarrados sob salgueiros, que levam
+  encomenda pequena rio acima e rio abaixo pela metade do preço da barcaça.
+  *Quem responde:* **Barqueiro Nio Prás**, primo da barqueira-mor.
+
+#### Casa da Liga · *Colônia*
+
+**Região.** Dentro da cidade, quarteirão próprio
+
+**População.** ~300
+
+**Origem.** ✦ Bairro dos mestres de liga, que definem a proporção de cada metal.
+
+**Economia.** Formulação de ligas e ensaio metalúrgico.
+
+**Cultura.** Segredo profissional levado a sério: as fórmulas não se escrevem.
+
+**Arquitetura.** Quarteirão murado dentro da cidade, com pátio interno, laboratório de ensaio de
+teto altíssimo e prateleiras de cadinhos numerados na parede.
+
+**Relação com o reino.** É o conhecimento técnico que sustenta o selo de Ambare.
+
+**Gente daqui.** **Mestra de liga Orbara Vend**, que preside o Conselho e a Casa.
+
+**Gente**
+
+- **Torda Lim** *(Ensaiadora metalúrgica)*
+  *Aparência:* Trinta e sete anos, alta e de gestos exatos, cabelo preto preso em coque baixo,
+    avental branco de ensaio que ela mantém imaculado, luvas de couro fino e um jogo de cadinhos
+    numerados em prateleira atrás dela.
+  *Jeito:* Numera cada ensaio e recusa dizer resultado antes do terceiro teste.
+  *O que faz:* Conduz os ensaios de liga da Casa, que é onde Ambare descobre o que consegue fundir
+    antes de prometer a alguém.
+  *Gancho:* O ensaio de número quarenta e um deu um resultado que ela repetiu doze vezes e não
+    conseguiu reproduzir.
+
+**Núcleo**
+
+- **Sala dos Ensaios** *(Instituição, Relevante)*: ✦ Onde se testa cada liga nova em corpo de prova
+  padronizado. Uma fórmula aprovada aqui vira segredo de família por gerações.
+  *Quem responde:* **Mestra de liga Orbara Vend**, que preside o Conselho e a Casa.
+
+#### Cruz do Carvão · *Aldeia*
+
+**Região.** Entroncamento das trilhas de carvão
+
+**População.** ~130
+
+**Origem.** ✦ Onde as trilhas de Fumo Alto e Cinza Alta se encontram.
+
+**Economia.** Pesagem de carvão, estalagem e mula de carga.
+
+**Cultura.** Aldeia de tropeiro, com fama de saber de tudo primeiro.
+
+**Arquitetura.** Um cruzamento de terra batida com balança de carroça no centro, estalagem de um
+lado, currais de mula do outro e sacaria de carvão empilhada por toda parte.
+
+**Relação com o reino.** É o gargalo do abastecimento de carvão do reino.
+
+**Gente daqui.** **Tropeira Halda Toll**, irmã da mestra de coivara.
+
+**Gente**
+
+- **Halda Toll** *(Tropeira)*
+  *Aparência:* Quarenta e quatro anos, seca e de pernas fortes, cabelo castanho grisalho preso sob
+    chapéu de aba curta, capote de lã curto e um cabresto enrolado na mão que ela usa como chicote
+    sem nunca bater.
+  *Jeito:* Pesa o carvão na frente do tropeiro e confere de novo depois que ele sai.
+  *O que faz:* Prima da mestra de coivara, controla a pesagem do carvão que sobe para a cidade e as
+    mulas que o levam.
+  *Gancho:* Uma tropa passou de madrugada com carvão que não foi pesado por ninguém.
+
+**Núcleo**
+
+- **Balança do Carvão** *(Instituição, Relevante)*: ✦ A balança onde todo carvão do reino é pesado
+  antes de descer. Uma diferença de peso aqui vira briga entre duas vilas em dois dias.
+  *Quem responde:* **Tropeira Halda Toll**, irmã da mestra de coivara.
+
+#### Alto da Bigorna · *Santuário*
+
+**Região.** Pico acima da cidade
+
+**População.** ~30
+
+**Origem.** ✦ Ermida dedicada a Bessemer, mantida por uma irmandade de ferreiros aposentados.
+
+**Economia.** Culto, forja ritual e a guarda da chama de reserva.
+
+**Cultura.** Doze irmãos, todos ex-ferreiros, que mantêm uma chama gêmea da Fornalha Comum.
+
+**Arquitetura.** Santuário de pedra nua no alto do pico, sem imagem nenhuma: apenas uma bigorna no
+centro, uma chama de reserva atrás de grade e o vento entrando pelos vãos abertos de propósito.
+
+**Relação com o reino.** Se a Fornalha Comum apagar, é daqui que sai o fogo para reacendê-la.
+
+**Gente daqui.** **Irmão-mor Kett Grall**, que guarda a chama de reserva há trinta anos.
+
+**Gente**
+
+- **Kett Grall** *(Irmão-mor do santuário)*
+  *Aparência:* Cinquenta e cinco anos, alto e de porte severo, cabeça raspada, hábito de couro
+    escuro sobre camisa de linho, mãos calejadas de forja ritual e uma chave de bronze da câmara da
+    chama de reserva pendurada ao pescoço.
+  *Jeito:* Abençoa a ferramenta antes de perguntar de quem é.
+  *O que faz:* Guarda a chama de reserva de Bessemer, a que reacenderia a Fornalha Comum caso o
+    impensável acontecesse.
+  *Gancho:* A chama de reserva foi usada uma vez, e o registro dessa vez foi raspado da pedra.
+
+**Núcleo**
+
+- **Chama de Reserva** *(Templo de Bessemer, Relevante)*: ✦ Uma chama gêmea da Fornalha Comum, acesa
+  no mesmo dia e nunca apagada, guardada por doze ferreiros aposentados. Existe para o dia em que a
+  outra apagar.
+  *Quem responde:* **Irmão-mor Kett Grall**, que guarda a chama de reserva há trinta anos.
+
 #### Estradas e rotas
 
 - **Estrada das Barras** *(Estrada principal)*: ✦ Calçada de escória compactada, dura como pedra e
@@ -254,6 +994,11 @@ Grall**, o feitor do pátio, tem um sobrinho aqui que ele finge não ter.
   cinza a cada légua, que os carvoeiros usam como marco e os viajantes usam como abrigo de chuva.
   *Liga:* Ambare a Fumo Alto, atravessando as matas do sul
   *Perigo:* Moderado no verão: a trilha corta áreas de coivara, e fogo de mata não avisa.
+- **Atalho das Duas Casas** *(Trilha)*: ✦ Uma hora de subida por trilha que o Conselho se recusa a
+  calçar, de propósito. As carroças de Fornalha Nova descem por um caminho mais longo justamente
+  para não usar a estrada da cidade e não dever nada a ninguém.
+  *Liga:* Ambare a Fornalha Nova
+  *Perigo:* Baixo, e a única coisa que se arrisca aqui é uma discussão política.
 
 **Ganchos em aberto**
 
@@ -293,14 +1038,35 @@ lhe rendeu a fama de não ter lado nenhum.
 
 **Gente daqui.** **Ivar Von Born**, da Bigorna Primeira; **Sesta Korb**, mestra de entregas.
 
+**Gente**
+
+- **Ivar Von Born** *(Mestre da Bigorna Primeira)*
+  *Aparência:* Cinquenta e sete anos, enorme de ombros e já curvado por eles, barba preta grisalha
+    cortada reta, avental de couro com o brasão da casa gasto até sumir e o antebraço direito
+    visivelmente mais grosso que o esquerdo.
+  *Jeito:* Pega na arma alheia sem pedir licença e devolve dizendo o que está errado.
+  *O que faz:* Responde pela forja mais antiga da cidade e pelo nome que a cidade carrega, e é ele
+    quem preside A Prova em que cada herdeiro quebra a própria lâmina.
+  *Gancho:* A lâmina que ele quebrou na própria Prova não quebrou de primeira, e há quem tenha
+    visto.
+- **Sesta Korb** *(Mestra de entregas)*
+  *Aparência:* Quarenta e três anos, seca e rápida, cabelo castanho preso num nó apertado, casaco de
+    viagem com bolsos internos costurados por ela mesma e um livro de entregas amarrado ao peito que
+    ela nunca larga em mesa de taverna.
+  *Jeito:* Sabe de cor quem comprou o quê nos últimos onze anos e finge que não.
+  *O que faz:* Organiza as entregas de arma e armadura de Von Born para o continente inteiro, o que
+    a torna a pessoa que melhor sabe quem está se armando.
+  *Gancho:* Três encomendas grandes do último ano foram para o mesmo comprador sob três nomes
+    diferentes.
+
 **Núcleo**
 
-- **Rua das Bigornas** *(Distrito)*: Trinta e uma forjas em fila, uma por casa viva. As apagadas
-  ficam de porta aberta como memorial. ✦
+- **Rua das Bigornas** *(Distrito, Importante)*: Trinta e uma forjas em fila, uma por casa viva. As
+  apagadas ficam de porta aberta como memorial. ✦
   *Quem responde:* ✦ **Ivar Von Born**, da Bigorna Primeira, que fala pela rua inteira por
     antiguidade.
-- **A Prova** *(Costume)*: Para herdar o nome, o candidato forja uma lâmina e a quebra na frente de
-  todos: quem não sabe destruir o próprio trabalho não deveria fazê-lo. ✦
+- **A Prova** *(Costume, Especial)*: Para herdar o nome, o candidato forja uma lâmina e a quebra na
+  frente de todos: quem não sabe destruir o próprio trabalho não deveria fazê-lo. ✦
   *Quem responde:* ✦ **Ivar Von Born** conduz cada Prova pessoalmente, e é ele que decide se a
     lâmina quebrou direito.
 - **Casa Von Born da Bigorna Primeira** *(Forja, Importante)*: ✦ A casa mais antiga em atividade, e
@@ -397,6 +1163,25 @@ a única vila do reino que todas as trinta e uma casas frequentam.
 **Gente daqui.** ✦ **Mestre de têmpera Halvard Reik**, que cobra por lâmina e nunca por hora;
 **Nissa Reik**, filha dele, que ouve melhor que o pai e ainda não pode assumir o tanque.
 
+**Gente**
+
+- **Halvard Reik** *(Mestre de têmpera)*
+  *Aparência:* Cinquenta e nove anos, alto e ossudo, cabelo branco ralo, mãos permanentemente
+    enrugadas de água, avental de couro impermeável até os pés e um par de tenazes longas que ele
+    nunca empresta.
+  *Jeito:* Cobra por lâmina e nunca por hora, e recusa quem discute o método.
+  *O que faz:* Tempera as lâminas que as casas de Von Born precisam que saiam perfeitas, e por isso
+    o reino inteiro manda aço para uma vila que não forja nada.
+  *Gancho:* Ele vem perdendo o ouvido e ainda não contou a ninguém que agora tempera pelo relógio.
+- **Nissa Reik** *(Aprendiz do tanque)*
+  *Aparência:* Vinte e dois anos, magra e de olhos muito atentos, cabelo castanho preso alto para
+    não pegar vapor, roupa de trabalho grande demais que era do pai e mãos ainda sem calo de tenaz.
+  *Jeito:* Fecha os olhos ao ouvir o aço entrar na água e diz o resultado antes de ver.
+  *O que faz:* Filha do mestre, ouve a têmpera melhor que ele e ainda não pode assumir o tanque
+    porque a casa não passa o cargo antes da morte.
+  *Gancho:* Ela já corrigiu duas têmperas do pai sem que ele soubesse, e as duas lâminas ficaram
+    perfeitas.
+
 **Núcleo**
 
 - **Tanque da Nascente** *(Oficina, Importante)*: ✦ Três tanques de pedra alimentados direto pela
@@ -443,6 +1228,17 @@ metal fica caro.
 **Gente daqui.** ✦ **A Ferreira sem Nome**, que reprovou na Prova há trinta anos e é a melhor
 forjadora viva do reino, segundo quem já viu o trabalho dela.
 
+**Gente**
+
+- **A Ferreira sem Nome** *(Ferreira de sucata)*
+  *Aparência:* Idade difícil de dizer, algo entre trinta e cinquenta, rosto sempre coberto de
+    fuligem, cabelo escondido sob capuz de couro, braços fortíssimos e nenhuma marca de casa em
+    lugar nenhum da roupa.
+  *Jeito:* Recusa dizer o nome e responde a qualquer pergunta sobre isso com o preço do serviço.
+  *O que faz:* Compra o que Von Born descarta e devolve barra suja e barata, o que faz dela a
+    fornecedora informal de meia dúzia de casas que não admitem comprar dela.
+  *Gancho:* Ela conhece a marca de cada casa do reino, e as casas sabem que ela conhece.
+
 **Núcleo**
 
 - **Refundição do Cinzeiro** *(Ferraria, Relevante)*: ✦ Um barracão comprido onde se derrete o que
@@ -465,6 +1261,678 @@ forjadora viva do reino, segundo quem já viu o trabalho dela.
   *Quem responde:* ✦ **A Ferreira sem Nome**, que proíbe garimpo por ser perigoso e finge não ver
     quando é criança com fome.
 
+#### Malho · *Vila*
+
+**Região.** Sul do planalto, junto ao veio de carvão de pedra
+
+**População.** ~550
+
+**Origem.** ✦ Fundada sobre uma camada rasa de carvão mineral, que queima mais quente que o vegetal
+e permite têmpera que nenhuma forja da cidade alcança.
+
+**Economia.** ✦ Extração de carvão de pedra e forja de peça grande: bigorna, torno, malho de água.
+
+**Cultura.** ✦ Fazem as ferramentas com que Von Born faz armas, e consideram isso superior. O
+provérbio local é *quem faz a bigorna manda no martelo*.
+
+**Arquitetura.** Galpões enormes com malho movido a roda de água, e casas cobertas de fuligem preta.
+
+**Relação com o reino.** ✦ Nenhuma casa da Rua das Bigornas trabalha sem uma bigorna de Malho, o que
+dá à vila um poder que ela nunca precisou usar.
+
+**Gente daqui.** ✦ **Mestre de malho Sten Korb**, primo da mestra de entregas, que forja bigorna de
+trezentos quilos; ✦ **Carvoeira de Pedra Anka**, que trabalha a camada rasa e tem o pulmão em
+frangalhos.
+
+**Gente**
+
+- **Sten Korb** *(Mestre de malho)*
+  *Aparência:* Cinquenta e quatro anos, gigantesco de tronco e já surdo de um ouvido, barba castanha
+    grisalha presa com um anel de ferro, avental duplo de couro e um malho de água atrás dele que
+    faz mais barulho que qualquer conversa.
+  *Jeito:* Fala alto demais em qualquer ambiente e não percebe.
+  *O que faz:* Primo da mestra de entregas, forja bigorna de trezentos quilos, torno e malho de
+    água, as peças grandes que nenhuma forja de cidade dá conta.
+  *Gancho:* Ele aceitou forjar uma peça cuja função nem ele entendeu, e forjou mesmo assim.
+- **Anka** *(Carvoeira de pedra)*
+  *Aparência:* Trinta e oito anos, magra ao ponto de parecer doente, pele acinzentada de pó de
+    carvão de pedra, cabelo preto curto sob boina e uma tosse que interrompe cada terceira frase.
+  *Jeito:* Termina toda frase antes de tossir, por teimosia.
+  *O que faz:* Trabalha a camada rasa de carvão de pedra que alimenta as forjas de peça grande, e
+    paga por isso com o pulmão.
+  *Gancho:* Ela encontrou uma camada boa a três metros e não registrou, porque registrar traria mais
+    gente para o mesmo destino.
+
+**Núcleo**
+
+- **Malho de Água** *(Oficina, Importante)*: ✦ Um martelo de tonelada movido por roda de água que
+  forja peça grande demais para braço humano: bigorna, torno, matriz, âncora. Cada casa da Rua das
+  Bigornas trabalha sobre uma bigorna feita aqui, o que a vila lembra a todo mundo o tempo todo.
+  *Quem responde:* ✦ **Mestre de malho Sten Korb**, primo da mestra de entregas, que forja bigorna
+    de trezentos quilos e não faz arma nenhuma, por princípio.
+  *Oferta:* Bigorna 90 po; torno de bancada 40 po; forjamento de peça grande sob encomenda, a partir
+    de 60 po.
+
+**Arredores**
+
+- **Camada Rasa** *(Mina, Relevante)*: ✦ Carvão de pedra a menos de dez metros da superfície,
+  extraído em galerias baixas onde só se trabalha deitado ou de gatinhas. Queima mais quente que o
+  vegetal e destrói o pulmão de quem cava, e a vila aceita essa troca há gerações.
+  *Distância:* Dez minutos, na saída sul
+  *Quem responde:* ✦ **Carvoeira de Pedra Anka**, que trabalha a camada desde os onze anos e tem
+    quarenta e três.
+  *Oferta:* Carga de carvão de pedra 6 po, mais caro que o vegetal e imprescindível para têmpera
+    alta.
+
+#### Pouso das Cargas · *Aldeia*
+
+**Região.** Estrada leste, junto ao Depósito Neutro
+
+**População.** ~180
+
+**Origem.** ✦ Cresceu em volta do Depósito Neutro, para hospedar compradores que não podem se
+cruzar.
+
+**Economia.** ✦ Hospedagem segregada: duas estalagens idênticas, uma de cada lado da estrada, para
+que rivais durmam sem se ver.
+
+**Cultura.** ✦ Aldeia de discrição profissional. Ninguém pergunta nada, ninguém comenta nada, e o
+serviço é impecável nos dois lados.
+
+**Arquitetura.** Duas construções gêmeas de frente uma para a outra, e um muro de pedra entre elas
+que a aldeia chama de *a cortesia*.
+
+**Relação com o reino.** ✦ É a extensão prática da política externa de Von Born.
+
+**Gente daqui.** ✦ **Sesta Korb**, a mestra de entregas, que controla os horários; ✦ **As irmãs
+Talvo**, gêmeas, que tocam uma estalagem cada e não se falam desde crianças, o que é conveniente.
+
+**Gente**
+
+- **As irmãs Talvo** *(Estalajadeiras rivais)*
+  *Aparência:* Gêmeas de cinquenta e dois anos, idênticas até no penteado, cabelo castanho grisalho
+    preso em coque, aventais iguais de cores trocadas e cada uma na porta da sua estalagem, uma de
+    cada lado da estrada.
+  *Jeito:* Não se falam há vinte anos e sabem, sem olhar, quantos hóspedes a outra tem.
+  *O que faz:* Mantêm duas estalagens idênticas para que compradores rivais de Von Born nunca
+    precisem dormir sob o mesmo teto.
+  *Gancho:* As duas hospedaram, na mesma noite, dois emissários do mesmo comprador.
+
+**Núcleo**
+
+- **As Duas Cortesias** *(Estalagem, Relevante)*: ✦ Duas estalagens gêmeas de frente uma para a
+  outra, separadas por um muro de pedra, para que compradores rivais durmam na mesma noite sem se
+  ver. O serviço é idêntico dos dois lados, ao ponto de o cardápio ser o mesmo, e ninguém acha isso
+  estranho.
+  *Quem responde:* ✦ **As irmãs Talvo**, gêmeas, uma em cada estalagem, que não se falam desde
+    crianças, o que a aldeia considera a maior sorte profissional do reino.
+  *Oferta:* Quarto 1 po; refeição 5 pp; garantia escrita de não encontrar ninguém, inclusa.
+- **Muro da Cortesia** *(Marco, Comum)*: ✦ O muro de pedra entre as duas estalagens, com dois metros
+  e meio e sem portão. Foi levantado no ano em que dois compradores em guerra se encontraram no
+  pátio, e o que aconteceu naquele dia não está escrito em lugar nenhum.
+  *Quem responde:* ✦ **Sesta Korb**, a mestra de entregas, que manda caiar o muro todo ano.
+  *Dizem que:* Há quem diga que o muro foi levantado depois de uma morte, e há quem diga que foi
+    antes, para evitá-la. As irmãs Talvo dão versões diferentes. ✦
+
+**Arredores**
+
+- **Estrada de Cruzamento Único** *(Marco, Comum)*: ✦ O ponto onde as duas estradas de retirada do
+  Depósito Neutro se encontram, e o único lugar onde dois compradores poderiam se cruzar. Por isso
+  há um posto com bandeira: vermelha, espera; verde, segue.
+  *Distância:* Meia hora, no ponto em que as duas saídas se juntam
+  *Quem responde:* ✦ **Bandeirinha Ovo Talvo**, sobrinho das gêmeas, um menino de quinze anos com o
+    emprego mais tenso do reino.
+
+#### Rua Nova · *Distrito*
+
+**Região.** Extensão leste da Rua das Bigornas
+
+**População.** ~900
+
+**Origem.** ✦ Onde se instalaram as casas jovens, sem bigorna antiga e sem direito a voz.
+
+**Economia.** Forja de série: lâmina padrão, ponta de lança, elmo simples.
+
+**Cultura.** Gente ambiciosa e mal vista, que produz volume onde as velhas produzem nome.
+
+**Arquitetura.** Forjas de série em fila cerrada, todas do mesmo tamanho e planta, construídas de
+uma vez só, o que as casas antigas nunca perdoaram.
+
+**Relação com o reino.** Faz o grosso da exportação e não senta nas decisões.
+
+**Gente daqui.** **Mestra Vilda Korb**, prima da mestra de entregas, líder informal das casas novas.
+
+**Gente**
+
+- **Vilda Korb** *(Mestra das casas novas)*
+  *Aparência:* Trinta e nove anos, atarracada e de queixo erguido, cabelo castanho curto e
+    desalinhado, avental de forja limpo demais para quem forja e um martelo pequeno de acabamento
+    preso ao cinto como quem usa insígnia.
+  *Jeito:* Chama a forja de série de ofício e as casas antigas de museu, sempre na frente delas.
+  *O que faz:* Lidera de fato as forjas de série do distrito, que produzem lâmina padrão e ponta de
+    lança em quantidade, e briga para que isso conte como nome de casa.
+  *Gancho:* Ela quer submeter uma peça de série à Prova, e ninguém sabe o que acontece se ela
+    passar.
+
+**Núcleo**
+
+- **Fila de Trinta Forjas** *(Ferraria, Relevante)*: ✦ Trinta forjas pequenas produzindo peça
+  padronizada em série, algo que a Rua das Bigornas considera indigno e que responde por metade do
+  faturamento do reino.
+  *Quem responde:* **Mestra Vilda Korb**, prima da mestra de entregas, líder informal das casas
+    novas.
+
+#### Escória Fina · *Aldeia*
+
+**Região.** Vale abaixo das forjas
+
+**População.** ~160
+
+**Origem.** ✦ Cresceu sobre o depósito de escória das forjas antigas.
+
+**Economia.** Recuperação de aço e produção de abrasivo.
+
+**Cultura.** Vivem de peneirar o que a cidade joga fora há duzentos anos.
+
+**Arquitetura.** Barracões abertos nos quatro lados sobre montes de escória, com peneiras de aro
+grande penduradas nas vigas e um pó cinzento em tudo.
+
+**Relação com o reino.** Fornece abrasivo barato para toda a Rua.
+
+**Gente daqui.** **Peneireiro Odo Lund**, filho do escrivão de mesa.
+
+**Gente**
+
+- **Odo Lund** *(Peneireiro de escória)*
+  *Aparência:* Quarenta e um anos, magro e cinzento de pó de escória, cabelo preso sob pano, lenço
+    permanentemente no rosto e mãos com cortes finos que ele já não sente.
+  *Jeito:* Peneira enquanto fala e vira as costas quando a peneira exige atenção.
+  *O que faz:* Recupera aço da escória de Von Born e produz o abrasivo que Pedra de Amolar usa para
+    dar o acabamento final às lâminas do reino.
+  *Gancho:* Ele achou, na escória de uma casa antiga, aço bom demais para ter sido descartado.
+
+**Núcleo**
+
+- **Peneiras de Escória** *(Recurso, Relevante)*: ✦ Peneiras de malha graduada onde a escória vira
+  abrasivo classificado, do grosso ao fino, vendido por saco às oficinas de acabamento.
+  *Quem responde:* **Peneireiro Odo Lund**, filho do escrivão de mesa.
+
+#### Cabo de Freixo · *Vila*
+
+**Região.** Junto ao Bosque dos Cabos
+
+**População.** ~380
+
+**Origem.** ✦ Fundada por marceneiros que faziam cabo para as forjas.
+
+**Economia.** Cabo de ferramenta, coronha e caixa de transporte de arma.
+
+**Cultura.** Marceneiros num reino de ferreiros, orgulhosos de que nenhuma arma funciona sem eles.
+
+**Arquitetura.** Casas de madeira de freixo, feitas pelos próprios marceneiros, com tábuas secando
+em pilhas ordenadas ao lado de cada porta.
+
+**Relação com o reino.** Fornece o cabo de tudo que Von Born vende.
+
+**Gente daqui.** **Marceneira Ilda Von Born**, de casa decaída que virou marcenaria.
+
+**Gente**
+
+- **Ilda Von Born** *(Marceneira)*
+  *Aparência:* Quarenta e três anos, alta e de porte antigo, cabelo louro escuro preso em trança
+    lateral, avental de marceneira sobre vestido de bom pano gasto e um formão de cabo de osso que
+    pertenceu à casa quando a casa ainda forjava.
+  *Jeito:* Diz o sobrenome inteiro ao se apresentar, sempre.
+  *O que faz:* Descende de casa decaída que perdeu a forja e virou marcenaria; faz cabo de
+    ferramenta, coronha e a caixa em que a arma de Von Born viaja.
+  *Gancho:* A forja da família está apagada e de porta aberta como memorial, e ela guarda a chave
+    que ninguém sabe que existe.
+
+**Núcleo**
+
+- **Oficina dos Cabos** *(Oficina, Relevante)*: ✦ Onde a madeira do Bosque dos Cabos vira cabo
+  torneado, com uma sala de secagem que leva dois anos por lote.
+  *Quem responde:* **Marceneira Ilda Von Born**, de casa decaída que virou marcenaria.
+
+#### Prova Velha · *Ruína habitada*
+
+**Região.** Antigo campo de provas, ao norte
+
+**População.** ~70
+
+**Origem.** ✦ Ocupada por reprovados que não quiseram ir para Cinzeiro.
+
+**Economia.** Conserto de arma usada e aluguel de equipamento.
+
+**Cultura.** Comunidade de gente que falhou e ficou perto, o que a cidade acha constrangedor.
+
+**Arquitetura.** Uma praça circular de pedra rachada, arquibancada tomada de mato e casebres
+erguidos entre os degraus por quem não tem casa nem nome.
+
+**Relação com o reino.** É o espelho que Von Born não gosta de olhar.
+
+**Gente daqui.** **Ferreiro Torto Ivar**, homônimo do velho da Bigorna Primeira, sem parentesco.
+
+**Gente**
+
+- **Ferreiro Torto Ivar** *(Consertador de arma usada)*
+  *Aparência:* Cinquenta e nove anos, corpo torcido para o lado esquerdo por uma fratura mal curada,
+    barba grisalha rala, avental de couro remendado e uma bengala que é, na verdade, uma barra de
+    aço não terminada.
+  *Jeito:* Conserta arma que outros condenaram e cobra menos do que devia.
+  *O que faz:* Trabalha nas ruínas da praça onde as Provas eram feitas, consertando arma usada e
+    alugando equipamento a quem não tem casa nem nome.
+  *Gancho:* A barra que ele usa como bengala é a lâmina que ele não conseguiu quebrar na própria
+    Prova.
+
+**Núcleo**
+
+- **Cascalho de Aço** *(Local histórico, Relevante)*: ✦ O antigo campo de provas, coberto de cacos
+  de lâminas quebradas por gerações, hoje com casas construídas em volta.
+  *Quem responde:* **Ferreiro Torto Ivar**, homônimo do velho da Bigorna Primeira, sem parentesco.
+
+#### Ferro Doce · *Aldeia*
+
+**Região.** Sopé oeste, junto a um veio raso
+
+**População.** ~140
+
+**Origem.** ✦ Nasceu sobre um veio de ferro de baixa liga, macio demais para arma.
+
+**Economia.** Extração de ferro doce para dobradiça, prego e ferradura.
+
+**Cultura.** Aldeia sem prestígio que faz o que ninguém quer fazer.
+
+**Arquitetura.** Casas baixas de alvenaria de pedra com esquadria de ferro doce em tudo, dobradiça,
+tranca e gancho, exibidas como mostruário.
+
+**Relação com o reino.** Abastece o reino de prego e ferragem miúda.
+
+**Gente daqui.** **Mineira Sela Hald**, que trabalha o veio com três famílias.
+
+**Gente**
+
+- **Sela Hald** *(Mineira de ferro doce)*
+  *Aparência:* Trinta e cinco anos, baixa e compacta, cabelo louro preso sob capacete de couro,
+    roupa de mina cinzenta e um pedaço de ferro doce polido que ela traz no bolso e entrega a quem
+    duvida da qualidade.
+  *Jeito:* Dobra o prego com a mão para provar o ponto, e dobra de volta.
+  *O que faz:* Extrai o ferro doce que vira dobradiça, prego e ferradura, o metal humilde que
+    sustenta metade da construção do continente.
+  *Gancho:* O veio ficou doce demais neste ano e o metal está começando a não segurar carga.
+
+**Núcleo**
+
+- **Veio Doce** *(Mina, Relevante)*: ✦ Um veio raso de ferro macio, inútil para lâmina e perfeito
+  para prego e dobradiça, trabalhado por três famílias há cinco gerações.
+  *Quem responde:* **Mineira Sela Hald**, que trabalha o veio com três famílias.
+
+#### Bigorna Quebrada · *Aldeia*
+
+**Região.** Encruzilhada a sudeste
+
+**População.** ~100
+
+**Origem.** ✦ O nome vem de uma bigorna partida ao meio no centro do lugar, que ninguém explica.
+
+**Economia.** Estalagem, ferraria de estrada e o comércio de sucata.
+
+**Cultura.** Todo mundo tem uma versão diferente da história da bigorna partida.
+
+**Arquitetura.** Um punhado de construções de madeira sobre base de pedra num cruzamento, com uma
+bigorna partida ao meio servindo de degrau na porta da estalagem.
+
+**Relação com o reino.** É o entroncamento das estradas do sul.
+
+**Gente daqui.** **Estalajadeiro Bruno Talvo**, primo das gêmeas do Pouso.
+
+**Gente**
+
+- **Bruno Talvo** *(Estalajadeiro)*
+  *Aparência:* Quarenta e sete anos, gordo e de riso constante, cabelo castanho encaracolado,
+    avental de estalagem sobre camisa aberta e uma bigorna partida ao meio na porta, servindo de
+    degrau.
+  *Jeito:* Conta a história da bigorna partida para todo hóspede novo, e a história muda.
+  *O que faz:* Sobrinho das irmãs de Pouso das Cargas, mantém estalagem, ferraria de estrada e o
+    comércio de sucata que abastece Cinzeiro.
+  *Gancho:* A bigorna partida tem a marca de uma casa que Von Born prefere não citar.
+
+**Núcleo**
+
+- **A Bigorna Partida** *(Marco, Relevante)*: ✦ Uma bigorna de trezentos quilos partida ao meio,
+  exposta na encruzilhada. Partir bigorna é tecnicamente quase impossível, e ninguém sabe quem
+  partiu esta.
+  *Quem responde:* **Estalajadeiro Bruno Talvo**, primo das gêmeas do Pouso.
+
+#### Fole Grande · *Vila*
+
+**Região.** Junto ao rio, a leste
+
+**População.** ~420
+
+**Origem.** ✦ Fundada onde a roda d'água move os foles das forjas maiores.
+
+**Economia.** Foles hidráulicos alugados por hora às casas sem rio.
+
+**Cultura.** Vila que vende ar, literalmente, e cobra caro por isso.
+
+**Arquitetura.** Galpões abertos para o rio, com rodas d'água em série e foles de couro do tamanho
+de um homem pendurados em cavaletes.
+
+**Relação com o reino.** Casas sem acesso a água dependem dela para trabalho pesado.
+
+**Gente daqui.** **Foleiro Sten Korb**, primo do mestre de malho.
+
+**Gente**
+
+- **Sten Korb, o Foleiro** *(Foleiro)*
+  *Aparência:* Quarenta e um anos, atarracado e de mãos grossas, cabelo castanho encaracolado curto,
+    camisa encharcada de suor mesmo no inverno e um caderno de horas encardido preso ao cinto por
+    barbante.
+  *Jeito:* Cobra por hora com precisão de minuto e não arredonda para baixo nunca.
+  *O que faz:* Primo do mestre de malho e xará dele, aluga fole hidráulico por hora às casas de Von
+    Born que não têm rio próprio.
+  *Gancho:* Uma casa aluga fole todas as madrugadas há oito meses e não entregou peça nenhuma no
+    mesmo período.
+
+**Núcleo**
+
+- **Foles de Água** *(Oficina, Relevante)*: ✦ Seis foles gigantes movidos por roda d'água, alugados
+  por hora. Uma casa sem rio paga aqui para fazer o que não consegue em casa.
+  *Quem responde:* **Foleiro Sten Korb**, primo do mestre de malho.
+
+#### Têmpera Velha · *Aldeia*
+
+**Região.** Nascente secundária, ao norte de Água Fria
+
+**População.** ~90
+
+**Origem.** ✦ A nascente que Água Fria usava antes de achar a boa.
+
+**Economia.** Têmpera comum, mais barata e menos confiável.
+
+**Cultura.** Aldeia que vive à sombra da vizinha melhor e faz piada disso.
+
+**Arquitetura.** Um tanque de pedra descoberto junto à nascente e três construções ao redor, todas
+com telhado baixo por causa do vapor.
+
+**Relação com o reino.** Atende quem não pode pagar Água Fria.
+
+**Gente daqui.** **Temperador Halvard Reik, o Moço**, sobrinho do mestre de Água Fria.
+
+**Gente**
+
+- **Halvard Reik, o Moço** *(Temperador)*
+  *Aparência:* Trinta e um anos, alto e de ombros caídos, cabelo castanho claro preso atrás, avental
+    de couro herdado e grande demais e mãos ainda macias comparadas às do pai.
+  *Jeito:* Anuncia o preço pedindo desculpa e depois não abaixa.
+  *O que faz:* Filho do mestre de têmpera de Água Fria, faz têmpera comum, mais barata e menos
+    confiável, para quem não pode pagar a do pai.
+  *Gancho:* Ele descobriu que uma parte das lâminas do pai passa por aqui primeiro, e não sabe o que
+    fazer com isso.
+
+**Núcleo**
+
+- **Tanque Antigo** *(Oficina, Relevante)*: ✦ O tanque de têmpera original do reino, que dá
+  resultado bom o bastante para ferramenta e ruim demais para lâmina de encomenda.
+  *Quem responde:* **Temperador Halvard Reik, o Moço**, sobrinho do mestre de Água Fria.
+
+#### Casa Extinta de Volkarn · *Ruína*
+
+**Região.** Trecho baixo da Rua das Bigornas
+
+**População.** ~15
+
+**Origem.** ✦ Uma das onze forjas mortas, ocupada por um único ramo sobrevivente que não pode
+reivindicar o nome.
+
+**Economia.** Nenhuma declarada.
+
+**Cultura.** Quatro pessoas morando dentro de um memorial que a cidade proíbe fechar.
+
+**Arquitetura.** Uma forja de porta aberta e fogo apagado, conservada por lei como memorial, com o
+martelo da casa pendurado limpo na parede e nenhuma outra construção anexa.
+
+**Relação com o reino.** É o caso mais delicado da política interna de Von Born.
+
+**Gente daqui.** **Velha Nen Volkarn**, última do nome, que dorme ao lado da bigorna do bisavô.
+
+**Gente**
+
+- **Velha Nen Volkarn** *(Última da casa)*
+  *Aparência:* Oitenta e um anos, esquelética e ereta, cabelo branco preso com dois grampos de
+    ferro, vestido preto de corte antigo cuidado ao extremo e um martelo de casa pendurado na parede
+    atrás dela, limpo e sem uso há décadas.
+  *Jeito:* Recebe visita de pé e não oferece assento a ninguém.
+  *O que faz:* Última viva da casa Volkarn, mora na forja apagada que a lei de Von Born manda manter
+    de porta aberta como memorial.
+  *Gancho:* Ela guarda o porquê da extinção da casa e diz que só conta a um herdeiro.
+
+**Núcleo**
+
+- **Bigorna de Volkarn** *(Memorial, Relevante)*: ✦ A bigorna da casa extinta, mantida no lugar com
+  as ferramentas na parede, como manda o costume. A diferença é que aqui alguém ainda mora ao lado
+  dela.
+  *Quem responde:* **Velha Nen Volkarn**, última do nome, que dorme ao lado da bigorna do bisavô.
+
+#### Pedra de Amolar · *Vila*
+
+**Região.** Junto à Pedreira de Rebolo
+
+**População.** ~300
+
+**Origem.** ✦ Vila de pedreiros e acabadores.
+
+**Economia.** Rebolo, pedra de bolso e o acabamento final de lâmina.
+
+**Cultura.** Trabalho que arruína o pulmão e paga bem, e todo mundo sabe da troca.
+
+**Arquitetura.** Oficinas de pedra caiada junto à pedreira, com rebolos de todos os tamanhos
+apoiados nas fachadas e um pó branco que se acumula nos peitoris.
+
+**Relação com o reino.** Nenhuma lâmina sai do reino sem passar por aqui.
+
+**Gente daqui.** **Mestre pedreiro Roque Tallik**, cunhado da estalajadeira do Cabo Frio.
+
+**Gente**
+
+- **Roque Tallik** *(Mestre pedreiro de rebolo)*
+  *Aparência:* Cinquenta e dois anos, coberto de pó de pedra a ponto de o cabelo parecer branco
+    antes da hora, óculos de proteção de vidro grosso na testa, avental de couro e um rebolo de
+    bolso pendurado no cinto que ele oferece a estranhos.
+  *Jeito:* Testa o fio de qualquer lâmina na unha do polegar, inclusive nas dos outros.
+  *O que faz:* Cunhado da estalajadeira do Cabo Frio, produz rebolo, pedra de bolso e dá o
+    acabamento final às lâminas que saem do reino.
+  *Gancho:* Ele afiou uma lâmina que voltou cega em uma semana e não consegue explicar o aço.
+
+**Núcleo**
+
+- **Sala de Acabamento** *(Oficina, Relevante)*: ✦ Onde a lâmina recebe o fio final em rebolo de
+  granulação decrescente. Um acabador experiente sente o fio com o polegar e não erra.
+  *Quem responde:* **Mestre pedreiro Roque Tallik**, cunhado da estalajadeira do Cabo Frio.
+
+#### Alto do Ferro · *Posto*
+
+**Região.** Crista sobre a Estrada das Encomendas
+
+**População.** ~35
+
+**Origem.** ✦ Posto de observação que garante que compradores rivais não se cruzem.
+
+**Economia.** Vigia de estrada e sinalização por bandeira.
+
+**Cultura.** Trabalho tedioso e absolutamente crítico.
+
+**Arquitetura.** Uma torre de sinalização de pedra na crista, com mastro de bandeiras, abrigo de
+dois cômodos e um caminho de degraus talhado na rocha.
+
+**Relação com o reino.** É o que faz a neutralidade de Von Born funcionar na prática.
+
+**Gente daqui.** **Bandeirinha Ovo Talvo**, sobrinho das gêmeas.
+
+**Gente**
+
+- **Ovo Talvo** *(Bandeirinha de sinalização)*
+  *Aparência:* Dezenove anos, magro e de rosto sardento, cabelo ruivo curto sempre em pé, capa de
+    vigia grande demais e um jogo de bandeiras de cores enroladas nas costas como uma aljava.
+  *Jeito:* Repete o código das bandeiras em voz alta enquanto sinaliza, mesmo sozinho.
+  *O que faz:* Avisa Von Born por bandeira quem sobe a estrada, minutos antes de qualquer mensageiro
+    conseguir chegar.
+  *Gancho:* Ele sinalizou um código que não existe no manual, porque não havia código para o que
+    viu.
+
+**Núcleo**
+
+- **Torre das Bandeiras** *(Posto de guarda, Relevante)*: ✦ Torre baixa de onde se sinaliza com
+  bandeira vermelha ou verde para a estrada abaixo, controlando quem sai e quando.
+  *Quem responde:* **Bandeirinha Ovo Talvo**, sobrinho das gêmeas.
+
+#### Vale do Malho · *Aldeia*
+
+**Região.** Vale a sul, junto a Malho
+
+**População.** ~150
+
+**Origem.** ✦ Extensão de Malho para famílias que não couberam na vila.
+
+**Economia.** Apoio à forja pesada e criação de cabra.
+
+**Cultura.** Gente que vive do barulho do vizinho e reclama dele.
+
+**Arquitetura.** Casas de pedra baixa com telhado pesado para aguentar a trepidação do malho de
+água, e currais de cabra encostados nos fundos.
+
+**Relação com o reino.** Fornece mão de obra à vila do malho.
+
+**Gente daqui.** **Cabreira Anka Korb**, prima da carvoeira de pedra.
+
+**Gente**
+
+- **Anka Korb, a Cabreira** *(Cabreira)*
+  *Aparência:* Quarenta e três anos, magra e queimada, cabelo castanho preso com barbante, capote de
+    lã curto, botas rachadas e um chocalho de cabra pendurado no cinto que ela toca para chamar a
+    criação.
+  *Jeito:* Fala com as cabras em frases inteiras e com as pessoas em meias.
+  *O que faz:* Prima do mestre de malho, cria cabra e fornece leite, queijo e couro às forjas
+    pesadas do vale, que não param para comer.
+  *Gancho:* O malho de água muda o comportamento das cabras, e ela já mapeou quando.
+
+**Núcleo**
+
+- **Pasto de Cabras** *(Recurso, Relevante)*: ✦ Pasto pedregoso onde as cabras comem o mato que
+  cresce na escória velha, dando um leite que os locais juram ser mais forte.
+  *Quem responde:* **Cabreira Anka Korb**, prima da carvoeira de pedra.
+
+#### Ferradura · *Aldeia*
+
+**Região.** Estrada oeste, saída para Ambare
+
+**População.** ~200
+
+**Origem.** ✦ Ponto de ferrar animal antes da viagem longa.
+
+**Economia.** Ferradura, arreio e conserto de carroça.
+
+**Cultura.** Aldeia de gente prática que atende quem está sempre de saída.
+
+**Arquitetura.** Duas fileiras de oficinas e cocheiras ao longo da estrada, com argolas de amarração
+cravadas na parede de cada fachada.
+
+**Relação com o reino.** É a última parada antes da fronteira de Ambare.
+
+**Gente daqui.** **Ferradora Bruna Lund**, filha do escrivão de mesa.
+
+**Gente**
+
+- **Bruna Lund** *(Ferradora)*
+  *Aparência:* Trinta e oito anos, forte de braço e de costas largas, cabelo louro escuro preso sob
+    lenço, avental de couro grosso com queimaduras e um avental de ferrar sobre o joelho onde ela
+    apoia o casco.
+  *Jeito:* Levanta o casco do animal antes de cumprimentar o dono.
+  *O que faz:* Irmã do peneireiro de Escória Fina, ferra os animais e conserta as carroças de todo
+    comboio que sai de Von Born.
+  *Gancho:* Ela ferrou um cavalo com ferradura de padrão que não é de reino nenhum do continente.
+
+**Núcleo**
+
+- **Pátio de Ferrar** *(Ofício, Relevante)*: ✦ Um pátio coberto com oito postes de ferrar, onde uma
+  parelha inteira é ferrada em meia hora por quatro pessoas trabalhando juntas.
+  *Quem responde:* **Ferradora Bruna Lund**, filha do escrivão de mesa.
+
+#### Selado · *Vila*
+
+**Região.** Sul, junto à estrada
+
+**População.** ~280
+
+**Origem.** ✦ Fundada por seleiros e correeiros que trabalham o couro de Lantbruk.
+
+**Economia.** Selaria, bainha, correia e coldre.
+
+**Cultura.** Trabalham couro num reino de metal e são tratados como acessório.
+
+**Arquitetura.** Casas de madeira com varandas cobertas onde o couro seca à sombra, e um cheiro de
+curtume que se sente antes de a vila aparecer.
+
+**Relação com o reino.** Toda arma de Von Born sai com bainha feita aqui.
+
+**Gente daqui.** **Seleira Halla Berk**, prima da estalajadeira do Bafo Quente, de Lantbruk.
+
+**Gente**
+
+- **Halla Berk, a Seleira** *(Seleira)*
+  *Aparência:* Trinta e nove anos, forte de antebraço, cabelo castanho escuro preso com tira de
+    couro cru, avental de seleira cheio de furos de sovela e dedos com a marca funda da linha
+    encerada.
+  *Jeito:* Mede o cliente com os olhos e acerta a correia de primeira, o que ela faz questão de
+    demonstrar.
+  *O que faz:* Prima da estalajadeira do Bafo Quente, em Lantbruk, faz bainha, correia e coldre para
+    as armas que Von Born vende, com couro que vem do reino da prima.
+  *Gancho:* Ela recebeu encomenda de bainha para uma lâmina de comprimento que não existe em Von
+    Born.
+
+**Núcleo**
+
+- **Curtume Pequeno** *(Ofício, Relevante)*: ✦ Um curtume pequeno que trata o couro já curtido de
+  Lantbruk para uso fino: bainha, correia e coldre sob medida.
+  *Quem responde:* **Seleira Halla Berk**, prima da estalajadeira do Bafo Quente, de Lantbruk.
+
+#### Ermida do Martelo · *Santuário*
+
+**Região.** Colina a norte
+
+**População.** ~25
+
+**Origem.** ✦ Ermida de Bessemer mantida por ferreiros que largaram o ofício.
+
+**Economia.** Culto e a bênção de ferramenta nova.
+
+**Cultura.** Doze irmãos que se recusam a forjar arma e abençoam todas.
+
+**Arquitetura.** Ermida de pedra de uma nave só, com bigorna de bênção no lugar do altar e
+ferramentas novas deixadas em fila no chão, esperando a vez.
+
+**Relação com o reino.** Toda casa manda a primeira peça do ano para ser abençoada.
+
+**Gente daqui.** **Irmã-mor Nissa Reik**, filha do mestre de têmpera de Água Fria.
+
+**Gente**
+
+- **Irmã Dagny** *(Abençoadora de ferramenta)*
+  *Aparência:* Sessenta e um anos, pequena e de sorriso permanente, hábito cinza de lã, cabelo
+    branco cortado rente, mãos calejadas de forja antiga e um martelinho de bênção que ela usa para
+    bater três vezes em cada ferramenta nova.
+  *Jeito:* Bate três vezes e diz o nome de quem vai usar a ferramenta, sempre em voz alta.
+  *O que faz:* Serve a ermida em que toda ferramenta nova de Von Born recebe bênção antes do
+    primeiro uso, costume que nenhuma casa ousa pular.
+  *Gancho:* Ela recusou abençoar uma peça e não disse por quê, e a peça foi usada assim mesmo.
+
+**Núcleo**
+
+- **Bigorna de Bênção** *(Templo de Bessemer, Relevante)*: ✦ Uma bigorna consagrada onde se dá o
+  primeiro golpe simbólico em cada ferramenta nova do reino. Arma não é abençoada aqui, por regra.
+  *Quem responde:* **Irmã-mor Nissa Reik**, filha do mestre de têmpera de Água Fria.
+
 #### Estradas e rotas
 
 - **Estrada das Encomendas** *(Estrada principal)*: ✦ A única estrada do reino que é vigiada, e a
@@ -477,6 +1945,11 @@ forjadora viva do reino, segundo quem já viu o trabalho dela.
   antes do tanque dá azar na têmpera.
   *Liga:* Von Born a Água Fria
   *Perigo:* Baixo, mas o inverno fecha o trecho alto por semanas.
+- **Estrada do Carvão de Pedra** *(Estrada de carga)*: ✦ Meio dia de carroça, com o piso preto de pó
+  de carvão derramado ao longo de gerações. Reconhece-se de longe e suja tudo que passa, e é a razão
+  de os carroceiros de Malho serem identificáveis a olho nu em qualquer lugar do reino.
+  *Liga:* Von Born a Malho
+  *Perigo:* Baixo, exceto pelo pó, que causa a tosse crônica que a vila inteira tem.
 
 **Ganchos em aberto**
 
@@ -519,14 +1992,43 @@ cerco.
 **Gente daqui.** Rei **Varok Dranosh**; **Gurm Dranosh**, capitão de poço; **Ghurza Uln**, do
 Bebedouro.
 
+**Gente**
+
+- **Varok Dranosh** *(Rei de Haubergeron)*
+  *Aparência:* Orc de cinquenta e poucos anos, alto e ainda pesado de músculo, pele cinza-esverdeada
+    com cicatriz atravessando a sobrancelha esquerda, presas inferiores lascadas na ponta e um
+    machado de coroação que ele crava na Pedra e volta a tirar quando quer encerrar uma audiência.
+  *Jeito:* Ouve de pé e responde de costas, andando.
+  *O que faz:* Reina sobre o reino do minério e do trabalho forçado, e sabe que a política dele é o
+    problema dos vizinhos antes de ser o dele.
+  *Gancho:* A Pedra do Machado está cheia, e ele ainda não decidiu onde o próximo rei crava a arma.
+- **Gurm Dranosh** *(Capitão de poço)*
+  *Aparência:* Orc de trinta e oito anos, mais baixo que a média e mais rápido, pele escura marcada
+    de pó de minério que já não sai, cabeça raspada e um chicote enrolado no ombro que ele carrega e
+    raramente usa, porque não precisa.
+  *Jeito:* Conta os prisioneiros duas vezes, e a segunda em voz alta.
+  *O que faz:* Comanda a superfície dos poços da capital e faz a ponte entre a corte e os capitães
+    de fundo.
+  *Gancho:* Ele deixou dois prisioneiros a menos na conta de três meses seguidos, sempre da mesma
+    origem.
+- **Ghurza Uln** *(Taverneira do Bebedouro)*
+  *Aparência:* Orca de quarenta e sete anos, corpulenta e de riso baixo, pele verde-oliva, cabelo
+    preto trançado grosso caído no ombro, avental de couro molhado e um caneco de pedra grande que
+    ela enche para si ao fim do turno e para mais ninguém.
+  *Jeito:* Serve todo mundo e não fia para capitão nenhum.
+  *O que faz:* Manda no Bebedouro, a sala onde a corte e o poço se encontram e onde a informação de
+    Haubergeron circula antes de chegar ao rei.
+  *Gancho:* Ela guarda, por hábito antigo, a conta de quem bebeu na noite de cada acidente de poço
+    dos últimos vinte anos.
+
 **Núcleo**
 
-- **A Pedra do Machado** *(Marco)*: Onde o vencedor do primeiro conflito por veios foi coroado. Cada
-  rei novo crava sua arma nela; a pedra está cheia. ✦
+- **A Pedra do Machado** *(Marco, Importante)*: Onde o vencedor do primeiro conflito por veios foi
+  coroado. Cada rei novo crava sua arma nela; a pedra está cheia. ✦
   *Quem responde:* Rei **Varok Dranosh**, que cravou a própria arma nela e não deixa ninguém limpar
     as marcas dos antecessores.
-- **Poços de trabalho** *(Minas)*: Escavações mantidas com prisioneiros. É o ponto onde a política
-  de Haubergeron vira problema dos vizinhos. ✦
+- **Poços de trabalho** *(Minas, Importante)*: Escavações mantidas com prisioneiros. É o ponto onde
+  a política de Haubergeron vira problema dos vizinhos. ✦
   *Quem responde:* ✦ **Capitão de poço Gurm Dranosh**, sobrinho do rei, um dos três capitães que já
     contam os próprios dias.
 - **Salão do Machado** *(Corte, Importante)*: Corte de **Varok Dranosh**. Não há trono: há um
@@ -602,6 +2104,18 @@ de Haubergeron para um forasteiro.
 **Gente daqui.** ✦ **Anciã Morna Belk**, que guarda as chaves da biblioteca; e a memória de uma órfã
 chamada **Dalila Moira**.
 
+**Gente**
+
+- **Morna Belk** *(Anciã guardiã da biblioteca)*
+  *Aparência:* Orca de setenta e oito anos, pequena e encurvada, pele cinza clara enrugada como
+    couro velho, presas gastas quase até a gengiva, xale de lã escura sobre vestido de trabalho e um
+    molho de três chaves que ela usa preso ao pescoço.
+  *Jeito:* Responde perguntas com o número da prateleira em que a resposta está.
+  *O que faz:* Guarda as chaves da biblioteca de Ushgar, a única do reino, e a memória de quem
+    passou por lá.
+  *Gancho:* Ela se lembra de uma órfã chamada **Dalila Moira** que lia ali, e da última vez que a
+    viu.
+
 **Núcleo**
 
 - **A Biblioteca de Ushgar** *(Instituição, Especial)*: ✦ Uma sala com quarenta livros, mantida por
@@ -658,6 +2172,17 @@ e a capital sabe.
 **Gente daqui.** ✦ **Chefe Ogra Grivnak**, que já recusou duas vezes o convite para virar capitã de
 poço.
 
+**Gente**
+
+- **Ogra Grivnak** *(Chefe da vila)*
+  *Aparência:* Orca de quarenta e nove anos, enorme e de ombros quadrados, pele verde-escura com
+    tatuagem de clã cobrindo o antebraço direito, cabelo preto raspado nas laterais e uma picareta
+    de cabo curto que ela usa como cetro.
+  *Jeito:* Recusa promoção em voz alta e na frente de testemunhas, para que fique registrado.
+  *O que faz:* Chefia a vila de onde sai o minério que a capital vende bruto e barato, e já recusou
+    duas vezes o convite para virar capitã de poço.
+  *Gancho:* Ela recusa porque aceitar significaria comandar prisioneiros, e um deles é parente dela.
+
 **Núcleo**
 
 - **Casa do Canto Derrotado** *(Local histórico, Relevante)*: ✦ Salão comprido onde o clã canta a
@@ -683,6 +2208,678 @@ poço.
   *Quem responde:* ✦ **Vlask Grivnak**, a cantadeira, que guarda a entrada porque enxerga tão bem lá
     dentro quanto qualquer um.
 
+#### Korgulvar · *Vila*
+
+**Região.** Encosta oposta à corte, do outro lado do vale
+
+**População.** ~500
+
+**Origem.** ✦ Assentamento do clã de **Holgar Korgul**, que fazia oposição declarada a Varok e nunca
+foi punido em vida por isso.
+
+**Economia.** ✦ Ferraria de clã e criação de javali, além do contrabando de comida para o Campo dos
+Soltos.
+
+**Cultura.** ✦ Vila que guarda a memória de um opositor morto sem nunca dizer isso em voz alta. A
+casa dele continua de pé e vazia, e o fogo que aparece lá dentro em noite de inverno é assunto
+proibido.
+
+**Arquitetura.** Casas de pedra com pátio fechado, feitas para não deixar ver quem entra.
+
+**Relação com o reino.** ✦ A corte não toma a vila porque tomar seria admitir que Korgul importava.
+Continua sendo o lugar de onde sairia uma sucessão diferente.
+
+**Gente daqui.** ✦ **Ghurza Uln**, do Bebedouro dos Clãs, nasceu aqui; ✦ **Ferreira de clã Marga
+Korgul**, sobrinha de Holgar, que forja e não fala de política.
+
+**Gente**
+
+- **Marga Korgul** *(Ferreira de clã)*
+  *Aparência:* Orca de trinta e seis anos, musculosa e de rosto largo, pele verde-oliva, cabelo
+    preto trançado em quatro tranças de clã, avental de couro de javali e um martelo cuja cabeça tem
+    a marca do clã gravada ao contrário.
+  *Jeito:* Muda de assunto de forma tão brusca que a conversa política morre sozinha.
+  *O que faz:* Sobrinha de **Holgar Korgul**, forja para o clã e se recusa terminantemente a falar
+    de política, o que em Korgulvar é uma posição política.
+  *Gancho:* O contrabando de comida para o Campo dos Soltos passa pela forja dela, e ela nunca
+    perguntou por quê.
+
+**Núcleo**
+
+- **Forja do Clã Korgul** *(Ferraria, Relevante)*: ✦ Ferraria de clã que arma a própria vila e vende
+  o excedente sem passar pela corte. Faz machado pesado, cota de placas e a lâmina larga que o clã
+  usa, e recusa encomenda de qualquer capitão de poço.
+  *Quem responde:* ✦ **Ferreira de clã Marga Korgul**, sobrinha de Holgar, que forja e não fala de
+    política, o que já é uma posição política.
+  *Oferta:* Machado de clã 25 po; cota de placas 120 po; conserto, cortesia para quem é da vila.
+
+**Arredores**
+
+- **Cercados de Javali** *(Recurso, Comum)*: ✦ Criação de javali em cercado de estaca grossa, que
+  abastece o Bebedouro dos Clãs e metade das mesas do reino. Javali de Korgulvar é maior e mais
+  bravo, e a vila diz que é por causa do pasto.
+  *Distância:* Meia hora encosta abaixo
+  *Quem responde:* ✦ **Criador Vurk Korgul**, irmão da ferreira, que perde um cercado por ano para
+    os próprios animais.
+- **Trilha da Comida** *(Local clandestino, Relevante)*: ✦ Uma vereda que sai de Korgulvar e chega
+  ao Campo dos Soltos sem passar por posto nenhum. Por ela desce comida uma vez por semana, e todo
+  mundo na vila sabe e ninguém diz.
+  *Distância:* Duas horas, contornando os Poços
+  *Quem responde:* ✦ **Marga Korgul**, que organiza a entrega e nunca vai pessoalmente.
+  *Segredo:* ✦ **Ruk**, do Campo dos Soltos, sabe de onde vem a comida e não escreveu isso na lista
+    dele.
+
+#### Vau de Pedra · *Aldeia*
+
+**Região.** Travessia do rio no vale baixo, meio dia de Ushgar
+
+**População.** ~140
+
+**Origem.** ✦ Aldeia de barqueiros e de vau, onde as caravanas de Ambare atravessam para comprar
+minério.
+
+**Economia.** ✦ Travessia, ferragem de animal e a única casa de pouso onde forasteiro dorme em
+segurança no reino.
+
+**Cultura.** ✦ Metade humana, metade orc, com um costume claro: dentro da aldeia ninguém carrega
+arma à mostra, e a regra vale inclusive para guarda de poço.
+
+**Arquitetura.** Casas de taipa e um pontão de pedra bruta atravessando a parte rasa do rio.
+
+**Relação com o reino.** ✦ É a porta de entrada dos compradores estrangeiros, e é por isso que
+sobrevive intacta.
+
+**Gente daqui.** ✦ **Vaudeira Osla Belk**, filha da anciã de Ushgar, que cobra a travessia e desarma
+quem chega.
+
+**Gente**
+
+- **Osla Belk** *(Vaudeira)*
+  *Aparência:* Orca de quarenta e nove anos, larga e de olhar cansado, pele cinza-esverdeada, cabelo
+    preto preso num nó, avental de pouso e uma trava de porta de ferro que ela mesma forjou e coloca
+    todas as noites.
+  *Jeito:* Conta os hóspedes ao trancar e de novo ao destrancar.
+  *O que faz:* Mantém a única casa de pouso de Haubergeron onde forasteiro dorme em segurança, e a
+    travessia que liga o vau à capital.
+  *Gancho:* Um hóspede não estava na contagem da manhã e a trava continuava no lugar.
+
+**Núcleo**
+
+- **Pontão do Vau** *(Ponte, Importante)*: ✦ Pedras grandes assentadas na parte rasa do rio,
+  formando uma travessia que dá pé em qualquer época menos na cheia. Não é ponte, é vau melhorado, e
+  é por onde entra todo comprador estrangeiro do reino.
+  *Quem responde:* ✦ **Vaudeira Osla Belk**, filha da anciã de Ushgar, que cobra a travessia e
+    desarma quem chega, inclusive guarda de poço.
+  *Oferta:* Travessia de carroça 5 pp; de pessoa, cortesia; guarda de armas durante a estadia,
+    obrigatória e gratuita.
+- **Casa de Pouso do Vau** *(Estalagem, Relevante)*: ✦ A única casa de pouso de Haubergeron onde um
+  forasteiro dorme sem precisar dormir de olho aberto, e isso é resultado direto da regra de
+  desarmamento. Comerciantes de Ambare param aqui em vez de subir à capital.
+  *Quem responde:* ✦ **Osla Belk**, que administra as duas coisas e não separa uma da outra.
+  *Oferta:* Cama 5 pp; refeição 4 pp; guarda de carga 1 po por noite.
+- **Ferrador do Vau** *(Ofício, Comum)*: ✦ Toda caravana que atravessa o vau precisa referrar,
+  porque a pedra molhada come casco. É um negócio garantido, e o ferrador da aldeia é o único
+  artesão de Haubergeron que trabalha exclusivamente para estrangeiro.
+  *Quem responde:* ✦ **Ferrador Gruk**, meio-orc, que aprendeu o ofício em Ambare e cobra em moeda
+    de Ambare.
+  *Oferta:* Ferradura 5 pp; jogo completo 2 po; conserto de arreio 1 pp.
+
+#### Poço Fundo · *Distrito de minas*
+
+**Região.** Fundo da escavação principal, abaixo dos Poços
+
+**População.** ~900
+
+**Origem.** ✦ Não foi fundado: cresceu porque prisioneiro que desce fundo demais não sobe todo dia.
+
+**Economia.** Extração profunda com trabalho forçado.
+
+**Cultura.** Guardas e presos dividem o mesmo ar, e a linha entre uns e outros se apaga com o tempo
+de serviço.
+
+**Arquitetura.** Galerias escoradas a esmo, sem planta nenhuma, com barracões de prisioneiros
+escavados nas paredes laterais e lamparinas presas a cada dez passos.
+
+**Relação com o reino.** É o lugar de onde a riqueza do reino sai e sobre o qual a corte não fala.
+
+**Gente daqui.** **Capitão de fundo Ghor Dranosh**, primo do rei, que desceu por castigo e nunca
+mais quis subir.
+
+**Gente**
+
+- **Ghor Dranosh** *(Capitão de fundo)*
+  *Aparência:* Orc de quarenta e quatro anos, magro para um orc e pálido para a espécie, pele
+    acinzentada de anos sem sol, olhos que lacrimejam à luz do dia e uma lamparina que ele carrega
+    mesmo na superfície.
+  *Jeito:* Fala baixo porque no fundo o barulho volta, e não consegue mais falar alto.
+  *O que faz:* Primo do rei, desceu por castigo e nunca mais quis subir; hoje comanda a extração
+    profunda e é o único que conhece o traçado inteiro.
+  *Gancho:* Ele mandou fechar uma galeria dizendo que estava instável, e o livro de escoramento diz
+    o contrário.
+
+**Núcleo**
+
+- **Galeria dos Turnos** *(Mina, Relevante)*: ✦ Uma galeria onde presos e guardas cumprem turnos de
+  doze horas lado a lado. Depois de dois anos ali, dizem, ninguém distingue mais quem está preso.
+  *Quem responde:* **Capitão de fundo Ghor Dranosh**, primo do rei, que desceu por castigo e nunca
+    mais quis subir.
+
+#### Alto Machado · *Vila*
+
+**Região.** Crista acima da corte
+
+**População.** ~600
+
+**Origem.** ✦ Assentamento dos clãs que apoiaram Varok na disputa e receberam a melhor terra alta.
+
+**Economia.** Criação de javali, ferraria de clã e a guarda pessoal do rei.
+
+**Cultura.** Vila privilegiada e detestada, onde se nasce com o lado já escolhido.
+
+**Arquitetura.** Casas-forte de pedra bruta com telhado de laje, currais de javali murados e uma
+paliçada de troncos afiados voltada para dentro do reino, não para fora.
+
+**Relação com o reino.** É de onde saem os capitães e a guarda da Pedra do Machado.
+
+**Gente daqui.** **Capitã Ushka Dranosh**, filha bastarda do rei, que comanda a guarda e não herda
+nada.
+
+**Gente**
+
+- **Ushka Dranosh** *(Capitã da guarda do rei)*
+  *Aparência:* Orca de trinta e dois anos, alta e magra para a espécie, pele cinza-esverdeada,
+    cabelo preto preso num rabo alto, armadura de placas remendada com peças de três origens e um
+    machado leve que ela usa com uma mão só.
+  *Jeito:* Trata o rei por senhor em público e por Varok quando não há ninguém.
+  *O que faz:* Filha bastarda do rei, comanda a guarda pessoal dele e não herda nada, arranjo que os
+    dois consideram resolvido e mais ninguém.
+  *Gancho:* Ela já recebeu duas propostas de clã para mudar isso, e guardou as duas cartas.
+
+**Núcleo**
+
+- **Pátio de Armas do Clã** *(Local de treino, Relevante)*: ✦ Onde a guarda pessoal treina à vista
+  de todos, de propósito. Exibir força é política em Haubergeron, e este pátio é o púlpito.
+  *Quem responde:* **Capitã Ushka Dranosh**, filha bastarda do rei, que comanda a guarda e não herda
+    nada.
+
+#### Fenda de Sal · *Aldeia*
+
+**Região.** Ravina a leste, junto a um afloramento salgado
+
+**População.** ~120
+
+**Origem.** ✦ Descoberta por prisioneiros fugidos que sobreviveram lambendo a pedra.
+
+**Economia.** Extração de sal-pedra e a salga de carne de javali.
+
+**Cultura.** Aldeia de gente que fugiu e não foi caçada, porque o sal é útil demais.
+
+**Arquitetura.** Casebres encaixados na ravina, com paredes esbranquiçadas de sal e telhados de
+couro esticado sobre travessas de madeira.
+
+**Relação com o reino.** Fornece o sal que conserva a comida dos Poços.
+
+**Gente daqui.** **Salgadeira Mira**, humana, ex-prisioneira, que ninguém ousa levar de volta.
+
+**Gente**
+
+- **Salgadeira Mira** *(Salgadeira)*
+  *Aparência:* Orca de quarenta e dois anos, magra e de mãos rachadas de sal-pedra, pele verde clara
+    esbranquiçada nas dobras, cabelo preto raspado de um lado e um pilão de pedra que ela carrega no
+    quadril.
+  *Jeito:* Esfrega sal na palma e cheira antes de aceitar qualquer lote.
+  *O que faz:* Extrai o sal-pedra da fenda e salga a carne de javali que alimenta os poços e os clãs
+    no inverno.
+  *Gancho:* A fenda começou a dar sal de cor diferente e ela vem separando esse sal em outro
+    depósito.
+
+**Núcleo**
+
+- **Afloramento Salgado** *(Recurso, Relevante)*: ✦ Uma veia de sal-pedra exposta na parede da
+  ravina, raspada a formão. É o único sal do reino e a razão de a aldeia ser tolerada.
+  *Quem responde:* **Salgadeira Mira**, humana, ex-prisioneira, que ninguém ousa levar de volta.
+
+#### Trilha Queimada · *Aldeia*
+
+**Região.** Encosta oeste, área de mata queimada
+
+**População.** ~140
+
+**Origem.** ✦ Formou-se depois de um incêndio que abriu clareira e ninguém replantou.
+
+**Economia.** Carvão de mata queimada, caça e couro.
+
+**Cultura.** Gente de fronteira entre o vale agrícola e a montanha, que não pertence a nenhum dos
+dois.
+
+**Arquitetura.** Cabanas de tronco enegrecido erguidas em clareiras de mata queimada, com carne de
+javali secando em varais entre elas.
+
+**Relação com o reino.** Fornece o carvão das forjas de clã.
+
+**Gente daqui.** **Carvoeiro Ruk Grivnak**, primo distante da chefe de Grivnak.
+
+**Gente**
+
+- **Ruk Grivnak** *(Carvoeiro e caçador)*
+  *Aparência:* Orc de trinta e sete anos, alto e magro, pele verde-escura marcada de queimadura de
+    brasa, cabelo preto trançado curto, capa de couro de javali e um arco curto que ele leva mesmo
+    indo à coivara.
+  *Jeito:* Volta da caça e conta quantos animais deixou vivos, nunca quantos matou.
+  *O que faz:* Primo da chefe de Grivnak, produz carvão da mata queimada e caça o javali que vira
+    couro e carne salgada.
+  *Gancho:* Ele parou de caçar num trecho inteiro da mata e não explica a ninguém do clã.
+
+**Núcleo**
+
+- **Clareira do Fogo** *(Local histórico, Relevante)*: ✦ A clareira aberta por um incêndio de trinta
+  anos atrás, onde a mata não voltou. O chão ainda dá carvão pronto, e a aldeia vive de catá-lo.
+  *Quem responde:* **Carvoeiro Ruk Grivnak**, primo distante da chefe de Grivnak.
+
+#### Ponte dos Prisioneiros · *Posto*
+
+**Região.** Desfiladeiro entre a corte e os Poços
+
+**População.** ~80
+
+**Origem.** ✦ Posto de passagem obrigatória para quem desce aos Poços.
+
+**Economia.** Guarda, registro de entrada e cobrança de resgate.
+
+**Cultura.** Trabalho que ninguém quer e que paga o dobro.
+
+**Arquitetura.** Uma ponte estreita sobre o desfiladeiro, com torre de guarda em cada cabeceira,
+corrente de bloqueio no meio e uma mesa de registro fixa na pedra.
+
+**Relação com o reino.** É o filtro entre a superfície e o fundo do reino.
+
+**Gente daqui.** **Sargento Vurk Uln**, sobrinho da taverneira do Bebedouro.
+
+**Gente**
+
+- **Vurk Uln** *(Sargento do posto)*
+  *Aparência:* Orc de cinquenta e um anos, atarracado e de pescoço grosso, pele cinza com uma
+    cicatriz atravessando o queixo, elmo aberto que ele mantém debaixo do braço e um livro de
+    registro pesado acorrentado à mesa.
+  *Jeito:* Registra o nome antes de aceitar qualquer resgate, e o nome que registra é sempre o
+    verdadeiro.
+  *O que faz:* Primo da taverneira do Bebedouro, controla a entrada de prisioneiros e a cobrança dos
+    resgates que os clãs vizinhos pagam.
+  *Gancho:* Ele registrou um nome que a capital mandou apagar, e não apagou.
+
+**Núcleo**
+
+- **Livro de Descidas** *(Registro, Relevante)*: ✦ Um livro em que se anota quem desce aos Poços e
+  quem sobe. As duas listas não batem, e ninguém foi encarregado de explicar a diferença.
+  *Quem responde:* **Sargento Vurk Uln**, sobrinho da taverneira do Bebedouro.
+
+#### Cerro do Corvo · *Vila*
+
+**Região.** Pico rochoso ao norte
+
+**População.** ~300
+
+**Origem.** ✦ Antigo posto de vigia contra clãs rivais, virou vila quando as guerras internas
+acabaram.
+
+**Economia.** Pastoreio de cabra e observação de rota.
+
+**Cultura.** Vila de vigias que perderam a função e mantêm o hábito.
+
+**Arquitetura.** Construções de pedra seca agarradas ao pico, sem argamassa nenhuma, e cercados de
+cabra que aproveitam as próprias fendas da rocha.
+
+**Relação com o reino.** Enxerga toda a Descida dos Poços e avisa a corte do que sobe.
+
+**Gente daqui.** **Vigia-mor Olga Korgul**, prima da ferreira de clã, que vê e escolhe o que
+reporta.
+
+**Gente**
+
+- **Olga Korgul** *(Vigia-mor)*
+  *Aparência:* Orca de quarenta e três anos, magra e de vista aguda, pele verde clara queimada de
+    vento, cabelo preto curto e desalinhado, capa de pele de cabra e uma luneta de latão de origem
+    estrangeira que ela não explica.
+  *Jeito:* Fecha um olho e conta em voz baixa antes de dizer o que viu.
+  *O que faz:* Prima da ferreira de clã, vigia as rotas que passam pelo cerro e escolhe, com
+    critério próprio, o que reporta à capital.
+  *Gancho:* A luneta veio de fora do reino, e quem a deu queria ver a mesma estrada que a capital.
+
+**Núcleo**
+
+- **Torre do Corvo** *(Posto de guarda, Relevante)*: ✦ Torre de pedra bruta com vista para o vale
+  inteiro. Quem está lá em cima vê tudo, e o que decide contar é uma forma silenciosa de poder.
+  *Quem responde:* **Vigia-mor Olga Korgul**, prima da ferreira de clã, que vê e escolhe o que
+    reporta.
+
+#### Vau Baixo · *Aldeia*
+
+**Região.** Rio abaixo do Vau de Pedra
+
+**População.** ~110
+
+**Origem.** ✦ Segunda travessia do rio, usada por quem não quer ser desarmado.
+
+**Economia.** Travessia clandestina e contrabando miúdo.
+
+**Cultura.** Aldeia que existe para contornar a regra da vizinha, e ninguém finge o contrário.
+
+**Arquitetura.** Meia dúzia de cabanas de junco e barro na margem, deliberadamente feias e fáceis de
+abandonar, com barcas escondidas rio adentro.
+
+**Relação com o reino.** É a rota de quem entra armado no reino.
+
+**Gente daqui.** **Barqueiro Zek**, meio-orc, que atravessa qualquer um por preço e sem perguntas.
+
+**Gente**
+
+- **Barqueiro Zek** *(Barqueiro clandestino)*
+  *Aparência:* Orc de trinta e quatro anos, magro e silencioso, pele verde clara, cabelo raspado,
+    roupa escura sem marca de clã e uma vara de barca que ele apoia no ombro como quem apoia arma.
+  *Jeito:* Não pergunta nome nem destino, e cobra em comida.
+  *O que faz:* Faz a travessia que a capital não registra e o contrabando miúdo que mantém vivo o
+    Campo dos Soltos.
+  *Gancho:* Ele atravessou alguém que pagou em moeda de Zigwa, e guardou a moeda por não saber o que
+    fazer com ela.
+
+**Núcleo**
+
+- **Balsa Sem Registro** *(Local clandestino, Relevante)*: ✦ Uma balsa de tronco que atravessa quem
+  não quer passar pelo Vau de Pedra. Custa cinco vezes mais e não desarma ninguém.
+  *Quem responde:* **Barqueiro Zek**, meio-orc, que atravessa qualquer um por preço e sem perguntas.
+
+#### Granja de Ushgar · *Fazenda*
+
+**Região.** Vale baixo, a leste da vila
+
+**População.** ~200
+
+**Origem.** ✦ Conjunto de fazendas familiares que abastecem a capital.
+
+**Economia.** Cevada, carneiro e lã.
+
+**Cultura.** Fazendeiros humanos e meio-orcs que se tratam por parentesco mesmo sem serem.
+
+**Arquitetura.** Casa comprida de pedra e telhado de palha, celeiro de cevada maior que a casa e um
+curral de carneiro cercado de muro baixo.
+
+**Relação com o reino.** É a despensa que torna Ushgar intocável.
+
+**Gente daqui.** **Granjeira Sula Belk**, prima da anciã, que organiza a entrega à corte.
+
+**Gente**
+
+- **Sula Belk** *(Granjeira)*
+  *Aparência:* Orca de cinquenta e cinco anos, robusta e de mãos grossas, pele cinza clara, cabelo
+    grisalho preso sob pano, avental de trabalho e um cajado de tanger carneiro que ela usa também
+    para apontar.
+  *Jeito:* Divide a colheita antes de saber quanto colheu, sempre da mesma forma.
+  *O que faz:* Irmã da vaudeira, produz a cevada, o carneiro e a lã que alimentam a capital e os
+    poços, e por isso é protegida por todos os lados.
+  *Gancho:* Ela vem desviando parte da cevada e o desvio já é grande demais para não ter sido
+    notado.
+
+**Núcleo**
+
+- **Celeiro Alto** *(Armazém, Relevante)*: ✦ Um celeiro de três andares, o prédio mais alto do vale,
+  que guarda a reserva de cevada da capital inteira.
+  *Quem responde:* **Granjeira Sula Belk**, prima da anciã, que organiza a entrega à corte.
+
+#### Marca de Ferro · *Aldeia*
+
+**Região.** Junto às bocas de minério de Grivnak
+
+**População.** ~180
+
+**Origem.** ✦ Aldeia dos ferreiros que trabalham o minério de Grivnak antes de descer.
+
+**Economia.** Redução de minério e forja bruta.
+
+**Cultura.** Trabalham para o clã derrotado e recebem em minério, não em moeda.
+
+**Arquitetura.** Fornos de redução de barro e pedra alinhados ao pé da encosta, cada um com sua
+cabana atrás, e escória empilhada em montes cônicos.
+
+**Relação com o reino.** Faz o primeiro beneficiamento do que Ambare compra.
+
+**Gente daqui.** **Ferreiro Brak Grivnak**, irmão da chefe do clã.
+
+**Gente**
+
+- **Brak Grivnak** *(Ferreiro de redução)*
+  *Aparência:* Orc de quarenta e cinco anos, enorme e coberto de cinza, pele verde-escura, presas
+    grandes lascadas nas pontas, avental de couro de javali e um martelo de dois cabos que ele usa
+    sozinho.
+  *Jeito:* Cospe no metal quente para medir a temperatura e ri de quem se assusta.
+  *O que faz:* Irmão da chefe de Grivnak, reduz o minério bruto e faz a forja pesada que os clãs
+    usam antes de a capital selar qualquer coisa.
+  *Gancho:* O minério da última remessa reduziu diferente e ele guardou a escória.
+
+**Núcleo**
+
+- **Fornos de Redução** *(Ofício, Relevante)*: ✦ Fornos baixos onde o minério vira ferro-gusa antes
+  de descer. É o único beneficiamento que Haubergeron faz, e Ambare preferiria que nem isso.
+  *Quem responde:* **Ferreiro Brak Grivnak**, irmão da chefe do clã.
+
+#### Osso Branco · *Ruína habitada*
+
+**Região.** Ruínas de um assentamento anterior ao reino
+
+**População.** ~60
+
+**Origem.** ✦ Ocupada por famílias que moram entre paredes mais velhas que Haubergeron.
+
+**Economia.** Catação de pedra trabalhada e pastoreio.
+
+**Cultura.** Vivem entre ruínas que ninguém sabe de quem foram, e não têm curiosidade nenhuma.
+
+**Arquitetura.** Ruínas de pedra encaixada sem argamassa, de qualidade muito superior a tudo que o
+reino sabe fazer hoje, com cabanas de couro erguidas entre os muros que sobraram. ✦
+
+**Relação com o reino.** A corte nunca mandou ninguém estudar o lugar.
+
+**Gente daqui.** **Anciã Vrak**, orc velha que nasceu ali e nunca saiu.
+
+**Gente**
+
+- **Anciã Vrak** *(Anciã dos catadores)*
+  *Aparência:* Orca de setenta e nove anos, pequena e curvada, pele cinza quase branca, presas
+    gastas até a raiz, xale de pele de carneiro e um bastão feito de pedra trabalhada que ela achou
+    nas ruínas.
+  *Jeito:* Chama as ruínas de *a cidade* e o resto do reino de *fora*.
+  *O que faz:* Lidera os que vivem catando pedra trabalhada nas ruínas de Osso Branco e pastoreando
+    entre os muros.
+  *Gancho:* A pedra de lá é encaixada sem argamassa, e o mesmo encaixe aparece em outros três
+    reinos. ✦
+
+**Núcleo**
+
+- **Paredes Anteriores** *(Ruína, Relevante)*: ✦ Muros de pedra encaixada, sem argamassa, de um
+  assentamento anterior à chegada dos clãs. A técnica não é orc e ninguém sabe de quem é.
+  *Quem responde:* **Anciã Vrak**, orc velha que nasceu ali e nunca saiu.
+
+#### Fossa Nova · *Distrito de minas*
+
+**Região.** Escavação recente ao sul dos Poços
+
+**População.** ~400
+
+**Origem.** ✦ Aberta há oito anos, quando o veio velho começou a render menos.
+
+**Economia.** Extração com trabalho forçado, em condições piores que a fossa antiga.
+
+**Cultura.** O lugar mais duro do reino, e todo mundo sabe.
+
+**Arquitetura.** Uma cratera escavada às pressas, com rampas em espiral, escoramento improvisado e
+alojamentos a céu aberto no fundo.
+
+**Relação com o reino.** É o que sustenta a exportação atual.
+
+**Gente daqui.** **Capitão Morg Dranosh**, terceiro dos capitães que contam os próprios dias.
+
+**Gente**
+
+- **Morg Dranosh** *(Capitão da Fossa Nova)*
+  *Aparência:* Orc de trinta e três anos, alto e magro, pele verde-escura com uma queimadura de
+    lampejo cobrindo metade do pescoço, dentes limados por vaidade e uma corrente de contagem
+    enrolada no punho, uma conta por dia de comando.
+  *Jeito:* Acrescenta uma conta à corrente todo amanhecer, na frente de quem estiver por perto.
+  *O que faz:* É o terceiro dos capitães da Fossa Nova em dois anos, e conta os próprios dias porque
+    os dois anteriores não chegaram a trezentos.
+  *Gancho:* A corrente dele passou do ponto em que a dos outros dois parou, e ele mudou de
+    comportamento desde então.
+
+**Núcleo**
+
+- **Boca Nova dos Poços** *(Mina, Relevante)*: ✦ A escavação mais recente e a mais mortal, aberta
+  sem escoramento adequado porque escora custa tempo. O teto já cedeu duas vezes.
+  *Quem responde:* **Capitão Morg Dranosh**, terceiro dos capitães que contam os próprios dias.
+
+#### Pedra Erguida · *Santuário*
+
+**Região.** Colina sagrada a oeste
+
+**População.** ~40
+
+**Origem.** ✦ Local de rito dos clãs anterior à fundação do reino.
+
+**Economia.** Ritos de sucessão, funerais de chefe e a guarda das pedras.
+
+**Cultura.** Os únicos do reino que não devem obediência ao rei, por costume antigo.
+
+**Arquitetura.** Um círculo de pedras erguidas na colina, cada uma com o nome de um chefe talhado,
+sem construção nenhuma ao redor além de um abrigo de couro para a guardiã.
+
+**Relação com o reino.** É onde os chefes de clã são enterrados, inclusive os derrotados.
+
+**Gente daqui.** **Guardiã de pedras Nokh**, orc anciã, cega, que conduz os ritos.
+
+**Gente**
+
+- **Guardiã Nokh** *(Guardiã das pedras)*
+  *Aparência:* Orca de sessenta e seis anos, alta e ereta, pele verde-oliva com tatuagens rituais
+    cobrindo o rosto inteiro, cabelo branco preso em coroa de tranças e um bastão de osso de javali
+    polido pelo uso de gerações.
+  *Jeito:* Recita a linhagem inteira do morto antes de qualquer rito, e nunca consulta anotação.
+  *O que faz:* Conduz os ritos de sucessão e os funerais de chefe, e guarda as pedras erguidas que
+    registram quem foi chefe de cada clã.
+  *Gancho:* Uma pedra foi erguida sem que houvesse morte, e ela recitou a linhagem assim mesmo.
+
+**Núcleo**
+
+- **Círculo das Pedras** *(Local sagrado, Relevante)*: ✦ Nove pedras erguidas em círculo, onde os
+  chefes de clã são enterrados. Holgar Korgul está aqui, e Varok Dranosh sabe disso.
+  *Quem responde:* **Guardiã de pedras Nokh**, orc anciã, cega, que conduz os ritos.
+
+#### Corte Baixa · *Distrito*
+
+**Região.** Sopé da capital, fora dos muros
+
+**População.** ~800
+
+**Origem.** ✦ Onde mora quem serve a corte e não pode morar dentro dela.
+
+**Economia.** Serviço, artesanato e o comércio miúdo da capital.
+
+**Cultura.** Bairro cheio de gente que ouve tudo e não tem voz nenhuma.
+
+**Arquitetura.** Ruas estreitas e tortas fora dos muros, construções de madeira sobre base de pedra,
+empilhadas umas nas outras conforme a família cresce.
+
+**Relação com o reino.** É a base humana e meio-orc da capital orc.
+
+**Gente daqui.** **Estalajadeiro Grum Uln**, filho da taverneira do Bebedouro.
+
+**Gente**
+
+- **Grum Uln** *(Estalajadeiro da Corte Baixa)*
+  *Aparência:* Meio-orc de vinte e nove anos, alto e desengonçado, presas pequenas que ele esconde
+    ao falar, cabelo preto preso atrás com um cordão e um avental de estalagem que ele lava mais do
+    que a mãe jamais lavou o dela.
+  *Jeito:* Copia os gestos da mãe atrás do balcão e ainda não achou os próprios.
+  *O que faz:* Filho da taverneira do Bebedouro, abriu casa própria no distrito de serviço e hospeda
+    os forasteiros que a corte prefere não ver perto do rei.
+  *Gancho:* Um hóspede paga por semana adiantado há quatro meses e nunca dorme no quarto.
+
+**Núcleo**
+
+- **Mercado de Fora** *(Mercado, Relevante)*: ✦ Mercado diário fora dos muros, onde se compra o que
+  a corte não fornece. É também onde se sabe primeiro quem caiu em desgraça.
+  *Quem responde:* **Estalajadeiro Grum Uln**, filho da taverneira do Bebedouro.
+
+#### Vigia do Vale · *Posto*
+
+**Região.** Estrada de Ushgar, meio caminho
+
+**População.** ~50
+
+**Origem.** ✦ Posto de estrada que garante o trânsito da comida.
+
+**Economia.** Guarda de comboio e cobrança de trânsito.
+
+**Cultura.** Guardas que protegem carroça de comida e são bem tratados por isso.
+
+**Arquitetura.** Torre quadrada de pedra bruta com paliçada em volta, barreira de tronco
+atravessando a estrada e um curral para os animais retidos.
+
+**Relação com o reino.** Se este posto cair, a capital passa fome em três semanas.
+
+**Gente daqui.** **Cabo Ilg Belk**, primo da anciã de Ushgar, orgulhoso do posto.
+
+**Gente**
+
+- **Cabo Ilg Belk** *(Cabo do posto)*
+  *Aparência:* Orc de vinte e oito anos, magro e nervoso, pele cinza clara, cabelo preto curto, cota
+    de couro tacheada mal ajustada e um corno de aviso que ele leva à boca antes de ter certeza.
+  *Jeito:* Toca o aviso primeiro e confere depois, e já foi punido três vezes por isso.
+  *O que faz:* Sobrinho da granjeira, guarda os comboios que sobem o vale e cobra o trânsito que a
+    capital exige.
+  *Gancho:* Da última vez que ele tocou o aviso não havia nada na estrada, e ele insiste que havia.
+
+**Núcleo**
+
+- **Guarita da Cevada** *(Posto de guarda, Relevante)*: ✦ Guarita simples que existe para uma função
+  só: garantir que nenhuma carroça de comida seja tomada no caminho. Nunca falhou.
+  *Quem responde:* **Cabo Ilg Belk**, primo da anciã de Ushgar, orgulhoso do posto.
+
+#### Braço Torto · *Aldeia*
+
+**Região.** Curva do rio, terra alagadiça
+
+**População.** ~90
+
+**Origem.** ✦ Ocupada por gente expulsa dos clãs, que aceitou terra ruim para ficar viva.
+
+**Economia.** Pesca, junco e a criação de porco.
+
+**Cultura.** Aldeia de banidos, onde ninguém pergunta o motivo do banimento de ninguém.
+
+**Arquitetura.** Palafitas de junco e madeira sobre a água parada, ligadas por passarelas de tábua,
+com chiqueiros construídos sobre os mesmos estrados.
+
+**Relação com o reino.** A corte a ignora completamente, o que é a melhor coisa que poderia
+acontecer a ela.
+
+**Gente daqui.** **Velho Sem Clã**, orc idoso, banido há quarenta anos, que acolhe os que chegam.
+
+**Gente**
+
+- **Velho Sem Clã** *(Pescador)*
+  *Aparência:* Orc de sessenta e dois anos, magro e curvado, pele esverdeada desbotada, cabelo
+    branco ralo, nenhuma tatuagem de clã em lugar nenhum do corpo e uma rede de junco que ele
+    remenda todo fim de tarde.
+  *Jeito:* Não diz de que clã veio e responde à pergunta oferecendo peixe.
+  *O que faz:* Vive da pesca, do junco e do porco no braço morto do rio, num lugar que só existe
+    porque ninguém de clã quer estar lá.
+  *Gancho:* Ele foi expulso de um clã que não existe mais, e é o único que sabe por que o clã
+    acabou.
+
+**Núcleo**
+
+- **Casa dos Sem Clã** *(Estalagem, Relevante)*: ✦ Um barracão comprido onde qualquer banido tem
+  direito a um lugar por três noites, sem explicar nada. É a única instituição de caridade do reino.
+  *Quem responde:* **Velho Sem Clã**, orc idoso, banido há quarenta anos, que acolhe os que chegam.
+
 #### Estradas e rotas
 
 - **Descida dos Poços** *(Estrada de carga)*: ✦ Larga, gasta e vigiada por gente armada, porque é
@@ -696,6 +2893,16 @@ poço.
   *Liga:* Haubergeron ao vale baixo e, adiante, à fronteira de Ambare
   *Perigo:* Baixo. Roubar comida em Haubergeron é o tipo de coisa que faz clãs rivais se unirem
     contra você.
+- **Travessia do Vau** *(Estrada e vau)*: ✦ Meio dia de vale até a travessia, que só é possível na
+  parte rasa e só fora da cheia. É por aqui que entram os compradores estrangeiros e por aqui que
+  sai a comida do vale.
+  *Liga:* Ushgar a Vau de Pedra e à fronteira de Ambare
+  *Perigo:* Baixo, e a regra de não portar arma à mostra é o que o mantém baixo.
+- **Volta do Vale** *(Trilha)*: ✦ Meia jornada contornando o vale por cima, porque descer e subir
+  direto é mais longo. É a trilha que Holgar Korgul fazia para ir à corte discutir com o rei, e há
+  quem ainda a chame de *o caminho do teimoso*.
+  *Liga:* Haubergeron a Korgulvar, contornando o vale
+  *Perigo:* Moderado. É a trilha menos vigiada do reino, o que é bom e ruim ao mesmo tempo.
 
 **Ganchos em aberto**
 
@@ -737,14 +2944,34 @@ argamassa, que o gelo aperta em vez de soltar.
 
 **Gente daqui.** **Ynge Rast**, mestre-de-veio mais antigo; **Sigga Torhall**, das lamparinas.
 
+**Gente**
+
+- **Ynge Rast** *(Mestre-de-veio mais antigo)*
+  *Aparência:* Sessenta e nove anos, alto e ossudo, cabelo branco fino preso atrás, uma catarata
+    leiteira no olho esquerdo que não o impede de achar veio, e um martelo de sondagem tão gasto que
+    a cabeça virou oval.
+  *Jeito:* Bate na parede e escuta antes de olhar, e faz isso mesmo em parede de casa.
+  *O que faz:* É o mestre-de-veio mais velho em atividade e quem decide onde Rysengard cava no ano
+    seguinte, decisão que sustenta o reino inteiro.
+  *Gancho:* Ele apontou três veios errados seguidos, o que nunca aconteceu, e não aceita que ninguém
+    sonde por ele.
+- **Sigga Torhall** *(Guardiã das lamparinas)*
+  *Aparência:* Cinquenta e um anos, pequena e de movimentos lentos, cabelo grisalho sob touca
+    escura, mãos manchadas de óleo de lamparina e um vestido cinza de luto que ela usa o ano
+    inteiro, não só no dia da cerimônia.
+  *Jeito:* Sabe o nome de cada lamparina e corrige quem erra a ordem.
+  *O que faz:* Cuida da Casa das Lamparinas, uma chama por mineiro que não voltou, e conduz a noite
+    em que todas se apagam e se reacendem uma a uma.
+  *Gancho:* Acendeu uma lamparina nova este ano sem que houvesse acidente registrado.
+
 **Núcleo**
 
-- **A Galeria Selada** *(Mina)*: Fechada com pedra e cera há oito gerações. O registro de por quê se
-  perdeu; o costume de não abrir, não. ✦
+- **A Galeria Selada** *(Mina, Especial)*: Fechada com pedra e cera há oito gerações. O registro de
+  por quê se perdeu; o costume de não abrir, não. ✦
   *Quem responde:* ✦ **Mestre-de-veio Ynge Rast** responde por ela, e a única atribuição do cargo,
     nesse caso, é garantir que continue fechada.
-- **Casa das Lamparinas** *(Templo de Örm)*: Uma lamparina por mineiro que não voltou. Apagam-se
-  todas uma vez por ano, e reacendem-se uma a uma. ✦
+- **Casa das Lamparinas** *(Templo de Örm, Importante)*: Uma lamparina por mineiro que não voltou.
+  Apagam-se todas uma vez por ano, e reacendem-se uma a uma. ✦
   *Quem responde:* ✦ **Sigga Torhall**, que faz as lamparinas do templo e as de trabalho na mesma
     bancada, e acende uma a uma no dia do rito.
 - **Casa das Galerias** *(Corte, Importante)*: ✦ Onde os mestres de galeria decidem o reino, um por
@@ -832,6 +3059,25 @@ galerias velhas, que a acham apressada.
 **Gente daqui.** ✦ **Mestra-de-veio Halgerd Fjunn**, trinta e um anos, a mais nova a receber o
 título; **o Emprestador**, um velho da cidade que vive de ceder nomes de mortos e cobra por isso.
 
+**Gente**
+
+- **Halgerd Fjunn** *(Mestra-de-veio)*
+  *Aparência:* Trinta e um anos, baixa e larga de ombros, cabelo louro escuro preso sob capacete de
+    mineira, olhos claros muito abertos e um martelo de sondagem novo demais para o cargo, que ela
+    pediu para não usar o do antecessor.
+  *Jeito:* Confere a própria sondagem três vezes antes de anunciar.
+  *O que faz:* É a mais nova a receber o título de mestra-de-veio e responde pelo veio novo, o mais
+    rico em atividade do reino.
+  *Gancho:* O veio dela é rico demais para a idade da rocha, e ela já percebeu isso.
+- **o Emprestador** *(Cedente de nomes)*
+  *Aparência:* Sessenta e poucos anos, magro e de roupa boa e antiga, cabelo grisalho penteado com
+    água, sorriso de dentes bons demais para um homem de mina e um caderno de capa preta que ele
+    nunca abre na frente de ninguém.
+  *Jeito:* Nunca diz o próprio nome, e faz disso a piada da apresentação.
+  *O que faz:* Vive de ceder nomes de mineiros mortos a quem precisa de um, e cobra por isso; em
+    Rysengard, um nome vale turno, ração e lamparina.
+  *Gancho:* Um dos nomes que ele emprestou apareceu numa lista de outro reino.
+
 **Núcleo**
 
 - **Veio Novo** *(Mina, Importante)*: ✦ O veio mais rico em atividade no reino, aberto há doze anos,
@@ -880,6 +3126,18 @@ como caridade, e é assim que os dois lados preferem.
 **Gente daqui.** ✦ **Sigga Torhall** nasceu aqui e desce toda semana; **Ovin Vek**, cordoeiro, que
 perdeu o pai, o irmão e um filho na mesma galeria.
 
+**Gente**
+
+- **Ovin Vek** *(Mestre lamparineiro)*
+  *Aparência:* Cinquenta e quatro anos, magro e de dedos amarelados de óleo, cabelo grisalho preso
+    atrás, avental de couro leve e um cinto de lamparinas acesas em alturas diferentes que ele usa
+    para testar pavio.
+  *Jeito:* Acende uma lamparina ao entrar em qualquer ambiente, mesmo iluminado.
+  *O que faz:* Fabrica a lamparina, o pavio e a corda marcada de que dependem todas as minas do
+    reino, e conserta o equipamento de descida.
+  *Gancho:* Ele fabricou um lote de corda com marcação diferente sob encomenda e não sabe para qual
+    poço foi.
+
 **Núcleo**
 
 - **Cordoaria de Lampeja** *(Oficina, Relevante)*: ✦ Onde se trança a corda marcada de metro em
@@ -905,6 +3163,682 @@ perdeu o pai, o irmão e um filho na mesma galeria.
   *Quem responde:* ✦ **Ovin Vek**, o cordoeiro, que também confere os barris porque ninguém mais
     quis a tarefa.
 
+#### Fundo Cego · *Aldeia*
+
+**Região.** Galeria profunda a leste, dentro da montanha
+
+**População.** ~150
+
+**Origem.** ✦ Assentamento inteiramente subterrâneo, formado por mineiros que abandonaram a
+superfície quando a galeria ficou funda demais para subir todo dia.
+
+**Economia.** ✦ Extração profunda e o cultivo de cogumelo em galerias esgotadas, que é a única
+agricultura do reino.
+
+**Cultura.** ✦ Nunca veem o sol por meses e não consideram isso um problema. Contam o tempo pelo
+turno de bomba d'água e cantam para marcar as horas.
+
+**Arquitetura.** Câmaras escavadas com moradia, oficina e refeitório, tudo ligado por galeria seca e
+escorada.
+
+**Relação com o reino.** ✦ Fornece o minério mais puro do reino e depende da superfície para tudo
+que não é pedra.
+
+**Gente daqui.** ✦ **Mestra-de-veio funda Berta Rast**, filha de Ynge, que não sobe há quatro anos;
+✦ **Cultivadora de cogumelo Ilma**, que alimenta a aldeia inteira em galerias abandonadas.
+
+**Gente**
+
+- **Berta Rast** *(Mestra-de-veio funda)*
+  *Aparência:* Quarenta e um anos, baixa e pálida, cabelo preto curto sob capacete, olhos que ela
+    protege com a mão à luz do dia e uma lamparina de três pavios que ela mantém acesa acima do
+    necessário.
+  *Jeito:* Não sobe à superfície há sete meses e conta isso como quem conta uma vitória.
+  *O que faz:* Filha do mestre de galeria, comanda a extração profunda no ponto mais fundo do reino.
+  *Gancho:* Ela ouviu, na frente de trabalho, um som que não é de rocha, e não reportou.
+- **Cultivadora Ilma** *(Cultivadora de cogumelo)*
+  *Aparência:* Trinta e seis anos, magra e de pele muito clara, cabelo castanho preso sob pano,
+    avental sempre úmido, luvas de couro fino e cestos de vime empilhados nas galerias esgotadas que
+    ela transformou em canteiro.
+  *Jeito:* Prova o cogumelo cru antes de vender, sempre, e nunca adoeceu.
+  *O que faz:* Cultiva cogumelo nas galerias esgotadas, que é a única agricultura possível em
+    Rysengard e o que impede a fome no inverno longo.
+  *Gancho:* Uma galeria começou a dar cogumelo sem que ela plantasse nada lá.
+
+**Núcleo**
+
+- **Câmara Comum** *(Bairro, Relevante)*: ✦ Uma câmara escavada do tamanho de uma praça, onde a
+  aldeia inteira come, discute e dorme quando faz frio demais nas galerias laterais. O teto tem
+  lamparinas dispostas em constelação, copiadas de memória por alguém que subiu uma vez.
+  *Quem responde:* ✦ **Mestra-de-veio funda Berta Rast**, filha de Ynge, que não sobe à superfície
+    há quatro anos e não pretende subir.
+  *Reputação:* Quem visita descreve como o lugar mais acolhedor e mais perturbador do reino, nessa
+    ordem.
+
+**Arredores**
+
+- **Cogumeleiras** *(Recurso, Importante)*: ✦ Galerias esgotadas convertidas em cultivo de cogumelo
+  sobre esterco e serragem trazida de Escarpa. É a única agricultura de Rysengard e alimenta a
+  aldeia inteira, além de render um cogumelo escuro que Doherimm compra por preço alto.
+  *Distância:* Vinte minutos por galeria lateral
+  *Quem responde:* ✦ **Cultivadora Ilma**, que trabalha no escuro absoluto porque a luz atrapalha o
+    cultivo, e enxerga pelo tato.
+  *Oferta:* Cogumelo comum a peso; o escuro, vendido só a Doherimm, 8 po o cesto.
+- **Veio Puro** *(Mina, Importante)*: ✦ O minério mais puro do reino, e o mais caro de tirar: cada
+  carga sobe quatro horas de galeria antes de ver o dia. Ambare paga o dobro por ele e nunca
+  perguntou por que custa tanto.
+  *Distância:* Uma hora galeria adentro
+  *Quem responde:* ✦ **Berta Rast**, que decide o ritmo de extração e já parou a frente por um mês
+    por achar o teto suspeito.
+
+#### Escarpa · *Vila*
+
+**Região.** Terraço oeste, sobre o precipício
+
+**População.** ~280
+
+**Origem.** ✦ Fundada por uma família de escoras que decidiu morar perto da madeira em vez de perto
+da mina.
+
+**Economia.** ✦ Corte e preparo de escora de mina, e a corda de cânhamo trançada que Lampeja não dá
+conta de produzir.
+
+**Cultura.** ✦ Vila que carrega a responsabilidade de que nada desabe, e leva isso a um ponto quase
+supersticioso: escora mal cortada é considerada tentativa de homicídio.
+
+**Arquitetura.** Casas de madeira sobre plataformas de escora, penduradas no terraço, o que é uma
+demonstração de confiança no próprio produto.
+
+**Relação com o reino.** ✦ Toda galeria de Rysengard é escorada com madeira daqui, o que faz da vila
+a mais respeitada e a menos visitada do reino.
+
+**Gente daqui.** ✦ **Mestre de escora Ulf Hald**, que reprova madeira com um golpe de martelo e um
+ouvido treinado.
+
+**Gente**
+
+- **Ulf Hald** *(Mestre de escora)*
+  *Aparência:* Cinquenta e cinco anos, alto e de mãos enormes, barba loura grisalha curta, casaco de
+    lã sobre camisa de trabalho, serragem constante no ombro e um martelo de cabo longo com que ele
+    bate na madeira e escuta.
+  *Jeito:* Reprova madeira com um golpe só e não aceita segunda opinião.
+  *O que faz:* Corta e prepara a escora de mina do reino inteiro, e a corda de cânhamo trançada que
+    Lampeja não dá conta de produzir.
+  *Gancho:* Ele reprovou um lote inteiro que já estava instalado, e ninguém retirou nada.
+
+**Núcleo**
+
+- **Serraria de Escoras** *(Ofício, Importante)*: ✦ Onde a tora vira escora dimensionada para cada
+  tipo de galeria. Cada peça é testada com um golpe de martelo e o mestre julga pelo som; peça
+  reprovada vira lenha na frente de todo mundo, para que ninguém tente reaproveitar.
+  *Quem responde:* ✦ **Mestre de escora Ulf Hald**, que reprova em média uma peça em sete e não
+    aceita recurso.
+  *Oferta:* Escora padrão 2 po; jogo para galeria nova 40 po; teste de escora trazida de fora 5 pp.
+
+**Arredores**
+
+- **Bosque Suspenso** *(Floresta, Relevante)*: ✦ A única mata de porte do reino, num terraço
+  abrigado do vento onde a árvore consegue crescer reta. É cortada em rodízio rigoroso, e uma árvore
+  derrubada fora da vez é considerada crime contra quem trabalha no fundo.
+  *Distância:* Quarenta minutos ao longo do terraço
+  *Quem responde:* ✦ **Ulf Hald**, que marca as árvores e mantém o registro de corte desde o avô.
+- **Calha de Descida** *(Obra, Comum)*: ✦ Uma calha de pedra encaixada na encosta por onde as toras
+  descem sozinhas até a estrada, seiscentos metros abaixo. Grita-se três vezes antes de soltar,
+  desde o ano em que dois homens morreram por causa de um grito só.
+  *Distância:* Começa na saída da serraria
+  *Quem responde:* ✦ **Calheira Vigga Hald**, filha do mestre, que dá os três gritos e cronometra a
+    descida.
+
+#### Galeria Mestra · *Distrito subterrâneo*
+
+**Região.** Primeiro nível dentro da montanha
+
+**População.** ~800
+
+**Origem.** ✦ O núcleo escavado da cidade, onde mora quem trabalha sem precisar sair.
+
+**Economia.** Extração, transporte em vagoneta e manutenção de galeria.
+
+**Cultura.** Cidade dentro da pedra, com ruas que são túneis e praças que são câmaras.
+
+**Arquitetura.** Galeria principal alargada até virar rua, com teto escorado por vigas de madeira de
+Escarpa, trilhos de vagoneta no chão e nichos residenciais escavados nas laterais.
+
+**Relação com o reino.** É o coração operacional do reino.
+
+**Gente daqui.** **Mestre de galeria Torv Rast**, irmão de Ynge, que administra o subterrâneo.
+
+**Gente**
+
+- **Torv Rast** *(Mestre de galeria)*
+  *Aparência:* Sessenta e três anos, largo e de andar arrastado, barba branca curta amarelada de
+    fumaça de lamparina, casaco de couro engordurado e um caderno de traçado enrolado que ele
+    carrega no cano da bota.
+  *Jeito:* Desenha o que está explicando no chão, com o pé, mesmo quando há papel na mão.
+  *O que faz:* Irmão de Ynge, administra o subterrâneo inteiro: vagonetas, escoramento, turnos e o
+    mapa das galerias que só existe completo na cabeça dele.
+  *Gancho:* Ele já mandou escorar duas vezes a parede que dá para a Galeria Selada, e não deixa
+    outro mestre chegar perto.
+
+**Núcleo**
+
+- **Praça de Pedra** *(Bairro, Relevante)*: ✦ Uma câmara do tamanho de uma praça, com teto de vinte
+  metros escorado por pilares deixados na rocha, onde a cidade subterrânea se encontra.
+  *Quem responde:* **Mestre de galeria Torv Rast**, irmão de Ynge, que administra o subterrâneo.
+
+#### Neve Fina · *Aldeia*
+
+**Região.** Terraço norte, exposto ao vento
+
+**População.** ~130
+
+**Origem.** ✦ Assentamento de quem cuida das trilhas de superfície no inverno.
+
+**Economia.** Desobstrução de trilha, sinalização e resgate leve.
+
+**Cultura.** Vivem no lugar mais frio do reino e reclamam menos que todo mundo.
+
+**Arquitetura.** Cabanas de pedra e turfa com teto baixo e entrada em túnel para escapar do vento,
+ligadas entre si por cordas fixas que servem de guia na nevasca.
+
+**Relação com o reino.** Mantém a comunicação entre as bocas de mina no inverno.
+
+**Gente daqui.** **Trilheira Ranka Vek**, prima da boqueira, que abre caminho de pá.
+
+**Gente**
+
+- **Ranka Vek** *(Trilheira)*
+  *Aparência:* Trinta e três anos, ágil e de rosto vermelho de frio, cabelo louro escuro sob gorro
+    duplo, casaco encerado, raquetes de neve amarradas às costas e uma vara de sondagem de avalanche
+    na mão.
+  *Jeito:* Sonda a neve à frente a cada dez passos e conta os passos em voz alta.
+  *O que faz:* Irmã do lamparineiro, mantém as trilhas abertas entre as bocas de mina e faz o
+    resgate leve quando alguém não chega.
+  *Gancho:* Ela sondou um trecho e achou vazio onde devia haver rocha.
+
+**Núcleo**
+
+- **Estacas de Trilha** *(Obra, Relevante)*: ✦ Estacas altas fincadas a cada dez passos ao longo das
+  trilhas, que continuam visíveis com dois metros de neve. Repõem-se todo outono.
+  *Quem responde:* **Trilheira Ranka Vek**, prima da boqueira, que abre caminho de pá.
+
+#### Fundo Molhado · *Aldeia*
+
+**Região.** Galeria de infiltração, nível médio
+
+**População.** ~110
+
+**Origem.** ✦ Ocupada por bombeiros de mina, que tiram a água das galerias.
+
+**Economia.** Bombeamento, drenagem e conserto de bomba.
+
+**Cultura.** Trabalham encharcados o ano inteiro e têm a maior taxa de doença do reino.
+
+**Arquitetura.** Câmaras escavadas com o chão em declive para escoamento, calhas de madeira em todas
+as paredes e bombas de balancim ocupando o centro de cada sala.
+
+**Relação com o reino.** Sem eles, metade das galerias inundaria em uma semana.
+
+**Gente daqui.** **Bombeira Ilda Hald**, filha do mestre de escora.
+
+**Gente**
+
+- **Ilda Hald** *(Bombeira de mina)*
+  *Aparência:* Quarenta e sete anos, forte e permanentemente encharcada, cabelo preso sob capuz de
+    oleado, mãos brancas e enrugadas de água e um jogo de chaves de bomba preso à cintura por
+    corrente.
+  *Jeito:* Escuta a bomba e diz o que está errado antes de abrir a tampa.
+  *O que faz:* Prima do mestre de escora, opera e conserta as bombas que impedem que metade das
+    galerias de Rysengard se torne lago.
+  *Gancho:* A vazão aumentou trinta por cento em dois meses e a fonte da água não está no mapa.
+
+**Núcleo**
+
+- **Bombas de Corrente** *(Obra, Relevante)*: ✦ Bombas de corrente e caçamba movidas a manivela em
+  turnos contínuos, que tiram a água das galerias fundas. Param uma hora por dia, para manutenção.
+  *Quem responde:* **Bombeira Ilda Hald**, filha do mestre de escora.
+
+#### Boca Sul · *Vila*
+
+**Região.** Encosta sul, boca de mina antiga
+
+**População.** ~350
+
+**Origem.** ✦ A segunda boca aberta do reino, ainda produtiva depois de duzentos anos.
+
+**Economia.** Extração de veio velho e reprocessamento de rejeito.
+
+**Cultura.** Vila conservadora que faz tudo como se fazia há dois séculos, e produz bem.
+
+**Arquitetura.** Boca de mina antiga com portal de pedra lavrada, e casas de pedra encostadas na
+encosta ao redor, todas com o mesmo telhado de laje.
+
+**Relação com o reino.** É o contraponto de Boca Nova, e as duas se detestam cordialmente.
+
+**Gente daqui.** **Mestre-de-veio Halgrim Rast**, o mais velho em atividade.
+
+**Gente**
+
+- **Halgrim Rast** *(Mestre-de-veio do veio velho)*
+  *Aparência:* Setenta e quatro anos, encurvado e de respiração curta, cabelo branco fino, capacete
+    de mineira remendado com arame e uma lamparina de pavio duplo que ele mantém acesa mesmo à luz
+    do dia.
+  *Jeito:* Chama o rejeito de minério e o minério de sorte.
+  *O que faz:* O mais velho mestre-de-veio em atividade, trabalha o veio velho e o reprocessamento
+    de rejeito, que é o que sobra quando o veio novo leva tudo.
+  *Gancho:* Ele acha rejeito bom demais no material que já passou pela Boca Nova.
+
+**Núcleo**
+
+- **Veio Velho** *(Mina, Relevante)*: ✦ O veio da segunda boca, trabalhado há duzentos anos e ainda
+  rendendo. Os mineiros dizem que veio velho é como amigo velho: rende pouco e nunca falha.
+  *Quem responde:* **Mestre-de-veio Halgrim Rast**, o mais velho em atividade.
+
+#### Pedra do Nome · *Santuário*
+
+**Região.** Terraço acima da cidade
+
+**População.** ~35
+
+**Origem.** ✦ Ermida de Örm onde se registram os nomes dos mortos da montanha.
+
+**Economia.** Culto, registro funerário e a talha de nomes em pedra.
+
+**Cultura.** Doze irmãs que talham nome em pedra e recitam a lista uma vez por ano.
+
+**Arquitetura.** Um terraço murado onde a parede inteira é feita de placas com nomes talhados, e uma
+casa de culto pequena de pedra nua no centro.
+
+**Relação com o reino.** Todo mineiro morto tem o nome aqui, e é daqui que saem os nomes
+emprestados.
+
+**Gente daqui.** **Irmã-mor Sigga Torhall**, das lamparinas, que serve nas duas casas.
+
+**Gente**
+
+- **Irmão Torv Fjunn** *(Talhador de nomes)*
+  *Aparência:* Cinquenta e nove anos, magro e de vista curta, óculos de aro de arame remendados,
+    hábito cinza sob avental de couro, mãos com pó de pedra nas rugas e um cinzel fino que ele afia
+    entre cada letra.
+  *Jeito:* Talha a data antes do nome, e diz que é para não errar a pessoa.
+  *O que faz:* Talha em pedra o nome de cada mineiro que não volta, registro que em Rysengard vale
+    mais que qualquer livro.
+  *Gancho:* Ele talhou um nome que a família nega ter perdido.
+
+**Núcleo**
+
+- **Muro dos Nomes** *(Memorial, Relevante)*: ✦ Um muro de pedra com quatro mil e duzentos nomes
+  talhados, um por mineiro que não voltou desde a fundação. Há espaço reservado para mais três mil.
+  *Quem responde:* **Irmã-mor Sigga Torhall**, das lamparinas, que serve nas duas casas.
+
+#### Vagoneta · *Aldeia*
+
+**Região.** Ao longo do trilho principal, meio caminho
+
+**População.** ~90
+
+**Origem.** ✦ Cresceu onde os trilhos de madeira exigem manutenção constante.
+
+**Economia.** Conserto de trilho, roda e vagoneta.
+
+**Cultura.** Aldeia inteira de carpinteiro e ferreiro, que trabalha deitada sob os vagões.
+
+**Arquitetura.** Barracões de conserto ao longo do trilho principal, com fossos de manutenção sob os
+trilhos e rodas de vagoneta empilhadas nas paredes externas.
+
+**Relação com o reino.** Se o trilho parar, a produção do reino para junto.
+
+**Gente daqui.** **Carpinteira Vigga Hald**, filha do mestre de escora.
+
+**Gente**
+
+- **Vigga Hald** *(Carpinteira de vagoneta)*
+  *Aparência:* Quarenta anos, atarracada e de mãos grossas, cabelo castanho curto cheio de serragem,
+    avental de carpinteira com bolso de pregos e um esquadro de madeira que ela usa para bater na
+    roda e ouvir.
+  *Jeito:* Bate na roda e diz quantos meses de vida ela ainda tem.
+  *O que faz:* Irmã da bombeira, conserta trilho, roda e vagoneta, o sistema circulatório inteiro
+    das minas do reino.
+  *Gancho:* Uma vagoneta voltou de uma galeria em que não há trilho instalado.
+
+**Núcleo**
+
+- **Oficina dos Trilhos** *(Oficina, Relevante)*: ✦ Onde se troca dormente, se aplaina trilho e se
+  conserta roda de vagoneta, tudo dentro da galeria, à luz de lamparina.
+  *Quem responde:* **Carpinteira Vigga Hald**, filha do mestre de escora.
+
+#### Gelo Alto · *Posto*
+
+**Região.** Passo da montanha, rumo a Chammonix
+
+**População.** ~45
+
+**Origem.** ✦ Posto de fronteira na Passagem do Minério.
+
+**Economia.** Guarda de passagem, abrigo e cobrança conjunta com Passo Fechado.
+
+**Cultura.** Cinco famílias que passam metade do ano isoladas e a outra metade recebendo caravanas.
+
+**Arquitetura.** Abrigo de pedra com teto abobadado para não acumular neve, corrente de passagem
+atravessando a trilha e um mastro com sino no alto.
+
+**Relação com o reino.** É a porta de Rysengard para o norte.
+
+**Gente daqui.** **Guardião de passo Ulf Rast**, sobrinho do mestre-de-veio.
+
+**Gente**
+
+- **Ulf Rast, o Guardião** *(Guardião de passo)*
+  *Aparência:* Quarenta e nove anos, enorme e de barba grisalha congelada, casaco de pele de urso,
+    botas com crampons fixos e uma corrente de passagem que ele estende e recolhe pessoalmente.
+  *Jeito:* Cobra a passagem em conjunto com Chammonix e faz questão de dizer o nome do outro
+    cobrador.
+  *O que faz:* Guarda o passo entre Rysengard e Chammonix, abriga quem não consegue atravessar e
+    divide o pedágio com Passo Fechado.
+  *Gancho:* Ele registrou passagens que o lado de Chammonix não registrou, três vezes no mesmo
+    inverno.
+
+**Núcleo**
+
+- **Abrigo do Passo** *(Abrigo, Relevante)*: ✦ Abrigo de pedra com lenha, comida seca e cobertor,
+  mantido para quem ficar preso no passo. Já salvou vinte e sete pessoas em quarenta anos.
+  *Quem responde:* **Guardião de passo Ulf Rast**, sobrinho do mestre-de-veio.
+
+#### Talho de Pedra · *Vila*
+
+**Região.** Pedreira a leste da cidade
+
+**População.** ~280
+
+**Origem.** ✦ Vila de canteiros que cortam a pedra de construção do reino e a pedra das comportas de
+Pótamis.
+
+**Economia.** Cantaria, laje e blocos de comporta.
+
+**Cultura.** Canteiros orgulhosos de que a Escada de Águas foi feita da pedra deles.
+
+**Arquitetura.** Casas construídas com os blocos rejeitados da própria pedreira, todas com cantos
+perfeitos e sobras de cantaria usadas como banco de rua.
+
+**Relação com o reino.** Exporta a única coisa de Rysengard que não é minério.
+
+**Gente daqui.** **Mestra canteira Berta Hald**, prima do mestre de escora.
+
+**Gente**
+
+- **Berta Hald** *(Mestra canteira)*
+  *Aparência:* Quarenta e sete anos, muito forte e de mãos quadradas, cabelo castanho grisalho preso
+    sob pano, pó de pedra nas dobras do pescoço e um esquadro de ferro pendurado nas costas por uma
+    tira.
+  *Jeito:* Passa a mão na pedra alheia sem pedir e diz de qual talho ela saiu.
+  *O que faz:* Prima do mestre de escora, corta cantaria, laje e os blocos de comporta que abastecem
+    meio continente.
+  *Gancho:* Ela reconheceu, num bloco chegado de fora, o corte de um cinzel que não é de Rysengard e
+    não é de canteiro nenhum que ela conheça.
+
+**Núcleo**
+
+- **Pedreira das Comportas** *(Pedreira, Relevante)*: ✦ De onde saiu a pedra das quatro comportas da
+  Escada de Águas, em Pótamis. Os blocos ainda são cortados na mesma medida, por encomenda.
+  *Quem responde:* **Mestra canteira Berta Hald**, prima do mestre de escora.
+
+#### Fumo Frio · *Aldeia*
+
+**Região.** Vale abrigado, abaixo da cidade
+
+**População.** ~150
+
+**Origem.** ✦ Onde se defuma e se estoca a comida do reino, aproveitando o frio constante.
+
+**Economia.** Defumação, estoque frio e cervejaria.
+
+**Cultura.** Aldeia que cheira a fumaça doce e é o lugar mais agradável de Rysengard.
+
+**Arquitetura.** Defumadouros de pedra com chaminé baixa, câmaras frias escavadas na encosta e casas
+com adega dupla, uma para carne e outra para cerveja.
+
+**Relação com o reino.** Guarda a comida que sustenta as galerias no inverno.
+
+**Gente daqui.** **Defumadora Halla Vek**, irmã da boqueira.
+
+**Gente**
+
+- **Halla Vek** *(Defumadora)*
+  *Aparência:* Cinquenta e um anos, roliça e de cheiro de fumaça permanente, cabelo grisalho sob
+    touca, avental de couro leve e um gancho de pendurar carne que ela leva na mão como bengala.
+  *Jeito:* Oferece um pedaço a todo visitante e observa a cara que ele faz.
+  *O que faz:* Prima do lamparineiro, defuma e estoca a carne que sustenta o reino no inverno, além
+    de fabricar a cerveja escura que os mineiros bebem no fim do turno.
+  *Gancho:* Um estoque inteiro do ano passado desapareceu da câmara fria e ninguém arrombou nada.
+
+**Núcleo**
+
+- **Câmaras Frias** *(Armazém, Relevante)*: ✦ Galerias rasas usadas como câmara fria natural, onde a
+  carne defumada e o queijo de Chammonix aguentam o inverno inteiro.
+  *Quem responde:* **Defumadora Halla Vek**, irmã da boqueira.
+
+#### Lampeja Alta · *Aldeia*
+
+**Região.** Terraço acima de Lampeja
+
+**População.** ~80
+
+**Origem.** ✦ Extensão de Lampeja para as famílias mais recentes.
+
+**Economia.** Fabricação de lamparina, pavio e o refino do óleo de Hikåån.
+
+**Cultura.** Todo mundo ali perdeu alguém e ninguém fala disso em voz alta.
+
+**Arquitetura.** Oficinas de teto alto para ventilar o vapor do refino, com tanques de óleo
+enterrados até a boca e casas afastadas por segurança.
+
+**Relação com o reino.** Refina o óleo que acende o reino.
+
+**Gente daqui.** **Refinador Ovin Vek, o Moço**, sobrinho do cordoeiro.
+
+**Gente**
+
+- **Ovin Vek, o Moço** *(Refinador de óleo)*
+  *Aparência:* Vinte e sete anos, magro e de olhos irritados de vapor, cabelo castanho claro preso
+    com fita, avental impermeável e as unhas manchadas de óleo de peixe que ele não consegue tirar.
+  *Jeito:* Diz o nome do pai antes do próprio ao se apresentar, e se irrita quando notam.
+  *O que faz:* Filho do mestre lamparineiro, refina o óleo pesado que vem de Hikåån e o transforma
+    no combustível de lamparina de mina.
+  *Gancho:* O óleo do último carregamento de Hikåån queima mais limpo do que devia, e ele quer saber
+    por quê.
+
+**Núcleo**
+
+- **Refinaria de Óleo** *(Ofício, Relevante)*: ✦ Onde o óleo bruto de peixe de Hikåån é filtrado e
+  clarificado para queimar sem fuligem nas galerias. Fuligem em galeria funda mata devagar.
+  *Quem responde:* **Refinador Ovin Vek, o Moço**, sobrinho do cordoeiro.
+
+#### Escada Longa · *Obra habitada*
+
+**Região.** Encosta oeste, ao longo da escadaria
+
+**População.** ~120
+
+**Origem.** ✦ Casas construídas ao longo da escadaria de mil degraus que liga a cidade às bocas
+altas.
+
+**Economia.** Carregamento a pé, hospedagem e conserto de calçado.
+
+**Cultura.** Gente com a perna mais forte do continente e o joelho mais arruinado.
+
+**Arquitetura.** Uma escadaria de pedra de mais de mil degraus com plataformas a cada cem, e casas
+construídas nas plataformas, penduradas na encosta.
+
+**Relação com o reino.** É a ligação vertical do reino antes das trilhas.
+
+**Gente daqui.** **Carregador-mor Frode Vek**, que sobe mil degraus carregado duas vezes ao dia.
+
+**Gente**
+
+- **Frode Vek** *(Carregador-mor)*
+  *Aparência:* Quarenta e três anos, tronco largo e pernas desproporcionalmente fortes, cabelo preto
+    curto, camisa aberta mesmo no frio, ombros com calo permanente de canga e sandálias que ele
+    conserta toda semana.
+  *Jeito:* Conta os degraus em voz alta na subida, sempre, e nunca erra o número.
+  *O que faz:* Comanda os carregadores a pé da escada que liga os níveis onde vagoneta não chega, e
+    hospeda quem não consegue subir de uma vez.
+  *Gancho:* O número de degraus que ele conta mudou depois de uma obra que ninguém autorizou.
+
+**Núcleo**
+
+- **Mil Degraus** *(Obra, Relevante)*: ✦ Uma escadaria de pedra de mil degraus contados, com
+  patamares de descanso a cada cem. Cada patamar tem um banco e o nome de quem o construiu.
+  *Quem responde:* **Carregador-mor Frode Vek**, que sobe mil degraus carregado duas vezes ao dia.
+
+#### Fenda Azul · *Aldeia*
+
+**Região.** Galeria com veio de mineral azul
+
+**População.** ~70
+
+**Origem.** ✦ Formada em torno de um veio de mineral azul que não serve para nada útil e é lindo.
+
+**Economia.** Extração de pigmento azul e pedra ornamental.
+
+**Cultura.** Aldeia pequena que vive de vender beleza num reino que só valoriza função.
+
+**Arquitetura.** Galerias com as paredes tingidas de azul pelo próprio mineral, e casas na boca da
+fenda com portas pintadas da mesma cor, por orgulho.
+
+**Relação com o reino.** Vende para Zigwa, que faz tinta, e para Doherimm, que lapida.
+
+**Gente daqui.** **Mineira Nissa Rast**, que extrai pouco e escolhe bem.
+
+**Gente**
+
+- **Nissa Rast** *(Mineira de pigmento)*
+  *Aparência:* Trinta e oito anos, magra e com as mãos e os antebraços tingidos de azul que não sai,
+    cabelo preto preso sob pano azul, roupa de mina manchada e um saquinho de pigmento moído que ela
+    carrega para mostrar a cor.
+  *Jeito:* Mostra o azul contra a luz antes de dizer o preço, e o preço muda com a luz.
+  *O que faz:* Irmã do mestre-de-veio do veio velho, extrai o pigmento azul e a pedra ornamental que
+    Rysengard vende para os pintores e vidreiros do continente.
+  *Gancho:* Um veio de azul apareceu onde a rocha não devia comportar pigmento nenhum.
+
+**Núcleo**
+
+- **Veio de Pigmento** *(Mina, Relevante)*: ✦ Um veio de mineral azul intenso, moído e vendido como
+  pigmento. É o único produto de Rysengard comprado por beleza, e o reino tem certo constrangimento
+  com isso.
+  *Quem responde:* **Mineira Nissa Rast**, que extrai pouco e escolhe bem.
+
+#### Bocarra · *Distrito de minas*
+
+**Região.** Conjunto de bocas menores, ao norte
+
+**População.** ~400
+
+**Origem.** ✦ Cinco bocas pequenas trabalhadas por famílias independentes.
+
+**Economia.** Extração familiar, sem mestre-de-veio nomeado.
+
+**Cultura.** Os únicos mineiros do reino que trabalham por conta própria, o que a Casa das Galerias
+tolera com má vontade.
+
+**Arquitetura.** Um conjunto de bocas menores sem portal nenhum, cada família com a sua, e casas de
+pedra seca dispostas em cinco grupos que não se misturam.
+
+**Relação com o reino.** Produz pouco e vende direto, sem passar pela cidade.
+
+**Gente daqui.** **Mineira Ranka Torhall**, prima de Sigga, que fala pelas cinco famílias.
+
+**Gente**
+
+- **Ranka Torhall** *(Voz das cinco famílias)*
+  *Aparência:* Quarenta anos, forte e baixa, cabelo ruivo escuro preso com tira de couro, pó de
+    pedra permanente na dobra do pescoço e um capacete de mineira que ela apoia no quadril como quem
+    apoia uma criança.
+  *Jeito:* Fala por cinco famílias e sempre no plural, mesmo quando a opinião é só dela.
+  *O que faz:* Prima de Sigga, é quem negocia por Bocarra com a capital, já que o distrito nunca
+    aceitou mestre-de-veio nomeado de fora.
+  *Gancho:* As cinco famílias não se reúnem há dois anos, e Ranka continua falando por todas.
+
+**Núcleo**
+
+- **Cinco Bocas** *(Mina, Relevante)*: ✦ Cinco galerias pequenas trabalhadas por famílias
+  independentes, sem mestre-de-veio nomeado. É a única brecha no sistema de Rysengard.
+  *Quem responde:* **Mineira Ranka Torhall**, prima de Sigga, que fala pelas cinco famílias.
+
+#### Pouso de Trenó · *Posto*
+
+**Região.** Início da Descida do Bruto
+
+**População.** ~60
+
+**Origem.** ✦ Onde os trenós de carga são carregados e conferidos antes da descida.
+
+**Economia.** Carregamento, conferência e conserto de patim.
+
+**Cultura.** Trabalho perigoso e bem pago: trenó carregado descontrolado mata todo mundo pela
+frente.
+
+**Arquitetura.** Um pátio nivelado no alto da descida, com galpão de trenós, oficina de patins e um
+muro de contenção de neve do lado do vento.
+
+**Relação com o reino.** É o começo da estrada que alimenta Ambare.
+
+**Gente daqui.** **Condutor-mor Frode Rast**, que perdeu um braço e continua conduzindo.
+
+**Gente**
+
+- **Frode Rast** *(Condutor-mor de trenó)*
+  *Aparência:* Quarenta e seis anos, atarracado e de rosto vermelho de vento, barba loura curta,
+    capote de pele com capuz forrado e um patim de trenó sobressalente amarrado às costas.
+  *Jeito:* Confere a carga do trenó alheio sem pedir licença e desamarra o que estiver mal preso.
+  *O que faz:* Primo do carregador-mor, comanda o carregamento e a conferência dos trenós que descem
+    o minério no inverno.
+  *Gancho:* Um trenó chegou ao pouso com a carga certa e sem condutor.
+
+**Núcleo**
+
+- **Rampa de Carga** *(Obra, Relevante)*: ✦ Uma rampa de pedra onde os trenós são carregados no
+  nível certo. Carga alta demais tomba na primeira curva, e a marca das que tombaram está no
+  barranco.
+  *Quem responde:* **Condutor-mor Frode Rast**, que perdeu um braço e continua conduzindo.
+
+#### Silêncio · *Aldeia*
+
+**Região.** Galeria isolada, nível fundo
+
+**População.** ~40
+
+**Origem.** ✦ Assentamento de mineiros que trabalham a frente mais próxima da Galeria Selada.
+
+**Economia.** Extração e vigilância da parede selada.
+
+**Cultura.** Quarenta pessoas que trabalham a duzentos metros de uma parede que bate, e não
+comentam.
+
+**Arquitetura.** Uma única galeria reta terminada numa parede de pedra e cera, com nichos de moradia
+escavados a cinquenta passos da parede e nem um degrau mais perto.
+
+**Relação com o reino.** É quem ouve as batidas de perto.
+
+**Gente daqui.** **Mestre de frente Ynge Rast**, que assumiu pessoalmente esta frente.
+
+**Gente**
+
+- **Torva Fjunn** *(Vigia da parede selada)*
+  *Aparência:* Trinta e cinco anos, magra e de olhos fundos, cabelo castanho preso sob capuz, casaco
+    de lã grossa mesmo dentro da galeria e uma lamparina que ela mantém a três passos exatos da
+    parede selada, nunca mais perto.
+  *Jeito:* Cumpre turno em silêncio absoluto e recusa companhia na frente.
+  *O que faz:* Faz a vigília permanente da parede fechada com pedra e cera há oito gerações, encargo
+    que a aldeia inteira existe para sustentar.
+  *Gancho:* Ela anotou, três vezes este ano, que a cera está mais macia do que devia.
+
+**Núcleo**
+
+- **Frente Próxima** *(Mina, Relevante)*: ✦ A frente de extração mais próxima da Galeria Selada. Os
+  mineiros trabalham com uma regra: se as batidas mudarem de cadência, sobe todo mundo, sem
+  discussão.
+  *Quem responde:* **Mestre de frente Ynge Rast**, que assumiu pessoalmente esta frente.
+
 #### Estradas e rotas
 
 - **Subida das Bocas** *(Trilha de montanha)*: ✦ Três horas de subida com corda fixa nos dois
@@ -918,6 +3852,16 @@ perdeu o pai, o irmão e um filho na mesma galeria.
   depois, e é a única estrada de Rysengard larga o bastante para duas carroças.
   *Liga:* Rysengard à fronteira de Ambare
   *Perigo:* Moderado: avalanche em dois trechos marcados com estacas vermelhas.
+- **Galeria Mestra** *(Via subterrânea)*: ✦ Quatro horas de galeria escorada, iluminada por
+  lamparina fixa a cada cinquenta passos, com trilho de madeira para vagoneta. É a única via de
+  Aedros que nunca vê o céu, e é percorrida por gente que decorou cada curva.
+  *Liga:* Rysengard a Fundo Cego, por dentro da montanha
+  *Perigo:* Moderado: infiltração em dois trechos, e a regra é não parar embaixo de escora molhada.
+- **Caminho das Escoras** *(Trilha de carga)*: ✦ Trilha larga o bastante para arrastar tora, com
+  trecho de rampa onde a madeira desce por gravidade em calha de pedra. Ouve-se a tora descendo de
+  longe, e o costume manda gritar antes de soltar.
+  *Liga:* Escarpa a Rysengard e às bocas de galeria
+  *Perigo:* Alto durante a descida de tora. Já matou dois, e desde então grita-se três vezes.
 
 **Ganchos em aberto**
 
@@ -965,23 +3909,35 @@ constrói para cima, se constrói para o lado.
 
 **Gente daqui.** **Nilde Ravo**, escrivã do silo; **Bento Sarto**, druida do Altar sem Teto.
 
+**Gente**
+
+- **Coleta Ruiz** *(Semeadeira-mor)*
+  *Aparência:* Quarenta e seis anos, alta e de passada larga, cabelo castanho escuro preso com um
+    cordão de sementes, camisa de linho grosso desbotada e um saco de semeadura cruzado ao peito que
+    ela usa mesmo fora da estação.
+  *Jeito:* Anda pelo campo contando passos em voz baixa e perde o fio da conversa no meio.
+  *O que faz:* Decide a ordem de semeadura das terras da capital, o que na prática marca o começo do
+    ano agrícola do maior produtor de grão de Aedros.
+  *Gancho:* Ela atrasou a semeadura em nove dias sem justificar, e o silo já perguntou duas vezes.
+- **Amélia Corte** *(A mais velha das doze casas)*
+  *Aparência:* Setenta e nove anos, minúscula e encurvada, cabelo branco fino sob touca de linho,
+    vestido preto de missa usado todo dia e um bastão de espinheiro que ela bate no chão para pedir
+    silêncio, e consegue.
+  *Jeito:* Chama todo mundo abaixo de cinquenta anos de menino, inclusive a escrivã do silo.
+  *O que faz:* Fala pelas doze casas fundadoras nas assembleias do Silo Comum, e o voto que ela
+    anuncia costuma já estar decidido antes da reunião.
+  *Gancho:* Ela vem defendendo uma família que não é das doze, e ninguém entende por quê.
+
 **Núcleo**
 
-- **Silo Comum** *(Instituição)*: Guarda a reserva do reino e mede o voto de cada família. Quem mexe
-  no silo mexe na política. ✦
+- **Silo Comum** *(Instituição, Importante)*: Guarda a reserva do reino e mede o voto de cada
+  família. Quem mexe no silo mexe na política. ✦
   *Quem responde:* ✦ **Escrivã Nilde Ravo**, que não vota e por isso é a única em quem todos confiam
     para contar.
-- **O Altar sem Teto** *(Templo)*: Duas pedras, uma voltada ao nascente e outra à sombra: Solaris e
-  Tyriër dividem o mesmo chão. ✦
+- **O Altar sem Teto** *(Templo, Relevante)*: Duas pedras, uma voltada ao nascente e outra à sombra:
+  Solaris e Tyriër dividem o mesmo chão. ✦
   *Quem responde:* ✦ **Druida Bento Sarto**, que celebra ao nascente e à sombra no mesmo dia e não
     aceita oferenda que não tenha sido plantada por quem oferece.
-- **Hollowfield** *(Vila)*: Vilarejo cercado de trigo e milho, névoa leve, vento nos talos e um sol
-  que nunca se completa: é sempre entardecer. Cenário de *Ecos no Milharal*, onde o grupo procurou
-  **Kael** e enfrentou o **Espantalho da Colheita**. ✦ Num reino que cultua Solaris e Tyriër ao ar
-  livre, aqui o sol parou no meio do caminho e o espírito da colheita azedou. As portas continuam
-  destrancadas, como manda o costume, e é isso que assusta quem chega.
-  *Quem responde:* ✦ **Odilo Vasque**, taverneiro do Espantalho, virou o responsável de fato pela
-    vila depois que o entardecer parou: é ele que conta a cabeça de todo mundo ao anoitecer.
 - **Casa da Safra** *(Prédio público, Importante)*: ✦ Onde a assembleia se reúne: um galpão sem
   paredes, com bancos em círculo e o registro de entregas pendurado à vista de todos. O voto de cada
   família é lido em voz alta junto com o peso que ela entregou, e não há como fingir o que se
@@ -1044,8 +4000,26 @@ todos os lados.
 
 **Relação com o reino.** A cidade manda emissário duas vezes por ano e não gosta de dormir lá.
 
+**Nas sessões.** Vilarejo cercado de trigo e milho, névoa leve, vento nos talos e um sol que nunca
+se completa: é sempre entardecer. Cenário de *Ecos no Milharal*, onde o grupo procurou **Kael** e
+enfrentou o **Espantalho da Colheita**. ✦ Num reino que cultua Solaris e Tyriër ao ar livre, aqui o
+sol parou no meio do caminho e o espírito da colheita azedou. As portas continuam destrancadas, como
+manda o costume, e é isso que assusta quem chega.
+
 **Gente daqui.** **Odilo Vasque**, taverneiro que virou a autoridade de fato; **Amélia Corte**, a
 mais velha das doze casas.
+
+**Gente**
+
+- **Odilo Vasque** *(Taverneiro do Espantalho)*
+  *Aparência:* Quarenta e nove anos, atarracado e de olheiras profundas, cabelo castanho grisalho
+    desgrenhado, avental de taverna que ele já não lava, e uma lista de nomes pregada atrás do
+    balcão que ele risca e reescreve todo anoitecer.
+  *Jeito:* Conta a cabeça de todo mundo ao anoitecer, em voz alta, e ninguém mais acha isso
+    estranho.
+  *O que faz:* Virou a autoridade de fato de Hollowfield depois que o entardecer parou, e é ele quem
+    sabe quem ainda está na vila.
+  *Gancho:* A lista dele tem um nome a mais do que a vila tem gente, e está lá há semanas.
 
 **Núcleo**
 
@@ -1115,6 +4089,26 @@ todo ano perde.
 **Gente daqui.** ✦ **Ponteira Dorva Milh**, que administra a travessia e o peso; **Sá Camp**, dono
 da casa de jogo, ex-carroceiro sem uma perna.
 
+**Gente**
+
+- **Dorva Milh** *(Ponteira do vau)*
+  *Aparência:* Quarenta e quatro anos, alta e larga, cabelo preto preso com um lenço amarelo, casaco
+    de couro engordurado, botas até o joelho sempre molhadas e uma balança de carroça de braço longo
+    atrás dela.
+  *Jeito:* Pesa a carroça na frente do dono e anuncia o número antes que ele fale.
+  *O que faz:* Administra a travessia e a pesagem do grão que segue de Ager para Gawic, o que faz
+    dela o gargalo de toda a exportação do reino.
+  *Gancho:* Ela deixou passar três carroças sem pesar na mesma noite, e a balança estava
+    funcionando.
+- **Sá Camp** *(Dono da casa de jogo)*
+  *Aparência:* Cinquenta e seis anos, magro, sem a perna esquerda abaixo do joelho, muleta de
+    madeira polida pelo uso, colete de veludo desbotado e um copo de dados de couro que ele bate na
+    mesa como quem chama à ordem.
+  *Jeito:* Conta a história de como perdeu a perna de três maneiras diferentes, conforme o público.
+  *O que faz:* Ex-carroceiro, abriu a casa de jogo onde os carroceiros esperam a vez da travessia, e
+    ouve tudo que se diz nela.
+  *Gancho:* Ele sabe qual carroceiro ganhou dinheiro demais no mês passado e de quem.
+
 **Núcleo**
 
 - **Ponte de Pedra do Vau** *(Ponte, Importante)*: ✦ Três arcos largos sobre o rio, construídos há
@@ -1173,6 +4167,26 @@ de Santa Espiga a comunidade mais nervosa do reino em ano de seca.
 **Gente daqui.** ✦ **Druidesa Ilma Sarto**, irmã do druida da cidade e mais popular que ele; **Cego
 Aurel**, que aluga leiras a romeiros e sabe o nome de todos que passaram em vinte anos.
 
+**Gente**
+
+- **Ilma Sarto** *(Druidesa das ofertas)*
+  *Aparência:* Cinquenta e três anos, alta e de pés descalços em qualquer estação, cabelo castanho
+    grisalho solto com espigas secas trançadas nele, túnica de linho cru e as unhas com terra que
+    ela não limpa por princípio.
+  *Jeito:* Recusa oferta cultivada fora da aldeia e explica por quê todas as vezes, com paciência.
+  *O que faz:* Cultiva e certifica o que pode ser oferecido no Altar sem Teto, já que a oferta
+    precisa ter sido plantada com a mão que a oferece.
+  *Gancho:* Chegou-lhe uma oferta plantada em Hollowfield, e ela não sabe se aceita.
+- **Cego Aurel** *(Hospedeiro de romeiros)*
+  *Aparência:* Sessenta e sete anos, cego dos dois olhos desde menino, magro e de andar seguro
+    dentro da aldeia, cabelo branco cortado curto, avental limpo e um bordão liso que ele quase não
+    usa em casa.
+  *Jeito:* Reconhece o romeiro pela pisada e o chama pelo nome antes que ele fale.
+  *O que faz:* Hospeda quem sobe ao Altar e conhece, por hábito de quarenta anos, quem vem todo ano
+    e quem veio uma vez só.
+  *Gancho:* Alguém subiu ao Altar em três anos seguidos com uma pisada que ele nunca conseguiu
+    identificar.
+
 **Núcleo**
 
 - **Campo dos Quatro Dias** *(Local de festa, Comum)*: ✦ O campo comum no meio do círculo de casas,
@@ -1192,6 +4206,690 @@ Aurel**, que aluga leiras a romeiros e sabe o nome de todos que passaram em vint
     plantou nelas em vinte anos.
   *Oferta:* Leira por temporada 2 po; cuidado da leira na ausência do romeiro 1 po; semente inclusa.
 
+#### Palha Alta · *Vila*
+
+**Região.** Nordeste, na divisa com Lantbruk
+
+**População.** ~650
+
+**Origem.** ✦ Fundada por famílias que trocavam palha por gado com os vaqueiros da divisa, e
+acabaram vivendo disso.
+
+**Economia.** ✦ Palha, forragem e engorda de gado alheio: recebem rês magra de Lantbruk, devolvem
+gorda e ficam com parte.
+
+**Cultura.** ✦ Vila de fronteira que fala com sotaque dos dois lados e é acusada de traição pelos
+dois. Come carne com mais frequência que o resto de Ager, o que é um escândalo local.
+
+**Arquitetura.** Casas de adobe com currais anexos, e medas de palha do tamanho de casas espalhadas
+pelo campo.
+
+**Relação com o reino.** ✦ É a costura entre o eixo do grão e o eixo do gado, e nenhum dos dois
+reinos a reconhece como sua de verdade.
+
+**Gente daqui.** ✦ **Engordador Simão Ravo**, primo distante da escrivã, que devolve rês trinta por
+cento mais pesada e cobra caro por isso.
+
+**Gente**
+
+- **Simão Ravo** *(Engordador)*
+  *Aparência:* Cinquenta e um anos, gordo e de riso curto, cabelo castanho ralo penteado sobre a
+    calva, camisa de linho boa sob colete de couro e uma vara de medir costela que ele encosta na
+    rês antes de aceitar o negócio.
+  *Jeito:* Devolve a rês trinta por cento mais pesada e cobra como se fosse quarenta.
+  *O que faz:* Primo distante da escrivã, recebe rês magra de Lantbruk, engorda com palha e forragem
+    de Ager e devolve gorda, ficando com parte.
+  *Gancho:* Um lote inteiro voltou mais leve do que chegou e ele pagou a diferença do próprio bolso,
+    calado.
+
+**Núcleo**
+
+- **Currais de Engorda** *(Recurso, Importante)*: ✦ Onde a rês magra de Lantbruk é engordada com
+  palha e grão de Ager e devolvida trinta por cento mais pesada. É um negócio que os dois reinos
+  consideram menor e que sustenta uma vila inteira com folga.
+  *Quem responde:* ✦ **Engordador Simão Ravo**, que cobra por arroba ganha e não por cabeça, o que é
+    a razão do lucro.
+  *Oferta:* Engorda por cabeça 3 po a temporada; compra de rês pronta 20 po.
+
+**Arredores**
+
+- **Medas do Campo** *(Recurso, Comum)*: ✦ Montes de palha do tamanho de casas, empilhados com uma
+  técnica que impede a chuva de entrar e que a vila leva a sério como arte. Uma meda mal feita
+  apodrece por dentro e só se descobre no inverno, quando já não há o que fazer.
+  *Distância:* Espalhadas até uma hora a pé
+  *Quem responde:* ✦ **Medeira Rosa Ravo**, mulher do engordador, que empilha e ensina, e cuja meda
+    nunca apodreceu.
+- **Marcos de Duas Cores** *(Marco, Comum)*: ✦ Os marcos da divisa com Lantbruk, caiados de branco
+  pelo lado de Ager e de ocre pelo lado de Lantbruk, sem que jamais tenha havido acordo sobre a cor.
+  Repintam-se mutuamente todo ano, e ninguém considera isso hostilidade.
+  *Distância:* Ao longo da divisa, meia hora ao norte
+  *Quem responde:* ✦ **Simão Ravo** de um lado e **Halvar Ost**, o vaqueiro-mor, do outro. Os dois
+    se encontram uma vez por ano e bebem juntos.
+
+#### Fonte do Trigo · *Aldeia*
+
+**Região.** Oeste, na nascente que irriga a planície
+
+**População.** ~170
+
+**Origem.** ✦ Formou-se em volta da nascente que alimenta os canais de irrigação da planície
+central.
+
+**Economia.** ✦ Manutenção de canais, moagem pequena e o cultivo de hortaliça, raro em Ager.
+
+**Cultura.** ✦ Aldeia de gente que passa o dia com pá na mão limpando vala, e que se considera a
+mais importante do reino sem nunca ser ouvida na assembleia.
+
+**Arquitetura.** Casas ao longo do canal principal, todas com uma comporta particular numerada.
+
+**Relação com o reino.** ✦ Sem a manutenção dos canais, metade da planície de Ager vira sequeiro em
+três anos.
+
+**Gente daqui.** ✦ **Valeira-mor Dita Sarto**, sobrinha do druida, que conhece cada metro de canal e
+a inclinação de cada trecho.
+
+**Gente**
+
+- **Dita Sarto** *(Valeira-mor)*
+  *Aparência:* Quarenta e seis anos, baixa e forte, cabelo preto preso com um pano molhado, saia
+    arregaçada e presa no cinto, pernas sempre enlameadas e uma enxada de vala de cabo curto que ela
+    carrega no ombro.
+  *Jeito:* Abre e fecha os portelos na ordem que decidiu no ano anterior e não aceita pressa.
+  *O que faz:* Mantém os canais e decide a ordem de rega, o que num reino de grão significa decidir
+    quem colhe primeiro.
+  *Gancho:* Uma horta que não está na ordem vem recebendo água, e ela sabe qual.
+
+**Núcleo**
+
+- **Comportas Numeradas** *(Obra, Relevante)*: ✦ Cada casa da aldeia tem uma comporta particular
+  numerada no canal, e a ordem de abertura é decidida em reunião. É o sistema mais burocrático de
+  Ager e o único que a assembleia de safra não controla.
+  *Quem responde:* ✦ **Dita Sarto**, que abre e fecha na ordem e já processou o próprio irmão por
+    abrir fora de hora.
+  *Oferta:* Direito de rega por temporada, decidido em reunião e não vendido.
+- **Horta Cerrada** *(Recurso, Comum)*: ✦ A única produção de hortaliça em escala do reino do grão,
+  possível porque aqui há água o ano inteiro. Abastece a cidade e é vendida cara, o que a aldeia
+  considera justiça histórica.
+  *Quem responde:* ✦ **Horteleira Bela Sarto**, irmã da valeira, que cultiva doze variedades e
+    discute com a irmã sobre cota de água todo verão.
+
+**Arredores**
+
+- **Nascente Mãe** *(Local natural, Importante)*: ✦ A nascente que alimenta o Canal Mestre e, por
+  ele, metade da planície. Brota entre pedras num bosquete que a aldeia mantém intocado, e há uma
+  regra antiga de que ninguém entra ali calçado.
+  *Distância:* Dez minutos acima da aldeia
+  *Quem responde:* ✦ **Valeira-mor Dita Sarto**, sobrinha do druida, que faz a limpeza do bosquete
+    sozinha, descalça, duas vezes por ano.
+
+#### Eira Grande · *Vila*
+
+**Região.** Planície central, uma hora da cidade
+
+**População.** ~700
+
+**Origem.** ✦ Nasceu como eira comunal onde o trigo de doze famílias era debulhado.
+
+**Economia.** Debulha, ventilação de grão e armazenagem de curto prazo.
+
+**Cultura.** Trabalha-se quinze dias por ano em ritmo insano e o resto do ano quase nada.
+
+**Arquitetura.** Uma eira circular de pedra no centro e casas de taipa caiada em anel ao redor dela,
+todas com a porta virada para a eira e nenhuma com porta para fora.
+
+**Relação com o reino.** É onde o grão de Ager deixa de ser espiga.
+
+**Gente daqui.** **Eireira Nita Ravo**, prima da escrivã, que comanda a debulha.
+
+**Gente**
+
+- **Nita Ravo** *(Eireira-mor)*
+  *Aparência:* Quarenta e nove anos, robusta, voz rouca de tanto gritar na debulha, cabelo castanho
+    preso sob lenço branco, saia arregaçada presa no cinto e palha grudada nela inteira entre junho
+    e julho.
+  *Jeito:* Grita o dia inteiro na colheita e sussurra no resto do ano.
+  *O que faz:* Comanda a debulha de doze famílias e decide a ordem, o que a torna a mulher mais
+    bajulada de Ager entre junho e julho.
+  *Gancho:* Ela adiantou a vez de uma família em troca de silêncio sobre algo, e não dorme bem desde
+    então.
+- **Boi Velho Sereno** *(Boi de eira)*
+  *Aparência:* Boi malhado de pelo desbotado, quase vinte anos, chifre esquerdo lascado na ponta,
+    joelhos inchados e um andar tão regular que a vila ajusta o passo por ele.
+  *Jeito:* Anda em círculo há dezenove anos e conhece o ritmo melhor que os homens.
+  *O que faz:* É o animal mais famoso do reino: quando ele para, a debulha para, porque os outros
+    bois seguem o passo dele.
+  *Gancho:* Ele está velho, e ninguém em Eira Grande quer pensar no próximo ano.
+
+**Núcleo**
+
+- **Eira de Pedra** *(Obra, Relevante)*: ✦ Um círculo de pedra lisa de quarenta passos, onde o trigo
+  é debulhado por pisoteio de bois em roda. Foi assentada há duzentos anos e nunca precisou de
+  conserto.
+  *Quem responde:* **Eireira Nita Ravo**, prima da escrivã, que comanda a debulha.
+
+#### Cerca Baixa · *Aldeia*
+
+**Região.** Sudeste, na divisa com Gawic
+
+**População.** ~180
+
+**Origem.** ✦ Fundada por famílias que preferiram terra ruim a imposto alto.
+
+**Economia.** Feijão, abóbora e o comércio de fronteira sem alfândega.
+
+**Cultura.** Aldeia que atravessa mercadoria por dentro das cercas e chama isso de vizinhança.
+
+**Arquitetura.** Casas de adobe com telhado de palha, separadas por cercas vivas baixas que dão nome
+à aldeia e que ninguém em cinquenta anos levantou mais que a cintura.
+
+**Relação com o reino.** É a brecha que a alfândega de Chave do Sul não consegue fechar.
+
+**Gente daqui.** **Lavrador Simão Cerco**, que conhece cada buraco de cerca da fronteira.
+
+**Gente**
+
+- **Simão Cerco** *(Lavrador e contrabandista)*
+  *Aparência:* Cinquenta e dois anos, magro e curvado, chapéu de palha esfiapado, camisa aberta
+    sobre o peito queimado de sol e um sorriso de quem já resolveu o seu problema antes de você
+    contar.
+  *Jeito:* Nunca nega um favor e nunca faz nada de graça.
+  *O que faz:* Atravessa mercadoria pela fronteira sem passar pela alfândega de Gawic, com uma rede
+    de vizinhos que ele chama de família.
+  *Gancho:* A alfandegária-mor Corina Sant sabe o nome dele e não tem prova nenhuma.
+- **Menina Rita** *(Batedora)*
+  *Aparência:* Doze anos, franzina e de pernas compridas, cabelo castanho cortado curto por
+    praticidade, joelhos permanentemente ralados e um apito de barro pendurado no pescoço por um
+    barbante.
+  *Jeito:* Doze anos, corre mais rápido que qualquer guarda a cavalo.
+  *O que faz:* Avisa a aldeia quando vê patrulha, e é paga em doce e em respeito.
+  *Gancho:* Ela viu algo na fronteira que não era guarda nem contrabandista, e ninguém acreditou
+    nela.
+
+**Núcleo**
+
+- **Cercas Furadas** *(Local clandestino, Relevante)*: ✦ Uma linha de cercas de espinho com
+  passagens abertas que se fecham e reabrem conforme a fiscalização. Todo mundo em Cerca Baixa sabe
+  onde estão.
+  *Quem responde:* **Lavrador Simão Cerco**, que conhece cada buraco de cerca da fronteira.
+
+#### Fundo de Poço · *Aldeia*
+
+**Região.** Oeste, área de poços rasos
+
+**População.** ~160
+
+**Origem.** ✦ Onde se cavam os poços que irrigam as leiras mais distantes do canal.
+
+**Economia.** Escavação de poço, bomba de balde e a fabricação de corda de sisal.
+
+**Cultura.** Poceiros que descem trinta metros de corda e consideram isso trabalho comum.
+
+**Arquitetura.** Casas dispostas em anel largo em volta dos poços, com roldanas de madeira em cada
+boca e cordas de sisal secando esticadas entre as fachadas.
+
+**Relação com o reino.** Leva água aonde o Canal Mestre não chega.
+
+**Gente daqui.** **Poceira Dalva Sarto**, sobrinha da valeira, que cava e desce ela mesma.
+
+**Gente**
+
+- **Dalva Sarto** *(Poceira)*
+  *Aparência:* Trinta e cinco anos, pequena e nervosa, cabelo preto trançado bem apertado, mãos
+    calejadas de corda e uma corda fina enrolada da cintura ao ombro que ela quase nunca tira.
+  *Jeito:* Desce em qualquer poço sem hesitar e tem pavor de altura.
+  *O que faz:* Cava e limpa poço no reino inteiro, e é chamada quando um poço 'vira', o que ela diz
+    que é sempre culpa de gente e nunca da terra.
+  *Gancho:* Ela encontrou uma câmara escavada no fundo de um poço velho e tapou sem contar a
+    ninguém.
+- **Velho Cordeiro** *(Cordoeiro)*
+  *Aparência:* Setenta e três anos, magro, barba branca comprida e amarelada de fumo, dedos
+    deformados de trançar sisal e um cordão de contas de madeira no pulso esquerdo.
+  *Jeito:* Trança corda de sisal e reza em voz alta enquanto trança.
+  *O que faz:* Faz a corda de todo poço da região e garante cada uma pessoalmente: se a corda dele
+    arrebentar, ele mesmo desce atrás.
+  *Gancho:* Nunca arrebentou uma. Ele acha que é a reza; a filha acha que é o sisal.
+
+**Núcleo**
+
+- **Poços Gêmeos** *(Recurso, Relevante)*: ✦ Dois poços cavados a dez passos um do outro, um doce e
+  outro salobro, sem que ninguém saiba explicar por quê. O salobro serve para o gado.
+  *Quem responde:* **Poceira Dalva Sarto**, sobrinha da valeira, que cava e desce ela mesma.
+
+#### Trigal Alto · *Vila*
+
+**Região.** Norte, terraços de encosta suave
+
+**População.** ~550
+
+**Origem.** ✦ Fundada quando descobriram que o trigo de encosta amadurece antes e alcança preço
+melhor.
+
+**Economia.** Trigo precoce, vendido três semanas antes do resto do reino.
+
+**Cultura.** Vila competitiva e mal-humorada, que vive de chegar primeiro ao mercado.
+
+**Arquitetura.** Casas de pedra clara em terraços escalonados, uma acima da outra, com eiras
+particulares em telhado plano onde o grão precoce seca primeiro.
+
+**Relação com o reino.** Ganha bem e é acusada de furar a fila da colheita.
+
+**Gente daqui.** **Lavradora Rita Malh**, prima do prefeito de Malhada, em Eilimoor.
+
+**Gente**
+
+- **Rita Malh** *(Lavradora-mor)*
+  *Aparência:* Quarenta e um anos, alta, cabelo louro-escuro em coque prático, blusa de linho boa
+    demais para o campo, botas de montaria e um ábaco pequeno de madeira no bolso do avental.
+  *Jeito:* Fala rápido, calcula preço de cabeça e nunca perdeu prazo.
+  *O que faz:* Vende o trigo precoce direto a Gawic, antes de a safra geral chegar, e por isso é
+    chamada de gananciosa pela assembleia de safra.
+  *Gancho:* Ela tem parentes em Malhada, no reino de Eilimoor, e há quem diga que o trigo dela cruza
+    a fronteira nos dois sentidos.
+
+**Núcleo**
+
+- **Terraços do Sol** *(Recurso, Relevante)*: ✦ Terraços virados ao nascente onde o trigo amadurece
+  três semanas antes do resto da planície. É a vantagem inteira da vila, e ela a defende com unhas.
+  *Quem responde:* **Lavradora Rita Malh**, prima do prefeito de Malhada, em Eilimoor.
+
+#### Casa dos Bois · *Aldeia*
+
+**Região.** Centro-sul, junto às pastagens de tração
+
+**População.** ~200
+
+**Origem.** ✦ Onde se criam e se treinam os bois de tração da planície inteira.
+
+**Economia.** Cria e adestramento de boi de arado e de eira.
+
+**Cultura.** Gente que trata boi por nome e gente por apelido.
+
+**Arquitetura.** Currais enormes de muro de pedra e casas pequenas, na proporção invertida do resto
+do reino, com jugo e canga pendurados nas fachadas.
+
+**Relação com o reino.** Sem os bois daqui, Ager ara com enxada.
+
+**Gente daqui.** **Adestrador Bento Ravo**, irmão da escrivã, que ensina boi a andar em círculo.
+
+**Gente**
+
+- **Bento Ravo** *(Adestrador de bois)*
+  *Aparência:* Cinquenta e seis anos, largo de ombros e lento de andar, cabelo grisalho rente,
+    cheiro permanente de curral e uma vara de conduzir que ele usa como bengala e nunca no animal.
+  *Jeito:* Conversa com os animais em voz baixa e com as pessoas quase não conversa.
+  *O que faz:* Adestrou quase todo boi de tração da planície, e cada um leva dois anos ao lado de um
+    boi velho experiente.
+  *Gancho:* Ele avisou que o Boi Velho Sereno, de Eira Grande, não aguenta outra colheita, e ninguém
+    quis ouvir.
+
+**Núcleo**
+
+- **Pátio de Adestramento** *(Local de treino, Relevante)*: ✦ Um pátio circular onde os bois novos
+  aprendem a puxar em roda, ao lado de um boi velho que serve de exemplo. Leva dois anos por animal.
+  *Quem responde:* **Adestrador Bento Ravo**, irmão da escrivã, que ensina boi a andar em círculo.
+
+#### Palha Queimada · *Ruína habitada*
+
+**Região.** Leste, área de um incêndio antigo
+
+**População.** ~90
+
+**Origem.** ✦ Ocupada por famílias que perderam tudo num incêndio de campo e reconstruíram no mesmo
+lugar.
+
+**Economia.** Cultivo em solo de cinza, que rende muito por poucos anos.
+
+**Cultura.** Aldeia teimosa que reconstruiu três vezes no mesmo terreno.
+
+**Arquitetura.** Casas erguidas sobre alicerces queimados de uma aldeia anterior, com paredes que
+ainda mostram a marca do fogo e telhados novos por cima.
+
+**Relação com o reino.** É o exemplo que a assembleia usa quando quer falar de risco de fogo.
+
+**Gente daqui.** **Anciã Bela Corte**, prima da mais velha de Hollowfield.
+
+**Gente**
+
+- **Bela Corte** *(Anciã)*
+  *Aparência:* Sessenta e oito anos, seca e de olhar duro, cabelo branco preso com dois grampos de
+    osso, vestido escuro remendado no cotovelo e uma cicatriz de queimadura subindo pelo antebraço
+    direito.
+  *Jeito:* Fala pouco e decide rápido, com a autoridade de quem já perdeu tudo três vezes.
+  *O que faz:* Comanda o rodízio de queimada controlada, prática que a assembleia de safra tentou
+    proibir duas vezes.
+  *Gancho:* Ela é prima de Amélia Corte, de Hollowfield, e as duas não se falam desde que o
+    entardecer parou por lá.
+
+**Núcleo**
+
+- **Campo de Cinza** *(Recurso, Relevante)*: ✦ Solo enriquecido pela queima, que rende o dobro por
+  três ou quatro anos e depois cansa. A aldeia planta em rodízio de queimada controlada, o que
+  assusta os vizinhos.
+  *Quem responde:* **Anciã Bela Corte**, prima da mais velha de Hollowfield.
+
+#### Silo Novo · *Vila*
+
+**Região.** Junto à estrada para Gawic
+
+**População.** ~400
+
+**Origem.** ✦ Construída em torno do segundo silo comunal, erguido quando o primeiro ficou pequeno.
+
+**Economia.** Armazenagem de longo prazo e classificação de grão.
+
+**Cultura.** Vila de conferentes, que mede umidade e impureza e discute isso com paixão.
+
+**Arquitetura.** Silos cilíndricos de alvenaria caiada, altos e alinhados como uma fileira de
+torres, e casas baixas espremidas entre eles.
+
+**Relação com o reino.** É o segundo maior estoque de grão do continente.
+
+**Gente daqui.** **Silocarária Nilde Ravo**, a escrivã, que divide o tempo entre os dois silos.
+
+**Gente**
+
+- **Nilde Ravo** *(Escrivã dos silos)*
+  *Aparência:* Quarenta e sete anos, baixa e miúda, óculos de aro de arame que ela empurra com o nó
+    do dedo, cabelo castanho preso com um lápis e um caderno amarrado ao cinto por tira de couro.
+  *Jeito:* Anda com um caderno amarrado ao cinto e não confia em memória, nem na própria.
+  *O que faz:* Mede o voto de cada família pela entrega e é a única pessoa de Ager que não vota,
+    para poder contar.
+  *Gancho:* A reserva do Silo Comum está menor do que os registros dizem, e os registros são dela.
+
+**Núcleo**
+
+- **Segundo Silo** *(Instituição, Relevante)*: ✦ Silo de pedra com capacidade para metade da
+  colheita do reino, erguido há quarenta anos. O voto das famílias que entregam aqui vale igual ao
+  do Silo Comum, o que foi uma batalha política de dez anos.
+  *Quem responde:* **Silocarária Nilde Ravo**, a escrivã, que divide o tempo entre os dois silos.
+
+#### Moinho Torto · *Aldeia*
+
+**Região.** Riacho a oeste
+
+**População.** ~140
+
+**Origem.** ✦ O nome vem do primeiro moinho, construído fora de prumo e que moeu assim mesmo por
+sessenta anos.
+
+**Economia.** Moagem de trigo e cevada para consumo local.
+
+**Cultura.** Aldeia que ri de si mesma e mantém o moinho torto de pé por afeto.
+
+**Arquitetura.** Um moinho de água visivelmente desaprumado, escorado há três gerações, e uma dúzia
+de casas de taipa dispostas ao longo do riacho.
+
+**Relação com o reino.** Mói o que Ager come, enquanto o resto vai inteiro para fora.
+
+**Gente daqui.** **Moleira Zita Sarto**, prima da valeira.
+
+**Gente**
+
+- **Zita Sarto** *(Moleira)*
+  *Aparência:* Trinta e oito anos, forte de braço, cabelo sob touca sempre branca de farinha, sardas
+    no nariz e o sorriso de quem já ganhou a aposta antes de fazê-la.
+  *Jeito:* Aposta com forasteiros que o moinho torto rende mais que o reto, e ganha.
+  *O que faz:* Mói o grão de consumo da região e cobra em farinha, nunca em moeda.
+  *Gancho:* Ela sabe por que o moinho torto rende mais e cobra uma rodada de bebida por contar.
+
+**Núcleo**
+
+- **O Moinho Torto** *(Ofício, Relevante)*: ✦ Um moinho de água visivelmente fora de prumo, que mói
+  há sessenta anos e nunca caiu. Há um segundo moinho, reto, ao lado, e a aldeia usa os dois.
+  *Quem responde:* **Moleira Zita Sarto**, prima da valeira.
+
+#### Vento Limpo · *Posto*
+
+**Região.** Crista ventosa a nordeste
+
+**População.** ~50
+
+**Origem.** ✦ Posto de ventilação de grão, onde o vento constante separa palha de semente.
+
+**Economia.** Ventilação, peneiramento e o armazenamento de semente.
+
+**Cultura.** Cinquenta pessoas que trabalham quando venta e descansam quando não venta.
+
+**Arquitetura.** Um terreiro elevado e aberto de todos os lados, com galpões de peneiramento sem
+paredes e um paiol de semente fechado a sete chaves.
+
+**Relação com o reino.** É onde a semente do reino é limpa antes de ser guardada.
+
+**Gente daqui.** **Ventilador Osso Ruiz**, primo da semanteira, apelidado pelo corpo magro.
+
+**Gente**
+
+- **Osso Ruiz** *(Ventilador)*
+  *Aparência:* Trinta e três anos, muito magro e alto, maçãs do rosto salientes, cabelo castanho
+    eriçado pelo vento constante e uma pá de madeira leve que ele carrega como extensão do braço.
+  *Jeito:* Magro a ponto de virem piadas prontas, e forte o bastante para calar todas.
+  *O que faz:* Limpa a semente do reino e conhece o vento da crista hora por hora, sabendo quando
+    vale trabalhar.
+  *Gancho:* Ele nota que o vento mudou de padrão nos últimos três anos e ninguém em Ager acha isso
+    relevante.
+
+**Núcleo**
+
+- **Rampa do Vento** *(Obra, Relevante)*: ✦ Uma rampa de madeira de onde o grão é derramado no vento
+  constante da crista, deixando a palha voar e a semente cair limpa.
+  *Quem responde:* **Ventilador Osso Ruiz**, primo da semanteira, apelidado pelo corpo magro.
+
+#### Fonte Verde · *Aldeia*
+
+**Região.** Nascente secundária, ao sul
+
+**População.** ~120
+
+**Origem.** ✦ Fundada em torno de uma nascente pequena que nunca secou.
+
+**Economia.** Hortas, viveiro de mudas e o cultivo de ervas de cozinha.
+
+**Cultura.** Aldeia de horticultores, tratados como excêntricos num reino de cereal.
+
+**Arquitetura.** Casas de barro com quintal murado, viveiros de muda cobertos de esteira e canaletas
+de rega correndo pelo meio das ruas de terra.
+
+**Relação com o reino.** Fornece a muda que Santa Espiga usa nas leiras dos romeiros.
+
+**Gente daqui.** **Viveirista Elza Sarto**, irmã da valeira-mor.
+
+**Gente**
+
+- **Elza Sarto** *(Viveirista)*
+  *Aparência:* Cinquenta e um anos, pequena e roliça, terra sob as unhas, cabelo grisalho preso com
+    um pano florido e um avental de bolso frontal cheio de sementes separadas em saquinhos.
+  *Jeito:* Fala com as mudas e admite isso sem constrangimento.
+  *O que faz:* Produz a muda de todo o reino e guarda variedades que ninguém mais planta, por
+    teimosia.
+  *Gancho:* Ela mantém um canteiro com uma variedade de milho que só existia em Hollowfield antes do
+    entardecer parar.
+
+**Núcleo**
+
+- **Viveiro de Mudas** *(Recurso, Relevante)*: ✦ Canteiros cobertos onde se produz muda de tudo que
+  se planta no reino, inclusive as que Santa Espiga aluga aos romeiros.
+  *Quem responde:* **Viveirista Elza Sarto**, irmã da valeira-mor.
+
+#### Marco do Boi · *Aldeia*
+
+**Região.** Divisa sul, junto ao marco antigo
+
+**População.** ~100
+
+**Origem.** ✦ Cresceu em volta da Antiga Cerca dos Bois, marco divisório do reino.
+
+**Economia.** Pastoreio miúdo e a guarda dos marcos de terra.
+
+**Cultura.** Aldeia de gente encarregada de que ninguém mova pedra de divisa.
+
+**Arquitetura.** Casas espalhadas sem arruado, cada uma junto ao seu marco de divisa, e um marco de
+pedra antigo no centro que dá nome à aldeia.
+
+**Relação com o reino.** É de onde saem todas as medidas de terra de Ager.
+
+**Gente daqui.** **Marqueiro Tino Ravo**, sobrinho da escrivã.
+
+**Gente**
+
+- **Tino Ravo** *(Marqueiro)*
+  *Aparência:* Vinte e nove anos, alto e magro, pernas fortes de andar quinze léguas por semana,
+    cabelo escuro curto, botas gastas e um bastão de medir com marcas queimadas a ferro.
+  *Jeito:* Anda quinze léguas por semana conferindo pedra e considera isso lazer.
+  *O que faz:* Confere os marcos de divisa do reino inteiro, um por um, quatro vezes por ano.
+  *Gancho:* Ele encontrou um marco deslocado dois palmos e ainda não decidiu se conta à assembleia
+    ou à família dona da terra.
+
+**Núcleo**
+
+- **Marcos de Terra** *(Marco, Relevante)*: ✦ As estacas de pedra a partir das quais toda medida de
+  terra do reino é calculada. Conferi-las é trabalho de um homem e a razão de a aldeia existir.
+  *Quem responde:* **Marqueiro Tino Ravo**, sobrinho da escrivã.
+
+#### Casa Grande · *Fazenda*
+
+**Região.** Centro da planície
+
+**População.** ~250
+
+**Origem.** ✦ A maior propriedade familiar do reino, com casa sede e colonos.
+
+**Economia.** Cereal em escala e o arrendamento de leiras a famílias sem terra.
+
+**Cultura.** A coisa mais próxima de nobreza que Ager tolera, e mesmo assim vota como todo mundo.
+
+**Arquitetura.** Uma casa-grande de dois andares com varanda corrida, celeiros que a cercam por três
+lados e as casas dos arrendatários enfileiradas atrás dos celeiros.
+
+**Relação com o reino.** Concentra o maior voto único da assembleia de safra.
+
+**Gente daqui.** **Proprietária Ilma Ravo**, prima distante da escrivã, que arrenda a quarenta
+famílias.
+
+**Gente**
+
+- **Ilma Ravo** *(Proprietária)*
+  *Aparência:* Cinquenta e cinco anos, alta e imponente, cabelo grisalho em coque alto, vestido
+    simples de tecido caro, mãos sem calo nenhum e um molho de chaves que ela carrega e nunca usa.
+  *Jeito:* Recebe todo mundo à mesa e não perdoa um dia de atraso no arrendamento.
+  *O que faz:* Arrenda leiras a quarenta famílias sem terra e detém o maior voto individual da
+    assembleia.
+  *Gancho:* Ela quer comprar as terras de Palha Queimada e a anciã Bela Corte se recusa a vender.
+
+**Núcleo**
+
+- **Sede da Casa Grande** *(Corte, Relevante)*: ✦ Uma casa de fazenda de dois andares, a única do
+  reino, onde se decide o arrendamento de quarenta famílias. Não tem porta trancada, como manda o
+  costume.
+  *Quem responde:* **Proprietária Ilma Ravo**, prima distante da escrivã, que arrenda a quarenta
+    famílias.
+
+#### Espantalho Velho · *Aldeia*
+
+**Região.** Sudoeste, no rumo de Hollowfield
+
+**População.** ~80
+
+**Origem.** ✦ Última aldeia antes de Hollowfield, e a que mais recebe quem foi embora de lá.
+
+**Economia.** Milho, criação de galinha e a hospedagem de quem se muda.
+
+**Cultura.** Aldeia que abriga os que saíram de Hollowfield e não fala do assunto.
+
+**Arquitetura.** Casas de milho e barro com galinheiros anexos, e um espantalho de madeira no
+cruzamento central que é remendado, nunca substituído.
+
+**Relação com o reino.** É o termômetro do que acontece no milharal.
+
+**Gente daqui.** **Estalajadeira Marta Ilhó**, da Porta Escancarada, que também toca a casa daqui.
+
+**Gente**
+
+- **Marta Ilhó** *(Estalajadeira)*
+  *Aparência:* Sessenta e dois anos, roliça e de riso fácil, cabelo branco preso com pente de
+    madeira, avental limpo sobre vestido escuro e três alianças no mesmo dedo, uma por marido.
+  *Jeito:* Viúva de três maridos, todos de velhice, e faz questão de esclarecer.
+  *O que faz:* Hospeda quem sai de Hollowfield e guarda o nome de cada um num caderno.
+  *Gancho:* São mais nomes do que a população de Hollowfield deveria permitir, e ela percebeu isso
+    antes de qualquer autoridade.
+
+**Núcleo**
+
+- **Casa de Passagem** *(Estalagem, Relevante)*: ✦ Uma casa simples onde ficam os que deixaram
+  Hollowfield até decidirem para onde ir. Já passaram vinte e duas famílias em três anos.
+  *Quem responde:* **Estalajadeira Marta Ilhó**, da Porta Escancarada, que também toca a casa daqui.
+
+#### Sol Nascente · *Santuário*
+
+**Região.** Colina a leste, virada ao nascente
+
+**População.** ~40
+
+**Origem.** ✦ Ermida de Solaris erguida onde o sol bate primeiro na planície.
+
+**Economia.** Culto, bênção de semente e o calendário agrícola.
+
+**Cultura.** Os sacerdotes daqui definem quando a semeadura começa, e a assembleia obedece.
+
+**Arquitetura.** Duas pedras erguidas no alto da colina, sem teto nenhum, e uma fileira de casas de
+romeiro na encosta virada ao nascente.
+
+**Relação com o reino.** É o relógio agrícola do reino.
+
+**Gente daqui.** **Sacerdote Bento Sarto**, do Altar sem Teto, que sobe aqui na véspera de cada
+semeadura.
+
+**Gente**
+
+- **Bento Sarto** *(Druida)*
+  *Aparência:* Quarenta e quatro anos, barba castanha cerrada, túnica de linho cru sem tingir, pés
+    descalços mesmo no frio e uma coroa de espigas secas que ele refaz a cada semeadura.
+  *Jeito:* Celebra ao ar livre e recusa oferenda que não tenha sido plantada por quem oferece.
+  *O que faz:* Define o dia da semeadura pela sombra na Pedra do Nascente, e a assembleia de safra
+    nunca discordou.
+  *Gancho:* A sombra tocou a marca dois dias mais cedo neste ano, e ele não anunciou.
+
+**Núcleo**
+
+- **Pedra do Nascente** *(Local sagrado, Relevante)*: ✦ Uma pedra alinhada ao nascer do sol no dia
+  exato de começar a semeadura. Quando a sombra toca a marca, o reino inteiro planta.
+  *Quem responde:* **Sacerdote Bento Sarto**, do Altar sem Teto, que sobe aqui na véspera de cada
+    semeadura.
+
+#### Águas Paradas · *Aldeia*
+
+**Região.** Baixada alagadiça a sudoeste
+
+**População.** ~110
+
+**Origem.** ✦ Ocupada por famílias que aprenderam a plantar em terreno encharcado.
+
+**Economia.** Cultivo de várzea, junco e pesca miúda.
+
+**Cultura.** Aldeia úmida num reino seco, com técnicas que ninguém mais usa.
+
+**Arquitetura.** Casas sobre estrado de madeira acima da lâmina d'água, ligadas por passarelas de
+junco trançado, com canoas amarradas na base de cada escada.
+
+**Relação com o reino.** Planta quando o resto do reino não consegue, o que salva ano ruim.
+
+**Gente daqui.** **Lavradora Ada Sarto**, prima da valeira, que planta com água no tornozelo.
+
+**Gente**
+
+- **Ada Sarto** *(Lavradora de várzea)*
+  *Aparência:* Trinta e nove anos, pele escura e queimada, panturrilhas fortes de andar na lama,
+    saia amarrada acima do joelho, cabelo preso com pano vermelho e nunca de botas.
+  *Jeito:* Anda descalça o ano inteiro e desconfia de quem usa bota.
+  *O que faz:* Planta em terreno que o resto do reino considera perdido, e em ano de chuva excessiva
+    é ela que alimenta os vizinhos.
+  *Gancho:* Ela aprendeu a técnica com alguém de Alagados, em Växtz, e não gosta de dizer com quem.
+
+**Núcleo**
+
+- **Leiras Molhadas** *(Recurso, Relevante)*: ✦ Canteiros altos entre valas de drenagem, onde se
+  planta na estação em que a planície está encharcada demais para arado.
+  *Quem responde:* **Lavradora Ada Sarto**, prima da valeira, que planta com água no tornozelo.
+
 #### Estradas e rotas
 
 - **Estrada do Grão** *(Estrada principal)*: ✦ A estrada mais movimentada do eixo agrícola na
@@ -1210,6 +4908,16 @@ Aurel**, que aluga leiras a romeiros e sabe o nome de todos que passaram em vint
   *Liga:* Ager a Santa Espiga
   *Perigo:* Nenhum. É a estrada mais segura do continente, e a piada de Ager é que nem bandido quer
     carregar saco de trigo.
+- **Estrada da Divisa** *(Estrada rural)*: ✦ Estrada de terra que acompanha a divisa entre os dois
+  reinos, com marcos de pedra que os dois lados caiam de cores diferentes, sem jamais ter havido
+  acordo sobre qual cor é a certa.
+  *Liga:* Ager a Palha Alta e à Trilha do Gado de Lantbruk
+  *Perigo:* Baixo, e as brigas aqui são sobre pasto, não sobre carga.
+- **Canal Mestre** *(Obra e caminho)*: ✦ Um canal de irrigação de três léguas com caminho de
+  manutenção ao lado, por onde se anda em duas horas. É a obra que faz Ager ser Ager, e foi
+  construída por mutirão ao longo de sessenta anos.
+  *Liga:* Fonte do Trigo à planície de Ager
+  *Perigo:* Nenhum, e sujar a água dá multa pesada na assembleia.
 
 **Ganchos em aberto**
 
@@ -1252,14 +4960,26 @@ tanto quanto de Tyriër.
 
 **Gente daqui.** **Ottilia Ferravin**, matriarca; **Bastien Vurne**, o sommelier da cave.
 
+**Gente**
+
+- **Ottilia Ferravin** *(Matriarca)*
+  *Aparência:* Setenta e quatro anos, pequena e ereta, cabelo branco preso em coque alto com um
+    pente de tartaruga, vestido de veludo escuro fora de moda por escolha e uma taça de cristal que
+    ela leva à boca sem nunca esvaziar.
+  *Jeito:* Elogia o vinho alheio de um jeito que soa a sentença.
+  *O que faz:* Chefia a casa que responde pela maior parte das encostas do reino e decide, na
+    prática, quanto vinho fino sai de Venturielli por ano.
+  *Gancho:* Ela mandou arrancar duas parcelas de Pés Tocados e replantar, e não deixou ninguém
+    provar o que saiu de lá.
+
 **Núcleo**
 
-- **Adega da Encosta** *(Comércio)*: Vinho comum (jarra) 2 pp · vinho fino (garrafa) 10 po · Vinho
-  de Mago 5 po, para quem sabe o que perde ao bebê-lo.
+- **Adega da Encosta** *(Comércio, Relevante)*: Vinho comum (jarra) 2 pp · vinho fino (garrafa) 10
+  po · Vinho de Mago 5 po, para quem sabe o que perde ao bebê-lo.
   *Quem responde:* ✦ **Adegueiro Pio Ferravin**, que serve o vinho comum com o mesmo cuidado do
     fino, por teimosia de família.
-- **Pés Tocados** *(Vinhedo)*: A parcela de videiras afetada por magia, boa ou má, dizem os
-  viticultores, o vinho não distingue. ✦
+- **Pés Tocados** *(Vinhedo, Especial)*: A parcela de videiras afetada por magia, boa ou má, dizem
+  os viticultores, o vinho não distingue. ✦
   *Quem responde:* ✦ **Vinhateiro Sabas Nuel**, o único que aceita cuidar da parcela tocada, e que
     não bebe do que ela dá.
 - **Mesa da Colheita** *(Corte, Importante)*: ✦ Governo de Venturielli é um jantar. As famílias de
@@ -1336,6 +5056,26 @@ dentro das oficinas.
 **Gente daqui.** ✦ **Dorin Cabo**, mestre-tanoeiro que aprendeu em Agnath; **Prensa Velha Nita**,
 que opera o lagar comunal há quarenta anos.
 
+**Gente**
+
+- **Dorin Cabo** *(Mestre-tanoeiro)*
+  *Aparência:* Quarenta e seis anos, forte de peito e curto de braço, cabelo preto encaracolado com
+    serragem permanente, avental de couro com bolso de rebites e uma enxó de tanoeiro que ele afia
+    toda noite antes de dormir.
+  *Jeito:* Bate no barril e diz o volume exato antes de qualquer medida.
+  *O que faz:* Aprendeu o ofício em Agnath, entre carpinteiros de navio, e hoje faz o barril em que
+    o vinho de Venturielli viaja para o continente.
+  *Gancho:* Ele fez um lote de barris de aduela dupla que ninguém encomendou e não diz para quem
+    são.
+- **Prensa Velha Nita** *(Operadora do lagar comunal)*
+  *Aparência:* Sessenta e oito anos, pequena e de braços surpreendentemente fortes, cabelo branco
+    preso sob touca manchada de mosto, saia arregaçada e presa no cinto e os pés roxos de uva de
+    setembro a novembro.
+  *Jeito:* Não deixa ninguém tocar na manivela do lagar, nem os netos.
+  *O que faz:* Opera o lagar comunal há quarenta anos e conhece o rendimento de cada encosta do
+    reino melhor que os donos delas.
+  *Gancho:* Ela reparou que uma encosta rende há três anos mais do que a área dela permite.
+
 **Núcleo**
 
 - **Lagar Comunal** *(Oficina, Importante)*: ✦ A prensa grande onde todas as famílias, da maior à
@@ -1387,6 +5127,17 @@ safra. Fatura menos e devendo nada a ninguém.
 **Gente daqui.** ✦ **Aguardenteira Rósea Pé**, que faz a melhor aguardente do continente com a pior
 uva dele, e sabe exatamente o tamanho dessa ironia.
 
+**Gente**
+
+- **Rósea Pé** *(Aguardenteira)*
+  *Aparência:* Cinquenta e um anos, magra e de riso rouco, cabelo ruivo desbotado preso com um pano,
+    avental manchado de borra, dentes tortos que ela mostra sem constrangimento e um alambique de
+    cobre remendado atrás dela.
+  *Jeito:* Oferece a aguardente antes de saber o que a pessoa veio fazer.
+  *O que faz:* Transforma a uva ruim da encosta virada para o norte em vinagre, aguardente e o vinho
+    barato que ninguém engarrafa com nome de casa.
+  *Gancho:* Ela destilou um lote pequeno que ficou bom demais e não consegue repetir.
+
 **Núcleo**
 
 - **Alambique de Pé Torto** *(Oficina, Relevante)*: ✦ Um alambique de cobre remendado que produz a
@@ -1410,6 +5161,677 @@ uva dele, e sabe exatamente o tamanho dessa ironia.
     para saber se mudou.
   *Dizem que:* Os Pés Tocados da encosta ficam a duas léguas dali, em linha reta. ✦
 
+#### Solar de Lis · *Vila*
+
+**Região.** Encosta leste, terreno nobre
+
+**População.** ~450
+
+**Origem.** ✦ Nasceu em torno do solar de uma casa de vinhedo antiga, e cresceu com os trabalhadores
+que ela empregava.
+
+**Economia.** ✦ Vinho fino de uma casa só, produzido em quantidade pequena e vendido a preço alto
+para as cortes do continente.
+
+**Cultura.** ✦ Vila de servidores de uma família, com hierarquia clara e orgulho de posição. É o
+lugar mais formal de Venturielli.
+
+**Arquitetura.** Um solar de pedra clara e um vilarejo alinhado abaixo dele, todo caiado da mesma
+cor por exigência da casa.
+
+**Relação com o reino.** ✦ A Casa Ferravin não manda aqui, e essa é a única exceção do reino
+inteiro.
+
+**Gente daqui.** ✦ **Senhora Ilaria de Lis**, que se recusa a sentar à Mesa da Colheita há vinte
+anos; ✦ **Mordomo Fermo**, que administra tudo e nunca ergue a voz.
+
+**Gente**
+
+- **Ilaria de Lis** *(Senhora do Solar)*
+  *Aparência:* Sessenta e três anos, alta e magra, postura de retrato, cabelo grisalho penteado com
+    rigor e preso com pente de prata, vestido escuro de corte antigo e uma luva só, na mão direita,
+    que ela nunca explica.
+  *Jeito:* Recusa convites com um cartão escrito à mão, sempre com a mesma frase.
+  *O que faz:* Produz vinho fino de uma casa só, em quantidade pequena e a preço alto, vendido
+    direto às cortes do continente; recusa-se a sentar à Mesa da Colheita há vinte anos.
+  *Gancho:* A briga que a afastou da Mesa nunca foi explicada, e as duas pessoas que sabiam já
+    morreram.
+- **Fermo, o Mordomo** *(Mordomo do Solar)*
+  *Aparência:* Cinquenta e nove anos, alto, magro e impecável, casaco preto abotoado até o pescoço,
+    cabelo grisalho aparado como que a régua e luvas brancas trocadas duas vezes ao dia.
+  *Jeito:* Nunca ergue a voz, e por isso todos baixam a delas.
+  *O que faz:* Administra a casa, as vinhas e o comércio do Solar, e é ele quem responde às cortes
+    quando a senhora não responde.
+  *Gancho:* Ele assina em nome dela há mais tempo do que qualquer um imagina.
+
+**Núcleo**
+
+- **Solar de Lis** *(Corte, Importante)*: ✦ Casa de pedra clara de três andares com adega escavada
+  em três níveis, onde se faz o vinho mais caro do continente em quantidade que não passa de
+  duzentas garrafas por safra. Recusa visita de comprador: quem quiser comprar manda carta e espera
+  resposta.
+  *Quem responde:* ✦ **Senhora Ilaria de Lis**, que se recusa a sentar à Mesa da Colheita há vinte
+    anos e nunca explicou o motivo em público.
+  *Oferta:* Garrafa de safra corrente 40 po, mediante carta aceita; safras antigas, não vendidas.
+  *Segredo:* ✦ O motivo da recusa envolve uma safra de 1726 e uma acusação que a Casa Ferravin nega
+    ter feito.
+
+**Arredores**
+
+- **Vinhedo Fechado** *(Recurso, Relevante)*: ✦ O único vinhedo murado de Venturielli, com uma
+  variedade de uva que a Casa de Lis não compartilha e que ninguém conseguiu propagar fora dali. O
+  muro tem dois metros e é feito de pedra seca, e a vila inteira sabe onde estão as três brechas.
+  *Distância:* Quinze minutos, cercado por muro
+  *Quem responde:* ✦ **Mordomo Fermo**, que administra o vinhedo e conhece as três brechas melhor
+    que os moleques que as usam.
+- **Alameda dos Noventa Anos** *(Local natural, Comum)*: ✦ Duas fileiras de plátanos plantadas há
+  noventa anos, formando um túnel verde de duas léguas. É considerada a estrada mais bonita do
+  continente e serve exclusivamente para chegar a uma casa que não recebe visitas.
+  *Distância:* Duas léguas, ligando à cidade
+  *Quem responde:* ✦ **Fermo**, que manda podar duas vezes por ano e substitui árvore morta por muda
+    da mesma idade aparente.
+
+#### Barreira · *Aldeia*
+
+**Região.** Sopé sul, na saída para a estrada de Surass
+
+**População.** ~200
+
+**Origem.** ✦ Formou-se no ponto onde os carregamentos de vinho eram conferidos antes de sair do
+reino.
+
+**Economia.** ✦ Conferência de carga, selagem de pipa e a hospedagem dos compradores de fora.
+
+**Cultura.** ✦ Aldeia de gente que sabe distinguir vinho bom de vinho ruim no cheiro, por ofício, e
+que por isso é insuportável em qualquer mesa.
+
+**Arquitetura.** Um posto de conferência de pedra e duas fileiras de casas ao longo da estrada.
+
+**Relação com o reino.** ✦ Nenhuma pipa sai de Venturielli sem passar por aqui, o que dá à aldeia um
+poder de fiscalização que as famílias detestam.
+
+**Gente daqui.** ✦ **Conferente Nato Cabo**, filho do tanoeiro, que recusa pipa mal vedada e já
+brigou com todas as casas do reino.
+
+**Gente**
+
+- **Nato Cabo, o Conferente** *(Conferente de carga)*
+  *Aparência:* Quarenta e quatro anos, magro e de nariz sensível, roupa boa e sóbria, cabelo
+    castanho penteado de lado e um selo de lacre de pipa pendurado ao pescoço por uma fita vermelha.
+  *Jeito:* Cheira a pipa lacrada e diz de qual encosta veio, sem abrir.
+  *O que faz:* Confere e sela cada pipa que sai de Venturielli, e hospeda os compradores de fora que
+    preferem ver a selagem com os próprios olhos.
+  *Gancho:* Ele selou uma pipa cujo conteúdo não bate com a encosta declarada, e selou assim mesmo.
+
+**Núcleo**
+
+- **Posto de Conferência** *(Instituição, Importante)*: ✦ Onde toda pipa é aberta, cheirada e
+  reselada antes de sair do reino. O conferente prova, decide e sela, e a assinatura dele vale mais
+  para um comprador estrangeiro do que o nome da casa produtora.
+  *Quem responde:* ✦ **Conferente Nato Cabo**, filho do tanoeiro, que já reprovou pipa da Casa
+    Ferravin em ano de safra ruim e sobreviveu politicamente.
+  *Oferta:* Conferência obrigatória 2 pp por pipa; selo de exportação 5 pp; laudo escrito 1 po.
+- **Hospedaria dos Compradores** *(Estalagem, Relevante)*: ✦ Onde ficam os compradores de fora
+  enquanto negociam. Tem uma sala de prova com luz do norte, taças de vidro de **Salar** e a regra
+  de que nenhuma casa produtora pode entrar sem convite do comprador.
+  *Quem responde:* ✦ **Hospedeira Vita Cabo**, irmã do conferente, que aplica a regra da sala de
+    prova com rigor de tribunal.
+  *Oferta:* Quarto 1 po; uso da sala de prova 3 po ao dia; intermediação de negócio, 2% e discrição.
+
+**Arredores**
+
+- **Depósito das Reprovadas** *(Armazém, Comum)*: ✦ Onde ficam as pipas reprovadas até a casa
+  produtora vir buscar. É a humilhação organizada em forma de galpão, e as famílias mandam buscar de
+  madrugada para ninguém ver.
+  *Distância:* Dez minutos, atrás do posto
+  *Quem responde:* ✦ **Nato Cabo**, que anota quanto tempo cada pipa passou ali, informação que ele
+    nunca divulgou e que todo mundo teme.
+
+#### Encosta Nova · *Vila*
+
+**Região.** Encosta leste, plantio recente
+
+**População.** ~480
+
+**Origem.** ✦ Fundada há sessenta anos quando as famílias abriram vinhedo em terra nova.
+
+**Economia.** Vinho jovem, vendido barato e em volume.
+
+**Cultura.** Vila de gente que ainda não tem nome e trabalha o dobro por isso.
+
+**Arquitetura.** Casas novas de alvenaria simples em fileiras que acompanham as curvas de nível,
+todas com adega no subsolo e nenhuma com fachada trabalhada.
+
+**Relação com o reino.** Produz o vinho que o continente bebe no dia a dia.
+
+**Gente daqui.** **Vinhateira Cora Nuel**, prima do vinhateiro dos Pés Tocados.
+
+**Gente**
+
+- **Cora Nuel** *(Vinhateira)*
+  *Aparência:* Quarenta e três anos, cabelo ruivo escuro preso com fita, dentes muito brancos, mãos
+    manchadas de mosto na época da safra e um colete de couro sobre vestido bom.
+  *Jeito:* Diz que vinho bom é vinho vendido, e as casas antigas a odeiam por isso.
+  *O que faz:* Produz em volume e vende barato aos portos, movimentando mais dinheiro que três casas
+    tradicionais juntas.
+  *Gancho:* Ela quer um assento na Mesa da Colheita e a matriarca Ottilia se recusa a discutir o
+    assunto.
+
+**Núcleo**
+
+- **Vinhedos Jovens** *(Recurso, Relevante)*: ✦ Videiras de sessenta anos, jovens para os padrões do
+  reino, que dão muito e dão simples. As famílias antigas chamam de 'vinho de sede'.
+  *Quem responde:* **Vinhateira Cora Nuel**, prima do vinhateiro dos Pés Tocados.
+
+#### Pipa Rachada · *Aldeia*
+
+**Região.** Junto à Tonelaria Grão-Aro
+
+**População.** ~170
+
+**Origem.** ✦ Cresceu ao redor do descarte da tonelaria.
+
+**Economia.** Conserto de barril, aduela reaproveitada e lenha de carvalho.
+
+**Cultura.** Vivem do que a tonelaria joga fora e fazem barril bom com sobra.
+
+**Arquitetura.** Galpões abertos com aduelas empilhadas em pirâmides, aros de ferro pendurados nas
+vigas e casas pequenas de madeira de carvalho reaproveitada.
+
+**Relação com o reino.** Fornece barril barato a quem não pode pagar Grão-Aro.
+
+**Gente daqui.** **Tanoeiro Rico Cabo**, primo do mestre-tanoeiro, reprovado no aprendizado.
+
+**Gente**
+
+- **Rico Cabo** *(Tanoeiro de segunda)*
+  *Aparência:* Trinta e sete anos, ombros desiguais, cabelo castanho desgrenhado com serragem
+    permanente e um sorriso torto que aparece sempre que ele fala do primo tanoeiro.
+  *Jeito:* Foi reprovado pelo primo e faz questão de lembrar isso em toda conversa.
+  *O que faz:* Monta barril com aduela descartada e vende metade do preço, e nunca teve reclamação
+    de vazamento.
+  *Gancho:* Ele guarda uma pipa feita inteira de descarte que passou pela conferência de Barreira
+    sem ser notada.
+
+**Núcleo**
+
+- **Pátio das Aduelas** *(Ofício, Relevante)*: ✦ Um pátio coberto de aduela reaproveitada,
+  classificada por tamanho, onde se monta barril de segunda que dura quase tanto quanto o de
+  primeira.
+  *Quem responde:* **Tanoeiro Rico Cabo**, primo do mestre-tanoeiro, reprovado no aprendizado.
+
+#### Alto da Prensa · *Vila*
+
+**Região.** Meia encosta, sobre o Fundo do Vale
+
+**População.** ~320
+
+**Origem.** ✦ Fundada por famílias que quiseram prensa própria e não quiseram esperar fila.
+
+**Economia.** Prensagem privada e engarrafamento.
+
+**Cultura.** Vila de dissidentes da fila do Lagar Comunal, e a vila os trata como desertores.
+
+**Arquitetura.** Casas de pedra com pé-direito alto para caber a prensa dentro, e uma calha de mosto
+de pedra que atravessa a vila de cima a baixo.
+
+**Relação com o reino.** Rompe com o costume mais respeitado do reino.
+
+**Gente daqui.** **Prenseiro Aldo Ferravin**, primo distante da matriarca, que abriu prensa por
+conta.
+
+**Gente**
+
+- **Aldo Ferravin** *(Prenseiro)*
+  *Aparência:* Cinquenta anos, elegante ao ponto da provocação, casaco escuro sempre escovado,
+    cabelo grisalho penteado para trás, bengala de castão de prata e luvas que ele tira devagar ao
+    cumprimentar.
+  *Jeito:* Educado ao ponto da provocação, cumprimenta quem o despreza pelo nome completo.
+  *O que faz:* Abriu prensa privada e rompeu com a regra da fila, o que dividiu famílias em duas
+    gerações.
+  *Gancho:* A Prensa Velha Nita nunca dirigiu a palavra a ele, e os dois se cruzam toda semana na
+    estrada.
+
+**Núcleo**
+
+- **Prensa Privada** *(Oficina, Relevante)*: ✦ A única prensa fora do Lagar Comunal. Funciona, é
+  legal e é considerada uma traição pelo Fundo do Vale, que não a proíbe e não a perdoa.
+  *Quem responde:* **Prenseiro Aldo Ferravin**, primo distante da matriarca, que abriu prensa por
+    conta.
+
+#### Cepa Antiga · *Aldeia*
+
+**Região.** Encosta norte, videiras centenárias
+
+**População.** ~130
+
+**Origem.** ✦ Cresceu em volta das videiras mais velhas do reino, algumas com duzentos anos.
+
+**Economia.** Uva de cepa velha, rendimento baixíssimo e preço altíssimo.
+
+**Cultura.** Aldeia que trata videira como parente e discute poda como se discute herança.
+
+**Arquitetura.** Casas baixas de pedra escura entre videiras nodosas mais velhas que elas, sem
+nenhuma construção nova em oitenta anos.
+
+**Relação com o reino.** Fornece a uva das melhores safras do continente.
+
+**Gente daqui.** **Podadora Vella de Lis**, da casa do Solar, que poda pessoalmente as cepas
+centenárias.
+
+**Gente**
+
+- **Vella de Lis** *(Podadora)*
+  *Aparência:* Sessenta e seis anos, pequena e ossuda, mãos com artrite, tesoura de poda no cinto,
+    cabelo branco sob chapéu de aba larga e olhos que examinam a videira antes da pessoa.
+  *Jeito:* Trata cada videira pelo nome e se recusa a podar com pressa.
+  *O que faz:* Poda as trinta e duas cepas centenárias sozinha, o que leva seis semanas e não pode
+    ser delegado.
+  *Gancho:* Ela é a única pessoa fora da família de Lis a entrar no Vinhedo Fechado, e não conta o
+    que viu lá.
+
+**Núcleo**
+
+- **Cepas de Duzentos Anos** *(Recurso, Relevante)*: ✦ Trinta e duas videiras com mais de dois
+  séculos, cada uma com nome próprio e um registro de produção que remonta a sete gerações.
+  *Quem responde:* **Podadora Vella de Lis**, da casa do Solar, que poda pessoalmente as cepas
+    centenárias.
+
+#### Mosto · *Aldeia*
+
+**Região.** Fundo do vale, junto ao riacho
+
+**População.** ~150
+
+**Origem.** ✦ Onde se trata o mosto e se recolhe a borra da prensagem.
+
+**Economia.** Destilação de borra, vinagre e ração de bagaço.
+
+**Cultura.** Cheira a fermentação o ano inteiro e a aldeia jura que não sente.
+
+**Arquitetura.** Alambiques de cobre a céu aberto junto ao riacho, galpões de bagaço e casas caiadas
+que ficam roxas na base por causa da borra.
+
+**Relação com o reino.** Aproveita o que sobra da produção do reino inteiro.
+
+**Gente daqui.** **Destilador Nio Cabo**, irmão do conferente de Barreira.
+
+**Gente**
+
+- **Nio Cabo** *(Destilador)*
+  *Aparência:* Quarenta e seis anos, gordo e vermelho, riso alto que antecede a piada, avental de
+    couro manchado de borra e um copo pequeno de aguardente que ele nunca larga e raramente enche.
+  *Jeito:* Fala alto e ri antes de terminar a própria piada.
+  *O que faz:* Transforma o resíduo da produção do reino em três produtos vendáveis, o que faz dele
+    o homem mais lucrativo por metro quadrado de Venturielli.
+  *Gancho:* O irmão dele, o conferente, já reprovou pipa da própria família, e os dois não comentam
+    o episódio.
+
+**Núcleo**
+
+- **Tanques de Borra** *(Ofício, Relevante)*: ✦ Onde a borra de todas as prensagens vira aguardente
+  ordinária, vinagre e ração de bagaço para o gado de Lantbruk.
+  *Quem responde:* **Destilador Nio Cabo**, irmão do conferente de Barreira.
+
+#### Barril Cheio · *Vila*
+
+**Região.** Sobre a Descida das Pipas
+
+**População.** ~360
+
+**Origem.** ✦ Cresceu como parada de carreteiro na descida.
+
+**Economia.** Estalagem, ferraria de carro e conserto de freio de pipa.
+
+**Cultura.** Vila que vive do medo dos carreteiros, e cobra por isso sem culpa.
+
+**Arquitetura.** Estalagem de dois andares com pátio de manobra, oficinas de carro em volta e uma
+rampa de teste de freio talhada na encosta atrás.
+
+**Relação com o reino.** Conserta o freio que evita as dezenove fitas da Curva do Santinho.
+
+**Gente daqui.** **Ferreira de carro Bela Ferravin**, prima do prenseiro dissidente.
+
+**Gente**
+
+- **Bela Ferravin** *(Ferreira de carro)*
+  *Aparência:* Trinta e três anos, atarracada, cabelo preto curto e crespo, mãos grossas com graxa
+    nas dobras, macacão de couro e um freio de madeira quebrado que ela guarda de propósito na
+    parede.
+  *Jeito:* Testa cada freio descendo a serra com a carga, e diz que quem não vai junto não conserta
+    direito.
+  *O que faz:* Conserta os freios que impedem as pipas de tombar na Curva do Santinho, e cobra caro
+    e sem negociação.
+  *Gancho:* Ela conta dezenove fitas na curva e sabe que três daquelas carroças ela mesma consertou.
+
+**Núcleo**
+
+- **Oficina de Freios** *(Oficina, Relevante)*: ✦ Onde se conserta e se testa o freio de madeira dos
+  carros de pipa. O teste é feito na própria descida, carregado, e o mecânico vai junto.
+  *Quem responde:* **Ferreira de carro Bela Ferravin**, prima do prenseiro dissidente.
+
+#### Sombra do Solar · *Aldeia*
+
+**Região.** Ao pé da Alameda dos Noventa Anos
+
+**População.** ~90
+
+**Origem.** ✦ Aldeia dos jardineiros e podadores da alameda da Casa de Lis.
+
+**Economia.** Jardinagem, muda de plátano e a manutenção da alameda.
+
+**Cultura.** Noventa pessoas que cuidam de uma estrada que leva a uma casa que não recebe visitas.
+
+**Arquitetura.** Casas de jardineiro alinhadas sob a alameda de plátanos, todas iguais, construídas
+pelo Solar e nunca vendidas a ninguém.
+
+**Relação com o reino.** Existe em função de uma casa só.
+
+**Gente daqui.** **Jardineiro-mor Fermo**, o mordomo do Solar, que administra as duas coisas.
+
+**Gente**
+
+- **Fermo** *(Mordomo e jardineiro-mor)*
+  *Aparência:* Cinquenta e nove anos, alto, magro e impecável, casaco preto abotoado até o pescoço,
+    cabelo grisalho aparado como que a régua e luvas brancas trocadas duas vezes ao dia.
+  *Jeito:* Administra tudo, nunca ergue a voz e sabe onde estão as três brechas do muro.
+  *O que faz:* Cuida do Solar, do Vinhedo Fechado e da alameda, e é o único que fala em nome da
+    senhora Ilaria.
+  *Gancho:* Ele sabe o motivo exato do rompimento de 1726 com a Casa Ferravin e leva isso a sério
+    como profissão.
+
+**Núcleo**
+
+- **Viveiro de Plátanos** *(Recurso, Relevante)*: ✦ Onde se cria a muda que substitui árvore morta
+  da alameda, sempre da mesma idade aparente, para que o túnel verde nunca tenha falha visível.
+  *Quem responde:* **Jardineiro-mor Fermo**, o mordomo do Solar, que administra as duas coisas.
+
+#### Vinha Perdida · *Ruína habitada*
+
+**Região.** Encosta sul, vinhedo abandonado
+
+**População.** ~60
+
+**Origem.** ✦ Ocupada por famílias que voltaram a um vinhedo abandonado depois de uma praga antiga.
+
+**Economia.** Uva de recuperação e cultivo de oliveira.
+
+**Cultura.** Gente que planta onde deu praga e reza para dar certo.
+
+**Arquitetura.** Casas de pedra semiarruinadas com oliveiras crescidas dentro das salas, e famílias
+morando nos cômodos que ainda têm telhado.
+
+**Relação com o reino.** É a memória viva da praga que quase acabou com o reino.
+
+**Gente daqui.** **Lavrador Elmo Nuel**, primo da vinhateira da Encosta Nova.
+
+**Gente**
+
+- **Elmo Nuel** *(Lavrador)*
+  *Aparência:* Cinquenta e cinco anos, magro, rosto queimado e enrugado de sol, chapéu de palha
+    furado, camisa remendada e o hábito de rir sozinho enquanto trabalha.
+  *Jeito:* Fatalista de bom humor, planta esperando perder e comemora quando não perde.
+  *O que faz:* Cultiva o vinhedo onde a praga começou, e a uva que sai dali não se parece com
+    nenhuma outra do reino.
+  *Gancho:* Bastien Vurne, o sommelier, compra a safra dele todo ano e não diz para quê.
+
+**Núcleo**
+
+- **Vinhedo da Praga** *(Local histórico, Relevante)*: ✦ Onde a praga de setenta anos atrás começou.
+  Metade das videiras nunca voltou; a outra metade dá uva estranha, boa e imprevisível.
+  *Quem responde:* **Lavrador Elmo Nuel**, primo da vinhateira da Encosta Nova.
+
+#### Casa da Fita · *Posto*
+
+**Região.** Curva do Santinho, na Descida das Pipas
+
+**População.** ~30
+
+**Origem.** ✦ Posto de socorro criado depois do quinto acidente na curva.
+
+**Economia.** Socorro de estrada, conserto de emergência e a guarda do santuário.
+
+**Cultura.** Trinta pessoas cuja função é estar lá quando um carro tomba.
+
+**Arquitetura.** Uma casa de socorro de pedra na curva, com oficina anexa, e um santuário pequeno
+onde a árvore da curva está coberta de fitas coloridas.
+
+**Relação com o reino.** Amarra a fita e recolhe o que sobra.
+
+**Gente daqui.** **Socorrista Teo Ferravin**, da estalagem Duas Jarras.
+
+**Gente**
+
+- **Teo Ferravin** *(Socorrista e estalajadeiro)*
+  *Aparência:* Quarenta e oito anos, atarracado, barba curta grisalha, avental de estalagem sempre
+    limpo e uma sacola de fitas coloridas no ombro, das que ele amarra na curva.
+  *Jeito:* Primo pobre da casa grande e orgulhoso disso, atende a todos igual.
+  *O que faz:* Socorre acidente na curva e amarra as fitas, além de tocar a estalagem Duas Jarras.
+  *Gancho:* Ele guarda os nomes dos dezenove e recita todos quando bebe, o que é raro.
+
+**Núcleo**
+
+- **Nicho das Fitas** *(Santuário, Relevante)*: ✦ O nicho de pedra com a imagem de Pahrs e dezenove
+  fitas, uma por carro tombado. Toda fita nova é amarrada por quem socorreu.
+  *Quem responde:* **Socorrista Teo Ferravin**, da estalagem Duas Jarras.
+
+#### Uva Doce · *Vila*
+
+**Região.** Encosta baixa a leste, sol pleno
+
+**População.** ~290
+
+**Origem.** ✦ Fundada onde a uva amadurece doce demais para vinho seco.
+
+**Economia.** Uva passa, vinho doce e o mel de uva.
+
+**Cultura.** Vila que faz o que as outras não conseguem e é tratada como sobremesa.
+
+**Arquitetura.** Casas caiadas com terraços de secagem no telhado, cobertos de uva estendida ao sol,
+e um cheiro doce que fica no ar o verão inteiro.
+
+**Relação com o reino.** Fornece o vinho doce que se bebe em festa no continente inteiro.
+
+**Gente daqui.** **Doceira Rosa Nuel**, prima da vinhateira.
+
+**Gente**
+
+- **Rosa Nuel** *(Doceira)*
+  *Aparência:* Cinquenta e dois anos, gorda e alegre, bochechas vermelhas, cabelo preso com uma fita
+    de cor diferente por dia e as mãos permanentemente grudentas de mel de uva.
+  *Jeito:* Prova tudo e engorda de propósito, dizendo que doceira magra é sinal de produto ruim.
+  *O que faz:* Faz uva passa, vinho doce e mel de uva, produtos que a Mesa da Colheita considera
+    menores e que vendem muito bem em Lasthope.
+  *Gancho:* Ela recebeu proposta de uma casa de Gawic para produzir em escala e recusou, sem
+    explicar por quê.
+
+**Núcleo**
+
+- **Secadores de Uva** *(Ofício, Relevante)*: ✦ Terraços de esteira onde a uva vira passa ao sol,
+  cobertos à noite contra o orvalho. É a única produção de Venturielli que não envolve barril.
+  *Quem responde:* **Doceira Rosa Nuel**, prima da vinhateira.
+
+#### Adega Funda · *Aldeia*
+
+**Região.** Cavas escavadas na encosta norte
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia de guardadores: famílias que armazenam vinho alheio em cavas frias.
+
+**Economia.** Guarda de safra, envelhecimento e o registro de garrafas.
+
+**Cultura.** Gente discreta que sabe exatamente o que cada casa tem guardado e nunca comenta.
+
+**Arquitetura.** Cavas escavadas fundo na encosta, com portas de carvalho numeradas, e casas
+construídas por cima das próprias cavas.
+
+**Relação com o reino.** É o cofre do reino, e vale mais que o vinho de um ano inteiro.
+
+**Gente daqui.** **Guardadora Vita Ferravin**, prima da matriarca, que tem a chave de tudo.
+
+**Gente**
+
+- **Vita Ferravin** *(Guardadora)*
+  *Aparência:* Cinquenta e sete anos, discreta e elegante, vestido cinza de bom corte, cabelo
+    grisalho em coque baixo, óculos de leitura numa corrente e uma única chave grande de ferro no
+    bolso.
+  *Jeito:* Educada, memoriosa e absolutamente impenetrável.
+  *O que faz:* Guarda a safra envelhecida de dezoito casas e sabe o que cada uma tem, o que a torna
+    a pessoa mais informada e mais discreta do reino.
+  *Gancho:* Há um lote lacrado de 1726 em nome da Casa de Lis que ninguém veio buscar em vinte anos.
+
+**Núcleo**
+
+- **Cavas de Guarda** *(Armazém, Relevante)*: ✦ Galerias frias com trinta mil garrafas de dezoito
+  casas diferentes, cada lote lacrado e registrado. A chave é única e fica com uma pessoa só.
+  *Quem responde:* **Guardadora Vita Ferravin**, prima da matriarca, que tem a chave de tudo.
+
+#### Ferrado · *Aldeia*
+
+**Região.** Na estrada para Surass
+
+**População.** ~140
+
+**Origem.** ✦ Última parada antes de sair do reino.
+
+**Economia.** Ferradura, arreio e o comércio de última hora.
+
+**Cultura.** Aldeia que vende o que o viajante esqueceu, com margem generosa.
+
+**Arquitetura.** Uma fila de oficinas de ferrador e seleiro de frente para a estrada, com argolas de
+amarração em toda a extensão e nenhuma casa recuada.
+
+**Relação com o reino.** É a porta de saída do vinho para o litoral.
+
+**Gente daqui.** **Ferrador Nuno Cabo**, primo do conferente.
+
+**Gente**
+
+- **Nuno Cabo** *(Ferrador)*
+  *Aparência:* Quarenta anos, forte de braço e curto de conversa, avental de couro furado de
+    fagulha, cabelo preto rente e um martelo de ferrador que ele bate na palma enquanto pensa.
+  *Jeito:* Trabalha rápido, cobra caro e avisa quando o animal não aguenta a viagem.
+  *O que faz:* Ferra as parelhas que levam vinho para Surass, e já impediu três viagens por causa de
+    animal machucado.
+  *Gancho:* Ele reconhece pelo casco os animais que vêm de Sombra de Dois, no deserto, e se pergunta
+    o que fazem aqui.
+
+**Núcleo**
+
+- **Parada de Ferrar** *(Ofício, Relevante)*: ✦ Um pátio de ferrar na saída do reino, onde toda
+  parelha que leva pipa é conferida antes da estrada longa.
+  *Quem responde:* **Ferrador Nuno Cabo**, primo do conferente.
+
+#### Vinha do Norte · *Vila*
+
+**Região.** Extremo norte, clima mais frio
+
+**População.** ~250
+
+**Origem.** ✦ Fundada por experimentadores que quiseram plantar onde diziam ser frio demais.
+
+**Economia.** Vinho branco ácido, único do reino, e sidra de maçã.
+
+**Cultura.** Vila de teimosos que provaram que dava, e que ninguém copia porque dá trabalho demais.
+
+**Arquitetura.** Casas de pedra com paredes grossas e janelas pequenas contra o frio, macieiras
+entre as vinhas e lagares menores que os do sul.
+
+**Relação com o reino.** Produz o único branco de Venturielli.
+
+**Gente daqui.** **Vinhateiro Ivo Nuel**, o mais velho dos primos Nuel.
+
+**Gente**
+
+- **Ivo Nuel** *(Vinhateiro)*
+  *Aparência:* Setenta e dois anos, encurvado, mãos deformadas de poda, barba branca rala, chapéu de
+    feltro amassado e uma tesoura tão antiga que o cabo tem a marca dos dedos dele.
+  *Jeito:* Setenta e dois anos, planta com paciência de quem não vai ver o resultado.
+  *O que faz:* Provou que dava para fazer vinho branco no norte do reino, contra a opinião de todo
+    mundo, e leva quarenta anos nisso.
+  *Gancho:* Ele quer que Bastien Vurne prove o branco dele e o sommelier nunca subiu até lá.
+
+**Núcleo**
+
+- **Vinhedo Frio** *(Recurso, Relevante)*: ✦ Videiras plantadas em encosta fria, protegidas por muro
+  de pedra que guarda calor à noite. Dão pouco e dão um branco ácido que só existe aqui.
+  *Quem responde:* **Vinhateiro Ivo Nuel**, o mais velho dos primos Nuel.
+
+#### Poço de Vinho · *Aldeia*
+
+**Região.** Encruzilhada central
+
+**População.** ~100
+
+**Origem.** ✦ O nome vem de um acidente antigo: uma pipa rolou para dentro do poço da aldeia.
+
+**Economia.** Taverna de estrada, hospedagem e água, que é a piada local.
+
+**Cultura.** Aldeia com a melhor história do reino e nenhuma indústria.
+
+**Arquitetura.** Uma taverna de esquina com pátio, hospedaria em cima, e um poço no cruzamento que
+dá pouca água e muita piada.
+
+**Relação com o reino.** É onde os carreteiros de todas as encostas se encontram.
+
+**Gente daqui.** **Taverneira Nita Cabo**, prima do tanoeiro.
+
+**Gente**
+
+- **Nita Cabo** *(Taverneira)*
+  *Aparência:* Quarenta e cinco anos, cabelo castanho volumoso sob um lenço, riso alto, avental de
+    taverna de bolso frontal e um caneco próprio pendurado no balcão com o nome riscado.
+  *Jeito:* Conta a história da pipa no poço com detalhes diferentes toda vez, de propósito.
+  *O que faz:* Serve carreteiro de todas as encostas e é a pessoa mais bem informada sobre quem está
+    brigando com quem no reino.
+  *Gancho:* Ela sabe que Aldo Ferravin, da prensa privada, tem clientes secretos entre as casas
+    tradicionais.
+
+**Núcleo**
+
+- **Taverna do Poço** *(Taverna, Relevante)*: ✦ Uma taverna construída em volta do poço em que uma
+  pipa caiu há oitenta anos. Serve vinho de todas as encostas e água do poço, e brinca com a
+  escolha.
+  *Quem responde:* **Taverneira Nita Cabo**, prima do tanoeiro.
+
+#### Ermida da Vinha · *Santuário*
+
+**Região.** Colina central
+
+**População.** ~35
+
+**Origem.** ✦ Ermida de Pahrs mantida por irmãos que fazem o vinho de rito.
+
+**Economia.** Culto, vinho litúrgico e a bênção da primeira safra.
+
+**Cultura.** Os irmãos bebem, cantam e são a ordem religiosa mais popular do continente.
+
+**Arquitetura.** Ermida de pedra clara com nave única e uma videira plantada dentro do próprio
+átrio, cujas uvas só o sacerdote colhe.
+
+**Relação com o reino.** É onde o primeiro copo de cada safra é derramado.
+
+**Gente daqui.** **Irmão-mor Bastien Vurne**, o sommelier, que serve nas duas casas.
+
+**Gente**
+
+- **Bastien Vurne** *(Sommelier e irmão-mor)*
+  *Aparência:* Cinquenta e quatro anos, magro, nariz longo e sensível, roupa escura de corte sóbrio,
+    cabelo grisalho penteado para trás e uma taça pequena de vidro de Salar guardada em estojo de
+    couro.
+  *Jeito:* Prova tudo, explica pouco e nunca erra a origem de uma safra.
+  *O que faz:* Cuida da Casa do Vinho de Mago e do vinho de rito, e é a autoridade final sobre
+    qualquer disputa de qualidade no reino.
+  *Gancho:* Ele mantém seis garrafas de um ano em que o toque mágico veio da direção de Montehara e
+    não vende nenhuma.
+
+**Núcleo**
+
+- **Adega Litúrgica** *(Templo, Relevante)*: ✦ Uma adega pequena com o vinho de rito de cada ano
+  desde a fundação da ermida. Nenhuma garrafa é vendida e uma é aberta por ano, no primeiro copo.
+  *Quem responde:* **Irmão-mor Bastien Vurne**, o sommelier, que serve nas duas casas.
+
 #### Estradas e rotas
 
 - **Descida das Pipas** *(Estrada de encosta)*: ✦ Ziguezague de pedra por onde as pipas descem em
@@ -1423,6 +5845,16 @@ uva dele, e sabe exatamente o tamanho dessa ironia.
   *Liga:* Venturielli a Pé Torto, pela encosta oeste
   *Perigo:* Baixo, mas a descida no escuro é conhecida por torcer tornozelo, e há quem diga que o
     nome da aldeia vem daí.
+- **Estrada das Pipas** *(Estrada principal)*: ✦ Por onde o vinho sai do reino, em carro de bois com
+  pipa amarrada. Passa obrigatoriamente pelo posto de conferência, e a fila em época de safra dobra
+  a curva.
+  *Liga:* Fundo do Vale a Barreira e à estrada de Surass
+  *Perigo:* Baixo. O prejuízo aqui é comercial: pipa reprovada volta para o vale e a safra atrasa.
+- **Alameda do Solar** *(Estrada secundária)*: ✦ Uma alameda arborizada de duas léguas, plantada
+  pela Casa de Lis há noventa anos, que é a estrada mais bonita do continente e não leva a lugar
+  nenhum além do solar.
+  *Liga:* Venturielli a Solar de Lis
+  *Perigo:* Nenhum, e a Casa de Lis mantém dois guardas nela apenas por elegância.
 
 **Ganchos em aberto**
 
@@ -1465,58 +5897,26 @@ existiam numa lista.
 
 **Relação com o reino.** Corte própria, como todas as vilas da cadeia.
 
+**Nas sessões.** A montanha tem quatro faces e a vila tem quatro bairros, um por face, cada um com a
+sua hora de sol e a sua hora de sombra. Nasce-se numa face e morre-se nela; a única exceção é o
+casamento, e por isso o casal passa a primeira noite na face que nenhum dos dois conhece. ✦
+
 **Gente daqui.** **Ilke Barn**, da corte das Quatro Faces.
+
+**Gente**
+
+- **Ilke Barn** *(Presidente da Corte das Quatro Faces)*
+  *Aparência:* Cinquenta e cinco anos, pálida do jeito de quem nasceu na face que menos pega sol,
+    cabelo preto grisalho trançado com a fita azul do bairro norte, casaco de lã pesado e um bastão
+    de corte com quatro entalhes, um por face.
+  *Jeito:* Bate o bastão uma vez por face antes de abrir sessão, sempre começando pela norte.
+  *O que faz:* Preside a corte que reúne os quatro bairros da montanha e arbitra as disputas entre
+    faces, incluindo as de casamento.
+  *Gancho:* Ela vem adiando o casamento de dois jovens de faces opostas, e a razão não é a que ela
+    alega.
 
 **Núcleo**
 
-- **Matterhorn** *(Vila)*: A montanha tem quatro faces e a vila tem quatro bairros, um por face,
-  cada um com a sua hora de sol e a sua hora de sombra. Nasce-se numa face e morre-se nela; a única
-  exceção é o casamento, e por isso o casal passa a primeira noite na face que nenhum dos dois
-  conhece. ✦
-  *Quem responde:* ✦ **Corte das Quatro Faces**, presidida por **Ilke Barn**, nascida na face norte,
-    a que menos pega sol e mais gosta de mandar.
-- **Denali** *(Vila)*: A mais alta e a mais isolada: só se chega lá em três meses do ano. Quem passa
-  o inverno é chamado de **invernador**, tem voz na corte e direito ao celeiro comum, e não trabalha
-  até o degelo. ✦
-  *Quem responde:* ✦ **Anciã Rutte Fjall**, invernadora de dezenove invernos seguidos, recorde da
-    vila.
-- **Eiger** *(Vila)*: A face norte mata gente todo ano, e a vila inteira é uma corporação de
-  resgate: cobram caro, sobem por qualquer um e trazem o corpo quando não dá para trazer a pessoa. O
-  cemitério é maior que a vila. ✦
-  *Quem responde:* ✦ **Capitã de cordas Vigga Sturm**, que responde pela vila porque responde pela
-    parede.
-- **Elbrus** *(Vila)*: A montanha ainda respira: fontes termais fazem dela a única vila quente do
-  reino, e é para lá que os velhos de Montehara vão terminar a vida. As águas cheiram a enxofre e
-  curam mais do que deviam, e ninguém investigou por quê. ✦
-  *Quem responde:* ✦ **Oda Vellin**, ex-parteira e dona da casa de banhos, que decide quem fica e
-    quem desce.
-- **Mönch** *(Vila)*: Cresceu em torno de uma ordem de silêncio devota de Serenity, que mantém um
-  diário de montanha com seiscentos anos, uma linha por dia, sem falhas. As últimas quarenta linhas
-  estão em branco, e os monges não explicam. ✦
-  *Quem responde:* ✦ **Irmão Prior Aldo Sem**, da ordem de silêncio, que responde por escrito e
-    nunca em voz alta.
-- **Kailash** *(Vila)*: O cume é proibido, e a proibição é de Tyriër, não de rei nenhum. A vila vive
-  de peregrinação: sobe-se até a metade, dá-se a volta na montanha em sete dias e desce-se sem pisar
-  no alto. Os três que tentaram o topo desceram sem lembrar do que viram. ✦
-  *Quem responde:* ✦ **Guia de peregrinos Sadi Kal**, que já deu a volta na montanha trezentas e
-    onze vezes e nunca subiu.
-- **Erebor** *(Vila)*: A das tavernas: onde Timonthe entrou no grupo, onde Holgar Korgul se apoiava
-  e para onde Sauron mandou a mensagem urgente. Foi lá que corriam as notícias dos ataques de lobos,
-  e que Helinoor virou lobisomem sem saber.
-  *Quem responde:* ✦ **Ferra Oldim**, taverneira do Machado Torto, que na prática manda na vila
-    porque manda na sala onde a vila se resolve.
-- **Doherimm** *(Cidade anã)*: Fundada por volta de 300 EC, primeira das forjas e sede do reino anão
-  de **Garruck**. O culto a Bessemer nasceu ali no formato que sobreviveu: uma bigorna, uma chama
-  que não se deixa apagar, e a recusa de forjar arma antes de ferramenta. É também onde se negocia
-  fragmento de cristal: foi de um anão de Doherimm que **Edward** comprou o pedaço de Vermelho que
-  acabou no peito dele. ✦
-  *Quem responde:* Rei **Garruck**, do reino anão escondido, que forja no meio do salão de
-    audiências.
-- **Rosalith** *(Cidade perdida)*: Existiu no passado. Caiu por dentro: o ataque mágico que a
-  derrubou e matou o rei foi obra do próprio filho mais velho, irmão de **Josh Rosfield**, atrás de
-  poder. Ele não desapareceu no ataque, desapareceu depois dele. Não está no presente.
-  *Quem responde:* ✦ **Ninguém.** O último responsável foi o rei morto no ataque, pai de **Josh
-    Rosfield**, e o título nunca passou a mais ninguém.
 - **Mesa dos Cristais** *(Mercado, Importante)*: ✦ A regra mais antiga do reino é que cristal não se
   explora, cristal se negocia, e é aqui que se negocia. Não se vende cristal inteiro: vende-se
   fragmento, lasca e pó, com o comprador dizendo em voz alta para que serve. Mentir na mesa é o
@@ -1572,7 +5972,22 @@ existiam numa lista.
 
 **Relação com o reino.** Isolada três quartos do ano.
 
+**Nas sessões.** A mais alta e a mais isolada: só se chega lá em três meses do ano. Quem passa o
+inverno é chamado de **invernador**, tem voz na corte e direito ao celeiro comum, e não trabalha até
+o degelo. ✦
+
 **Gente daqui.** **Rutte Fjall**, anciã invernadora.
+
+**Gente**
+
+- **Rutte Fjall** *(Anciã invernadora)*
+  *Aparência:* Sessenta e nove anos, seca e rija, rosto todo marcado de frieira antiga, cabelo
+    branco cortado curto, casaco de pele de urso com o pelo já ralo e as pontas de dois dedos da mão
+    esquerda perdidas para o frio.
+  *Jeito:* Conta os invernos, não os anos, e corrige quem lhe pergunta a idade.
+  *O que faz:* Dezenove invernos seguidos em Denali, recorde da vila, o que lhe dá voz na corte e
+    direito vitalício ao celeiro comum.
+  *Gancho:* Ela decidiu passar o vigésimo inverno e não avisou a família.
 
 **Núcleo**
 
@@ -1612,7 +6027,22 @@ famílias.
 
 **Relação com o reino.** Presta serviço a Chammonix e às outras vilas.
 
+**Nas sessões.** A face norte mata gente todo ano, e a vila inteira é uma corporação de resgate:
+cobram caro, sobem por qualquer um e trazem o corpo quando não dá para trazer a pessoa. O cemitério
+é maior que a vila. ✦
+
 **Gente daqui.** **Vigga Sturm**, capitã de cordas.
+
+**Gente**
+
+- **Vigga Sturm** *(Capitã de cordas)*
+  *Aparência:* Cinquenta e um anos, alta e nodosa, cabelo grisalho cortado à faca, cicatriz de corda
+    cruzando as duas palmas, casaco de couro rachado pelo gelo e uma corda de resgate enrolada do
+    ombro à cintura que ela usa até dentro de casa.
+  *Jeito:* Pergunta o peso da pessoa antes de perguntar o nome.
+  *O que faz:* Responde pela vila porque responde pela parede: cobra caro, sobe por qualquer um e
+    traz o corpo quando não dá para trazer a pessoa.
+  *Gancho:* Há um corpo na face norte que ela se recusa a buscar, e é o único.
 
 **Núcleo**
 
@@ -1661,7 +6091,22 @@ famílias.
 
 **Relação com o reino.** Recebe gente de toda a cadeia e de fora do reino.
 
+**Nas sessões.** A montanha ainda respira: fontes termais fazem dela a única vila quente do reino, e
+é para lá que os velhos de Montehara vão terminar a vida. As águas cheiram a enxofre e curam mais do
+que deviam, e ninguém investigou por quê. ✦
+
 **Gente daqui.** **Oda Vellin**, da casa de banhos.
+
+**Gente**
+
+- **Oda Vellin** *(Dona da casa de banhos)*
+  *Aparência:* Sessenta e dois anos, roliça e de pele corada pelo vapor, cabelo castanho grisalho
+    preso alto, vestido de linho leve mesmo no frio e mãos de parteira que ela usa para avaliar quem
+    chega antes de dizer qualquer coisa.
+  *Jeito:* Decide na primeira olhada quem fica e quem desce, e nunca revê a decisão.
+  *O que faz:* Ex-parteira, comanda a casa de banhos para onde os velhos de Montehara vão terminar a
+    vida, e escolhe quem tem vaga.
+  *Gancho:* As águas curam mais do que deviam, e ela nunca deixou ninguém investigar por quê.
 
 **Núcleo**
 
@@ -1701,7 +6146,22 @@ famílias.
 
 **Relação com o reino.** Guarda o registro escrito de toda a cadeia.
 
+**Nas sessões.** Cresceu em torno de uma ordem de silêncio devota de Serenity, que mantém um diário
+de montanha com seiscentos anos, uma linha por dia, sem falhas. As últimas quarenta linhas estão em
+branco, e os monges não explicam. ✦
+
 **Gente daqui.** **Irmão Prior Aldo Sem**.
+
+**Gente**
+
+- **Aldo Sem** *(Irmão Prior da ordem de silêncio)*
+  *Aparência:* Sessenta e sete anos, alto e ereto, cabeça raspada como manda a ordem, hábito cinza
+    de lã grossa sobre sandálias de couro, olhos claros e uma tabuinha de cera pendurada ao pescoço
+    em que ele escreve as respostas.
+  *Jeito:* Responde por escrito e nunca em voz alta, inclusive a rei.
+  *O que faz:* Preside a ordem devota de Serenity que mantém o diário de montanha com seiscentos
+    anos, uma linha por dia, sem falhas.
+  *Gancho:* As últimas quarenta linhas estão em branco, e ele não explica nem por escrito.
 
 **Núcleo**
 
@@ -1754,7 +6214,22 @@ famílias.
 
 **Relação com o reino.** Recebe gente do continente inteiro, mais que qualquer outra vila da cadeia.
 
+**Nas sessões.** O cume é proibido, e a proibição é de Tyriër, não de rei nenhum. A vila vive de
+peregrinação: sobe-se até a metade, dá-se a volta na montanha em sete dias e desce-se sem pisar no
+alto. Os três que tentaram o topo desceram sem lembrar do que viram. ✦
+
 **Gente daqui.** **Sadi Kal**, guia de peregrinos.
+
+**Gente**
+
+- **Sadi Kal** *(Guia de peregrinos)*
+  *Aparência:* Cinquenta e oito anos, magro e de pernas finas e duríssimas, pele escura queimada de
+    altitude, cabelo preto grisalho curto, sandália de sola tripla trocada a cada volta e um cordão
+    de trezentas e onze contas ao pescoço.
+  *Jeito:* Acrescenta uma conta ao cordão ao fim de cada volta, e não fala durante a última légua.
+  *O que faz:* Já deu a volta na montanha trezentas e onze vezes e nunca subiu ao alto, porque a
+    proibição é de Tyriër e não de rei nenhum.
+  *Gancho:* Os três que tentaram o topo desceram sem lembrar do que viram, e ele guiou os três.
 
 **Núcleo**
 
@@ -1807,16 +6282,41 @@ corte.
 
 **Relação com o reino.** É o centro social do reino, sem ser o político.
 
-**Gente daqui.** **Ferra Oldim**, do Machado Torto.
+**Nas sessões.** A das tavernas: onde Timonthe entrou no grupo, onde Holgar Korgul se apoiava e para
+onde Sauron mandou a mensagem urgente. Foi lá que corriam as notícias dos ataques de lobos, e que
+Helinoor virou lobisomem sem saber.
+
+**Gente daqui.** **Rubeo**, do Pé do Gigante; **Ferra Oldim**, do Cabo de Lobo.
+
+**Gente**
+
+- **Rubeo** *(Dono da Taverna Pé do Gigante)*
+  *Aparência:* Homem grande e barulhento na casa dos cinquenta, barba ruiva cerrada, avental de
+    taverna que mal fecha, mãos capazes de segurar quatro canecos e uma voz que encerra briga sem
+    precisar sair de trás do balcão.
+  *Jeito:* Arbitra as apostas da casa e não permite que se discuta o resultado.
+  *O que faz:* Toca a maior taverna de Erebor, onde a aposta e o jogo de lógica correm sempre, e
+    onde a notícia da cadeia chega antes de chegar a qualquer corte.
+  *Gancho:* Foi aqui que **Timonthe** entrou no grupo e que **Sauron** mandou a mensagem urgente;
+    Rubeo guardou o recado antes de entregá-lo.
+- **Ferra Oldim** *(Taverneira do Cabo de Lobo)*
+  *Aparência:* Quarenta e sete anos, baixa e de braços grossos, cabelo castanho preso com um prego
+    de madeira, avental de couro, e caixas de tabuletas velhas empilhadas atrás dela, cada uma com o
+    ano escrito a carvão.
+  *Jeito:* Lê o nome de quem chega em voz alta, como se conferisse uma lista.
+  *O que faz:* Guarda as tabuletas antigas da Cruz das Trilhas, os recados que viajantes pregaram no
+    poste ao longo de duzentos anos.
+  *Gancho:* Uma tabuleta de quarenta anos atrás traz um nome que hoje anda vivo pela cadeia.
 
 **Núcleo**
 
-- **Taverna do Machado Torto** *(Taverna, Importante)*: A principal das tavernas que dão fama a
-  Erebor. Foi aqui que **Timonthe** entrou no grupo, que **Holgar Korgul** se apoiava no balcão
-  quando descia de Haubergeron, e para onde **Sauron** mandou a mensagem urgente. Notícia de ataque
-  de lobo chegava a esta sala antes de chegar a qualquer corte.
+- **Taverna Pé do Gigante** *(Taverna, Importante)*: A principal das tavernas que dão fama a Erebor:
+  grande, movimentada e com aposta e jogo rolando sempre. O jogo da vez costuma ser de lógica. Foi
+  aqui que **Timonthe** entrou no grupo, que **Holgar Korgul** se apoiava no balcão quando descia de
+  Haubergeron, e para onde **Sauron** mandou a mensagem urgente. Notícia de ataque de lobo chegava a
+  esta sala antes de chegar a qualquer corte.
   *Onde fica:* Praça alta da vila
-  *Quem responde:* ✦ **Ferra Oldim**, taverneira que serve rápido e escuta devagar.
+  *Quem responde:* **Rubeo**, o dono, homem grande e barulhento que arbitra as apostas da casa.
   *Oferta:* Cerveja 2 pp; ensopado de carneiro 4 pp; quarto 6 pp; recado guardado para quem passar,
     1 pp.
   *Dizem que:* Foi nesta sala que **Helinoor** bebeu por semanas sem saber que já era lobisomem.
@@ -1834,8 +6334,8 @@ corte.
   de madeira coberto de tabuletas pregadas por viajantes: nomes, destinos, avisos, recados para quem
   vier depois. O poste é trocado a cada vinte anos e as tabuletas velhas ficam guardadas na taverna.
   *Distância:* Dez minutos da última taverna
-  *Quem responde:* ✦ **Ferra Oldim**, do Machado Torto, que guarda as tabuletas antigas em caixas
-    com o ano escrito.
+  *Quem responde:* ✦ **Ferra Oldim**, taverneira do Cabo de Lobo, que guarda as tabuletas antigas em
+    caixas com o ano escrito.
 
 #### Doherimm · *Cidade*
 
@@ -1854,7 +6354,25 @@ antes de ferramenta.
 
 **Relação com o reino.** Reino anão dentro do reino, com rei próprio, aliado dos de cima.
 
+**Nas sessões.** Fundada por volta de 300 EC, primeira das forjas e sede do reino anão de
+**Garruck**. O culto a Bessemer nasceu ali no formato que sobreviveu: uma bigorna, uma chama que não
+se deixa apagar, e a recusa de forjar arma antes de ferramenta. É também onde se negocia fragmento
+de cristal: foi de um anão de Doherimm que **Edward** comprou o pedaço de Vermelho que acabou no
+peito dele. ✦
+
 **Gente daqui.** Rei **Garruck**; **Bruni Hakk**, mestra-lapidária.
+
+**Gente**
+
+- **Garruck** *(Rei do reino anão escondido)*
+  *Aparência:* ✦ Anão de idade que ele não diz, tronco enorme e mãos desproporcionais, barba
+    castanha grisalha trançada em duas partes e presa por anéis de ferro, avental de forja por cima
+    da roupa de audiência e uma bigorna no meio do salão em vez de trono.
+  *Jeito:* Continua martelando enquanto ouve, e só para quando decidiu.
+  *O que faz:* Reina sobre a primeira das forjas e sobre o culto a Bessemer no formato que
+    sobreviveu: ferramenta antes de arma, e uma chama que não se deixa apagar.
+  *Gancho:* Foi de um anão dele que **Edward** comprou o fragmento de Vermelho, e Garruck sabe qual
+    anão foi.
 
 **Núcleo**
 
@@ -1894,6 +6412,441 @@ antes de ferramenta.
   *Distância:* Fundo da montanha, meio dia de galeria
   *Quem responde:* Rei **Garruck**, que autoriza cada abertura pessoalmente.
   *Oferta:* Nada se vende aqui; tudo passa pela Mesa dos Cristais e pelo veto anão.
+
+#### Rosalith · *Cidade perdida*
+
+**Região.** Vale alto a oeste, hoje só ruínas
+
+**População.** ~0, e cerca de 40 vivendo nas bordas
+
+**Origem.** Existiu até o ataque mágico do filho mais velho do rei, irmão de Josh Rosfield.
+
+**Economia.** Nenhuma. Há catadores de pedra e de metal nas bordas.
+
+**Cultura.** Ninguém dorme dentro das ruínas, e quem tenta desiste na primeira noite.
+
+**Arquitetura.** Ruínas de uma cidade de pedra lavrada, com muralha e torres ainda de pé em trechos,
+arrasada por dentro e não por cerco; catadores acampam nas bordas.
+
+**Relação com o reino.** É a ferida aberta do reino, e a corte de Montehara evita o assunto.
+
+**Nas sessões.** Existiu no passado. Caiu por dentro: o ataque mágico que a derrubou e matou o rei
+foi obra do próprio filho mais velho, irmão de **Josh Rosfield**, atrás de poder. Ele não
+desapareceu no ataque, desapareceu depois dele. Não está no presente.
+
+**Gente daqui.** **Catador Velho Rosf**, que diz ser parente distante da casa real e não prova nada.
+
+**Gente**
+
+- **Velho Rosf** *(Catador)*
+  *Aparência:* Setenta e poucos anos, esquelético, barba branca emaranhada, casaco de nobre em
+    farrapos que ele jura ser de família e um anel de latão grande demais para o dedo.
+  *Jeito:* Fala da cidade no presente, como se ainda estivesse habitada.
+  *O que faz:* Cata pedra e metal nas bordas das ruínas e diz ser parente distante da casa real, sem
+    provar nada.
+  *Gancho:* Ele afirma ter visto o irmão de Josh vivo, adulto, entrando nas ruínas. Ninguém
+    acreditou.
+
+**Núcleo**
+
+- **Ruínas de Rosalith** *(Ruína, Relevante)*: A cidade que caiu por dentro, derrubada pelo próprio
+  filho do rei atrás de poder. As paredes de fora continuam de pé e o centro é um vazio de pedra
+  fundida.
+  *Quem responde:* **Catador Velho Rosf**, que diz ser parente distante da casa real e não prova
+    nada.
+
+#### Pedra Fendida · *Vila*
+
+**Região.** Passagem entre Matterhorn e Erebor
+
+**População.** ~380
+
+**Origem.** ✦ Cresceu numa fenda natural que serve de atalho entre duas vilas.
+
+**Economia.** Pedágio de passagem, estalagem e conserto de arreio de mula.
+
+**Cultura.** Vila espremida entre duas paredes de rocha, onde o sol entra três horas por dia.
+
+**Arquitetura.** Casas encaixadas numa fenda de rocha, uma de cada lado, com uma passarela coberta
+ligando os dois lados por cima da passagem.
+
+**Relação com o reino.** Encurta em um dia a volta da cadeia.
+
+**Gente daqui.** ✦ **Pedagista Ilva Barn**, prima da corte de Matterhorn.
+
+**Gente**
+
+- **Ilva Barn** *(Pedagista)*
+  *Aparência:* Trinta e seis anos, baixa e larga, cabelo preto trançado com a fita azul da face
+    norte, casaco de lã grosso e uma caixa de moedas presa ao corpo por correia cruzada.
+  *Jeito:* Cobra de todo mundo e nunca do mesmo jeito, conforme a cara do freguês.
+  *O que faz:* Controla o atalho que liga duas vilas e conhece todo tropeiro da cadeia pelo nome do
+    animal.
+  *Gancho:* Ela deixa passar de graça quem vem descendo do Kailash, e não explica por quê.
+
+**Núcleo**
+
+- **A Fenda** *(Passagem, Relevante)*: ✦ Uma fenda de vinte metros de altura e três de largura, por
+  onde passa mula carregada e não passa carroça. Encurta em um dia a Volta da Cadeia.
+  *Quem responde:* ✦ **Pedagista Ilva Barn**, prima da corte de Matterhorn.
+
+#### Ferro de Doherimm · *Distrito anão*
+
+**Região.** Segundo nível da cidade anã
+
+**População.** ~1.100 anões
+
+**Origem.** ✦ Distrito de forja pesada, separado da sala do trono.
+
+**Economia.** Fundição, laminação e a fabricação de ferramenta de mineração.
+
+**Cultura.** Anões que consideram o rei bom ferreiro e péssimo administrador, e dizem isso na cara
+dele.
+
+**Arquitetura.** Salões abobadados de pedra lavrada com forjas em nichos laterais, chaminés talhadas
+na rocha viva e portas de pedra que giram sobre eixo.
+
+**Relação com o reino.** Faz a ferramenta com que Montehara escava.
+
+**Gente daqui.** ✦ **Mestre de forja Durin Hakk**, primo da lapidária.
+
+**Gente**
+
+- **Durin Hakk** *(Mestre de forja)*
+  *Aparência:* Anão de cento e doze anos, barba ruiva grisalha trançada em três partes, braços
+    enormes, avental de couro tacheado e um martelo de forja apoiado no ombro mesmo quando discute
+    com o rei.
+  *Jeito:* Discorda do rei em público e forja para ele em silêncio.
+  *O que faz:* Comanda as sete fornalhas do segundo nível e fornece ferramenta a Montehara e a
+    Rysengard.
+  *Gancho:* Ele recebeu encomenda de ferramenta de escavação com medida que não serve para mineração
+    nenhuma.
+
+**Núcleo**
+
+- **Fornalhas Fundas** *(Ferraria, Relevante)*: ✦ Sete fornalhas alimentadas por respiro natural da
+  montanha, que produzem a ferramenta de escavação de todo o reino e boa parte de Rysengard.
+  *Quem responde:* ✦ **Mestre de forja Durin Hakk**, primo da lapidária.
+
+#### Cava de Cristal · *Aldeia*
+
+**Região.** Galeria de cristal, terceiro nível anão
+
+**População.** ~200 anões
+
+**Origem.** ✦ Aldeia dos que trabalham exclusivamente o cristal.
+
+**Economia.** Extração cuidadosa, lapidação e o transporte para a Mesa dos Cristais.
+
+**Cultura.** Trabalham trinta centímetros por estação e acham que isso é pressa.
+
+**Arquitetura.** Galerias polidas onde a rocha reflete a luz das lamparinas, com oficinas de
+lapidação em câmaras isoladas por cortina de feltro.
+
+**Relação com o reino.** É de onde sai tudo que a Mesa negocia.
+
+**Gente daqui.** **Mestra-lapidária Bruni Hakk**, com uma runa tatuada em cada dedo.
+
+**Gente**
+
+- **Bruni Hakk** *(Mestra-lapidária)*
+  *Aparência:* Anã de noventa e oito anos, baixa e larga, uma runa tatuada em cada dedo, cabelo
+    preto trançado em coroa, lente de lapidação num olho só e avental de feltro para abafar
+    vibração.
+  *Jeito:* Silenciosa, exigente, e reconhece de vista qualquer lasca que saiu daqui.
+  *O que faz:* Corta e engasta fragmento de cristal, e é a autoridade final sobre qualidade na Mesa
+    dos Cristais.
+  *Gancho:* Ela sabe exatamente qual anão vendeu o fragmento de Vermelho a Edward Talbot, e o nome
+    está vivo.
+
+**Núcleo**
+
+- **Frente de Cristal** *(Mina, Relevante)*: ✦ A frente onde o cristal é liberado da rocha com cunha
+  de madeira molhada, nunca com metal. Um golpe errado desvaloriza um fragmento em noventa por
+  cento.
+  *Quem responde:* **Mestra-lapidária Bruni Hakk**, com uma runa tatuada em cada dedo.
+
+#### Vento Cortado · *Aldeia*
+
+**Região.** Colo entre Denali e Eiger
+
+**População.** ~90
+
+**Origem.** ✦ Assentamento no ponto mais ventoso da cadeia, mantido por abrigo obrigatório.
+
+**Economia.** Abrigo de travessia, resgate leve e a criação de cão de montanha.
+
+**Cultura.** Noventa pessoas num lugar onde o vento derruba adulto de pé.
+
+**Arquitetura.** Cabanas de pedra e turfa quase enterradas no colo da montanha, com entradas em
+cotovelo para o vento não entrar direto.
+
+**Relação com o reino.** É o trecho que fecha primeiro e abre por último na Volta da Cadeia.
+
+**Gente daqui.** ✦ **Abrigadeira Rutte Fjall, a Moça**, sobrinha da anciã de Denali.
+
+**Gente**
+
+- **Rutte Fjall, a Moça** *(Abrigadeira)*
+  *Aparência:* Trinta e quatro anos, alta e ossuda, rosto marcado de frieira, cabelo louro escuro
+    sob capuz duplo, casaco de pele de cabra e uma corda de resgate enrolada na cintura.
+  *Jeito:* Grita para ser ouvida acima do vento e fala baixo demais quando entra em casa.
+  *O que faz:* Mantém o abrigo do colo abastecido e resgata quem fica preso no trecho pior da Volta
+    da Cadeia.
+  *Gancho:* Ela encontrou equipamento de escalada moderno num abrigo que estava fechado havia dois
+    invernos.
+
+**Núcleo**
+
+- **Abrigo do Colo** *(Abrigo, Relevante)*: ✦ Um abrigo de pedra ancorado com cabo de aço em quatro
+  pontos, no ponto mais ventoso da cadeia. Já salvou trinta e uma pessoas em vinte anos.
+  *Quem responde:* ✦ **Abrigadeira Rutte Fjall, a Moça**, sobrinha da anciã de Denali.
+
+#### Ninho de Corvo · *Posto*
+
+**Região.** Pico entre Mönch e Kailash
+
+**População.** ~25
+
+**Origem.** ✦ Posto de observação usado para avisar sobre tempestade.
+
+**Economia.** Vigia meteorológica e sinal de fumaça entre as vilas.
+
+**Cultura.** Vinte e cinco pessoas que passam a vida olhando o céu e sinalizando.
+
+**Arquitetura.** Uma plataforma de pedra no pico com abrigo de dois cômodos, mastro de fumaça e um
+muro baixo em ferradura do lado do vento.
+
+**Relação com o reino.** Avisa a cadeia inteira de tempestade com meia jornada de antecedência.
+
+**Gente daqui.** ✦ **Vigia Aldo Sem, o Novo**, sobrinho do prior de Mönch.
+
+**Gente**
+
+- **Aldo Sem, o Novo** *(Vigia)*
+  *Aparência:* Vinte e seis anos, magro, cabeça raspada como manda a ordem, hábito curto sobre calça
+    de lã, olhos claros muito atentos e uma tabuinha de sinais pendurada no cinto.
+  *Jeito:* Fez voto de silêncio parcial: fala só o necessário, e o necessário é pouco.
+  *O que faz:* Observa o céu e envia os sinais de fumaça que avisam a cadeia sobre tempestade.
+  *Gancho:* Ele registrou uma coluna de fumaça vinda de Rosalith, onde não deveria haver fogo.
+
+**Núcleo**
+
+- **Torre de Sinal** *(Posto de guarda, Relevante)*: ✦ Uma torre baixa de onde partem sinais de
+  fumaça combinados que alcançam cinco vilas. Há doze sinais no código, e o décimo segundo significa
+  'não subam'.
+  *Quem responde:* ✦ **Vigia Aldo Sem, o Novo**, sobrinho do prior de Mönch.
+
+#### Quebra-Gelo · *Vila*
+
+**Região.** Base da geleira norte
+
+**População.** ~300
+
+**Origem.** ✦ Fundada por gente que corta e transporta gelo da geleira.
+
+**Economia.** Corte de gelo, transporte isolado em serragem e abastecimento de Elbrus.
+
+**Cultura.** Vila fria que vende frio, e acha graça nisso.
+
+**Arquitetura.** Galpões de serragem enormes, com blocos de gelo empilhados dentro, e casas de
+madeira com porão frio ligado direto aos galpões.
+
+**Relação com o reino.** Fornece o gelo que conserva a comida de metade da cadeia.
+
+**Gente daqui.** ✦ **Cortador de gelo Ivar Vellin**, primo de Oda, das termas.
+
+**Gente**
+
+- **Ivar Vellin** *(Cortador de gelo)*
+  *Aparência:* Quarenta e um anos, enorme, peito largo, barba escura com cristais de gelo, camisa
+    aberta no frio por bravata e um serrote de gelo de dentes largos amarrado às costas.
+  *Jeito:* Trabalha de camisa aberta no frio e diz que agasalho é para quem para de se mexer.
+  *O que faz:* Corta e transporta gelo da geleira, abastecendo as vilas e as termas de Elbrus.
+  *Gancho:* Ele achou uma coisa congelada dentro de um bloco e vendeu o bloco antes de olhar
+    direito.
+
+**Núcleo**
+
+- **Serra de Gelo** *(Ofício, Relevante)*: ✦ Onde blocos de gelo são serrados da geleira e embalados
+  em serragem para viajar. Um bloco bem embalado chega a Erebor no verão sem perder um terço.
+  *Quem responde:* ✦ **Cortador de gelo Ivar Vellin**, primo de Oda, das termas.
+
+#### Passo de Garruck · *Passagem*
+
+**Região.** Entrada oficial de Doherimm
+
+**População.** ~150
+
+**Origem.** ✦ O portão e o assentamento que o guarda, na superfície.
+
+**Economia.** Guarda de portão, hospedagem de forasteiro e o comércio superfície-subsolo.
+
+**Cultura.** Metade anã, metade humana, com um protocolo de portão levado ao pé da letra.
+
+**Arquitetura.** Um portão de pedra lavrada no flanco da montanha, com casa de guarda escavada de
+cada lado e um pátio coberto onde superfície e subterrâneo negociam.
+
+**Relação com o reino.** É a única entrada oficial do reino anão.
+
+**Gente daqui.** **Porteiro Torval Hakk**, do Salão da Cerveja Funda.
+
+**Gente**
+
+- **Torval Hakk** *(Porteiro)*
+  *Aparência:* Anão de oitenta e nove anos, barba loura curta e cheia, bochechas vermelhas, avental
+    de taverna sobre malha de anel e uma caneca de estanho que ele nunca lava.
+  *Jeito:* Fala pelos dois, ele e a irmã lapidária, e ri de piada própria.
+  *O que faz:* Controla o portão que abre uma vez por dia e acolhe quem chega atrasado no Salão da
+    Cerveja Funda.
+  *Gancho:* Ele abriu o portão fora de hora uma única vez, há doze anos, e o rei nunca perguntou o
+    motivo.
+
+**Núcleo**
+
+- **Portão de Pedra** *(Fortificação, Relevante)*: ✦ Um portão de pedra de doze toneladas que abre
+  uma vez por dia, ao meio-dia, e não abre duas. Quem chega atrasado espera no salão.
+  *Quem responde:* **Porteiro Torval Hakk**, do Salão da Cerveja Funda.
+
+#### Alto Sino · *Aldeia*
+
+**Região.** Encosta de Mönch, acima do mosteiro
+
+**População.** ~70
+
+**Origem.** ✦ Aldeia dos que fundem e afinam os sinos da cadeia.
+
+**Economia.** Fundição de sino, badalo e a afinação por altura de montanha.
+
+**Cultura.** Setenta pessoas que trabalham com barulho ao lado de uma ordem de silêncio.
+
+**Arquitetura.** Casas de pedra com fundição de sino no meio da aldeia, e sinos de todos os tamanhos
+pendurados em pórticos de madeira pela encosta, para afinação.
+
+**Relação com o reino.** Faz o Sino de Névoa e todos os sinos das sete vilas.
+
+**Gente daqui.** ✦ **Fundidora de sinos Marta Sem**, prima do prior.
+
+**Gente**
+
+- **Marta Sem** *(Fundidora de sinos)*
+  *Aparência:* Quarenta e três anos, mãos grossas de fundidora, cabelo sob touca de couro, avental
+    furado de respingo de metal e um martelinho de afinação com que ela bate em tudo que encontra.
+  *Jeito:* Bate em tudo que encontra para ouvir o som, inclusive em louça alheia.
+  *O que faz:* Funde e afina os sinos das sete vilas, ajustando cada um à altitude do lugar onde vai
+    ficar.
+  *Gancho:* Ela recebeu encomenda de um sino grande demais para qualquer vila da cadeia, paga
+    adiantado, sem endereço de entrega.
+
+**Núcleo**
+
+- **Fundição de Sinos** *(Ofício, Relevante)*: ✦ Onde se funde sino de bronze e se afina pela
+  altitude, porque sino soa diferente em cada vila. Cada peça é testada no lugar onde vai ficar.
+  *Quem responde:* ✦ **Fundidora de sinos Marta Sem**, prima do prior.
+
+#### Terraço da Uva · *Vila*
+
+**Região.** Encosta sul de Elbrus, aquecida
+
+**População.** ~220
+
+**Origem.** ✦ Cresceu no microclima aquecido pelas fontes termais.
+
+**Economia.** Uva de altitude, fruta e a única vinha da montanha.
+
+**Cultura.** Vila que planta o que não deveria crescer ali, graças à água quente.
+
+**Arquitetura.** Terraços de pedra seca escalonados na encosta quente, com casas pequenas encaixadas
+nos próprios muros de arrimo.
+
+**Relação com o reino.** É a prova de que as termas de Elbrus mudam o clima em volta.
+
+**Gente daqui.** ✦ **Vinhateira Oda Vellin, a Moça**, sobrinha da dona das termas.
+
+**Gente**
+
+- **Oda Vellin, a Moça** *(Vinhateira)*
+  *Aparência:* Trinta e um anos, alta, cabelo castanho claro trançado, pele corada pelo vapor das
+    termas, camisa de linho e uma faca de podar videira presa na bota.
+  *Jeito:* Manda mostra da colheita para Venturielli todo ano e todo ano é ignorada.
+  *O que faz:* Planta uva sobre canais de água quente, num lugar onde ninguém acreditava que desse.
+  *Gancho:* Bastien Vurne provou o vinho dela às escondidas e disse a um terceiro que era bom.
+
+**Núcleo**
+
+- **Vinha Aquecida** *(Recurso, Relevante)*: ✦ Videiras plantadas sobre canais de água termal, que
+  impedem a geada. Dão uva pequena e intensa que Venturielli acha curiosa e não leva a sério.
+  *Quem responde:* ✦ **Vinhateira Oda Vellin, a Moça**, sobrinha da dona das termas.
+
+#### Corrente · *Aldeia*
+
+**Região.** Trilha entre Eiger e Erebor
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia dos que fabricam e instalam a corda fixa e a corrente das trilhas.
+
+**Economia.** Corda fixa, grampo e corrente de segurança de trilha.
+
+**Cultura.** Gente cuja responsabilidade é que ninguém caia, e que carrega isso pesado.
+
+**Arquitetura.** Um punhado de abrigos de pedra ao longo da trilha, ligados entre si por corrente
+fixa cravada na rocha, que é também o produto da aldeia.
+
+**Relação com o reino.** Mantém a corda fixa da Volta da Cadeia inteira.
+
+**Gente daqui.** ✦ **Cordeira Vigga Sturm, a Velha**, tia da capitã de Eiger.
+
+**Gente**
+
+- **Vigga Sturm, a Velha** *(Cordeira)*
+  *Aparência:* Setenta e um anos, seca e forte, cabelo branco cortado curto, dedos marcados de corda
+    para sempre, casaco de couro rachado e uma faca de cortar cabo presa ao peito.
+  *Jeito:* Corta corda velha na frente do dono para não haver discussão.
+  *O que faz:* Fabrica e instala a corda fixa de toda a Volta da Cadeia, e retira sem negociar
+    qualquer corda com mais de três anos.
+  *Gancho:* Ela encontrou um nó que não é da cadeia numa corda da terceira parede de Chammonix.
+
+**Núcleo**
+
+- **Depósito de Cordas** *(Armazém, Relevante)*: ✦ Onde ficam os rolos de corda fixa, catalogados
+  por trecho de trilha e por ano de instalação. Corda com mais de três anos é retirada, use-se ou
+  não.
+  *Quem responde:* ✦ **Cordeira Vigga Sturm, a Velha**, tia da capitã de Eiger.
+
+#### Fim de Trilha · *Aldeia*
+
+**Região.** Extremo sul da cadeia, além de Kailash
+
+**População.** ~60
+
+**Origem.** ✦ Última ocupação antes do território de Kahayopan.
+
+**Economia.** Guia de fronteira, caça e o comércio com os canoeiros do Rio de Dentro.
+
+**Cultura.** Sessenta pessoas que falam duas línguas e não pertencem inteiramente a nenhum reino.
+
+**Arquitetura.** Cabanas de tronco e couro no ponto em que a pedra vira mata, misturando construção
+de montanha e construção de rio.
+
+**Relação com o reino.** É por onde Montehara toca Kahayopan.
+
+**Gente daqui.** ✦ **Guia de fronteira Sadi Kal, o Moço**, sobrinho do guia de peregrinos.
+
+**Gente**
+
+- **Sadi Kal, o Moço** *(Guia de fronteira)*
+  *Aparência:* Vinte e oito anos, magro e ágil, pele escura, cabelo preto encaracolado curto,
+    sandália de sola tripla e um cordão em que contas de peregrino se misturam a contas de rio.
+  *Jeito:* Fala a língua franca do rio e a da cadeia, e mistura as duas sem perceber.
+  *O que faz:* Guia entre a cadeia e o Rio de Dentro, e é o elo prático entre Montehara e Kahayopan.
+  *Gancho:* Ele já levou gente até o varadouro e voltou sozinho, e não gosta de falar sobre isso.
+
+**Núcleo**
+
+- **Varadouro do Sul** *(Marco, Relevante)*: ✦ O ponto onde os canoeiros de Boca de Rio carregam a
+  canoa por terra e entram no território de Montehara. É o fim da trilha e o começo do rio.
+  *Quem responde:* ✦ **Guia de fronteira Sadi Kal, o Moço**, sobrinho do guia de peregrinos.
 
 #### Estradas e rotas
 
@@ -1948,14 +6901,35 @@ vive de porto vive do que os outros mandam.
 **Gente daqui.** A casa reinante, que descende dos mesmos fundadores de Surass; **Rennie Duval**,
 arquivista.
 
+**Gente**
+
+- **Sever Aumont** *(Guarda-campo da capital)*
+  *Aparência:* Cinquenta e três anos, alto e duro, cabelo grisalho cortado militar, capa de lã
+    encerada verde-escura, botas de cano alto sempre enlameadas e uma vara de marcação de estrema
+    que ele carrega em vez de arma.
+  *Jeito:* Mede a estrema na frente das duas partes e não aceita que se converse durante a medição.
+  *O que faz:* Responde pelos limites de terra da capital, cargo que em Eilimoor decide mais brigas
+    do que a corte.
+  *Gancho:* Ele mediu de novo uma estrema que estava fechada há quarenta anos e não disse a pedido
+    de quem.
+- **Bruna Lisle** *(Feirante-mor)*
+  *Aparência:* Quarenta e um anos, roliça e de voz enorme, cabelo ruivo preso com fita verde,
+    avental de feira com bolsos costurados por fora e uma balança de mão de latão que ela ergue
+    acima da cabeça para calar discussão.
+  *Jeito:* Anuncia o preço gritando e negocia sussurrando.
+  *O que faz:* Organiza a feira da capital e arbitra as disputas de banca, o que a torna a
+    autoridade prática do comércio num reino que se declara autossuficiente.
+  *Gancho:* Ela vem comprando mercadoria de fora e revendendo como local, o que contraria a
+    declaração de autossuficiência do reino.
+
 **Núcleo**
 
-- **A Colina** *(Campo de batalha)*: Entre Surass e Eilimoor, ao pôr do sol de 1652. Onde caíram
-  Arthur, a rainha, Adalind Evans, Melinda, Ishtar e Merlin.
+- **A Colina** *(Campo de batalha, Especial)*: Entre Surass e Eilimoor, ao pôr do sol de 1652. Onde
+  caíram Arthur, a rainha, Adalind Evans, Melinda, Ishtar e Merlin.
   *Quem responde:* ✦ **Guarda-campo Sever Aumont**, filho do guardião da Casa das Duas Famílias, que
     corta o mato uma vez por ano e não deixa ninguém cavar.
-- **Salão das Atas Vazias** *(Arquivo)*: Os registros da corte para os anos de 1650 a 1652 existem,
-  estão datados e assinados, e não dizem nada. ✦
+- **Salão das Atas Vazias** *(Arquivo, Especial)*: Os registros da corte para os anos de 1650 a 1652
+  existem, estão datados e assinados, e não dizem nada. ✦
   *Quem responde:* ✦ **Arquivista Rennie Duval**, que administra um arquivo cujas páginas de 1650 a
     1652 estão datadas, assinadas e em branco, e que já parou de dar explicação.
 - **Corte de Eilimoor** *(Corte, Importante)*: ✦ Corte de um reino que carrega há quase cem anos a
@@ -2034,6 +7008,18 @@ vila aceita sem agradecer.
 **Gente daqui.** ✦ **Sever Aumont**, guarda-campo, que corta o mato uma vez por ano; **Pastora
 Idália Bren**, que perdeu três antepassados na colina e sabe onde cada um caiu.
 
+**Gente**
+
+- **Idália Bren, a Pastora** *(Pastora de Alta Colina)*
+  *Aparência:* Cinquenta e quatro anos, magra e de rosto queimado de vento, cabelo grisalho preso
+    sob boina de lã, capote de pastora até o joelho, cajado alto e um cão cinza que não sai de perto
+    dela.
+  *Jeito:* Aponta com o cajado em vez do dedo, e só aponta quando é grave.
+  *O que faz:* Perdeu três antepassados na Colina e sabe onde cada um caiu, o que a torna a única
+    pessoa da vila que aceita falar do lugar.
+  *Gancho:* Ela leva ovelha para pastar no ponto exato onde caiu **Adalind Evans**, e não deixa
+    outro pastor chegar perto.
+
 **Núcleo**
 
 - **Casa de Lã** *(Ofício, Comum)*: ✦ Onde se tosquia, se lava e se fia a lã da vila. Trabalho de
@@ -2074,6 +7060,17 @@ aconteceu, e todo mundo lá tem consciência disso.
 **Gente daqui.** ✦ **Aguadeira Petra Duval**, parenta distante do arquivista, que controla os
 portelos e a ordem de rega.
 
+**Gente**
+
+- **Nils Duval** *(Portelheiro)*
+  *Aparência:* Trinta e seis anos, magro e de pernas compridas, calça molhada até o joelho o ano
+    inteiro, cabelo castanho preso com fita, camisa de linho e uma chave de portelo de madeira que
+    ele gira na mão enquanto espera.
+  *Jeito:* Fecha o portelo no minuto marcado e não abre nem por um balde a mais.
+  *O que faz:* Sobrinho da aguadeira, executa a ordem de rega das hortas e do linho, e leva a culpa
+    por todas as decisões dela.
+  *Gancho:* Ele abriu o portelo fora de hora uma noite e a aguadeira o defendeu sem perguntar nada.
+
 **Arredores**
 
 - **Nascente Alta** *(Local natural, Importante)*: ✦ A nascente que abastece a capital, protegida
@@ -2089,6 +7086,715 @@ portelos e a ordem de rega.
   *Quem responde:* ✦ **Petra Duval** também: a ordem de rega dos linhares é decidida na reunião
     mensal, e ela preside.
 
+#### Malhada · *Cidade secundária*
+
+**Região.** Planalto central, um dia ao sul da capital
+
+**População.** ~2.800
+
+**Origem.** ✦ Segunda cidade do reino, fundada cem anos depois da capital por gente que achou o
+planalto central melhor para grão do que a região da corte, e estava certa.
+
+**Economia.** ✦ Cereal em escala e a maior feira de sementes do reino, que rivaliza com a de Ager e
+perde por teimosia.
+
+**Cultura.** ✦ Cidade que se acha mais competente que a capital e não esconde. Ninguém em Malhada
+diz *a capital*, dizem *lá em cima*.
+
+**Arquitetura.** Casas de dois andares em ruas retas, com celeiro coletivo de pedra no centro em vez
+de praça.
+
+**Relação com o reino.** ✦ Produz mais comida que a corte inteira e paga imposto reclamando. Já
+ameaçou duas vezes recusar a colheita, e nas duas a corte cedeu.
+
+**Gente daqui.** ✦ **Prefeito-lavrador Aldo Malh**, que fala devagar e nunca perdeu uma negociação;
+✦ **Sementeira Ruta Bren**, prima da pastora de Alta Colina.
+
+**Gente**
+
+- **Aldo Malh** *(Prefeito-lavrador)*
+  *Aparência:* Cinquenta e oito anos, largo e lento, rosto queimado e enrugado, chapéu de palha de
+    aba curta que ele tira para falar e gira na mão o tempo todo, e botas boas escondidas sob calça
+    de trabalho.
+  *Jeito:* Fala tão devagar que a outra parte melhora a proposta sozinha.
+  *O que faz:* Governa Malhada e conduz a feira de sementes que rivaliza com a de Ager, e nunca
+    perdeu uma negociação em vinte anos de feira.
+  *Gancho:* Ele aceitou um lote de sementes vindo de fora do reino e não registrou a procedência.
+- **Ruta Bren** *(Sementeira)*
+  *Aparência:* Quarenta e um anos, magra e de mãos grandes, cabelo castanho preso com um pano cinza,
+    avental de bolsos numerados, um por variedade, e uma lupa de vidro grosso pendurada no pescoço.
+  *Jeito:* Prova a semente com os dentes antes de comprar, e cospe sem cerimônia.
+  *O que faz:* Prima da pastora de Alta Colina, responde pela qualidade do que entra e sai da feira
+    de sementes de Malhada.
+  *Gancho:* Ela reprovou um lote inteiro e o lote foi vendido assim mesmo, por outra mão.
+
+**Núcleo**
+
+- **Celeiro de Pedra** *(Prédio público, Importante)*: ✦ No centro da cidade, no lugar onde outras
+  cidades põem praça, Malhada pôs um celeiro coletivo de pedra com capacidade para a colheita de
+  dois anos. É a garantia da cidade contra a corte e todo mundo lá sabe disso.
+  *Quem responde:* ✦ **Prefeito-lavrador Aldo Malh**, que fala devagar e nunca perdeu uma negociação
+    com a capital.
+  *Oferta:* Guarda de colheita, gratuita para lavrador de Malhada; para forasteiro, recusada.
+  *Gancho:* Com o celeiro cheio, Malhada pode recusar entregar comida por dois anos inteiros. Já
+    ameaçou duas vezes. ✦
+- **Feira de Sementes de Malhada** *(Mercado, Relevante)*: ✦ Rivaliza com a de Ager e perde no
+  volume, não na qualidade: as linhagens de cereal de Malhada aguentam o frio do planalto, coisa que
+  semente de Ager não faz. Compradores de Lantbruk e de Chammonix vêm até aqui por causa disso.
+  *Quem responde:* ✦ **Sementeira Ruta Bren**, prima da pastora de Alta Colina, que guarda o
+    registro de cruzamento de cada linhagem há três gerações.
+  *Oferta:* Saco de semente de planalto 5 pp; linhagem de inverno, a mais cara, 3 po.
+
+**Arredores**
+
+- **Campos Altos** *(Recurso, Importante)*: ✦ O cereal que sustenta o reino, plantado num planalto
+  que a capital acha frio demais e que Malhada domesticou em cem anos de teimosia. A colheita começa
+  duas semanas depois da de Ager e rende quase o mesmo por alqueire.
+  *Distância:* De vinte minutos a três horas, cercando a cidade
+  *Quem responde:* ✦ **Aldo Malh**, que percorre os campos a cavalo toda semana e conhece o
+    rendimento de cada leira.
+
+#### Foz Antiga · *Vila*
+
+**Região.** Oeste, no rio que desce para a fronteira
+
+**População.** ~600
+
+**Origem.** ✦ Era porto fluvial quando Eilimoor ainda comerciava com Surass pelo rio, antes de 1652.
+Depois da guerra o tráfego morreu e a vila teve que se reinventar.
+
+**Economia.** ✦ Moinhos de água, pesca de rio e a única olaria do reino.
+
+**Cultura.** ✦ Vila melancólica e prática, cheia de construções grandes demais para o movimento que
+tem hoje. Fala-se do passado com naturalidade e sem drama.
+
+**Arquitetura.** Armazéns fluviais vazios reaproveitados como celeiro, oficina e casa, com o cais de
+pedra ainda intacto.
+
+**Relação com o reino.** ✦ Foi a porta do reino para o mundo e hoje é o fim de uma estrada. A corte
+prometeu reabrir o tráfego fluvial três vezes.
+
+**Gente daqui.** ✦ **Moleiro Cristo Duval**, primo do arquivista, que mói para meio reino; ✦
+**Barqueiro Aposentado Nio**, oitenta e sete anos, o último que fez a rota até Surass antes da
+guerra.
+
+**Gente**
+
+- **Cristo Duval** *(Moleiro)*
+  *Aparência:* Quarenta e nove anos, atarracado e branco de farinha do cabelo às botas, olhos muito
+    azuis num rosto empoeirado, avental de moleiro e um saco de amostra pendurado no ombro que ele
+    oferece a quem chega.
+  *Jeito:* Aperta a farinha no punho e mostra a marca dos dedos como argumento.
+  *O que faz:* Primo do arquivista, mói para meio reino nos moinhos de água da foz e conhece a safra
+    de cada casa pela textura do grão.
+  *Gancho:* Chegou-lhe grão que não é de Eilimoor e que ninguém declarou na feira.
+- **Nio, o Barqueiro** *(Barqueiro aposentado)*
+  *Aparência:* Oitenta e sete anos, minúsculo e curvado, mãos deformadas de remo, boina de lã que
+    ele não tira nem para comer e uma cadeira fixa na porta de casa, virada para o rio, em que passa
+    o dia.
+  *Jeito:* Diz a hora pelo nível da água e recusa relógio.
+  *O que faz:* O último que fez a rota fluvial até Surass antes da guerra, e o único vivo que sabe
+    onde ficavam os atracadouros abandonados.
+  *Gancho:* Ele desenha o traçado da rota antiga na terra com o pé e apaga em seguida.
+
+**Núcleo**
+
+- **Moinhos da Foz** *(Ofício, Relevante)*: ✦ Quatro moinhos de água em fila que moem o cereal de
+  Malhada para o reino inteiro. Foram construídos para moer o que subia de barco e hoje moem o que
+  desce de carroça, o que dobrou o custo e ninguém resolveu.
+  *Quem responde:* ✦ **Moleiro Cristo Duval**, primo do arquivista, que mói para meio reino e
+    reclama do frete todos os dias.
+  *Oferta:* Moagem 1 pp por saco; farinha pronta 3 pp o saco.
+- **Cais Abandonado** *(Local abandonado, Especial)*: ✦ O cais de pedra por onde Eilimoor comerciava
+  com Surass antes de 1652. Está intacto: as argolas de amarração, a rampa, o guindaste de madeira
+  ainda de pé. Não há barco, não há tráfego e não há proibição escrita. Simplesmente parou.
+  *Quem responde:* ✦ **Barqueiro Aposentado Nio**, oitenta e sete anos, o último vivo que fez a rota
+    até Surass, que varre o cais toda manhã sem que ninguém tenha pedido.
+  *Segredo:* ✦ Nio guarda o livro de carga da última viagem, de 1650, e nele consta uma carga de
+    madeira cuja origem está escrita com a mesma palavra ilegível dos registros de Surass.
+
+**Arredores**
+
+- **Olaria do Barranco** *(Ofício, Comum)*: ✦ A única olaria do reino, no barranco de argila do rio.
+  Faz telha, tijolo e o pote de conserva que a corte usa. Produz pouco e sem pressa, porque o
+  mercado inteiro dela cabe em duas cidades.
+  *Distância:* Vinte minutos rio abaixo
+  *Quem responde:* ✦ **Oleira Bina Duval**, filha do moleiro, que aprendeu o ofício em Ponte Ruiva e
+    voltou.
+  *Oferta:* Milheiro de tijolo 7 po; pote de conserva 1 pp; telha por cento 3 po.
+- **Pesqueiro do Remanso** *(Recurso, Comum)*: ✦ Um remanso fundo onde o rio faz curva e o peixe se
+  junta. É o melhor pesqueiro do reino e alimenta a vila inteira, e o direito de pesca é rotativo
+  por família, decidido em sorteio anual.
+  *Distância:* Meia hora rio acima
+  *Quem responde:* ✦ **Nio**, o barqueiro aposentado, que conduz o sorteio há trinta anos porque
+    ninguém confia em mais ninguém para isso.
+
+#### Pedreira Velha · *Aldeia*
+
+**Região.** Norte, na encosta de calcário
+
+**População.** ~160
+
+**Origem.** ✦ Nasceu para extrair a pedra cinza que fez a capital, e continuou existindo depois que
+a pedreira boa se esgotou.
+
+**Economia.** ✦ Cal, brita e o corte de lápide, que é hoje o produto mais rentável da aldeia.
+
+**Cultura.** ✦ Aldeia de canteiros que gravam pedra para o reino inteiro. Toda lápide de Eilimoor
+foi cortada aqui, e os canteiros conhecem os mortos de todo mundo.
+
+**Arquitetura.** Casas de blocos irregulares, sobras de corte, o que dá à aldeia um aspecto de
+quebra-cabeça.
+
+**Relação com o reino.** ✦ A capital compra lápide e cal e não pensa muito no assunto, o que a
+aldeia considera coerente.
+
+**Gente daqui.** ✦ **Mestre canteiro Vero Sarn**, que corta letra à mão e sabe de cor os nomes
+gravados em cinquenta anos.
+
+**Gente**
+
+- **Vero Sarn** *(Mestre canteiro de lápide)*
+  *Aparência:* Cinquenta e oito anos, branco de pó de cal, óculos de proteção na testa, avental de
+    couro, mãos quadradas e um cinzel de letra fina que ele guarda num estojo de pano separado dos
+    outros.
+  *Jeito:* Pergunta o nome do morto duas vezes e escreve na pedra antes de talhar.
+  *O que faz:* Corta cal, brita e as lápides que hoje rendem mais que a pedreira inteira, num reino
+    que enterra muito e esquece pouco.
+  *Gancho:* Encomendaram-lhe uma lápide com data de morte no futuro.
+
+**Núcleo**
+
+- **Oficina de Lápides** *(Ofício, Importante)*: ✦ Onde se corta e se grava toda lápide de Eilimoor.
+  Os canteiros conhecem os mortos do reino inteiro, e Vero grava a letra à mão, sem molde, o que faz
+  cada pedra do cemitério ter a caligrafia do ano em que foi feita.
+  *Quem responde:* ✦ **Vero Sarn**, que sabe de cor os nomes que gravou em cinquenta anos e chora em
+    enterro de gente que nunca conheceu.
+  *Oferta:* Lápide simples 8 po; lápide com brasão de família 25 po; gravação de nome em pedra
+    trazida 2 po.
+  *Segredo:* ✦ Ele guarda um caderno com todos os nomes que gravou, e há doze pedidos, todos de
+    1652, que foram encomendados e nunca pagos nem retirados.
+
+**Arredores**
+
+- **Pedreira Esgotada** *(Pedreira, Relevante)*: ✦ A pedreira que deu a pedra cinza da capital e que
+  se esgotou há sessenta anos. Sobrou um anfiteatro de rocha cortada, com marcas de cunha ainda
+  visíveis, onde hoje se extrai só brita e cal. É o lugar com melhor acústica do reino, e ninguém
+  canta ali.
+  *Distância:* Dez minutos acima das casas
+  *Quem responde:* ✦ **Mestre canteiro Vero Sarn**, que extrai o que ainda dá e prefere trabalhar em
+    lápide.
+
+#### Casal do Meio · *Aldeia*
+
+**Região.** Entre a capital e Malhada, sobre a estrada
+
+**População.** ~120
+
+**Origem.** ✦ Um casal construiu uma estalagem no meio do caminho, teve sete filhos, e a estalagem
+virou aldeia. O nome é literal e a família ainda está lá.
+
+**Economia.** ✦ Hospedagem, muda de cavalo e o queijo fresco que a estrada consome.
+
+**Cultura.** ✦ Aldeia de uma família só, na quinta geração, com todo mundo aparentado e uma disputa
+de herança que já dura quarenta anos.
+
+**Arquitetura.** Um conjunto de construções coladas que foi crescendo por puxadinho, e onde ninguém
+de fora consegue achar a porta certa.
+
+**Relação com o reino.** ✦ É o ponto obrigatório entre as duas cidades do reino, e ganha bem com
+isso.
+
+**Gente daqui.** ✦ **Matriarca Elza do Meio**, que decidiu não decidir a herança e assiste aos
+filhos brigarem com um prazer que não disfarça.
+
+**Gente**
+
+- **Elza do Meio** *(Matriarca da casa de muda)*
+  *Aparência:* Sessenta e dois anos, roliça e de mãos rápidas, cabelo grisalho preso sob touca
+    branca, avental sempre limpo, queijo fresco à mostra na janela e um molho de chaves de estábulo
+    preso à cintura.
+  *Jeito:* Serve queijo a quem chega e cobra depois, o que ninguém contesta.
+  *O que faz:* Mantém a muda de cavalos e a hospedagem na metade exata da estrada da capital, e
+    conhece de vista todo cavaleiro do reino.
+  *Gancho:* Um cavaleiro trocou de cavalo três vezes numa semana, sempre à noite.
+
+**Núcleo**
+
+- **Estalagem do Casal** *(Estalagem, Relevante)*: ✦ A construção original que virou aldeia, hoje um
+  labirinto de puxadinhos onde ninguém de fora acha a porta certa de primeira. Serve a melhor
+  refeição da estrada e a briga de herança da família é o entretenimento incluso no preço.
+  *Quem responde:* ✦ **Matriarca Elza do Meio**, quinta geração, que decidiu não decidir a herança e
+    assiste aos filhos brigarem com prazer não disfarçado.
+  *Oferta:* Cama 5 pp; jantar farto 6 pp; muda de cavalo 2 po; queijo fresco 1 pp.
+
+**Arredores**
+
+- **Pastagem do Casal** *(Recurso, Comum)*: ✦ As pastagens que dão o leite do queijo fresco vendido
+  na estrada. São o objeto exato da disputa de herança: os sete ramos da família reivindicam
+  divisões diferentes, e o gado pasta em cima da discussão sem se importar.
+  *Distância:* Quinze minutos, dos dois lados da estrada
+  *Quem responde:* ✦ Formalmente **Elza do Meio**; na prática, os sete ramos, que se revezam sem
+    acordo escrito e sem brigar de verdade.
+
+#### Corte Alta · *Distrito*
+
+**Região.** Parte alta da capital, dentro dos muros
+
+**População.** ~1.500
+
+**Origem.** ✦ Bairro da casa reinante e das famílias fundadoras.
+
+**Economia.** Administração, tribunal e a guarda do reino.
+
+**Cultura.** Onde não se fala de 1652 em hipótese alguma, e onde todo mundo sabe de tudo.
+
+**Arquitetura.** Casas de pedra cinza com telhado de ardósia dentro dos muros altos, ruas em degraus
+e um tribunal de fachada lisa sem qualquer ornamento.
+
+**Relação com o reino.** É o centro político de um reino que carrega culpa pública.
+
+**Gente daqui.** ✦ **Camareira-mor Dona Rennie Duval**, irmã do arquivista.
+
+**Gente**
+
+- **Rennie Duval** *(Arquivista real)*
+  *Aparência:* Sessenta e um anos, alto e pálido, casaco cinza de arquivista, óculos redondos,
+    cabelo grisalho ralo penteado de lado e dedos amarelados de tinta e de pó de papel.
+  *Jeito:* Responde a toda pergunta sobre 1650 a 1652 com a mesma frase decorada.
+  *O que faz:* Administra o Salão das Atas Vazias e sabe que as páginas foram esvaziadas à mão, não
+    por magia.
+  *Gancho:* Ele guarda uma folha que sobrou, com meia frase legível, e nunca mostrou a ninguém.
+
+**Núcleo**
+
+- **Salão das Casas** *(Corte, Relevante)*: ✦ Salão onde as famílias fundadoras se reúnem, com a
+  árvore genealógica pintada na parede e um trecho visivelmente repintado.
+  *Quem responde:* ✦ **Camareira-mor Dona Rennie Duval**, irmã do arquivista.
+
+#### Vau do Trigo · *Vila*
+
+**Região.** Travessia do rio, entre Malhada e a capital
+
+**População.** ~600
+
+**Origem.** ✦ Cresceu na travessia por onde o cereal de Malhada sobe.
+
+**Economia.** Travessia, pesagem e estocagem de cereal.
+
+**Cultura.** Vila que cobra pedágio da comida da corte e é odiada pelas duas pontas.
+
+**Arquitetura.** Balança de carroça coberta no centro, celeiros de tábua ao redor e um vau calçado
+de pedra que a aldeia refaz todo ano depois da cheia.
+
+**Relação com o reino.** Se fechar, a corte come do próprio bolso.
+
+**Gente daqui.** ✦ **Ponteiro Simão Malh**, primo do prefeito de Malhada.
+
+**Gente**
+
+- **Simão Malh** *(Ponteiro)*
+  *Aparência:* Quarenta e quatro anos, atarracado, rosto redondo e cordial, casaco de lã bom, cabelo
+    castanho ralo e um livro de travessia amarrado ao peito por uma correia.
+  *Jeito:* Atende com educação exagerada e cobra sem exceção, inclusive de nobre.
+  *O que faz:* Controla a travessia do cereal e mantém o registro de tudo que passa.
+  *Gancho:* Ele registrou uma carga que saiu de Malhada e nunca chegou à capital, e não sabe a quem
+    reportar.
+
+**Núcleo**
+
+- **Balsa do Trigo** *(Ponte, Relevante)*: ✦ Uma balsa de corda que atravessa carroça carregada,
+  seis por vez. É o gargalo entre o celeiro do reino e a corte que o consome.
+  *Quem responde:* ✦ **Ponteiro Simão Malh**, primo do prefeito de Malhada.
+
+#### Pedra Cinza · *Vila*
+
+**Região.** Encosta norte, junto à pedreira ativa
+
+**População.** ~420
+
+**Origem.** ✦ Vila nova de canteiros, aberta quando a Pedreira Velha se esgotou.
+
+**Economia.** Extração de pedra cinza, cantaria e brita.
+
+**Cultura.** Gente que faz o mesmo trabalho da Pedreira Velha e é chamada de arrivista por eles.
+
+**Arquitetura.** Casas construídas da mesma pedra cinza que a aldeia extrai, tão iguais à encosta
+que de longe a aldeia desaparece.
+
+**Relação com o reino.** Fornece a pedra de toda construção nova do reino.
+
+**Gente daqui.** ✦ **Mestra canteira Bruna Sarn**, prima do mestre de lápides.
+
+**Gente**
+
+- **Bruna Sarn** *(Mestra canteira)*
+  *Aparência:* Trinta e nove anos, muito forte, pó de pedra permanente nas sobrancelhas, cabelo
+    preto curto e desalinhado, colete de couro e um cinzel novo que ela troca a cada dois meses.
+  *Jeito:* Trabalha mais rápido que o primo e faz questão de que ele saiba.
+  *O que faz:* Extrai a pedra de toda obra nova do reino e disputa prestígio com a Pedreira Velha.
+  *Gancho:* Ela achou um bloco com marca de cinzel antiga a doze metros de profundidade, onde
+    ninguém deveria ter cortado antes.
+
+**Núcleo**
+
+- **Pedreira Nova** *(Pedreira, Relevante)*: ✦ A pedreira ativa do reino, aberta há sessenta anos,
+  com veio mais fundo e pedra mais escura que a antiga. Construção nova de Eilimoor é visivelmente
+  mais escura que a velha.
+  *Quem responde:* ✦ **Mestra canteira Bruna Sarn**, prima do mestre de lápides.
+
+#### Casal de Cima · *Aldeia*
+
+**Região.** Estrada do Cereal, acima do Casal do Meio
+
+**População.** ~130
+
+**Origem.** ✦ Fundada por um ramo da família do Casal do Meio que se separou na briga de herança.
+
+**Economia.** Estalagem rival, muda de cavalo e queijo curado.
+
+**Cultura.** Duas aldeias da mesma família a meia légua uma da outra, competindo por cada viajante.
+
+**Arquitetura.** Estalagem de dois andares com estábulo maior que ela, construída de propósito
+trinta passos acima da rival, para ser vista primeiro.
+
+**Relação com o reino.** É a briga de herança materializada em geografia.
+
+**Gente daqui.** ✦ **Estalajadeiro Nuno do Meio**, filho mais velho de Elza.
+
+**Gente**
+
+- **Nuno do Meio** *(Estalajadeiro)*
+  *Aparência:* Trinta e cinco anos, gordo e falante, avental de estalagem sobre camisa colorida,
+    cabelo castanho encaracolado e um pano de balcão sempre no ombro esquerdo.
+  *Jeito:* Fala da mãe com carinho e da estalagem dela com desprezo, na mesma frase.
+  *O que faz:* Construiu estalagem meia légua antes da original para interceptar viajante, o que
+    dividiu a família em dois.
+  *Gancho:* Elza do Meio decidiu não decidir a herança justamente para ver quanto tempo isso dura.
+
+**Núcleo**
+
+- **Estalagem de Cima** *(Estalagem, Relevante)*: ✦ Uma estalagem construída de propósito meia légua
+  antes da estalagem original, para pegar o viajante primeiro. Serve o mesmo cardápio, dois cobres
+  mais barato.
+  *Quem responde:* ✦ **Estalajadeiro Nuno do Meio**, filho mais velho de Elza.
+
+#### Fonte Baixa · *Aldeia*
+
+**Região.** Abaixo de Fonte Duval, no fim do canal
+
+**População.** ~150
+
+**Origem.** ✦ Última aldeia servida pelo aqueduto, onde chega o que sobra.
+
+**Economia.** Hortas de fim de canal e a criação de peixe em tanque.
+
+**Cultura.** Aldeia que recebe água por último e reclama disso em toda reunião.
+
+**Arquitetura.** Casas baixas junto a tanques de peixe escavados em degraus, com o último portelo do
+canal desaguando no primeiro tanque.
+
+**Relação com o reino.** É a prova de que o sistema de portelos funciona ou não.
+
+**Gente daqui.** ✦ **Aguadeiro Elmo Duval**, primo da aguadeira, do lado pobre da família.
+
+**Gente**
+
+- **Elmo Duval** *(Aguadeiro do fim)*
+  *Aparência:* Quarenta e nove anos, magro e taciturno, roupa cinza de aguadeiro, cabelo grisalho,
+    olhos fundos e uma vara graduada de medir vazão que ele carrega até em dia de folga.
+  *Jeito:* Mede o fluxo três vezes ao dia e anota, esperando o dia de provar alguma coisa.
+  *O que faz:* Cuida da última cota de água do canal e é o primeiro a sentir qualquer queda de
+    vazão.
+  *Gancho:* Ele mediu a queda de um dedo antes da prima Petra, e ela ainda não comunicou à corte.
+
+**Núcleo**
+
+- **Tanques de Peixe** *(Recurso, Relevante)*: ✦ Tanques alimentados pela água que sobra do canal,
+  onde se cria peixe para a corte. Se a água baixa, o peixe morre antes de a horta murchar.
+  *Quem responde:* ✦ **Aguadeiro Elmo Duval**, primo da aguadeira, do lado pobre da família.
+
+#### Alqueire · *Vila*
+
+**Região.** Planalto de Malhada, a oeste
+
+**População.** ~700
+
+**Origem.** ✦ Segunda vila do planalto cerealífero.
+
+**Economia.** Cereal, farinha e a fabricação de saco de aniagem.
+
+**Cultura.** Vila prática que mede tudo por alqueire e fala em alqueire até de coisas que não são
+terra.
+
+**Arquitetura.** Casas de pedra com celeiro anexo e um moinho comunal no centro, além de galpões de
+tecelagem de aniagem nos fundos.
+
+**Relação com o reino.** Divide com Malhada a produção que sustenta o reino.
+
+**Gente daqui.** ✦ **Lavrador Bento Malh**, irmão do prefeito.
+
+**Gente**
+
+- **Bento Malh** *(Lavrador)*
+  *Aparência:* Cinquenta e um anos, largo, rosto vermelho de sol, chapéu de palha de aba enorme,
+    camisa de linho grosso e um pedaço de barbante no bolso com que ele mede tudo.
+  *Jeito:* Mede distância em alqueires, o que não faz sentido nenhum e ele não corrige.
+  *O que faz:* Produz metade do cereal do planalto e fornece o saco em que ele viaja.
+  *Gancho:* Ele descobriu que sacos com a marca do ano passado estão circulando cheios, e não foi
+    ele que os encheu.
+
+**Núcleo**
+
+- **Fábrica de Sacos** *(Ofício, Relevante)*: ✦ Onde se tece o saco de aniagem que leva o cereal do
+  reino. Um saco de Alqueire aguenta três safras e leva a marca do ano tecida na boca.
+  *Quem responde:* ✦ **Lavrador Bento Malh**, irmão do prefeito.
+
+#### Ponte Duval · *Aldeia*
+
+**Região.** Sobre o canal, no meio do trajeto
+
+**População.** ~90
+
+**Origem.** ✦ Cresceu em volta da ponte que cruza o aqueduto.
+
+**Economia.** Manutenção do canal, cal e a hospedagem de trabalhador.
+
+**Cultura.** Noventa pessoas cuja função é que o canal não vaze.
+
+**Arquitetura.** Uma ponte de pedra sobre o canal, com casa de manutenção em cada cabeceira e
+alojamentos de trabalhador construídos ao longo da margem.
+
+**Relação com o reino.** Sem ela, a capital seca em quatro dias.
+
+**Gente daqui.** ✦ **Canaleiro Vito Duval**, sobrinho da aguadeira.
+
+**Gente**
+
+- **Vito Duval** *(Canaleiro)*
+  *Aparência:* Trinta e dois anos, magro e ágil, calça sempre molhada até o joelho, cabelo castanho
+    preso com fita e uma vara de sondagem com que ele cutuca as paredes do canal por hábito.
+  *Jeito:* Anda com uma vara de sondagem e cutuca a parede do canal por hábito.
+  *O que faz:* Inspeciona e conserta o aqueduto, e conhece cada trinca dos vinte quilômetros.
+  *Gancho:* Ele achou uma trinca nova que não é de idade nem de raiz, e não sabe explicar o formato.
+
+**Núcleo**
+
+- **Ponte do Canal** *(Ponte, Relevante)*: ✦ Uma ponte de pedra que cruza o aqueduto, com passagem
+  para o caminho de sirga por baixo. É o ponto de inspeção do canal inteiro.
+  *Quem responde:* ✦ **Canaleiro Vito Duval**, sobrinho da aguadeira.
+
+#### Colina Rasa · *Aldeia*
+
+**Região.** Perto do Campo de Ninguém
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia de pastores que ficou perto demais da fronteira e não saiu.
+
+**Economia.** Ovelha, lã e o pastoreio nas bordas do Campo de Ninguém.
+
+**Cultura.** Gente que pastoreia à vista de uma faixa de terra onde ninguém pisa.
+
+**Arquitetura.** Casas de pedra baixa e curral de ovelha de muro seco, espalhadas pela colina sem
+arruado, todas com vista para o Campo de Ninguém.
+
+**Relação com o reino.** É quem vê, de perto, o que acontece no Campo de Ninguém.
+
+**Gente daqui.** ✦ **Pastor Nilo Bren**, primo da pastora de Alta Colina.
+
+**Gente**
+
+- **Nilo Bren** *(Pastor)*
+  *Aparência:* Cinquenta e sete anos, curvado, capote de pastor de lã crua, cajado alto, cabelo
+    grisalho sob boina e um cão preto que anda três passos atrás dele, sempre.
+  *Jeito:* Conta o rebanho duas vezes por dia e olha para o Campo de Ninguém em todas as duas.
+  *O que faz:* Pastoreia na borda da faixa proibida e é, na prática, o vigia informal do lugar.
+  *Gancho:* Ele viu alguém raspando o brasão do Marco da Divisa Velha e não reconheceu de que lado a
+    pessoa veio.
+
+**Núcleo**
+
+- **Bordas do Campo** *(Local histórico, Relevante)*: ✦ A faixa de mato alto que ninguém corta desde
+  1652, vista de perto todo dia por pastores que aprenderam a não comentar.
+  *Quem responde:* ✦ **Pastor Nilo Bren**, primo da pastora de Alta Colina.
+
+#### Forno de Cal · *Aldeia*
+
+**Região.** Norte, junto aos fornos
+
+**População.** ~100
+
+**Origem.** ✦ Aldeia que queima o calcário da Pedreira Velha.
+
+**Economia.** Cal para argamassa e caiação, e o pó que branqueia os marcos de divisa.
+
+**Cultura.** Todo mundo ali é branco de pó e faz piada com fantasma.
+
+**Arquitetura.** Fornos de cal cônicos de pedra, brancos por fora e por dentro, e casas caiadas
+tantas vezes que as paredes já não têm canto vivo.
+
+**Relação com o reino.** Fornece a cal com que Eilimoor caia os próprios marcos de fronteira.
+
+**Gente daqui.** ✦ **Caieiro Rui Sarn**, primo do mestre canteiro.
+
+**Gente**
+
+- **Rui Sarn** *(Caieiro)*
+  *Aparência:* Quarenta e cinco anos, branco de cal dos pés à cabeça, dentes muito visíveis quando
+    ri, camisa sem manga e um lenço no rosto que ele nunca usa direito.
+  *Jeito:* Branco de pó da cabeça aos pés e o homem mais bem-humorado do reino.
+  *O que faz:* Queima a cal do reino e fornece a tinta branca dos marcos de fronteira.
+  *Gancho:* Ele já pintou o marco de branco e encontrado ocre por cima no dia seguinte, e acha isso
+    hilário.
+
+**Núcleo**
+
+- **Fornos de Cal** *(Ofício, Relevante)*: ✦ Quatro fornos que queimam calcário dia e noite, e de
+  onde sai a cal branca com que os marcos da divisa são pintados todo ano, do lado de Eilimoor.
+  *Quem responde:* ✦ **Caieiro Rui Sarn**, primo do mestre canteiro.
+
+#### Barca Velha · *Aldeia*
+
+**Região.** Rio abaixo de Foz Antiga
+
+**População.** ~80
+
+**Origem.** ✦ Ancoradouro secundário abandonado quando o tráfego fluvial morreu.
+
+**Economia.** Pesca, junco e o desmanche de barcaça velha.
+
+**Cultura.** Oitenta pessoas morando entre barcaças encalhadas que ninguém tirou de lá.
+
+**Arquitetura.** Casas de junco e tábua de barcaça desmanchada, com cascos velhos virados servindo
+de telhado, teimosamente à beira do rio.
+
+**Relação com o reino.** É o cemitério do comércio fluvial do reino.
+
+**Gente daqui.** ✦ **Desmanchadora Bina Duval, a Velha**, tia da oleira.
+
+**Gente**
+
+- **Bina Duval, a Velha** *(Desmanchadora)*
+  *Aparência:* Setenta e três anos, pequena e rija, mãos calejadas de pé de cabra, cabelo branco sob
+    touca, casaco masculino grande demais e botas enlameadas até o tornozelo.
+  *Jeito:* Desmonta barcaça há cinquenta anos e diz que ainda dá para dez.
+  *O que faz:* Desmancha as barcaças encalhadas e vende a madeira, e conhece a carga de cada uma.
+  *Gancho:* Duas das sete barcaças ainda têm carga lacrada no porão, e ela nunca abriu.
+
+**Núcleo**
+
+- **Barcaças Encalhadas** *(Local abandonado, Relevante)*: ✦ Sete barcaças de carga encalhadas na
+  margem desde antes de 1652, desmontadas aos poucos por quem precisa de madeira. Duas ainda têm
+  carga dentro.
+  *Quem responde:* ✦ **Desmanchadora Bina Duval, a Velha**, tia da oleira.
+
+#### Alto Duval · *Vila*
+
+**Região.** Colina sobre a nascente
+
+**População.** ~340
+
+**Origem.** ✦ Vila dos que administram o sistema de água do reino.
+
+**Economia.** Administração hídrica, ferraria de comporta e a fabricação de tubo de barro.
+
+**Cultura.** Gente meticulosa que trata água como moeda, e que na prática é.
+
+**Arquitetura.** Casas de pedra em torno de um reservatório murado, com a ferraria de comportas
+ocupando o ponto mais alto e o muro da nascente fechado a chave.
+
+**Relação com o reino.** Controla, junto com Fonte Duval, o abastecimento da capital.
+
+**Gente daqui.** **Aguadeira Petra Duval**, que tem a chave do muro da nascente.
+
+**Gente**
+
+- **Petra Duval** *(Aguadeira-mor)*
+  *Aparência:* Cinquenta anos, alta e severa, vestido azul-escuro de aguadeira, cabelo grisalho
+    preso em rede e a chave do muro da nascente pendurada no pescoço por corrente curta.
+  *Jeito:* Passa a chave para a filha, nunca para o marido, por tradição da aldeia.
+  *O que faz:* Controla os portelos que abastecem a capital e a ordem de rega de todo o reino.
+  *Gancho:* A vazão caiu um dedo neste ano e ela ainda não comunicou à corte, tentando entender
+    antes.
+
+**Núcleo**
+
+- **Casa das Comportas** *(Instituição, Relevante)*: ✦ Onde se guardam os registros de rega, os
+  desenhos do canal e a única chave do muro da Nascente Alta, passada de mãe para filha.
+  *Quem responde:* **Aguadeira Petra Duval**, que tem a chave do muro da nascente.
+
+#### Ermida de Elrond · *Santuário*
+
+**Região.** Colina isolada a nordeste
+
+**População.** ~30
+
+**Origem.** ✦ Ermida do deus dos contratos, mantida por um punhado de irmãos.
+
+**Economia.** Culto, testemunho de contrato e o registro de acordo de terra.
+
+**Cultura.** Trinta pessoas que registram acordos num reino cujo arquivo oficial está em branco.
+
+**Arquitetura.** Ermida de pedra de planta simétrica, com uma balança de bronze embutida no piso do
+átrio, sobre a qual os contratos são lidos.
+
+**Relação com o reino.** É o único registro contínuo de Eilimoor desde antes da guerra.
+
+**Gente daqui.** ✦ **Irmã-mor Odile Brun**, da Taverna Terra Firme, que serve nas duas casas.
+
+**Gente**
+
+- **Odile Brun** *(Irmã-mor e taverneira)*
+  *Aparência:* Cinquenta e oito anos, robusta, cabelo castanho grisalho preso com dois palitos,
+    avental sobre hábito cinza e uma balança de madeira de Elrond no peito.
+  *Jeito:* Serve peixe uma vez por ano, no aniversário da fundação, para lembrar por que saíram de
+    Surass.
+  *O que faz:* Guarda os únicos registros contínuos do reino, inclusive os anos que o Salão das Atas
+    Vazias não tem.
+  *Gancho:* Ela sabe que os livros da ermida contradizem a versão oficial da guerra e não abre para
+    ninguém da corte.
+
+**Núcleo**
+
+- **Livros da Ermida** *(Arquivo, Relevante)*: ✦ Registros de acordo de terra ininterruptos desde
+  1600, incluindo os anos de 1650 a 1652, que no arquivo oficial estão em branco.
+  *Quem responde:* ✦ **Irmã-mor Odile Brun**, da Taverna Terra Firme, que serve nas duas casas.
+
+#### Cruz de Pedra · *Aldeia*
+
+**Região.** Entroncamento das três estradas do reino
+
+**População.** ~200
+
+**Origem.** ✦ Formou-se no cruzamento das estradas do Cereal, do Rio Morto e da Pedreira.
+
+**Economia.** Estalagem, ferraria e a feira de troca entre as três regiões.
+
+**Cultura.** Aldeia que conhece todo mundo do reino, porque todo mundo passa por ali.
+
+**Arquitetura.** Uma cruz de pedra antiga no cruzamento das três estradas, com estalagem, ferraria e
+barracas de feira dispostas nos quatro quadrantes.
+
+**Relação com o reino.** É o coração logístico de Eilimoor.
+
+**Gente daqui.** ✦ **Feirante Vasco Bren**, primo do pastor de Colina Rasa.
+
+**Gente**
+
+- **Vasco Bren** *(Feirante)*
+  *Aparência:* Quarenta e dois anos, magro e rápido no falar, colete de feirante cheio de bolsos,
+    cabelo preto ralo e um caderninho de preços que ele consulta sem que ninguém veja.
+  *Jeito:* Sabe o preço de tudo em três regiões e o conta antes de você perguntar.
+  *O que faz:* Organiza a feira semanal que junta as três regiões do reino.
+  *Gancho:* Ele nota que alguém de Malhada anda comprando muito mais do que Malhada consome.
+
+**Núcleo**
+
+- **Feira das Três Estradas** *(Mercado, Relevante)*: ✦ Feira semanal onde o cereal do planalto, a
+  pedra do norte e o peixe do rio se encontram. É a única ocasião em que as três regiões conversam.
+  *Quem responde:* ✦ **Feirante Vasco Bren**, primo do pastor de Colina Rasa.
+
 #### Estradas e rotas
 
 - **Estrada da Discórdia** *(Estrada de fronteira)*: ✦ O nome é popular, não oficial. Atravessa o
@@ -2102,6 +7808,21 @@ portelos e a ordem de rega.
   conservada, porque a aldeia inteira depende de ela funcionar.
   *Liga:* Fonte Duval à cidade de Eilimoor
   *Perigo:* Nenhum, e há multa pesada para quem sujar a água.
+- **Estrada do Cereal** *(Estrada principal)*: ✦ A estrada mais movimentada do reino, por onde sobe
+  a comida que sustenta a corte. Larga, com valeta e árvore plantada dos dois lados por ordem
+  antiga, o que a torna a única estrada sombreada de Eilimoor.
+  *Liga:* Eilimoor a Casal do Meio e a Malhada
+  *Perigo:* Baixo. O risco real é ficar preso atrás de um comboio de carroça de grão por meio dia.
+- **Caminho do Rio Morto** *(Estrada secundária)*: ✦ Acompanha o rio que já foi a via comercial do
+  reino. Passa por três cais de pedra abandonados, todos ainda de pé, e termina numa fronteira que
+  quase ninguém atravessa desde 1652.
+  *Liga:* Eilimoor a Foz Antiga e à fronteira do rio
+  *Perigo:* Baixo, e solitário: dá para andar um dia inteiro sem cruzar com ninguém.
+- **Trilha da Pedreira** *(Trilha de carga)*: ✦ Sobe em rampa suave, projetada para carro de bois
+  carregado de pedra. É por ela que sobem as lápides e desce a cal, e é o caminho que os enterros de
+  Alta Colina fazem a pé.
+  *Liga:* Eilimoor a Pedreira Velha e a Alta Colina
+  *Perigo:* Baixo.
 
 **Ganchos em aberto**
 
@@ -2146,13 +7867,35 @@ aqui.
 **Gente daqui.** Rei **Ezio**; **Anselmo Duer**, mestre de crédito; **Corvo Lentz**, mestre de
 música da corte.
 
+**Gente**
+
+- **Ezio** *(Rei de Gawic)*
+  *Aparência:* ✦ Homem de meia-idade avançada, alto e de porte contido, cabelo escuro grisalho nas
+    têmporas, barba aparada rente, roupa de bom pano sem ostentação e um anel de sinete que ele gira
+    no dedo quando a conversa não lhe agrada.
+  *Jeito:* Escuta a sala inteira antes de dizer a primeira palavra.
+  *O que faz:* Rei de Gawic e protagonista da Era da Redenção; foi da casa dele que saiu a
+    convocação urgente que reuniu a Ordem da Flor de Lis, a primeira que ele classificou assim.
+    Criou **Mia** como filha.
+  *Gancho:* Ele amaldiçoou **James** em duas partes e o feitiço se fechou sobre o autor também:
+    conviveu anos com o homem sem saber o que tinha feito. ✦
+- **Anselmo Duer** *(Mestre de crédito)*
+  *Aparência:* Cinquenta e cinco anos, magro e impecável, casaco preto de corte fino abotoado até em
+    dia quente, cabelo grisalho penteado com risco reto, óculos de aro de ouro e mãos que ele mantém
+    cruzadas sobre a mesa enquanto ouve um pedido.
+  *Jeito:* Nunca diz não: diz *ainda não*, e o *ainda* dura o que ele quiser.
+  *O que faz:* Responde pelo crédito da capital do comércio, o que faz dele a pessoa que decide
+    quais casas de Gawic crescem e quais encolhem.
+  *Gancho:* Uma linha de crédito grande e antiga não aparece em livro nenhum, e a garantia dela não
+    é dinheiro.
+
 **Núcleo**
 
-- **Casa de Ezio** *(Corte)*: De onde saiu a convocação urgente que reuniu a Ordem da Flor de Lis, a
-  primeira que ele classificou assim.
+- **Casa de Ezio** *(Corte, Especial)*: De onde saiu a convocação urgente que reuniu a Ordem da Flor
+  de Lis, a primeira que ele classificou assim.
   *Quem responde:* Rei **Ezio**, que treinou **Endrick** pessoalmente e criou **Mia** como filha.
-- **Praça dos Armazéns** *(Mercado)*: Grão de Ager, vinho de Venturielli, carne de Lantbruk e pesos
-  de Zigwa se encontram aqui antes de seguir viagem. ✦
+- **Praça dos Armazéns** *(Mercado, Importante)*: Grão de Ager, vinho de Venturielli, carne de
+  Lantbruk e pesos de Zigwa se encontram aqui antes de seguir viagem. ✦
   *Quem responde:* ✦ **Mestre de praça Ivo Sant**, que ordena a fila de descarga e cobra por posição
     melhor.
 - **Câmara de Crédito** *(Instituição financeira, Importante)*: ✦ Gawic não planta e não fabrica:
@@ -2239,6 +7982,25 @@ cobrar menos é a estratégia dela.
 **Gente daqui.** ✦ **Prefeita-mercadora Selma Rui**, que não usa título de nobreza e assina como
 *negociante*; **Olaria Velha Bras**, que fornece o tijolo de toda a cidade.
 
+**Gente**
+
+- **Selma Rui** *(Prefeita-mercadora)*
+  *Aparência:* Quarenta e nove anos, alta e de ombros retos, cabelo preto com fios brancos preso em
+    trança única, casaco de viagem de bom couro sem brasão e uma pena de escrever atrás da orelha
+    que ela usa mais que qualquer joia.
+  *Jeito:* Recusa o tratamento de nobre e corrige quem insiste, todas as vezes.
+  *O que faz:* Governa o segundo entreposto do reino e assina os documentos apenas como negociante,
+    o que irrita metade da corte de Gawic.
+  *Gancho:* Ela triou por destino uma carga que nunca teve destino declarado e ficou com o registro.
+- **Olaria Velha Bras** *(Mestra oleira)*
+  *Aparência:* Sessenta e sete anos, curvada e de braços ainda grossos, cabelo branco sob lenço
+    vermelho de barro, unhas impossíveis de limpar e um dedal de cerâmica que ela criou e usa em vez
+    de anel.
+  *Jeito:* Bate no tijolo com o nó do dedo e sabe pelo som se serve.
+  *O que faz:* Fornece o tijolo de toda a cidade e, por isso, sabe onde estão construindo antes de
+    qualquer feirante.
+  *Gancho:* Uma encomenda de tijolo refratário saiu para um lugar que não tem forno registrado.
+
 **Núcleo**
 
 - **Pátio de Triagem** *(Armazém, Importante)*: ✦ Onde a carga é separada por destino antes de
@@ -2288,6 +8050,25 @@ antes de contratar.
 **Gente daqui.** ✦ **Estalajadeira Ondina Vau**, que decide quem toca em que noite; **Luthier Manso
 Reis**, que conserta alaúde e guarda os que ninguém voltou a buscar.
 
+**Gente**
+
+- **Ondina Vau** *(Estalajadeira)*
+  *Aparência:* Quarenta e três anos, alta e vistosa, cabelo ruivo solto preso só de um lado, vestido
+    de bom pano com bordado de nota musical na barra e um caderno de escala de noites que ela
+    carrega sob o braço como um livro sagrado.
+  *Jeito:* Escuta quatro compassos e decide, na frente do músico, se ele toca ou não.
+  *O que faz:* Decide quem toca em que noite na casa por onde passa todo músico a caminho de Gawic,
+    o que a torna filtro involuntário da corte do rei **Ezio**.
+  *Gancho:* Ela recusou um músico que voltou três vezes e nunca disse o nome.
+- **Manso Reis** *(Luthier)*
+  *Aparência:* Cinquenta e sete anos, magro e de dedos longos e amarelados de verniz, cabelo
+    grisalho comprido preso atrás, avental de oficina cheio de bolsos estreitos e óculos de meia-
+    lente na ponta do nariz.
+  *Jeito:* Afina o instrumento do cliente antes de ouvir o problema.
+  *O que faz:* Conserta alaúde e guarda, pendurados na parede da oficina, os instrumentos que
+    ninguém voltou a buscar.
+  *Gancho:* Um dos alaúdes pendurados tem o nome de **James** entalhado por dentro do tampo.
+
 **Núcleo**
 
 - **Pátio da Estalagem** *(Entretenimento, Importante)*: ✦ Toca-se aqui todas as noites, e é aqui
@@ -2314,6 +8095,661 @@ Reis**, que conserta alaúde e guarda os que ninguém voltou a buscar.
   *Quem responde:* ✦ **Manso Reis**, que escolhe as árvores de instrumento e deixa a lenha para a
     olaria.
 
+#### Chave do Sul · *Vila*
+
+**Região.** Fronteira sul, na estrada para Växtz
+
+**População.** ~800
+
+**Origem.** ✦ Posto alfandegário que virou vila: aqui se cobra a taxa de entrada de mercadoria no
+reino, e onde há cobrança há gente.
+
+**Economia.** ✦ Alfândega, armazém de retenção e o comércio dos que esperam liberação.
+
+**Cultura.** ✦ Vila de burocratas e de gente com pressa, uma combinação que gera um mercado paralelo
+de agilização vibrante e mal disfarçado.
+
+**Arquitetura.** Um prédio de alfândega desproporcionalmente grande e uma vila improvisada em volta.
+
+**Relação com o reino.** ✦ Financia parte do orçamento da corte e é odiada por todos os vizinhos, o
+que a corte considera sinal de bom funcionamento.
+
+**Gente daqui.** ✦ **Alfandegária-mor Corina Sant**, irmã do mestre de praça, incorruptível e
+insuportável; ✦ **Despachante Zé Rápido**, que resolve em três horas o que leva três dias.
+
+**Gente**
+
+- **Corina Sant** *(Alfandegária-mor)*
+  *Aparência:* Quarenta e seis anos, magra e de postura rígida, cabelo preto preso em coque sem um
+    fio fora do lugar, casaco cinza abotoado até o queixo e um carimbo de retenção que ela usa com
+    um golpe seco e definitivo.
+  *Jeito:* Lê a declaração inteira em voz alta, inclusive as partes que ninguém lê.
+  *O que faz:* Irmã do mestre de praça, é incorruptível e insuportável na mesma medida, e por isso a
+    Chave do Sul funciona.
+  *Gancho:* Ela reteve uma carga com selo do próprio rei e ainda não liberou.
+- **Zé Rápido** *(Despachante)*
+  *Aparência:* Trinta e oito anos, magro e de movimento constante, cabelo preto encaracolado suado
+    na testa, colete cheio de papéis dobrados em bolsos diferentes e sapatos bons demais para quem
+    corre tanto.
+  *Jeito:* Fala andando e nunca termina uma conversa no mesmo lugar em que a começou.
+  *O que faz:* Resolve em três horas o que a alfândega leva três dias para resolver, e todo mundo
+    sabe como, menos oficialmente.
+  *Gancho:* Ele nunca conseguiu despachar nada que passasse pelas mãos de Corina Sant, e continua
+    tentando.
+
+**Núcleo**
+
+- **Casa da Alfândega** *(Prédio público, Importante)*: ✦ Prédio grande demais para a vila, com nove
+  balcões e uma fila que dobra a esquina em época de safra. Cobra a taxa de entrada de tudo que
+  chega ao reino, e é a razão de Gawic conseguir manter a Estrada Larga calçada.
+  *Quem responde:* ✦ **Alfandegária-mor Corina Sant**, incorruptível, insuportável e responsável por
+    um terço do orçamento da corte.
+  *Oferta:* Taxa de entrada, 3% do valor declarado; conferência de carga, obrigatória e gratuita;
+    despacho urgente, oficialmente inexistente.
+- **Armazém de Retenção** *(Armazém, Relevante)*: ✦ Onde fica a carga cuja documentação não bate,
+  até que bata. Cobra diária, o que faz da demora um negócio, e é o motivo de o Despachante existir
+  e prosperar.
+  *Quem responde:* ✦ **Corina Sant** no papel; ✦ **Despachante Zé Rápido** na prática, que conhece
+    cada carga retida e o desespero de cada dono.
+  *Oferta:* Diária de retenção 5 pp; despacho acelerado, negociado no bar em frente, 2 po e nenhum
+    recibo.
+
+**Arredores**
+
+- **Feira da Espera** *(Mercado, Comum)*: ✦ Um mercado ambulante que se forma ao longo da fila de
+  carroças: comida, sombra, água, forragem e conversa. Aparece de manhã e some quando a fila anda, e
+  é o lugar onde as notícias do eixo agrícola circulam mais rápido.
+  *Distância:* Ao longo da fila, na estrada
+  *Quem responde:* ✦ **Feirante Nina Grá**, filha do taverneiro da Peso e Medida, que empurra um
+    carrinho e sabe de tudo.
+
+#### Ermida · *Aldeia*
+
+**Região.** Colina isolada a nordeste
+
+**População.** ~90
+
+**Origem.** ✦ Cresceu em volta de um templo de **Elrond** construído por um comerciante arruinado
+que jurou levantar uma casa ao deus dos contratos se voltasse a ter o que perder.
+
+**Economia.** ✦ Hospedagem de peregrino comerciante e a redação de contratos considerados sagrados.
+
+**Cultura.** ✦ Contrato jurado em Ermida tem peso moral que contrato de Gawic não tem, e romper um é
+ruína social no eixo agrícola inteiro.
+
+**Arquitetura.** Um templo pequeno de pedra no alto da colina e nove casas descendo em espiral.
+
+**Relação com o reino.** ✦ A Câmara de Crédito manda seus casos mais delicados para serem jurados
+aqui.
+
+**Gente daqui.** ✦ **Sacerdote Ilmar Voss**, da Casa dos Fiéis Contratos, que sobe uma vez por mês;
+✦ **Ermitã Dona Cauda**, que mora ao lado do templo há quarenta anos e testemunha todos os
+juramentos.
+
+**Gente**
+
+- **Dona Cauda** *(Ermitã testemunha)*
+  *Aparência:* Setenta e quatro anos, minúscula e de olhos vivos, cabelo branco fino preso com um
+    grampo só, xale escuro sobre vestido cinza e um banco de pedra ao lado da porta do templo em que
+    ela senta o dia inteiro.
+  *Jeito:* Assiste a cada juramento sentada, calada, e depois repete o texto de cor se pedirem.
+  *O que faz:* Mora ao lado do templo há quarenta anos e testemunhou todos os contratos sagrados
+    redigidos ali, o que a torna a memória viva do comércio de Gawic.
+  *Gancho:* Ela lembra de um contrato cujo original não existe mais em arquivo nenhum.
+
+**Núcleo**
+
+- **Templo dos Juramentos** *(Templo, Especial)*: ✦ Templo pequeno de **Elrond**, construído por um
+  comerciante arruinado que jurou levantá-lo se voltasse a ter o que perder. Contrato jurado aqui
+  carrega um peso moral que nenhum papel de Gawic tem, e romper um é ruína social no eixo inteiro.
+  *Quem responde:* ✦ **Ermitã Dona Cauda**, que mora ao lado há quarenta anos e testemunhou todos os
+    juramentos feitos ali.
+  *Oferta:* Juramento testemunhado 1 po; cópia guardada no templo, cortesia perpétua.
+  *Segredo:* ✦ Dona Cauda lembra de cada juramento e de quem o quebrou. São nove, e ela nunca disse
+    os nomes.
+- **Casa dos Nove Degraus** *(Estalagem, Comum)*: ✦ As nove casas da aldeia descem a colina em
+  espiral, e a última é a hospedaria. Quem sobe para jurar dorme ali na véspera, e há um costume de
+  não beber na noite anterior ao juramento que todo mundo cumpre.
+  *Quem responde:* ✦ **Hospedeira Bel Cauda**, sobrinha da ermitã, que serve chá até tarde e vinho
+    nunca.
+  *Oferta:* Cama 6 pp; ceia leve 3 pp; chá a noite inteira, cortesia.
+
+**Arredores**
+
+- **Mirante dos Contratos** *(Marco, Comum)*: ✦ O ponto mais alto da colina, de onde se vê a Praça
+  dos Armazéns de Gawic no horizonte. Quem acaba de jurar sobe até aqui e olha para a cidade, e é um
+  ritual que ninguém instituiu e todo mundo cumpre.
+  *Distância:* Cinco minutos acima do templo
+  *Quem responde:* ✦ **Dona Cauda**, que subiu até lá com cada pessoa que jurou e hoje só olha da
+    porta.
+
+#### Praça Alta · *Distrito*
+
+**Região.** Parte alta da capital
+
+**População.** ~2.000
+
+**Origem.** ✦ Bairro dos escritórios de crédito e das casas de negócio grandes.
+
+**Economia.** Crédito, seguro de carga e a corretagem de safra futura.
+
+**Cultura.** Ninguém ali produz nada e todos vivem melhor que quem produz.
+
+**Arquitetura.** Casas de comércio de fachada estreita e três andares, todas com balcão no térreo e
+escritório no alto, e nenhuma varanda, para não convidar demora.
+
+**Relação com o reino.** É onde o dinheiro do eixo agrícola realmente circula.
+
+**Gente daqui.** ✦ **Corretor-mor Aldo Duer**, filho do mestre de crédito.
+
+**Gente**
+
+- **Aldo Duer** *(Corretor-mor)*
+  *Aparência:* Trinta e oito anos, impecável, casaco escuro de corte fino, cabelo preto penteado com
+    óleo, anel de sinete e um bule de chá que ele serve pessoalmente antes de recusar um empréstimo.
+  *Jeito:* Serve chá e recusa empréstimo no mesmo tom, igual ao pai.
+  *O que faz:* Negocia safra futura de três reinos e move mais dinheiro num dia que Ager num mês.
+  *Gancho:* Ele apostou pesado contra a safra de Malhada, em Eilimoor, e sabe algo que não devia
+    saber.
+
+**Núcleo**
+
+- **Bolsa de Safra** *(Instituição financeira, Relevante)*: ✦ Um salão onde se negocia safra que
+  ainda está no chão, com preços gritados e anotados a giz num quadro que muda dez vezes ao dia.
+  *Quem responde:* ✦ **Corretor-mor Aldo Duer**, filho do mestre de crédito.
+
+#### Roda de Ferro · *Vila*
+
+**Região.** Sul, junto à estrada de Ponte Ruiva
+
+**População.** ~800
+
+**Origem.** ✦ Fundada por rodeiros e ferreiros de carroça.
+
+**Economia.** Roda, eixo, mola de carga e o conserto de estrada.
+
+**Cultura.** Vila que conserta o que a Estrada Larga quebra, e que reclama da estrada e vive dela.
+
+**Arquitetura.** Oficinas abertas para a estrada com rodas de todos os diâmetros penduradas nas
+fachadas, e um fosso de aro no centro da aldeia.
+
+**Relação com o reino.** Sem ela, a Estrada Larga vira depósito de carroça quebrada.
+
+**Gente daqui.** ✦ **Rodeira Vera Sant**, prima do mestre de praça.
+
+**Gente**
+
+- **Vera Sant** *(Rodeira)*
+  *Aparência:* Quarenta e sete anos, forte de ombros, macacão de couro, cabelo castanho preso com um
+    pedaço de arame, mãos negras de graxa e um compasso de rodeiro na cintura.
+  *Jeito:* Mede a roda de olho e acerta o aro na primeira tentativa.
+  *O que faz:* Faz e conserta roda para os comboios do eixo agrícola inteiro.
+  *Gancho:* Ela notou que uma frota de carroças de bitola larga passou por aqui e não é de nenhum
+    reino que ela conheça.
+
+**Núcleo**
+
+- **Pátio de Rodas** *(Oficina, Relevante)*: ✦ Um pátio com trezentas rodas empilhadas por bitola, e
+  um forno de aro que trabalha dia e noite na época de safra.
+  *Quem responde:* ✦ **Rodeira Vera Sant**, prima do mestre de praça.
+
+#### Fiança · *Aldeia*
+
+**Região.** Estrada de Ager, meio caminho
+
+**População.** ~200
+
+**Origem.** ✦ Nasceu de um posto onde se conferia garantia de carga.
+
+**Economia.** Registro de fiança, guarda de penhor e a hospedagem de devedor.
+
+**Cultura.** Aldeia onde se guarda o que as pessoas deixam como garantia, e onde ninguém pergunta a
+história de ninguém.
+
+**Arquitetura.** Casas de pedra com porão trancado, uma casa de registro no meio e um pátio murado
+onde o penhor fica à vista de quem passa.
+
+**Relação com o reino.** É a parte incômoda do sistema de crédito de Gawic.
+
+**Gente daqui.** ✦ **Depositária Nila Duer**, prima do mestre de crédito.
+
+**Gente**
+
+- **Nila Duer** *(Depositária)*
+  *Aparência:* Cinquenta e três anos, discreta, vestido cinza sem enfeite, cabelo grisalho em coque
+    apertado, óculos numa corrente e um livro de penhores que ela mantém fechado sobre a mesa.
+  *Jeito:* Anota tudo, devolve tudo e não olha na cara de quem chega para penhorar.
+  *O que faz:* Guarda os penhores de todo empréstimo da Câmara de Crédito.
+  *Gancho:* Há um alaúde penhorado há noventa anos com um nome gasto no braço, gêmeo do que está no
+    Vau do Bardo.
+
+**Núcleo**
+
+- **Casa dos Penhores** *(Armazém, Relevante)*: ✦ Galpão com prateleiras numeradas onde ficam os
+  penhores: ferramenta, joia, arreio, e uma vez um violino que ninguém veio buscar.
+  *Quem responde:* ✦ **Depositária Nila Duer**, prima do mestre de crédito.
+
+#### Selo Verde · *Vila*
+
+**Região.** Norte, junto às hortas da cidade
+
+**População.** ~450
+
+**Origem.** ✦ Vila que abastece a capital de comida fresca.
+
+**Economia.** Horta, ovo, leite e o abastecimento diário dos armazéns.
+
+**Cultura.** Levantam às três da manhã para que a cidade coma às sete.
+
+**Arquitetura.** Casas com quintal grande e estufa de tábua e vidro barato, ruas largas para carroça
+de horta e nenhuma construção de dois andares.
+
+**Relação com o reino.** É o que Gawic come enquanto vende o que os outros plantam.
+
+**Gente daqui.** ✦ **Horteleiro Bras Ocro**, irmão da dona dos estábulos.
+
+**Gente**
+
+- **Bras Ocro** *(Horteleiro)*
+  *Aparência:* Cinquenta e um anos, atarracado, rosto queimado de sol, cabelo grisalho rente, camisa
+    de trabalho e um cesto de horta que ele carrega no braço mesmo quando está vazio.
+  *Jeito:* Dorme às oito da noite e considera quem dorme tarde uma pessoa não confiável.
+  *O que faz:* Abastece a capital de comida fresca todo dia, sem falhar, há vinte e dois anos.
+  *Gancho:* Ele administra também os Campos de Ezio e reclama do orçamento todo ano, com razão.
+
+**Núcleo**
+
+- **Mercado da Madrugada** *(Mercado, Relevante)*: ✦ Um mercado que abre às três e fecha às sete,
+  onde os armazéns e as cozinhas da cidade se abastecem antes de a capital acordar.
+  *Quem responde:* ✦ **Horteleiro Bras Ocro**, irmão da dona dos estábulos.
+
+#### Papel Selado · *Aldeia*
+
+**Região.** Junto à Casa dos Fiéis Contratos
+
+**População.** ~180
+
+**Origem.** ✦ Aldeia dos escrivães que redigem contrato para a corte e para a praça.
+
+**Economia.** Redação de contrato, cópia e o registro sacramental.
+
+**Cultura.** Gente que escreve o dia inteiro e discute vírgula com paixão.
+
+**Arquitetura.** Casas de escrivão com janelas altas para luz de leitura, e uma sala de cópia
+comunal de pé-direito duplo ao lado do templo.
+
+**Relação com o reino.** Todo contrato grande do reino nasce aqui e é jurado ao lado.
+
+**Gente daqui.** ✦ **Escrivão-mor Ilmar Voss**, o sacerdote de Elrond, que faz as duas coisas.
+
+**Gente**
+
+- **Ilmar Voss** *(Sacerdote e escrivão-mor)*
+  *Aparência:* Sessenta anos, alto e magro, túnica cinza de sacerdote de Elrond, cabelo branco
+    curto, voz grave que ele usa para repetir acordos em voz alta e uma balança pequena de bronze no
+    cinto.
+  *Jeito:* Repete o acordo em voz alta com uma entonação que já fez gente desistir.
+  *O que faz:* Redige e testemunha os contratos do reino, e já se recusou a repetir três acordos.
+  *Gancho:* Os três acordos que ele recusou deram errado, e um deles envolvia uma casa de
+    Venturielli.
+
+**Núcleo**
+
+- **Escrivaninhas do Templo** *(Instituição, Relevante)*: ✦ Doze escrivaninhas em fila ao lado do
+  templo, onde o contrato é redigido, lido em voz alta e jurado no mesmo dia.
+  *Quem responde:* ✦ **Escrivão-mor Ilmar Voss**, o sacerdote de Elrond, que faz as duas coisas.
+
+#### Cruz de Ezio · *Aldeia*
+
+**Região.** Entroncamento a leste
+
+**População.** ~150
+
+**Origem.** ✦ Marco de estrada que virou aldeia, com uma cruz de pedra mandada erguer por Ezio.
+
+**Economia.** Estalagem, feira miúda e a manutenção da cruz.
+
+**Cultura.** Aldeia orgulhosa de ter o nome do rei e nada mais.
+
+**Arquitetura.** Uma cruz de pedra com o brasão do rei no cruzamento, cercada de barracas fixas de
+madeira e uma estalagem de esquina.
+
+**Relação com o reino.** É o marco simbólico da estrada real de Gawic.
+
+**Gente daqui.** ✦ **Zeladora Duna Sant**, prima do mestre de praça.
+
+**Gente**
+
+- **Duna Sant** *(Zeladora)*
+  *Aparência:* Trinta e quatro anos, baixa e falante, cabelo castanho encaracolado solto, avental de
+    zeladora e um pano e uma escova sempre à mão para limpar a cruz de pedra.
+  *Jeito:* Limpa a cruz toda manhã e conta a história dela a quem parar.
+  *O que faz:* Cuida do marco erguido por Ezio e conhece de cor a inscrição da base.
+  *Gancho:* A data gravada é a da primeira convocação urgente de Ezio, e ninguém no reino sabe o que
+    aconteceu naquele dia.
+
+**Núcleo**
+
+- **Cruz de Pedra** *(Marco, Relevante)*: ✦ Uma cruz de pedra de quatro metros mandada erguer por
+  Ezio no entroncamento, com a data da fundação da Ordem da Flor de Lis gravada na base.
+  *Quem responde:* ✦ **Zeladora Duna Sant**, prima do mestre de praça.
+
+#### Barro Alto · *Vila*
+
+**Região.** Barranca de argila, a oeste
+
+**População.** ~400
+
+**Origem.** ✦ Segunda olaria do reino, aberta quando Ponte Ruiva não deu conta.
+
+**Economia.** Tijolo, telha e pote de armazenagem.
+
+**Cultura.** Vila coberta de pó vermelho que compete com Ponte Ruiva por cada encomenda.
+
+**Arquitetura.** Casas de tijolo aparente, feitas do próprio barro da barranca, com fornos de olaria
+fumegando entre elas e pilhas de telha em todo canteiro.
+
+**Relação com o reino.** Constrói metade dos armazéns novos do reino.
+
+**Gente daqui.** ✦ **Oleira Selma Bras**, prima da Olaria Velha.
+
+**Gente**
+
+- **Selma Bras** *(Oleira)*
+  *Aparência:* Quarenta e três anos, mãos vermelhas de barro, cabelo preso sob lenço, avental de
+    oleira e um tijolo de amostra no bolso, que ela leva para comparar com o da prima.
+  *Jeito:* Compara o próprio tijolo com o de Ponte Ruiva em toda conversa.
+  *O que faz:* Produz o tijolo dos armazéns novos e disputa cada encomenda com a prima.
+  *Gancho:* Um armazém construído com tijolo dela rachou, e ela jura que foi o alicerce, não o
+    tijolo.
+
+**Núcleo**
+
+- **Fornos de Barro Alto** *(Ofício, Relevante)*: ✦ Seis fornos contínuos que produzem tijolo mais
+  barato e um pouco mais frágil que o de Ponte Ruiva, o que sustenta uma rivalidade de sessenta
+  anos.
+  *Quem responde:* ✦ **Oleira Selma Bras**, prima da Olaria Velha.
+
+#### Feira Franca · *Vila*
+
+**Região.** Sul, na estrada para Växtz
+
+**População.** ~600
+
+**Origem.** ✦ Vila de feira permanente, criada para atender quem espera na alfândega.
+
+**Economia.** Feira diária, câmbio miúdo e a hospedagem barata.
+
+**Cultura.** Vila que vive de fila alheia e é grata pela lentidão da alfândega.
+
+**Arquitetura.** Um largo de terra batida com barracas desmontáveis, cercado de hospedarias baratas
+de dois andares e casas de câmbio de porta estreita.
+
+**Relação com o reino.** É a válvula de escape da Chave do Sul.
+
+**Gente daqui.** ✦ **Feirante-mor Tino Rui**, primo da prefeita de Ponte Ruiva.
+
+**Gente**
+
+- **Tino Rui** *(Feirante-mor)*
+  *Aparência:* Trinta e nove anos, magro, olhos vivos, colete de feirante, cabelo escuro preso num
+    rabo curto e uma bolsa de moedas amarrada por dentro da roupa.
+  *Jeito:* Cobra aluguel de barraca por hora e defende que isso é justo.
+  *O que faz:* Administra a feira permanente e conhece toda carga retida na alfândega.
+  *Gancho:* Ele compra carga retida a preço de desespero e revende depois de liberada, o que é legal
+    e detestável.
+
+**Núcleo**
+
+- **Feira Permanente** *(Mercado, Relevante)*: ✦ Uma feira que nunca fecha, montada em barracas
+  fixas, onde o carroceiro retido compra, vende e às vezes negocia a própria carga.
+  *Quem responde:* ✦ **Feirante-mor Tino Rui**, primo da prefeita de Ponte Ruiva.
+
+#### Guarda-Livros · *Aldeia*
+
+**Região.** Dentro da cidade, quarteirão próprio
+
+**População.** ~250
+
+**Origem.** ✦ Bairro dos contadores e guarda-livros das casas de negócio.
+
+**Economia.** Contabilidade, auditoria e a formação de aprendiz.
+
+**Cultura.** Gente silenciosa que sabe o número exato de tudo e nunca comenta nada.
+
+**Arquitetura.** Quarteirão de casas altas e iguais, com janelas grandes e escritórios no térreo, e
+uma sala de aula de contabilidade na esquina principal.
+
+**Relação com o reino.** É a memória financeira do reino.
+
+**Gente daqui.** ✦ **Guarda-livros-mor Sena Kobi, a Moça**, sobrinha da reitora de Zigwa.
+
+**Gente**
+
+- **Sena Kobi, a Moça** *(Guarda-livros-mor)*
+  *Aparência:* Trinta e um anos, discreta, óculos de aro fino, cabelo castanho em coque, blusa
+    abotoada até o pescoço e tinta manchando só a mão direita.
+  *Jeito:* Corrige erro alheio em silêncio e nunca menciona quem errou.
+  *O que faz:* Confere a contabilidade das casas de negócio e treina os aprendizes vindos de Zigwa.
+  *Gancho:* Ela encontrou uma conta que fecha perfeitamente e não deveria fechar, e está checando há
+    três meses.
+
+**Núcleo**
+
+- **Sala dos Livros** *(Arquivo, Relevante)*: ✦ Onde ficam os livros contábeis das casas de negócio
+  de Gawic, guardados por lei durante trinta anos, e conferidos por auditor de Zigwa uma vez ao ano.
+  *Quem responde:* ✦ **Guarda-livros-mor Sena Kobi, a Moça**, sobrinha da reitora de Zigwa.
+
+#### Pouso do Meio · *Aldeia*
+
+**Região.** Estrada Larga, meio caminho de Ponte Ruiva
+
+**População.** ~170
+
+**Origem.** ✦ Posto de muda de parelha que virou aldeia.
+
+**Economia.** Muda de animal, forragem e o conserto rápido.
+
+**Cultura.** Aldeia acostumada a gente com pressa e imune a ela.
+
+**Arquitetura.** Estalagem comprida de um andar só, com estábulos em ferradura ao redor do pátio e
+um tanque de água na entrada.
+
+**Relação com o reino.** Mantém o ritmo da Estrada Larga.
+
+**Gente daqui.** ✦ **Cavalariça Berta Ocro**, dona dos Estábulos da Estrada Larga.
+
+**Gente**
+
+- **Berta Ocro** *(Cavalariça)*
+  *Aparência:* Quarenta e nove anos, forte, cabelo grisalho curto, cheiro de cavalo permanente,
+    casaco de couro e uma escova de crina no bolso de trás.
+  *Jeito:* Decora o nome de cada animal e nenhum nome de dono.
+  *O que faz:* Faz a muda de parelha que permite às caravanas atravessarem o reino em um dia.
+  *Gancho:* Ela guarda um cavalo que chegou sozinho, arreado, há dois anos, e ninguém veio buscar.
+
+**Núcleo**
+
+- **Baias da Estrada** *(Estábulo, Relevante)*: ✦ Quarenta baias de muda rápida, onde uma parelha
+  cansada é trocada por outra descansada sem mexer na carga.
+  *Quem responde:* ✦ **Cavalariça Berta Ocro**, dona dos Estábulos da Estrada Larga.
+
+#### Vinho de Mesa · *Aldeia*
+
+**Região.** Leste, na estrada de Venturielli
+
+**População.** ~130
+
+**Origem.** ✦ Entreposto de vinho, onde a carga é conferida antes de entrar na cidade.
+
+**Economia.** Guarda de pipa, prova de qualidade e o comércio de vinho a granel.
+
+**Cultura.** Aldeia de gente que prova vinho por ofício e não bebe por prazer.
+
+**Arquitetura.** Galpões de pipa de teto baixo e chão de terra batida para manter a temperatura, com
+uma sala de prova caiada na frente.
+
+**Relação com o reino.** É o filtro de qualidade que Gawic aplica ao que Venturielli manda.
+
+**Gente daqui.** ✦ **Provador Nato Cabo, o Moço**, sobrinho do conferente de Barreira.
+
+**Gente**
+
+- **Nato Cabo, o Moço** *(Provador)*
+  *Aparência:* Vinte e sete anos, magro, nariz grande e sensível, roupa boa e simples, cabelo
+    castanho curto e uma taça de prova pendurada no cinto por um cordão.
+  *Jeito:* Prova, cospe e anota, e não diz uma palavra até terminar a série.
+  *O que faz:* Confere a qualidade do vinho que entra em Gawic, repetindo o trabalho que o tio faz
+    na saída.
+  *Gancho:* Ele já reprovou uma pipa que o tio tinha aprovado, e os dois não se falaram por um ano.
+
+**Núcleo**
+
+- **Sala de Prova** *(Comércio, Relevante)*: ✦ Uma sala com luz do norte onde cada pipa que entra no
+  reino é provada antes de ir aos armazéns. Reprovar pipa de Venturielli é raro e ruidoso.
+  *Quem responde:* ✦ **Provador Nato Cabo, o Moço**, sobrinho do conferente de Barreira.
+
+#### Casa de Ezio Velha · *Ruína habitada*
+
+**Região.** Fora dos muros, a oeste
+
+**População.** ~90
+
+**Origem.** ✦ A primeira corte do reino, abandonada quando a cidade cresceu para o outro lado.
+
+**Economia.** Moradia popular e depósito.
+
+**Cultura.** Famílias morando dentro de um palácio antigo dividido por paredes de tábua.
+
+**Arquitetura.** O casarão antigo da corte, dividido por dentro em dezenas de moradias, com varais
+nas janelas nobres e depósitos ocupando o salão principal.
+
+**Relação com o reino.** É a corte de onde Ezio saiu antes de a atual ser construída.
+
+**Gente daqui.** ✦ **Zelador Corvo Lentz**, o mestre de música, que nasceu ali.
+
+**Gente**
+
+- **Corvo Lentz** *(Mestre de música)*
+  *Aparência:* Sessenta e quatro anos, muito alto e curvado para caber nas portas, casaco preto
+    puído, cabelo branco comprido preso atrás e dedos longos que ele cruza ao ouvir uma proposta.
+  *Jeito:* Nasceu dentro do palácio velho e trabalha no novo, e faz piada com isso.
+  *O que faz:* Contrata os músicos da corte e mantém o livro de cachês, que registra todas as noites
+    em que James tocou.
+  *Gancho:* Ele nunca abriu o livro procurando por James, porque nunca teve motivo para procurar.
+
+**Núcleo**
+
+- **Salão Antigo** *(Ruína, Relevante)*: ✦ O salão da primeira corte, hoje dividido em oito moradias
+  por paredes de tábua. O teto abobadado continua inteiro sobre as divisórias.
+  *Quem responde:* ✦ **Zelador Corvo Lentz**, o mestre de música, que nasceu ali.
+
+#### Passo do Sino · *Posto*
+
+**Região.** Estrada de Ermida, subida
+
+**População.** ~40
+
+**Origem.** ✦ Posto onde se toca o sino que anuncia contrato jurado.
+
+**Economia.** Sinalização, hospedagem de peregrino comercial.
+
+**Cultura.** Quarenta pessoas cuja função é badalar quando alguém jura.
+
+**Arquitetura.** Uma casa de sinaleiro na subida, com sino sob pórtico de pedra, e um alpendre
+coberto onde o peregrino comercial dorme por pouco dinheiro.
+
+**Relação com o reino.** Anuncia à cidade que um acordo foi selado na Ermida.
+
+**Gente daqui.** ✦ **Sineiro Bel Cauda**, sobrinho da ermitã.
+
+**Gente**
+
+- **Bel Cauda** *(Sineiro)*
+  *Aparência:* Quarenta e um anos, atarracada e de voz alta, capa de lã encerada, cabelo ruivo preso
+    sob gorro, botas de sola dupla e um sino de mão preso ao cinto que ela toca por hábito.
+  *Jeito:* Conta as badaladas do ano e sabe de cor quantos acordos foram jurados em cada um.
+  *O que faz:* Toca o sino que anuncia contrato jurado e mantém a estatística informal da economia
+    do reino.
+  *Gancho:* O ano passado teve o menor número de badaladas em quarenta anos, e ninguém na Praça Alta
+    comentou.
+
+**Núcleo**
+
+- **Sino dos Acordos** *(Marco, Relevante)*: ✦ Um sino que toca uma vez por contrato jurado na
+  Ermida. Nos anos bons toca dez vezes por dia; nos ruins, fica em silêncio por semanas.
+  *Quem responde:* ✦ **Sineiro Bel Cauda**, sobrinho da ermitã.
+
+#### Armazém Doze · *Distrito*
+
+**Região.** Extremo da Praça dos Armazéns
+
+**População.** ~700
+
+**Origem.** ✦ Bairro que cresceu em torno do maior armazém do reino.
+
+**Economia.** Armazenagem de longo prazo e a estiva.
+
+**Cultura.** Bairro de carregador, com força de trabalho organizada e briga de turno.
+
+**Arquitetura.** Doze galpões de pedra idênticos e numerados, com portões de carroça e guindaste de
+mastro em cada um, e nenhuma moradia entre eles.
+
+**Relação com o reino.** Guarda o estoque estratégico do eixo agrícola.
+
+**Gente daqui.** ✦ **Estivador-mor Nuno Grá**, do Peso e Medida.
+
+**Gente**
+
+- **Nuno Grá** *(Estivador-mor)*
+  *Aparência:* Cinquenta e seis anos, gordo e lento, avental de armazém sobre camisa de linho,
+    cabelo grisalho ralo, óculos na testa e um giz atrás da orelha para marcar fardo conferido.
+  *Jeito:* Ombros de armário, manda calar quem discute preço em voz alta.
+  *O que faz:* Organiza a estiva do maior armazém do continente e arbitra as brigas de turno.
+  *Gancho:* Ele achou um lote com selo de Ambare e miolo oco no fundo da nave sete, e guardou sem
+    avisar ninguém.
+
+**Núcleo**
+
+- **O Armazém Doze** *(Armazém, Relevante)*: ✦ O maior armazém do continente, com doze naves e um
+  pé-direito de quinze metros. Cabe a colheita de um reino inteiro e já esteve cheio duas vezes.
+  *Quem responde:* ✦ **Estivador-mor Nuno Grá**, do Peso e Medida.
+
+#### Ponte do Rei · *Aldeia*
+
+**Região.** Rio a sudeste, na saída para Agnath
+
+**População.** ~160
+
+**Origem.** ✦ Cresceu junto à ponte de pedra mandada construir pelo pai de Ezio.
+
+**Economia.** Pedágio, pesca e a manutenção da ponte.
+
+**Cultura.** Aldeia que cobra pedágio em nome do rei e fica com um terço.
+
+**Arquitetura.** Uma ponte de pedra de três arcos com casa de pedágio na cabeceira, e casas de
+pescador construídas nos taludes das duas margens.
+
+**Relação com o reino.** É a saída de Gawic para o mar.
+
+**Gente daqui.** ✦ **Pontoneira Ilda Sant**, prima do mestre de praça.
+
+**Gente**
+
+- **Ilda Sant** *(Pontoneira)*
+  *Aparência:* Quarenta e cinco anos, seca e direta, casaco de couro de pedagieira, cabelo preto com
+    fios brancos preso em trança única e uma caixa de ferro presa à cintura por corrente.
+  *Jeito:* Cobra de todos e libera quem carrega comida, por ordem antiga.
+  *O que faz:* Administra o pedágio da ponte que liga Gawic ao mar.
+  *Gancho:* O brasão da chave central foi reesculpido em algum momento, e o desenho antigo aparece
+    por baixo em dia de chuva.
+
+**Núcleo**
+
+- **Ponte de Cinco Arcos** *(Ponte, Relevante)*: ✦ Uma ponte de cinco arcos com o brasão da casa de
+  Ezio na chave central, e uma guarita de pedágio em cada ponta.
+  *Quem responde:* ✦ **Pontoneira Ilda Sant**, prima do mestre de praça.
+
 #### Estradas e rotas
 
 - **Estrada Larga** *(Estrada principal)*: ✦ A espinha do comércio agrícola: dupla, calçada, com
@@ -2327,6 +8763,16 @@ Reis**, que conserta alaúde e guarda os que ninguém voltou a buscar.
   entalhados com notas por gente que passou.
   *Liga:* Gawic ao Vau do Bardo e adiante a Växtz
   *Perigo:* Baixo. O maior risco é chegar cansado demais para a audição.
+- **Estrada da Chave** *(Estrada principal)*: ✦ Movimentada e mal-humorada: é a estrada onde as
+  carroças esperam liberação alfandegária, às vezes por dias. Há um comércio inteiro de comida e
+  sombra que existe só por causa dessa espera.
+  *Liga:* Gawic a Chave do Sul e à fronteira de Växtz
+  *Perigo:* Baixo, e o prejuízo é sempre de tempo e de taxa.
+- **Subida da Ermida** *(Trilha)*: ✦ Três horas de subida a pé, e o costume manda subir a pé mesmo
+  tendo montaria, porque contrato jurado por quem subiu de cavalo é considerado menos sério. É a
+  única superstição comercial de Gawic.
+  *Liga:* Gawic a Ermida
+  *Perigo:* Nenhum.
 
 **Ganchos em aberto**
 
@@ -2366,18 +8812,31 @@ palácio.
 
 **Gente daqui.** Rei **Thadeus Foster**; **Dorien Foster**, mestre de festa.
 
+**Gente**
+
+- **Nuno Foster** *(Feitor de campo)*
+  *Aparência:* Quarenta e oito anos, forte e de rosto largo, cabelo louro escuro cortado curto,
+    colete de couro sobre camisa de linho e um chicote de condução que ele usa enrolado na mão como
+    bastão.
+  *Jeito:* Chama cada campo pelo nome do avô que o abriu, e ninguém mais lembra desses nomes.
+  *O que faz:* Comanda o trabalho de campo das terras da coroa e decide quantas mãos vão para cada
+    colheita na semana que sustenta o reino.
+  *Gancho:* Ele tirou quinze homens do campo leste por três dias e não lançou o serviço em livro
+    nenhum.
+- **Vasco Sem Terra** *(Porta-voz dos sem terra)*
+  *Aparência:* Trinta e sete anos, magro e queimado, cabelo preto emaranhado preso com um pano,
+    roupa remendada em três cores diferentes e pés descalços que ele mostra de propósito quando fala
+    com quem tem botas.
+  *Jeito:* Começa toda fala dizendo quantos anos trabalhou em terra que não é dele.
+  *O que faz:* Fala pelos que colhem em Växtz sem possuir um palmo, e é tolerado na festa da
+    colheita porque calar ele custaria mais caro.
+  *Gancho:* Ele foi convidado a falar diante do rei na próxima colheita, e não se sabe quem o
+    convidou.
+
 **Núcleo**
 
-- **Fowr** *(Vila)*: A maior vila do reino, desenvolvida comercial e economicamente. É a vila do
-  sumiço das crianças: o orfanato de fachada, a base subterrânea dos homens-rato, o infiltrado Marco
-  da Liga das Sombras. Foi ali que Jader morreu e que Janna disse a frase que reabriu a lore.
-  *Quem responde:* ✦ **Belmiro Cauz**, taverneiro do Sino Curto, que instituiu o toque de recolher
-    das crianças e virou a autoridade moral da vila.
-- **Fyzer** *(Vila)*: Vila agrícola cuja principal renda, apesar disso, é o comércio alimentício.
-  *Quem responde:* ✦ **Ilda Prunn**, mestra de conservas, porque quem compra de todo mundo acaba
-    mandando em todo mundo.
-- **Campo do Festival** *(Evento)*: Montado e desmontado todo ano no mesmo lugar; o chão nunca chega
-  a virar cidade. ✦
+- **Campo do Festival** *(Evento, Relevante)*: Montado e desmontado todo ano no mesmo lugar; o chão
+  nunca chega a virar cidade. ✦
   *Quem responde:* ✦ **Mestre de festa Dorien Foster**, primo do rei, cujo único cargo é montar e
     desmontar o campo todo ano.
 - **Casa de Thadeus Foster** *(Corte, Importante)*: Corte do rei **Thadeus Foster**. ✦ Reino
@@ -2387,6 +8846,16 @@ palácio.
   *Quem responde:* Rei **Thadeus Foster**.
   *Gancho:* O sumiço das crianças em Fowr aconteceu no reino dele, e a corte demorou a agir. Ninguém
     em Växtz esqueceu isso. ✦
+- **Taverna dos Exilados** *(Taverna, Especial)*: A taverna citada pela criança de Fowr quando disse
+  que os homens-rato tinham ido para Växtz. Frequentada por gente que não é do reino e não diz de
+  onde é, e onde se combinava o transporte das crianças sem que ninguém da casa admitisse saber.
+  *Onde fica:* Rua de trás, no fim do bairro dos armazéns
+  *Quem responde:* ✦ **Vasco Sem Terra**, taverneiro que se apresenta assim e não dá sobrenome.
+  *Oferta:* Bebida forte 3 pp; refeição 4 pp; quarto sem registro 1 po; conversa reservada nos
+    fundos, negociada.
+  *Reputação:* A guarda de Växtz sabe do lugar e nunca encontrou nada.
+  *Gancho:* A pista morreu aqui: a criança de Fowr sabia o nome da taverna, e ninguém nunca soube
+    quem ela ouviu falar dele.
 
 **Arredores**
 
@@ -2415,8 +8884,23 @@ ao casarão fechado.
 
 **Relação com o reino.** Move mais dinheiro que a capital e não disputa poder com ela.
 
+**Nas sessões.** A maior vila do reino, desenvolvida comercial e economicamente. É a vila do sumiço
+das crianças: o orfanato de fachada, a base subterrânea dos homens-rato, o infiltrado Marco da Liga
+das Sombras. Foi ali que Jader morreu e que Janna disse a frase que reabriu a lore.
+
 **Gente daqui.** **Belmiro Cauz**, do Sino Curto; **Marco**, agente da Liga das Sombras; **Janna**,
 a última dos homens-rato.
+
+**Gente**
+
+- **Belmiro Cauz** *(Taverneiro do Sino Curto)*
+  *Aparência:* Cinquenta e três anos, atarracado e de voz grave, cabelo castanho ralo penteado sobre
+    a testa, avental de taverna sempre com o pano do balcão no ombro e um sino pequeno preso ao
+    batente que ele toca ao anoitecer.
+  *Jeito:* Toca o sino na mesma hora todo dia, chova ou não, mesmo com a sala vazia.
+  *O que faz:* Instituiu o toque de recolher das crianças depois dos sumiços e virou a autoridade
+    moral de Fowr sem nunca ter cargo nenhum.
+  *Gancho:* Ele toca o sino desde antes do primeiro sumiço, e não gosta de ser perguntado por quê.
 
 **Núcleo**
 
@@ -2481,6 +8965,15 @@ a última dos homens-rato.
   sempre vazio, e o sacerdote continua tocando o sino do meio-dia para ninguém.
   *Quem responde:* ✦ **Sacerdote Elmo Vidre**, que não perdoa a si mesmo por não ter percebido nada
     na época.
+- **Taverna Bardo Adormecido** *(Taverna, Importante)*: A taverna onde **Marco**, agente da Liga das
+  Sombras, se hospedou enquanto investigava o sumiço das crianças infiltrado no orfanato. É a casa
+  que **Adalind Evans II** indicou ao grupo, porque a dona é amiga dela.
+  *Onde fica:* Rua principal, em frente ao desvio do casarão
+  *Quem responde:* **Maia**, dona da casa e amiga pessoal de Adalind Evans II.
+  *Oferta:* Cerveja 2 pp; sopa e pão 3 pp; quarto 5 pp; recado guardado para quem a Liga mandar,
+    cortesia.
+  *Reputação:* Casa tranquila, de gente da vila, que ninguém associaria à Liga das Sombras.
+  *Gancho:* Maia guarda recado para gente da Liga há vinte anos e nunca foi paga por isso.
 
 **Arredores**
 
@@ -2508,7 +9001,20 @@ almoço.
 
 **Relação com o reino.** Abastece as caravanas que passam para Gawic.
 
+**Nas sessões.** Vila agrícola cuja principal renda, apesar disso, é o comércio alimentício.
+
 **Gente daqui.** **Ilda Prunn**, mestra de conservas; **Ruy Sanches**, chefe de comboio.
+
+**Gente**
+
+- **Ilda Prunn** *(Mestra de conservas)*
+  *Aparência:* Cinquenta e dois anos, baixa e roliça, cabelo castanho grisalho preso sob touca
+    branca, avental com manchas de calda que não saem, mãos vermelhas de água fervente e um funil de
+    estanho pendurado no cinto.
+  *Jeito:* Prova a conserva alheia com o dedo mínimo e diz o mês em que foi feita.
+  *O que faz:* Compra de todo mundo e por isso acaba mandando em todo mundo: é ela quem define quais
+    frutas e carnes viram conserva de viagem longa em Växtz.
+  *Gancho:* Ela comprou uma safra inteira adiantada e ainda não disse para onde vai.
 
 **Núcleo**
 
@@ -2558,6 +9064,26 @@ Persoutéz.
 **Gente daqui.** ✦ **Herbalista-mor Sina Loarr**, que identifica planta pelo cheiro da raiz;
 **Menino Curto**, aprendiz que entra no brejo onde adulto não passa.
 
+**Gente**
+
+- **Sina Loarr** *(Herbalista-mor)*
+  *Aparência:* Quarenta e nove anos, magra e de dedos manchados de verde, cabelo castanho grisalho
+    preso com um pano, avental de bolsos numerados e um cheiro forte de erva macerada que entra no
+    cômodo antes dela.
+  *Jeito:* Cheira a pessoa antes de perguntar o sintoma.
+  *O que faz:* Fornece erva medicinal e tintura para boticários de meio continente, o que faz de uma
+    aldeia pequena um nó da saúde de Aedros.
+  *Gancho:* Um boticário de Persoutéz vem comprando dela em quantidade que não serve para curar
+    ninguém.
+- **Menino Curto** *(Colhedor de erva)*
+  *Aparência:* Quatorze anos, muito baixo para a idade, magro e ágil, cabelo preto espetado, roupa
+    remendada e uma cesta de colheita presa às costas que quase o cobre inteiro.
+  *Jeito:* Encontra erva rara onde os adultos já procuraram e não sabe explicar como.
+  *O que faz:* Colhe para a herbalista-mor e conhece a mata de Växtz como ninguém, inclusive os
+    trechos onde os adultos não entram.
+  *Gancho:* Ele achou uma erva que não consta em livro nenhum e a herbalista mandou que não colhesse
+    mais.
+
 **Núcleo**
 
 - **Casa de Tinturas** *(Alquimista, Relevante)*: ✦ Onde a erva vira tintura, pomada e pó. Não é
@@ -2586,6 +9112,628 @@ Persoutéz.
   *Quem responde:* ✦ **Menino Curto**, o aprendiz, que faz a vistoria anual porque é leve o bastante
     para andar nas tábuas ruins.
 
+#### Cruz do Milho · *Vila*
+
+**Região.** Norte, no entroncamento para Ager
+
+**População.** ~900
+
+**Origem.** ✦ Cresceu num cruzamento de estradas rurais que virou ponto de troca entre o milho de
+Växtz e o trigo de Ager.
+
+**Economia.** ✦ Troca direta de grãos, sem moeda, num sistema de equivalência que a vila mantém e
+atualiza a cada safra.
+
+**Cultura.** ✦ Vila que quase não usa dinheiro. O sistema de troca é anotado num quadro público e
+revisado em assembleia, e forasteiro leva um dia para entender.
+
+**Arquitetura.** Quatro fileiras de casas, uma por rumo de estrada, com um quadro de troca de pedra
+no centro.
+
+**Relação com o reino.** ✦ Abastece a capital de trigo sem que a capital precise comprar de Ager, o
+que é motivo de orgulho e de tensão diplomática.
+
+**Gente daqui.** ✦ **Trocadora-mor Sina Foster**, prima distante do rei, que atualiza o quadro e é
+temida por isso.
+
+**Gente**
+
+- **Sina Foster** *(Trocadora-mor)*
+  *Aparência:* Quarenta e quatro anos, alta e séria, cabelo louro escuro preso com um pano cinza,
+    casaco de lã simples e um quadro de equivalências pintado a cal na parede atrás dela que ela
+    atualiza de joelhos, com giz.
+  *Jeito:* Nunca aceita moeda, nem como cortesia, nem para provar um ponto.
+  *O que faz:* Prima distante do rei, mantém e atualiza a cada safra o sistema de equivalência que
+    permite trocar grão por grão sem dinheiro nenhum.
+  *Gancho:* O quadro dela desvaloriza o trigo de Ager de propósito, e Ager já notou.
+
+**Núcleo**
+
+- **Quadro da Troca** *(Instituição, Importante)*: ✦ Uma laje de pedra no centro da vila onde está
+  gravada, a giz e refeita a cada safra, a tabela de equivalência entre grãos: tanto de milho vale
+  tanto de trigo, de cevada, de feijão. É moeda sem ser moeda, e vale em três reinos.
+  *Quem responde:* ✦ **Trocadora-mor Sina Foster**, prima distante do rei, que atualiza o quadro
+    depois da colheita e recebe pressão de todos os lados para atualizar diferente.
+  *Oferta:* Troca livre segundo o quadro; arbitragem de disputa 5 pp.
+- **Celeiros dos Quatro Rumos** *(Armazém, Relevante)*: ✦ Quatro celeiros, um por estrada, onde a
+  carga espera a troca. A regra é que grão de um rumo não se mistura com o de outro, para que a
+  origem nunca se perca, e essa obsessão pela procedência é a razão de a vila ser confiável.
+  *Quem responde:* ✦ **Celeireiro Bento Cauz**, primo do taverneiro de Fowr, que jamais misturou um
+    saco.
+
+**Arredores**
+
+- **Milharal do Cruzamento** *(Recurso, Comum)*: ✦ As lavouras da própria vila, plantadas nos quatro
+  quadrantes formados pelo cruzamento. A colheita é rotativa por quadrante, e o quadrante de
+  descanso vira pasto comunal.
+  *Distância:* Quinze minutos, entre as quatro estradas
+  *Quem responde:* ✦ **Sina Foster**, que define a rotação e planta no quadrante pior de propósito,
+    para não ser acusada de nada.
+
+#### Alagados · *Aldeia*
+
+**Região.** Sudoeste, na várzea que alaga todo ano
+
+**População.** ~250
+
+**Origem.** ✦ Fundada por gente que descobriu que a terra que alaga é a melhor terra do reino, se
+você aceitar mudar de casa uma vez por ano.
+
+**Economia.** ✦ Arroz de várzea, o único do continente, e a criação de pato.
+
+**Cultura.** ✦ Vivem em ciclo de cheia: constroem leve, desmontam, sobem, descem. Casa de Alagados é
+feita para ser desmontada em um dia.
+
+**Arquitetura.** Construções de bambu e esteira amarradas, sem prego, projetadas para virarem fardo.
+
+**Relação com o reino.** ✦ Fornece um produto que não existe em nenhum outro reino, e por isso
+negocia acima do peso.
+
+**Gente daqui.** ✦ **Arrozeira Naia Prunn**, prima da mestra de conservas, que trouxe a semente de
+arroz de um navio em Surass.
+
+**Gente**
+
+- **Naia Prunn** *(Arrozeira)*
+  *Aparência:* Trinta e oito anos, magra e queimada, cabelo preto preso alto, saia amarrada acima do
+    joelho, pernas na água até a canela quase o dia inteiro e um chapéu cônico de palha que ninguém
+    mais no reino usa.
+  *Jeito:* Trabalha cantando e cala quando alguém se aproxima.
+  *O que faz:* Cultiva o único arroz de várzea do continente, técnica que a família dela trouxe de
+    fora e nunca ensinou a ninguém.
+  *Gancho:* A várzea alagou fora de época e o arroz vingou mesmo assim. ✦
+
+**Núcleo**
+
+- **Casas de Fardo** *(Bairro, Relevante)*: ✦ Toda casa da aldeia é feita de bambu e esteira
+  amarrada, sem um prego, e pode virar fardo em um dia. Quando a cheia chega, a aldeia inteira se
+  desmonta, sobe a encosta e se remonta, e isso acontece todo ano há noventa anos.
+  *Quem responde:* ✦ **Mestre amarrador Pio Alag**, que conhece os nós e ensina as crianças antes de
+    qualquer outra coisa.
+
+**Arredores**
+
+- **Arrozais de Várzea** *(Recurso, Especial)*: ✦ Os únicos arrozais de Aedros, plantados em várzea
+  que alaga todo ano e adubada pela própria cheia. A semente veio num navio que atracou em Surass, e
+  ninguém em nenhum outro reino conseguiu reproduzir o cultivo.
+  *Distância:* Começam nas estacas da aldeia
+  *Quem responde:* ✦ **Arrozeira Naia Prunn**, prima da mestra de conservas, que trouxe a semente e
+    ensina o cultivo a quem se dispuser a morar na várzea, o que quase ninguém aceita.
+  *Oferta:* Saco de arroz 4 po, caríssimo e sem concorrência; muda e ensinamento, gratuitos e sem
+    interessados.
+- **Patos da Cheia** *(Recurso, Comum)*: ✦ Criação de pato solta na várzea, que come praga do arroz
+  e engorda de graça. É o segundo produto da aldeia e o mais divertido de ver: quatro mil patos
+  mudando de lugar junto com a água.
+  *Distância:* Onde a água estiver, conforme o mês
+  *Quem responde:* ✦ **Pateira Zilda Alag**, que conta os patos por estimativa e sempre erra para
+    menos, de propósito.
+
+#### Rato Fundo · *Aldeia*
+
+**Região.** Sob Fowr, entrada pelos túneis
+
+**População.** ~60
+
+**Origem.** ✦ Assentamento nas galerias da Liga das Sombras abaixo de Fowr, hoje ocupado por gente
+que cuida da rede.
+
+**Economia.** Manutenção de túnel, guarda das entradas e a vigilância do ramo fundo.
+
+**Cultura.** Sessenta pessoas morando dentro da coisa que aterrorizou a vila acima.
+
+**Arquitetura.** Galerias de alvenaria antiga com abóbada de tijolo, câmaras laterais transformadas
+em moradia e uma lamparina fixa em cada entroncamento.
+
+**Relação com o reino.** É o resultado da decisão da Liga de não abandonar a rede.
+
+**Gente daqui.** **Marco**, agente da Liga das Sombras, que responde pela rede.
+
+**Gente**
+
+- **Marco** *(Agente da Liga das Sombras)*
+  *Aparência:* Vinte e poucos anos, pequeno e silencioso, cabelo preto sujo de terra de túnel, roupa
+    escura sem enfeite, olhos que se acostumaram ao escuro e uma faca curta que ele nunca precisou
+    sacar.
+  *Jeito:* Se infiltrou como órfão e continua respondendo por olhar, não por fala.
+  *O que faz:* Mantém a rede subterrânea mapeada e guarda a chave das tábuas do orfanato.
+  *Gancho:* Ele levou o mapa a Adalind Evans II e ela proibiu a Liga de tocar na porta do ramo fundo
+    sem ela presente.
+- **Janna** *(Última dos homens-rato)*
+  *Aparência:* Trinta e poucos anos, muito magra e pálida de viver sem sol, cabelo castanho claro
+    cortado a faca, pele com cicatrizes finas nos braços e uma lamparina de óleo que ela mantém
+    acesa mesmo de dia.
+  *Jeito:* Fala pouco e sempre diz exatamente o que quis dizer.
+  *O que faz:* Cuida do Alçapão do Campo Leste e do Cemitério das Crianças, encargos que ela pediu.
+  *Gancho:* Ela sabe quem dirigia a carroça de bitola larga e nunca foi perguntada diretamente.
+
+**Núcleo**
+
+- **Câmara dos Quatro Ramos** *(Túneis, Relevante)*: ✦ A câmara onde os quatro ramos da rede se
+  encontram, com um mapa cortado na parede por Marco, e a única lamparina permanentemente acesa lá
+  embaixo.
+  *Quem responde:* **Marco**, agente da Liga das Sombras, que responde pela rede.
+
+#### Espiga Nova · *Vila*
+
+**Região.** Norte, planície de milho
+
+**População.** ~800
+
+**Origem.** ✦ Vila de milho aberta há oitenta anos, quando a demanda de Gawic cresceu.
+
+**Economia.** Milho em escala, fubá e o milho de pipoca que Lasthope compra.
+
+**Cultura.** Vila jovem, produtiva e sem tradição nenhuma, o que ela trata como vantagem.
+
+**Arquitetura.** Casas de madeira caiada com paióis de milho de ripa vazada ao lado de cada uma,
+todas erguidas sobre pilares para o rato não entrar.
+
+**Relação com o reino.** É a maior produtora de milho do continente.
+
+**Gente daqui.** ✦ **Lavradora Nila Foster**, prima distante do rei.
+
+**Gente**
+
+- **Nila Foster** *(Lavradora-mor)*
+  *Aparência:* Quarenta e dois anos, alta, cabelo louro-escuro preso em coque, vestido de linho
+    tingido de verde, mãos calejadas de foice e um punhado de sementes que ela gira na palma quando
+    pensa.
+  *Jeito:* Chama todo mundo de primo, o que é quase sempre verdade.
+  *O que faz:* Produz mais milho que qualquer vila do continente e vende direto a Gawic.
+  *Gancho:* Ela quer comprar terra em Cruz do Milho e a trocadora-mor está atrapalhando de
+    propósito.
+
+**Núcleo**
+
+- **Terreiros de Secagem** *(Recurso, Relevante)*: ✦ Terreiros de terra batida onde o milho seca ao
+  sol antes de ir para o paiol. Vistos do alto, são retângulos amarelos que cobrem meia légua.
+  *Quem responde:* ✦ **Lavradora Nila Foster**, prima distante do rei.
+
+#### Fiandeira · *Aldeia*
+
+**Região.** Oeste, junto ao algodoal
+
+**População.** ~220
+
+**Origem.** ✦ Fundada por famílias que plantaram algodão numa faixa de terra arenosa.
+
+**Economia.** Algodão, fio e o tecido leve que o eixo agrícola veste no verão.
+
+**Cultura.** Aldeia de fiandeiras que trabalham em alpendre e cantam para marcar o ritmo.
+
+**Arquitetura.** Casas compridas de um cômodo só, com teares ocupando metade da planta, e varais de
+fio tingido esticados entre as fachadas.
+
+**Relação com o reino.** Veste o reino no verão, como Fio de Lã veste no inverno.
+
+**Gente daqui.** ✦ **Fiandeira-mor Rita Prunn**, prima da mestra de conservas.
+
+**Gente**
+
+- **Rita Prunn** *(Fiandeira-mor)*
+  *Aparência:* Cinquenta e cinco anos, pequena e rápida, dedos finos marcados pelo fio, cabelo
+    grisalho sob touca de linho e um fuso preso ao cinto que ela roda enquanto conversa.
+  *Jeito:* Canta para marcar o ritmo e para de cantar quando alguém erra o passo.
+  *O que faz:* Comanda a fiação do algodão e negocia direto com os alfaiates de Gawic.
+  *Gancho:* Ela recebeu encomenda de tecido leve em quantidade absurda, pago adiantado, e não sabe
+    para quem.
+
+**Núcleo**
+
+- **Alpendres de Fiar** *(Ofício, Relevante)*: ✦ Alpendres compridos com dezenas de rodas de fiar,
+  onde o algodão vira fio ao som de um canto que marca a cadência do pedal.
+  *Quem responde:* ✦ **Fiandeira-mor Rita Prunn**, prima da mestra de conservas.
+
+#### Porto Seco · *Vila*
+
+**Região.** Sul, entroncamento de comboios
+
+**População.** ~500
+
+**Origem.** ✦ Vila que nasceu como ponto de formação de comboio para Gawic.
+
+**Economia.** Formação de comboio, carga e a escolta contratada.
+
+**Cultura.** Vila de carroceiro e escolta, com fama de brava e de pontual.
+
+**Arquitetura.** Um pátio de manobra enorme de terra batida, cercado de galpões de carga, estalagens
+e currais de muda, sem nenhuma praça e nenhuma árvore.
+
+**Relação com o reino.** Organiza o escoamento de tudo que Växtz produz.
+
+**Gente daqui.** ✦ **Chefe de comboio Ruy Sanches**, que só sai com quatro carroças ou mais.
+
+**Gente**
+
+- **Ruy Sanches** *(Chefe de comboio)*
+  *Aparência:* Quarenta e oito anos, largo, barba preta cerrada, casaco de armazém com bolsos
+    internos, cabelo curto e uma prancheta de conferência que ele bate no joelho enquanto espera
+    carroça.
+  *Jeito:* Canta a primeira estrofe e o comboio inteiro responde, sem exceção.
+  *O que faz:* Forma e conduz os comboios que levam a produção do reino a Gawic.
+  *Gancho:* Ele viu uma carroça de bitola larga entrar num comboio dele e sair antes do destino.
+
+**Núcleo**
+
+- **Pátio de Formação** *(Armazém, Relevante)*: ✦ Um pátio onde os comboios são montados por
+  destino, com ordem de saída anotada num quadro e uma escolta contratada por viagem.
+  *Quem responde:* ✦ **Chefe de comboio Ruy Sanches**, que só sai com quatro carroças ou mais.
+
+#### Casa da Colheita · *Vila*
+
+**Região.** Junto ao Campo do Festival
+
+**População.** ~600
+
+**Origem.** ✦ Vila que existe para montar e desmontar o festival, e que vive o resto do ano de
+artesanato.
+
+**Economia.** Montagem de festival, marcenaria de palco e o artesanato de feira.
+
+**Cultura.** Trabalham três meses para uma semana e acham a conta justa.
+
+**Arquitetura.** Galpões de marcenaria com peças de palco numeradas guardadas o ano inteiro, e casas
+com oficina na frente e moradia atrás.
+
+**Relação com o reino.** Sem ela não há Festival da Colheita.
+
+**Gente daqui.** **Mestre de festa Dorien Foster**, primo do rei.
+
+**Gente**
+
+- **Dorien Foster** *(Mestre de festa)*
+  *Aparência:* Sessenta anos, alto e imponente, cabelo branco penteado para trás, casaco verde-
+    escuro de bom pano, anel de família na mão esquerda e o costume de olhar o céu antes de
+    responder qualquer coisa.
+  *Jeito:* Passa o ano inteiro planejando uma semana e considera isso uma carreira.
+  *O que faz:* Monta e desmonta o Campo do Festival todo ano, no mesmo lugar, sem deixar o chão
+    virar cidade.
+  *Gancho:* Ele encontrou marcas de fundação de pedra sob o campo, o que significa que já houve
+    construção ali.
+
+**Núcleo**
+
+- **Depósito do Festival** *(Armazém, Relevante)*: ✦ Galpões onde ficam as estruturas, os toldos e
+  os palcos do festival guardados durante onze meses e meio do ano.
+  *Quem responde:* **Mestre de festa Dorien Foster**, primo do rei.
+
+#### Pouso do Sino · *Aldeia*
+
+**Região.** Estrada entre Fowr e Växtz
+
+**População.** ~140
+
+**Origem.** ✦ Aldeia formada por famílias que saíram de Fowr depois do caso do orfanato.
+
+**Economia.** Estalagem, criação de galinha e o comércio de estrada.
+
+**Cultura.** Gente que saiu de Fowr e mantém o costume do sino ao anoitecer, mesmo aqui.
+
+**Arquitetura.** Estalagem de esquina com um sino no alpendre, galinheiros em fila atrás e casas
+pequenas de taipa ao longo da estrada.
+
+**Relação com o reino.** É onde foi morar quem não aguentou continuar em Fowr.
+
+**Gente daqui.** ✦ **Estalajadeira Bela Cauz**, prima do taverneiro do Sino Curto.
+
+**Gente**
+
+- **Bela Cauz** *(Estalajadeira)*
+  *Aparência:* Trinta e sete anos, roliça e acolhedora, avental de estalagem sempre limpo, cabelo
+    castanho preso com fita azul e uma corda de sino ao lado da porta que ela puxa a cada hospedagem
+    nova.
+  *Jeito:* Toca o sino todo anoitecer e não explica a ninguém por quê.
+  *O que faz:* Hospeda quem passa entre Fowr e a capital e acolhe quem está de mudança.
+  *Gancho:* Ela mantém quartos vazios reservados para três famílias que saíram de Fowr e disseram
+    que voltariam.
+
+**Núcleo**
+
+- **Segundo Sino** *(Marco, Relevante)*: ✦ Um sino menor, tocado ao anoitecer, copiando o costume de
+  Fowr. Aqui ninguém precisaria, e tocam assim mesmo.
+  *Quem responde:* ✦ **Estalajadeira Bela Cauz**, prima do taverneiro do Sino Curto.
+
+#### Vau Verde · *Aldeia*
+
+**Região.** Travessia do rio, a oeste
+
+**População.** ~180
+
+**Origem.** ✦ Travessia rasa que liga a planície ao brejo do Ervanário.
+
+**Economia.** Travessia, canoa e o transporte de erva nas costas.
+
+**Cultura.** Aldeia de carregadores que fazem o trajeto que carroça não faz.
+
+**Arquitetura.** Casas de madeira sobre estacas na margem, com rampa de canoa em cada quintal e um
+vau marcado por estacas pintadas de branco.
+
+**Relação com o reino.** É o elo entre o Ervanário e o resto do reino.
+
+**Gente daqui.** ✦ **Carregador-mor Pio Loarr**, primo da herbalista.
+
+**Gente**
+
+- **Pio Loarr** *(Carregador-mor)*
+  *Aparência:* Quarenta e três anos, magro e queimado de sol, calça arregaçada até o joelho, cabelo
+    preto ralo sob chapéu de palha e uma vara de aferir profundidade que ele usa como bengala.
+  *Jeito:* Carrega sessenta quilos de erva por meio dia e diz que o peso é o de menos.
+  *O que faz:* Faz o transporte entre o brejo e a estrada, num trecho onde nenhum veículo passa.
+  *Gancho:* Ele carrega para a herbalista há vinte anos e nunca perguntou o que tem no quadrante que
+    ela não colhe.
+
+**Núcleo**
+
+- **Rampa de Canoas** *(Porto, Relevante)*: ✦ Rampa de terra batida onde as canoas do brejo são
+  puxadas e a carga passa para as costas dos carregadores.
+  *Quem responde:* ✦ **Carregador-mor Pio Loarr**, primo da herbalista.
+
+#### Milho Torto · *Aldeia*
+
+**Região.** Sudeste, terra irregular
+
+**População.** ~160
+
+**Origem.** ✦ Aldeia de terra ruim onde só o milho vinga, e vinga torto.
+
+**Economia.** Milho de segunda, ração e a criação de porco.
+
+**Cultura.** Aldeia pobre e bem-humorada, que faz piada do próprio nome.
+
+**Arquitetura.** Casas de barro espalhadas sem alinhamento pelo terreno irregular, com chiqueiros
+encostados nas laterais e paióis pequenos e inclinados.
+
+**Relação com o reino.** Fornece a ração que engorda o porco do reino.
+
+**Gente daqui.** ✦ **Criador Odilo Cauz**, primo do taverneiro de Fowr.
+
+**Gente**
+
+- **Odilo Cauz** *(Criador de porcos)*
+  *Aparência:* Cinquenta e dois anos, atarracado e teimoso, cabelo grisalho eriçado, camisa de
+    trabalho aberta, mãos grossas e um bastão de milho seco que ele descasca enquanto discute.
+  *Jeito:* Nomeia todos os porcos e come todos sem cerimônia.
+  *O que faz:* Cria o porco que Fyzer transforma em conserva, num ciclo que sustenta duas aldeias.
+  *Gancho:* Ele encontrou algo enterrado no chiqueiro velho e cobriu de novo, dizendo que porco não
+    gosta de terra remexida.
+
+**Núcleo**
+
+- **Chiqueiros do Torto** *(Recurso, Relevante)*: ✦ Chiqueiros grandes onde o milho de segunda vira
+  porco. É a única aldeia do reino que exporta carne, e exporta para Fyzer, que a conserva.
+  *Quem responde:* ✦ **Criador Odilo Cauz**, primo do taverneiro de Fowr.
+
+#### Erva Alta · *Aldeia*
+
+**Região.** Borda seca do brejo
+
+**População.** ~110
+
+**Origem.** ✦ Assentamento de herbalistas que trabalham as ervas de terra firme.
+
+**Economia.** Ervas de campo, chá e a secagem de folha.
+
+**Cultura.** Rivalizam com o Ervanário e dizem que erva de brejo é fraca.
+
+**Arquitetura.** Casas de taipa com telhado alto e galpões de secagem de folha totalmente vazados,
+cobertos de sapé, que a aldeia mantém sempre à sombra.
+
+**Relação com o reino.** Complementa o Ervanário com o que não cresce na água.
+
+**Gente daqui.** ✦ **Herbalista Duna Loarr**, prima da herbalista-mor.
+
+**Gente**
+
+- **Duna Loarr** *(Herbalista)*
+  *Aparência:* Trinta e cinco anos, magra e ágil, cabelo castanho trançado com folhas presas sem
+    querer, avental de bolsos cheios de maços de erva e um cheiro forte que a precede.
+  *Jeito:* Discorda da prima em público e manda semente para ela em silêncio.
+  *O que faz:* Cultiva e seca ervas de terra firme, complementando o que o brejo não dá.
+  *Gancho:* As duas trocam sementes há dezoito anos e negam a troca quando perguntadas.
+
+**Núcleo**
+
+- **Terreiros de Folha** *(Ofício, Relevante)*: ✦ Terreiros cobertos onde a folha seca à sombra,
+  técnica diferente da do brejo. O chá daqui é mais claro e mais caro em Lasthope.
+  *Quem responde:* ✦ **Herbalista Duna Loarr**, prima da herbalista-mor.
+
+#### Barragem · *Vila*
+
+**Região.** Rio a sudoeste, na represa
+
+**População.** ~380
+
+**Origem.** ✦ Fundada quando se represou o rio para controlar a cheia dos Alagados.
+
+**Economia.** Moagem, pesca de represa e o controle de cheia.
+
+**Cultura.** Vila que decide, com uma comporta, se a várzea alaga ou não.
+
+**Arquitetura.** Um paredão de pedra e terra atravessando o rio, com moinhos encostados na base e
+casas alinhadas ao longo da crista da represa.
+
+**Relação com o reino.** Controla o ciclo de vida de Alagados.
+
+**Gente daqui.** ✦ **Comporteiro Nuno Alag**, primo do mestre amarrador.
+
+**Gente**
+
+- **Nuno Alag** *(Comporteiro)*
+  *Aparência:* Quarenta e nove anos, largo de peito, roupa permanentemente úmida, cabelo preto
+    grisalho rente, botas de couro engordurado e uma comporta em miniatura de madeira que ele usa
+    para explicar tudo.
+  *Jeito:* Decide sozinho a data de abrir e aceita a culpa quando erra.
+  *O que faz:* Regula a cheia que faz o arroz de Alagados existir.
+  *Gancho:* Ele abriu a comporta um dia antes no ano passado e perdeu parte da safra da própria
+    família.
+
+**Núcleo**
+
+- **A Comporta** *(Obra, Relevante)*: ✦ Uma comporta de madeira e ferro que regula a cheia da
+  várzea. Abrir cedo demais arruína o arroz; tarde demais afoga a aldeia.
+  *Quem responde:* ✦ **Comporteiro Nuno Alag**, primo do mestre amarrador.
+
+#### Cruz Queimada · *Ruína habitada*
+
+**Região.** Norte, ruína de uma vila incendiada
+
+**População.** ~70
+
+**Origem.** ✦ Ocupada por famílias que voltaram depois de um incêndio que apagou a vila há quarenta
+anos.
+
+**Economia.** Agricultura miúda e a catação de material.
+
+**Cultura.** Aldeia que vive entre paredes queimadas que ninguém derrubou.
+
+**Arquitetura.** Casas erguidas sobre alicerces enegrecidos, com paredes novas de taipa apoiadas em
+ruínas de pedra que ninguém removeu.
+
+**Relação com o reino.** É o lembrete do maior incêndio agrícola do reino.
+
+**Gente daqui.** ✦ **Anciã Vera Foster**, prima distante do rei, que sobreviveu ao incêndio criança.
+
+**Gente**
+
+- **Vera Foster** *(Anciã)*
+  *Aparência:* Quarenta e seis anos, alta e séria, vestido escuro sem enfeite, cabelo louro-escuro
+    sob véu curto, e uma marca de queimadura antiga na palma direita que ela não esconde.
+  *Jeito:* Tinha sete anos no incêndio e conta a noite inteira sempre que perguntam.
+  *O que faz:* Lidera as famílias que voltaram e mantém a memória do fogo viva de propósito.
+  *Gancho:* Ela diz que o fogo começou em três pontos ao mesmo tempo, e ninguém nunca investigou.
+
+**Núcleo**
+
+- **Paredes Pretas** *(Ruína, Relevante)*: ✦ As paredes de pedra da vila antiga, ainda pretas de
+  fuligem quarenta anos depois. As famílias construíram telhado novo sobre elas e moram dentro.
+  *Quem responde:* ✦ **Anciã Vera Foster**, prima distante do rei, que sobreviveu ao incêndio
+    criança.
+
+#### Pé de Serra · *Aldeia*
+
+**Região.** Sopé das colinas do sul
+
+**População.** ~190
+
+**Origem.** ✦ Aldeia de caçadores e apanhadores de mel.
+
+**Economia.** Caça, mel silvestre e a cera que vira vela no reino inteiro.
+
+**Cultura.** Gente de mato que desce à vila uma vez por semana e volta rápido.
+
+**Arquitetura.** Cabanas de madeira encostadas no sopé, com apiários em clareiras e galpões de cera
+separados das moradias por causa do fogo.
+
+**Relação com o reino.** Fornece a cera das velas de todo o eixo agrícola.
+
+**Gente daqui.** ✦ **Meleiro Silo Cauz**, primo do taverneiro do Sino Curto.
+
+**Gente**
+
+- **Silo Cauz** *(Meleiro)*
+  *Aparência:* Cinquenta e oito anos, encurvado, barba grisalha rala, capote de lã grossa, cajado de
+    madeira nodosa e um chifre de aviso pendurado no ombro que ele nunca tocou.
+  *Jeito:* Anda coberto de picada e diz que já não sente.
+  *O que faz:* Colhe mel e cera para o reino inteiro, marcando colmeia por entalhe de família.
+  *Gancho:* Ele encontrou uma colmeia com entalhe de uma família que não existe mais desde o
+    incêndio de Cruz Queimada.
+
+**Núcleo**
+
+- **Colmeias de Serra** *(Recurso, Relevante)*: ✦ Colmeias espalhadas pelo sopé, marcadas por
+  família com entalhe na árvore. Mel de Pé de Serra é escuro e vendido por peso em Gawic.
+  *Quem responde:* ✦ **Meleiro Silo Cauz**, primo do taverneiro do Sino Curto.
+
+#### Casa de Thadeus · *Distrito*
+
+**Região.** Centro da capital
+
+**População.** ~1.200
+
+**Origem.** ✦ Bairro da corte e das famílias que a servem.
+
+**Economia.** Administração, tribunal de safra e a guarda do reino.
+
+**Cultura.** Corte que funciona como escritório de safra, com audiência sobre preço de grão e
+estrada.
+
+**Arquitetura.** Casarão de pedra e madeira de dois andares com varanda corrida virada para o campo,
+cercado por casas de oficiais de safra e um tribunal de teto de sapé.
+
+**Relação com o reino.** É o centro político de Växtz.
+
+**Gente daqui.** Rei **Thadeus Foster**.
+
+**Gente**
+
+- **Thadeus Foster** *(Rei de Växtz)*
+  *Aparência:* Setenta e um anos, magro e ereto, cabelo branco curto, casaco verde antigo de corte
+    fora de moda, bengala de castão liso e um olhar que avalia a colheita alheia sem pedir licença.
+  *Jeito:* Recebe de pé, resolve rápido e detesta cerimônia.
+  *O que faz:* Governa um reino agrícola como quem administra uma fazenda grande.
+  *Gancho:* A corte demorou a agir no caso das crianças de Fowr, e ninguém em Växtz esqueceu isso.
+
+**Núcleo**
+
+- **Escritório de Safra** *(Corte, Relevante)*: ✦ A sala onde o rei recebe: metade das audiências é
+  sobre preço de grão e a outra metade é sobre estrada. Não há trono, há uma mesa comprida.
+  *Quem responde:* Rei **Thadeus Foster**.
+
+#### Fim de Cerca · *Aldeia*
+
+**Região.** Divisa sul, com Agnath
+
+**População.** ~120
+
+**Origem.** ✦ Última aldeia antes da fronteira, onde a planície encontra a mata de Alqueive.
+
+**Economia.** Lenha, carvão e o comércio de fronteira com os lenhadores.
+
+**Cultura.** Aldeia mista, meio agricultora e meio lenhadora, que fala com sotaque dos dois lados.
+
+**Arquitetura.** Casas de tábua bruta na divisa da mata, com pilhas de lenha maiores que as casas e
+uma cerca de vara que dá nome ao lugar e nunca foi fechada.
+
+**Relação com o reino.** É a porta de Växtz para o sul.
+
+**Gente daqui.** ✦ **Lenhadora Sara Alqueive, a Moça**, prima da mestra florestal de Agnath.
+
+**Gente**
+
+- **Sara Alqueive, a Moça** *(Lenhadora)*
+  *Aparência:* Vinte e nove anos, forte e bronzeada, cabelo castanho preso com barbante, camisa de
+    homem grande demais, luvas de couro rachadas e um alicate de cerca sempre no bolso traseiro.
+  *Jeito:* Marca árvore com o mesmo método da prima e discute o método com ela por carta.
+  *O que faz:* Faz o comércio de lenha entre os dois reinos e conhece os talhões dos dois lados.
+  *Gancho:* Ela sabe que três carvalhos marcados para 1790 foram cortados, e sabe que o corte foi
+    feito por alguém que conhece o método.
+
+**Núcleo**
+
+- **Depósito de Lenha** *(Armazém, Relevante)*: ✦ Onde a lenha cortada em Alqueive é estocada antes
+  de subir para os fornos de Barro Alto e para os fumeiros de Fyzer.
+  *Quem responde:* ✦ **Lenhadora Sara Alqueive, a Moça**, prima da mestra florestal de Agnath.
+
 #### Estradas e rotas
 
 - **Estrada da Colheita** *(Estrada principal)*: ✦ Fica intransitável de tão cheia na semana do dia
@@ -2599,6 +9747,16 @@ Persoutéz.
   é por isso que erva de lá custa o que custa.
   *Liga:* Fyzer a Ervanário
   *Perigo:* Moderado: sair do passadiço no brejo é perder a bota, e às vezes mais que a bota.
+- **Estrada da Troca** *(Estrada rural)*: ✦ Movimentada por carroças que vão cheias nos dois
+  sentidos, o que é raro em qualquer estrada: milho para cá, trigo para lá. Há um marco no meio onde
+  as carroças costumam trocar carga na própria estrada, sem chegar à vila.
+  *Liga:* Växtz a Cruz do Milho e à Estrada da Divisa de Ager
+  *Perigo:* Baixo.
+- **Passagem da Cheia** *(Trilha sazonal)*: ✦ Existe seis meses por ano e desaparece nos outros
+  seis, quando a várzea vira lago. Na cheia, a aldeia só é alcançável de canoa, e é assim que ela
+  prefere.
+  *Liga:* Fyzer a Alagados, quando a várzea permite
+  *Perigo:* Moderado na transição: já houve quem entrasse pela trilha e tivesse que sair de canoa.
 
 **Ganchos em aberto**
 
@@ -2637,12 +9795,32 @@ volta.
 
 **Gente daqui.** **Greta Halm**, anciã; **Ollan Berk**, mestre-curtidor.
 
+**Gente**
+
+- **Nils Halm, o Contador** *(Contador do curral da capital)*
+  *Aparência:* Quarenta e três anos, magro e de olhos rápidos, cabelo louro escuro preso com
+    barbante, casaco de lã simples e um cordão de nós no pulso esquerdo que ele desfaz e refaz a
+    cada contagem.
+  *Jeito:* Conta o gado ao entrar e ao sair e nunca aceita o número que lhe dão.
+  *O que faz:* Sobrinho da anciã, faz a contagem oficial do curral da capital, número de que
+    dependem o pregão, o abate e a cota que Lantbruk deve ao continente.
+  *Gancho:* A contagem dele diverge da do abate em quarenta cabeças, e ele sabe que não errou.
+- **Vela Ost** *(Aferidora de cura de queijo)*
+  *Aparência:* Trinta e sete anos, baixa e de mãos vermelhas de água fria, cabelo ruivo preso sob
+    touca, avental com mancha permanente de soro e um furador de sonda que ela usa e limpa na manga.
+  *Jeito:* Fura, cheira, e diz o número de dias sem olhar para o dono do queijo.
+  *O que faz:* Libera para viagem cada lote de queijo que sai de Lantbruk, o que faz dela um gargalo
+    silencioso do comércio do continente.
+  *Gancho:* Ela reprovou toda a produção de uma casa em três estações seguidas e não explica o
+    critério.
+
 **Núcleo**
 
-- **A Pedra dos Pactos** *(Marco)*: Onde os acordos do inverno são ditos em voz alta diante de
-  testemunhas. Nada é escrito; nada precisa. ✦
+- **A Pedra dos Pactos** *(Marco, Importante)*: Onde os acordos do inverno são ditos em voz alta
+  diante de testemunhas. Nada é escrito; nada precisa. ✦
   *Quem responde:* ✦ **Anciã Greta Halm**, que ouve os acordos e é a testemunha que todos aceitam.
-- **Curtumes do Vale** *(Ofício)*: O couro de Lantbruk veste metade dos guias de Chammonix. ✦
+- **Curtumes do Vale** *(Ofício, Relevante)*: O couro de Lantbruk veste metade dos guias de
+  Chammonix. ✦
   *Quem responde:* ✦ **Mestre-curtidor Ollan Berk**, mãos manchadas até o cotovelo, permanentemente.
 - **Casa do Inverno** *(Prédio público, Importante)*: ✦ Salão comprido onde o reino passa os meses
   frios: gado abrigado embaixo, gente em cima, aquecidos pelo mesmo bafo. É onde os acordos ditos na
@@ -2713,6 +9891,25 @@ tem couro.
 **Gente daqui.** ✦ **Vaqueiro-mor Halvar Ost**, que reconhece cada rês do rebanho pela marca e pelo
 andar; **Assobiadora Kajsa**, menina de doze anos que conduz cem cabeças sozinha.
 
+**Gente**
+
+- **Halvar Ost, o Vaqueiro** *(Vaqueiro-mor)*
+  *Aparência:* Cinquenta e três anos, alto e magro, pele curtida, chapéu de aba larga escurecido de
+    suor, capote de couro cru e uma marca de ferro pendurada na sela que ele mostra em vez de se
+    apresentar.
+  *Jeito:* Reconhece cada rês pela marca e pelo andar, e prova isso sem ser pedido.
+  *O que faz:* Conduz a invernada e a cria do maior rebanho do continente, e preside a feira de
+    reprodutores que define o gado de Aedros por uma geração.
+  *Gancho:* Ele reconheceu, num lote comprado, uma rês com marca de um rebanho que foi dado por
+    perdido há dez anos.
+- **Kajsa, a Assobiadora** *(Condutora de gado)*
+  *Aparência:* Doze anos, franzina e descalça, cabelo louro claro cortado curto e desigual, camisa
+    masculina amarrada na cintura, joelhos ralados e dois dedos que ela mantém quase sempre à boca.
+  *Jeito:* Assobia em vez de responder, e o gado obedece antes dos adultos.
+  *O que faz:* Conduz cem cabeças sozinha, com um assobio que os vaqueiros adultos tentam copiar e
+    não conseguem.
+  *Gancho:* Ela assobiou uma noite e o rebanho inteiro parou de comer, e não sabe explicar por quê.
+
 **Núcleo**
 
 - **Feira de Reprodutores** *(Mercado, Importante)*: ✦ Uma vez por ano, e é o evento que define o
@@ -2760,6 +9957,18 @@ vivo de que a Pedra Menor tem consequência.
 **Gente daqui.** ✦ **Patriarca Osk Halm**, que tem noventa e um anos e lembra do acordo desfeito
 como se fosse ontem, porque tinha onze anos quando aconteceu.
 
+**Gente**
+
+- **Osk Halm** *(Patriarca do Ermo)*
+  *Aparência:* Setenta e um anos, seco e altíssimo, barba branca comprida presa com um anel de
+    couro, capote de pele de cabra, cajado de madeira retorcida e um saleiro de chifre pendurado ao
+    pescoço.
+  *Jeito:* Prova o sal antes de qualquer refeição, inclusive na casa alheia.
+  *O que faz:* Comanda o ermo onde se cria cabra, se faz queijo forte e se compra o sal de Salar que
+    cura a carne do reino inteiro.
+  *Gancho:* O último carregamento de Salar veio mais branco e ele pagou a mais sem discutir, o que
+    não é dele.
+
 **Núcleo**
 
 - **Queijaria do Ermo** *(Ofício, Relevante)*: ✦ Queijo de cabra curado em sal de **Salar**, forte a
@@ -2780,6 +9989,655 @@ como se fosse ontem, porque tinha onze anos quando aconteceu.
   *Quem responde:* ✦ **Osk Halm**, que conta a história da separação toda vez que alguém pergunta do
     poço, e ninguém pergunta duas vezes.
 
+#### Chifre Torto · *Vila*
+
+**Região.** Leste, no fim da Trilha do Gado
+
+**População.** ~700
+
+**Origem.** ✦ Nasceu no ponto onde a tropa é entregue e contada antes de seguir para as feiras de
+Gawic.
+
+**Economia.** ✦ Contagem, abate e a salga de carne para viagem longa.
+
+**Cultura.** ✦ Vila que vive do fim da jornada: os tropeiros chegam exaustos e gastam tudo em uma
+noite. Tem a maior taxa de festa e de briga do reino.
+
+**Arquitetura.** Currais de recepção, um matadouro grande na saída e uma rua só de casas de bebida.
+
+**Relação com o reino.** ✦ É onde o gado de Lantbruk deixa de ser gado e vira mercadoria.
+
+**Gente daqui.** ✦ **Contadora Vigga Ost**, filha do vaqueiro-mor, que conta mil cabeças sem errar;
+✦ **Salgadeiro Brum**, que compra sal direto do Ermo dos Halm.
+
+**Gente**
+
+- **Vigga Ost** *(Contadora de rebanho)*
+  *Aparência:* Trinta e quatro anos, magra e de olhos rápidos, cabelo ruivo escuro preso com
+    barbante, casaco de couro leve, um cordão de nós no pulso esquerdo e o hábito de mexer os lábios
+    sem som enquanto trabalha.
+  *Jeito:* Conta mil cabeças sem errar e se recusa a contar duas vezes.
+  *O que faz:* Filha do vaqueiro-mor, faz a contagem que determina abate, salga e o que Lantbruk
+    deve ao continente naquele ano.
+  *Gancho:* A contagem dela e a do abate divergiram em quarenta cabeças, e ela sabe que não errou.
+- **Brum, o Salgadeiro** *(Salgadeiro)*
+  *Aparência:* Quarenta e oito anos, largo e de mãos rachadas de sal, cabelo louro grisalho rente,
+    avental de couro duro, botas altas e um punhado de sal grosso que ele esfrega entre os dedos
+    enquanto negocia.
+  *Jeito:* Compra sal olhando contra a luz e recusa qualquer lote acinzentado.
+  *O que faz:* Compra sal direto do Ermo dos Halm e salga a carne que viaja de Lantbruk para reinos
+    que não têm gado.
+  *Gancho:* O último carregamento do Ermo veio mais branco do que o normal, e ele pagou mais por
+    isso sem saber por quê.
+
+**Núcleo**
+
+- **Funil de Recepção** *(Obra, Importante)*: ✦ Uma estrutura de currais em funil que recebe tropa
+  de mil cabeças e a divide em lotes de cem para contagem. Foi projetada por uma vaqueira há setenta
+  anos e copiada por meio continente, sem crédito nenhum.
+  *Quem responde:* ✦ **Contadora Vigga Ost**, filha do vaqueiro-mor, que conta mil cabeças sem errar
+    e sem escrever nada.
+  *Oferta:* Recepção e contagem 5 po por tropa; separação por lote 2 po.
+- **Casa de Salga** *(Ofício, Relevante)*: ✦ Onde a carne vira produto de viagem longa, curada com
+  sal comprado direto do Ermo dos Halm, o que é uma ironia que a cidade prefere não comentar.
+  Abastece caravana de deserto, frota de Hikåån e guarnição de Argus.
+  *Quem responde:* ✦ **Salgadeiro Brum**, que negocia com o patriarca Osk Halm há vinte anos e é a
+    única ponte viva entre os dois ramos da família.
+  *Oferta:* Carne salgada por fardo 5 po; ração de viagem para vinte dias 2 po.
+- **Rua das Nove Portas** *(Bairro, Comum)*: ✦ Nove casas de bebida em fila, onde o tropeiro gasta
+  em uma noite o que ganhou em nove dias. A vila tem regra própria: briga na rua é tolerada, briga
+  dentro de casa custa o preço do móvel quebrado, à vista.
+  *Quem responde:* ✦ **Estalajadeira Runa Ost**, tia da contadora, que é dona de três das nove e
+    árbitra informal das outras seis.
+
+#### Fio de Lã · *Aldeia*
+
+**Região.** Sul, encosta de ovelhas
+
+**População.** ~200
+
+**Origem.** ✦ Formada por famílias de ovelha que não tinham lugar entre as de gado, e que hoje
+vestem o continente inteiro.
+
+**Economia.** ✦ Lã, fiação e o tecido grosso que vira capote de guia em Chammonix.
+
+**Cultura.** ✦ Aldeia de gente que fia em roda, conversando, e que decide tudo nessas rodas. Não há
+assembleia formal: há a roda da tarde.
+
+**Arquitetura.** Casas com alpendre comprido, feito para caber a roda de fiar de toda a família.
+
+**Relação com o reino.** ✦ Fornece a matéria-prima do curtume e da tecelagem do reino, e é a única
+aldeia de Lantbruk que negocia direto com Chammonix.
+
+**Gente daqui.** ✦ **Fiandeira-mestra Anka Berk**, prima do curtidor, que fia o fio mais fino do
+continente e vende o mais grosso.
+
+**Gente**
+
+- **Anka Berk** *(Fiandeira-mestra)*
+  *Aparência:* Cinquenta e sete anos, pequena e de dedos finos e velozes, cabelo grisalho sob touca
+    de linho, xale de lã que ela mesma teceu e uma roca presa ao cinto que gira quase sozinha
+    enquanto ela fala.
+  *Jeito:* Fia durante a conversa inteira e para exatamente quando quer ser levada a sério.
+  *O que faz:* Fia a lã que vira o capote de guia usado em Chammonix, e é ela quem define a
+    espessura do fio que aguenta a montanha.
+  *Gancho:* Ela recebeu um velo que não é de ovelha nenhuma de Lantbruk e o fiou por curiosidade.
+
+**Núcleo**
+
+- **Roda da Tarde** *(Costume, Relevante)*: ✦ Todo dia, no alpendre da casa maior, as mulheres da
+  aldeia fiam em roda e decidem tudo: preço, casamento, briga e a quem se vende a safra de lã. Não
+  há assembleia formal em Fio de Lã, e nunca precisou haver.
+  *Quem responde:* ✦ **Fiandeira-mestra Anka Berk**, prima do curtidor, que senta sempre no mesmo
+    lugar e fala por último.
+
+**Arredores**
+
+- **Pastos de Encosta** *(Recurso, Comum)*: ✦ Terreno inclinado demais para gado e perfeito para
+  ovelha, que é a razão de a aldeia existir. As famílias sobem com o rebanho na primavera e descem
+  no outono, e as crianças fazem a subida a pé desde os seis anos.
+  *Distância:* De vinte minutos a duas horas, encosta acima
+  *Quem responde:* ✦ **Pastora Sigrid Berk**, filha da fiandeira, que passa metade do ano sozinha na
+    encosta e prefere assim.
+- **Tanques de Tingir** *(Ofício, Comum)*: ✦ Tanques de pedra onde a lã é tingida com raiz, casca e
+  a erva escura que vem do Ervanário de Växtz. A aldeia domina sete cores e vende a oitava, um azul
+  difícil, por três vezes o preço das outras.
+  *Distância:* Dez minutos, junto ao córrego
+  *Quem responde:* ✦ **Tintureira Vela Berk**, que guarda a receita do azul e já recusou vendê-la a
+    um comerciante de Gawic.
+
+#### Casa Alta · *Distrito*
+
+**Região.** Parte alta da cidade, sobre os salões
+
+**População.** ~1.100
+
+**Origem.** ✦ Bairro das famílias de gado antigas, acima dos salões de inverno.
+
+**Economia.** Administração de rebanho, negociação de pasto e a guarda dos acordos.
+
+**Cultura.** Onde a palavra vale mais que papel e a memória de Greta Halm é o arquivo público.
+
+**Arquitetura.** Salões compridos de madeira com telhado de duas águas muito inclinado, erguidos
+sobre embasamento de pedra, e nenhuma construção de mais de um andar.
+
+**Relação com o reino.** É o centro de decisão de um reino sem documento.
+
+**Gente daqui.** **Anciã Greta Halm**, testemunha de quase todos os acordos em vigor.
+
+**Gente**
+
+- **Greta Halm** *(Anciã)*
+  *Aparência:* Cinquenta e quatro anos, alta e larga de ombros, cabelo louro grisalho trançado em
+    coroa, casaco de lã bordado na barra, mãos de ordenha e uma voz que atravessa o pasto inteiro.
+  *Jeito:* Ouve tudo e fala uma vez, no fim, e ninguém contesta.
+  *O que faz:* É a testemunha viva de quase todos os acordos de pasto e de gado do reino.
+  *Gancho:* Ela manda comprar o queijo do Ermo dos Halm todo ano por intermediário, e Osk sabe de
+    quem é o dinheiro.
+
+**Núcleo**
+
+- **Sala dos Acordos Ditos** *(Corte, Relevante)*: ✦ Uma sala sem mesa e sem papel, onde os acordos
+  são ditos em voz alta diante de testemunhas. Guarda apenas bancos e a memória de quem senta neles.
+  *Quem responde:* **Anciã Greta Halm**, testemunha de quase todos os acordos em vigor.
+
+#### Bezerra · *Vila*
+
+**Região.** Norte, junto às invernadas novas
+
+**População.** ~520
+
+**Origem.** ✦ Fundada quando os currais de Boi Deitado não deram conta e as famílias abriram
+invernada nova.
+
+**Economia.** Cria de bezerro, engorda e a marcação de rebanho.
+
+**Cultura.** Vila jovem que compete com Boi Deitado e assobia diferente, de propósito.
+
+**Arquitetura.** Currais de bezerro em anel com um brete de marcação no centro, e casas baixas de
+madeira e turfa dispostas por fora do anel.
+
+**Relação com o reino.** Divide com Boi Deitado a criação do reino.
+
+**Gente daqui.** ✦ **Vaqueira Sigrid Ost**, prima do vaqueiro-mor.
+
+**Gente**
+
+- **Sigrid Ost** *(Vaqueira)*
+  *Aparência:* Trinta e oito anos, baixa e forte, cabelo ruivo preso sob touca, avental de couro
+    molhado até a barra e braços marcados de coice de bezerro.
+  *Jeito:* Assobia num tom que Boi Deitado considera errado e ela mantém por teimosia.
+  *O que faz:* Comanda a invernada nova e defende a marcação a ferro frio, menos dolorosa e menos
+    tradicional.
+  *Gancho:* O vaqueiro-mor Halvar Ost é primo dela e nunca reconheceu publicamente que o método
+    funciona.
+
+**Núcleo**
+
+- **Curral de Marcação** *(Recurso, Relevante)*: ✦ Onde o bezerro recebe a marca da casa a ferro
+  frio, técnica que Bezerra desenvolveu e que Boi Deitado se recusa a adotar por tradição.
+  *Quem responde:* ✦ **Vaqueira Sigrid Ost**, prima do vaqueiro-mor.
+
+#### Malhada de Couro · *Vila*
+
+**Região.** Rio abaixo, junto aos curtumes
+
+**População.** ~450
+
+**Origem.** ✦ Cresceu ao redor dos tanques de curtume rio abaixo da cidade.
+
+**Economia.** Curtume, sola e o couro cru para Von Born e Chammonix.
+
+**Cultura.** Cheira mal por lei costumeira e a vila tem orgulho de estar longe de todos.
+
+**Arquitetura.** Tanques de curtume escavados em degraus na margem, galpões de secagem vazados nos
+quatro lados e casas afastadas rio acima, por causa do cheiro.
+
+**Relação com o reino.** Faz o couro que veste metade dos guias do continente.
+
+**Gente daqui.** **Mestre-curtidor Ollan Berk**, mãos manchadas até o cotovelo.
+
+**Gente**
+
+- **Ollan Berk** *(Mestre-curtidor)*
+  *Aparência:* Quarenta e cinco anos, magro e nervoso, cabelo castanho ralo, avental de curtidor
+    manchado, unhas escuras de tanino e um cheiro que faz as pessoas conversarem de longe.
+  *Jeito:* Não sente mais o cheiro e ri de quem sente.
+  *O que faz:* Cura o couro de todo o reino e fornece a Von Born, a Chammonix e a Kailash.
+  *Gancho:* Ele recebeu encomenda de couro de armadura pesada em quantidade militar, e Lantbruk não
+    tem exército.
+
+**Núcleo**
+
+- **Tanques de Curtimento** *(Ofício, Relevante)*: ✦ Sessenta tanques escalonados onde o couro passa
+  de dois a dezoito meses, conforme o uso final. Couro de armadura fica dezoito.
+  *Quem responde:* **Mestre-curtidor Ollan Berk**, mãos manchadas até o cotovelo.
+
+#### Sal de Fora · *Aldeia*
+
+**Região.** Sul, na estrada do Ermo
+
+**População.** ~130
+
+**Origem.** ✦ Entreposto onde o sal de Salar entra no reino.
+
+**Economia.** Estocagem de sal, salga de carne e o comércio com o deserto.
+
+**Cultura.** Aldeia de fronteira que negocia com o Ermo dos Halm quando a cidade não negocia.
+
+**Arquitetura.** Armazéns de sal de paredes duplas contra a umidade, com telhado de duas águas muito
+fechado, e casas pequenas encostadas neles.
+
+**Relação com o reino.** Traz o sal sem o qual não há carne curada.
+
+**Gente daqui.** ✦ **Salineira Marta Halm**, do ramo do Ermo, casada com o ramo da cidade.
+
+**Gente**
+
+- **Marta Halm** *(Salineira)*
+  *Aparência:* Quarenta e um anos, seca e prática, cabelo louro preso num nó apertado, capa de lã
+    curta, botas de sola grossa e um saquinho de sal amarrado no cinto para provar a carga.
+  *Jeito:* Casou com o ramo da cidade e mora no meio do caminho, o que resolve e complica tudo.
+  *O que faz:* Faz a ponte comercial entre os dois ramos da família Halm, separados por um acordo
+    desfeito há oitenta anos.
+  *Gancho:* Ela sabe qual foi o acordo desfeito na Pedra Menor, e é a única pessoa viva fora do Ermo
+    que sabe.
+
+**Núcleo**
+
+- **Depósito de Sal** *(Armazém, Relevante)*: ✦ Um galpão seco onde o sal do deserto espera
+  distribuição. É o único ponto do reino onde os dois ramos da família Halm negociam pessoalmente.
+  *Quem responde:* ✦ **Salineira Marta Halm**, do ramo do Ermo, casada com o ramo da cidade.
+
+#### Cavalo Solto · *Vila*
+
+**Região.** Planalto leste, campo aberto
+
+**População.** ~380
+
+**Origem.** ✦ Fundada por criadores de cavalo que não queriam competir com boi.
+
+**Economia.** Cria de cavalo de sela e de tiro, e o adestramento.
+
+**Cultura.** Vila de gente a cavalo desde os quatro anos, que acha vaqueiro de boi lento.
+
+**Arquitetura.** Cercados de madeira que se estendem até onde a vista alcança, com uma casa de
+picadeiro coberta no centro e as moradias na borda do campo.
+
+**Relação com o reino.** Fornece montaria a meio continente, inclusive à guarnição de Argus.
+
+**Gente daqui.** ✦ **Criadora Runa Ost**, tia da contadora de Chifre Torto.
+
+**Gente**
+
+- **Runa Ost** *(Criadora de cavalos)*
+  *Aparência:* Trinta e três anos, alta e ágil, cabelo ruivo escuro solto, calça de montaria gasta
+    no interior da coxa, chicote enrolado que ela nunca estala e um assobio que os cavalos obedecem.
+  *Jeito:* Adestra sem cerca e sem chicote, e leva o dobro do tempo por isso.
+  *O que faz:* Cria a montaria que Argus, Gawic e Lasthope compram.
+  *Gancho:* Ela vendeu doze cavalos a um comprador que pagou em moeda de três reinos diferentes e
+    não deu nome.
+
+**Núcleo**
+
+- **Campo de Adestramento** *(Local de treino, Relevante)*: ✦ Campo aberto sem cerca onde o cavalo é
+  adestrado solto, técnica que exige mais tempo e produz animal mais calmo.
+  *Quem responde:* ✦ **Criadora Runa Ost**, tia da contadora de Chifre Torto.
+
+#### Queijo Velho · *Aldeia*
+
+**Região.** Encosta sul, cavas de cura
+
+**População.** ~170
+
+**Origem.** ✦ Aldeia dos que curam queijo em cavas frias, além do que a cidade produz.
+
+**Economia.** Cura longa de queijo, de dois a cinco anos.
+
+**Cultura.** Gente paciente que vive de esperar e discute maturação como se discute vinho.
+
+**Arquitetura.** Cavas de cura escavadas na encosta com portas de madeira numeradas por ano, e casas
+construídas por cima das próprias cavas.
+
+**Relação com o reino.** Produz o queijo caro que Lasthope revende como iguaria.
+
+**Gente daqui.** ✦ **Queijeira Halla Berk**, filha do curtidor, que odeia o cheiro do curtume.
+
+**Gente**
+
+- **Halla Berk** *(Queijeira)*
+  *Aparência:* Sessenta e dois anos, roliça, cabelo branco sob touca de linho, avental sempre com
+    uma mancha de soro, mãos vermelhas de água fria e um furador de queijo pendurado no pescoço.
+  *Jeito:* Saiu do curtume do pai porque não suportava o cheiro e escolheu outro cheiro forte.
+  *O que faz:* Cura o queijo caro do reino e o vende direto à Grande Feira de Lasthope.
+  *Gancho:* Ela guarda uma roda de cinco anos que se recusa a vender, e não diz para quem está
+    reservada.
+
+**Núcleo**
+
+- **Cavas de Cura** *(Armazém, Relevante)*: ✦ Galerias frias com prateleiras de queijo em cura,
+  viradas à mão a cada duas semanas. A mais velha tem cinco anos e é vendida por peso de prata.
+  *Quem responde:* ✦ **Queijeira Halla Berk**, filha do curtidor, que odeia o cheiro do curtume.
+
+#### Pedra do Meio · *Aldeia*
+
+**Região.** Entre a cidade e Boi Deitado
+
+**População.** ~140
+
+**Origem.** ✦ Aldeia formada em volta de um dos bebedouros da Trilha do Gado.
+
+**Economia.** Bebedouro, ferradura e a hospedagem de tropeiro.
+
+**Cultura.** Aldeia que existe por causa de um tanque de pedra e sabe disso.
+
+**Arquitetura.** Um bebedouro de pedra comprido no centro, uma ferraria de um lado, uma hospedaria
+do outro, e nada mais além de currais.
+
+**Relação com o reino.** Mantém o bebedouro que divide a trilha ao meio.
+
+**Gente daqui.** ✦ **Bebedoureira Kajsa**, a assobiadora, hoje com dezesseis anos.
+
+**Gente**
+
+- **Kajsa** *(Assobiadora e bebedoureira)*
+  *Aparência:* Cinquenta anos, alta e severa, cabelo grisalho cortado no ombro, capa cinza de
+    árbitra, um cajado liso sem enfeite e o hábito de ficar em silêncio até que os dois lados calem.
+  *Jeito:* Conduz cem cabeças sozinha desde os doze e leva a inspeção a sério demais.
+  *O que faz:* Cuida do maior bebedouro da trilha e aplica a multa de limpeza sem olhar para quem.
+  *Gancho:* Ela multou o vaqueiro-mor no ano passado e ele pagou na frente de todo mundo, o que a
+    tornou intocável.
+
+**Núcleo**
+
+- **Bebedouro do Meio** *(Obra, Relevante)*: ✦ O maior tanque da Trilha do Gado, capaz de dar água a
+  mil cabeças em duas horas. Quem usa é obrigado a limpar, e a multa é a única do reino.
+  *Quem responde:* ✦ **Bebedoureira Kajsa**, a assobiadora, hoje com dezesseis anos.
+
+#### Chifre Novo · *Aldeia*
+
+**Região.** Leste, junto ao matadouro novo
+
+**População.** ~200
+
+**Origem.** ✦ Aberta quando o matadouro de Chifre Torto ficou pequeno.
+
+**Economia.** Abate, sebo e a fabricação de vela e sabão.
+
+**Cultura.** Trabalho sujo e bem pago, feito por gente que não conversa durante o expediente.
+
+**Arquitetura.** Galpões de abate de piso inclinado e canaletas, um caldeirão de sebo sempre aceso e
+casas mantidas propositalmente a favor do vento.
+
+**Relação com o reino.** Processa o que Chifre Torto não dá conta.
+
+**Gente daqui.** ✦ **Sebeira Inga Ost**, prima da contadora.
+
+**Gente**
+
+- **Inga Ost** *(Sebeira)*
+  *Aparência:* Vinte e nove anos, atarracada, cabelo louro cortado curto, casaco de pele de bezerro,
+    cicatriz recente na sobrancelha e um chifre de aviso novo que ela ainda acha bonito.
+  *Jeito:* Trabalha em silêncio e canta alto no caminho de casa.
+  *O que faz:* Transforma o sebo do abate em vela e sabão, produtos que o reino inteiro usa e
+    ninguém associa a ela.
+  *Gancho:* Ela nota que o volume de abate subiu trinta por cento em dois anos, e ninguém explicou o
+    motivo.
+
+**Núcleo**
+
+- **Caldeiras de Sebo** *(Ofício, Relevante)*: ✦ Caldeiras onde o sebo vira vela e sabão para o eixo
+  agrícola inteiro. O cheiro chega a meia légua e a aldeia mede a distância por ele.
+  *Quem responde:* ✦ **Sebeira Inga Ost**, prima da contadora.
+
+#### Pastagem Alta · *Vila*
+
+**Região.** Serra ao norte, pasto de verão
+
+**População.** ~300
+
+**Origem.** ✦ Vila sazonal que virou permanente quando algumas famílias decidiram passar o inverno.
+
+**Economia.** Pasto de verão, feno e a criação de cão de pastoreio.
+
+**Cultura.** Metade da vila desce no inverno e a outra metade fica, e as duas metades discutem isso
+todo ano.
+
+**Arquitetura.** Cabanas de verão de pedra e turfa, desmontadas em parte a cada outono, com currais
+de muro seco e canis de cão de pastoreio.
+
+**Relação com o reino.** Guarda o pasto que engorda o gado antes da tropa.
+
+**Gente daqui.** ✦ **Pastor Sten Halm**, neto da anciã, pregoeiro da feira.
+
+**Gente**
+
+- **Sten Halm** *(Pastor e pregoeiro)*
+  *Aparência:* Cinquenta e sete anos, enorme e lento, barba loura grisalha cheia, capote de lã crua
+    até o joelho, cajado alto e dois cães que ele comanda só com o queixo.
+  *Jeito:* Grita os lotes na feira e sussurra com os cães.
+  *O que faz:* Cria os cães de tropa e apregoa a Feira de Reprodutores.
+  *Gancho:* Ele treinou um cão para Frey, o cãozeiro de Cabana Onze, em troca de um filhote de cão
+    de neve.
+
+**Núcleo**
+
+- **Canil de Pastoreio** *(Estábulo, Relevante)*: ✦ Onde se criam os cães que conduzem tropa,
+  linhagem trabalhada há seis gerações. Um cão de Pastagem Alta vale o mesmo que uma rês.
+  *Quem responde:* ✦ **Pastor Sten Halm**, neto da anciã, pregoeiro da feira.
+
+#### Vau do Boi · *Aldeia*
+
+**Região.** Travessia do rio, na Trilha do Gado
+
+**População.** ~110
+
+**Origem.** ✦ Onde a tropa atravessa o rio, num vau raso escolhido há gerações.
+
+**Economia.** Travessia, salvamento de rês e a pesca de rio.
+
+**Cultura.** Aldeia que passa metade do ano puxando boi da água.
+
+**Arquitetura.** Rampas de pedra descendo aos dois lados do vau, casas de madeira acima da cota de
+cheia e um mastro de corda de salvamento em cada margem.
+
+**Relação com o reino.** É o ponto mais perigoso da Trilha do Gado.
+
+**Gente daqui.** ✦ **Vaqueiro Nils Ost**, primo da vaqueira de Bezerra.
+
+**Gente**
+
+- **Nils Ost** *(Vaqueiro de vau)*
+  *Aparência:* Quarenta e três anos, forte e calado, cabelo ruivo preso atrás, roupa molhada até a
+    cintura o ano inteiro e uma corda de travessia enrolada no ombro esquerdo.
+  *Jeito:* Entra na água atrás de rês teimosa e já quase se afogou três vezes.
+  *O que faz:* Conduz a travessia da tropa e salva as reses que se perdem na correnteza.
+  *Gancho:* Ele achou uma marca de casa que não existe em Lantbruk numa rês que atravessou sozinha.
+
+**Núcleo**
+
+- **Vau Raso** *(Marco, Relevante)*: ✦ A travessia da tropa, com fundo de cascalho e corda esticada
+  de margem a margem na época de cheia. Perde-se uma rês por travessia, em média.
+  *Quem responde:* ✦ **Vaqueiro Nils Ost**, primo da vaqueira de Bezerra.
+
+#### Ermida do Pasto · *Santuário*
+
+**Região.** Colina central
+
+**População.** ~40
+
+**Origem.** ✦ Ermida de Tyriër mantida por pastores retirados.
+
+**Economia.** Culto, bênção de rebanho e a guarda dos acordos de pasto.
+
+**Cultura.** Quarenta pastores velhos que abençoam rebanho e memorizam acordo.
+
+**Arquitetura.** Ermida de madeira com telhado de turfa viva, sem paredes laterais em dois lados,
+para que o rebanho passe por dentro na bênção.
+
+**Relação com o reino.** É a segunda memória do reino, depois de Greta Halm.
+
+**Gente daqui.** ✦ **Irmã-mor Idália Bren**, prima da pastora de Alta Colina, em Eilimoor.
+
+**Gente**
+
+- **Idália Bren** *(Irmã-mor)*
+  *Aparência:* Cinquenta e nove anos, pequena e serena, hábito cinza remendado, cabelo branco sob
+    véu curto, sandálias mesmo no frio e um sino de mão que ela toca ao amanhecer.
+  *Jeito:* Memoriza acordo alheio como quem decora oração.
+  *O que faz:* Guarda, junto com os irmãos, os acordos de pasto do reino, como segunda testemunha.
+  *Gancho:* Ela é prima da pastora de Alta Colina, em Eilimoor, e as duas trocam cartas sobre coisas
+    que ninguém deveria saber.
+
+**Núcleo**
+
+- **Pedra das Testemunhas** *(Local sagrado, Relevante)*: ✦ Uma pedra onde os acordos de pasto são
+  repetidos diante dos irmãos, que os memorizam. Se Greta Halm morrer, é aqui que a memória do reino
+  continua.
+  *Quem responde:* ✦ **Irmã-mor Idália Bren**, prima da pastora de Alta Colina, em Eilimoor.
+
+#### Feno Grande · *Aldeia*
+
+**Região.** Planície central
+
+**População.** ~230
+
+**Origem.** ✦ Aldeia que produz o feno de inverno para todo o reino.
+
+**Economia.** Feno, palha e o transporte de forragem.
+
+**Cultura.** Trabalha um mês por ano em ritmo brutal e passa o resto consertando carroça.
+
+**Arquitetura.** Meda de feno maiores que as casas, dispostas em fileiras, com moradias de madeira
+baixa quase escondidas entre elas.
+
+**Relação com o reino.** Sem o feno daqui, o gado não passa o inverno.
+
+**Gente daqui.** ✦ **Feneira Greta Halm, a Moça**, neta da anciã.
+
+**Gente**
+
+- **Greta Halm, a Moça** *(Feneira)*
+  *Aparência:* Vinte e sete anos, alta como a avó e igualmente larga de ombros, cabelo louro
+    trançado, camisa de linho grosso, feno preso na roupa toda e um forcado que ela carrega como
+    quem carrega um bastão.
+  *Jeito:* Tem o nome da avó e passa a vida sendo comparada a ela.
+  *O que faz:* Produz e distribui o feno que mantém o gado vivo no inverno.
+  *Gancho:* Ela decidiu registrar por escrito a produção de feno, o que no reino da palavra falada é
+    quase heresia.
+
+**Núcleo**
+
+- **Medas de Feno** *(Recurso, Relevante)*: ✦ Medas de feno do tamanho de casas, empilhadas com
+  técnica que impede a chuva de entrar. Uma meda mal feita apodrece por dentro e só se descobre em
+  janeiro.
+  *Quem responde:* ✦ **Feneira Greta Halm, a Moça**, neta da anciã.
+
+#### Casa do Meio-Dia · *Posto*
+
+**Região.** Estrada do Sul, meio caminho do Ermo
+
+**População.** ~50
+
+**Origem.** ✦ Abrigo de estrada no trecho seco, na altura em que o verde acaba.
+
+**Economia.** Água, sombra e a hospedagem de tropeiro.
+
+**Cultura.** Cinquenta pessoas no ponto exato onde o reino deixa de ser verde.
+
+**Arquitetura.** Uma casa de pedra com alpendre profundo virado ao norte, um poço coberto no pátio e
+um bosquete plantado de propósito para dar sombra.
+
+**Relação com o reino.** Marca a transição de Lantbruk para o deserto.
+
+**Gente daqui.** ✦ **Abrigadeiro Osk Halm, o Moço**, bisneto do patriarca do Ermo.
+
+**Gente**
+
+- **Osk Halm, o Moço** *(Abrigadeiro)*
+  *Aparência:* Trinta e dois anos, magro para a família, cabelo louro claro desgrenhado, avental de
+    estalagem, e um relógio de sol de bolso, em latão, que ele consulta com orgulho excessivo.
+  *Jeito:* Bisneto do patriarca e único da família a falar com os dois lados.
+  *O que faz:* Mantém a cisterna que torna a Estrada do Sul atravessável, custeada pelos dois ramos.
+  *Gancho:* Ele quer reconciliar as duas famílias e ninguém pediu que ele tentasse.
+
+**Núcleo**
+
+- **Cisterna da Estrada** *(Obra, Relevante)*: ✦ Cisterna coberta no ponto em que a estrada seca,
+  mantida por acordo entre a cidade e o Ermo, o que é a única cooperação formal entre os dois ramos.
+  *Quem responde:* ✦ **Abrigadeiro Osk Halm, o Moço**, bisneto do patriarca do Ermo.
+
+#### Couro Cru · *Aldeia*
+
+**Região.** Junto ao curtume, rio acima
+
+**População.** ~120
+
+**Origem.** ✦ Aldeia dos que preparam a pele antes do curtume: descarne, salga e secagem.
+
+**Economia.** Preparo de pele crua e a salga com sal do Ermo.
+
+**Cultura.** Trabalho pior que o do curtume e menos reconhecido.
+
+**Arquitetura.** Galpões de salga com piso de pedra e ralo central, pilhas de pele empilhadas em
+camadas de sal e nenhuma janela nas paredes de barlavento.
+
+**Relação com o reino.** Faz a etapa que ninguém quer e sem a qual o couro apodrece.
+
+**Gente daqui.** ✦ **Descarnadora Vela Berk**, prima do curtidor.
+
+**Gente**
+
+- **Vela Berk** *(Descarnadora)*
+  *Aparência:* Trinta e seis anos, forte de antebraço, cabelo castanho preso com tira de couro,
+    avental duro de tanino, dedos manchados e uma faca de descarne que ela afia enquanto ouve.
+  *Jeito:* Trabalha de faca e diz que faca cega é preguiça, não desgaste.
+  *O que faz:* Prepara toda pele antes do curtume e define, na prática, a qualidade do couro do
+    reino.
+  *Gancho:* Ela recusou um lote de peles que chegou já parcialmente curtido, o que não deveria ser
+    possível.
+
+**Núcleo**
+
+- **Barracões de Salga** *(Ofício, Relevante)*: ✦ Barracões onde a pele é descarnada e salgada em
+  camadas antes de descer para os tanques. É a etapa que define se o couro final presta.
+  *Quem responde:* ✦ **Descarnadora Vela Berk**, prima do curtidor.
+
+#### Marco do Assobio · *Marco habitado*
+
+**Região.** Crista sobre a Trilha do Gado
+
+**População.** ~30
+
+**Origem.** ✦ Ponto alto de onde se assobia para orientar tropa a léguas de distância.
+
+**Economia.** Sinalização por assobio e vigia de tropa.
+
+**Cultura.** Trinta pessoas que conversam com o vale inteiro sem gritar.
+
+**Arquitetura.** Um marco de pedra na crista com um abrigo de turfa ao lado, e nada mais, porque
+quem mora ali precisa apenas de vista e de vento a favor.
+
+**Relação com o reino.** Coordena a tropa ao longo da trilha.
+
+**Gente daqui.** ✦ **Assobiador-mor Halvar Ost**, o vaqueiro-mor, que aprendeu aqui.
+
+**Gente**
+
+- **Halvar Ost** *(Vaqueiro-mor)*
+  *Aparência:* Sessenta e cinco anos, ossudo, barba branca curta, capote de pastor puído, boina de
+    lã e um assobio de dois dedos que se ouve a meia légua.
+  *Jeito:* Reconhece cada rês pela marca e pelo andar, e assobia melhor que qualquer um.
+  *O que faz:* Coordena a tropa do reino pela crista e distribui os currais por ano.
+  *Gancho:* Ele ouviu, no ano passado, um assobio de resposta que não era de nenhum vaqueiro do
+    reino.
+
+**Núcleo**
+
+- **Crista do Assobio** *(Marco, Relevante)*: ✦ Uma crista de acústica excepcional, de onde um
+  assobio alcança três léguas. Há dezenove assobios no código, e o último significa 'tropa perdida'.
+  *Quem responde:* ✦ **Assobiador-mor Halvar Ost**, o vaqueiro-mor, que aprendeu aqui.
+
 #### Estradas e rotas
 
 - **Trilha do Gado** *(Rota de tropeiro)*: ✦ Não é estrada: é uma faixa larga de capim pisado, com
@@ -2792,6 +10650,16 @@ como se fosse ontem, porque tinha onze anos quando aconteceu.
   entreposto obrigatório de uma mercadoria essencial.
   *Liga:* Lantbruk ao Ermo dos Halm e à fronteira do deserto
   *Perigo:* Moderado no trecho seco, por falta de água mais do que por qualquer outra coisa.
+- **Fim da Trilha** *(Rota de tropeiro)*: ✦ O último trecho da Trilha do Gado, onde a tropa chega
+  depois de nove dias. Há um funil de currais que a vila construiu para receber tropa grande sem que
+  ela se espalhe pelo campo.
+  *Liga:* Boi Deitado e Lantbruk a Chifre Torto e às feiras de Gawic
+  *Perigo:* Moderado: tropa cansada e tropeiro cansado, no mesmo lugar, ao entardecer.
+- **Vereda da Lã** *(Trilha)*: ✦ Trilha de encosta por onde descem os fardos de lã em lombo de
+  burro. Cheira a ovelha o ano inteiro e é a única do reino em que se cruza mais mulher que homem,
+  porque a tosquia e o transporte são trabalho delas.
+  *Liga:* Lantbruk a Fio de Lã e à estrada do sul
+  *Perigo:* Baixo.
 
 **Ganchos em aberto**
 
@@ -2830,10 +10698,21 @@ constante.
 
 **Gente daqui.** **Awena Zibu**, guarda-padrões; **Sena Kobi**, reitora.
 
+**Gente**
+
+- **Awena Zibu** *(Guarda-padrões)*
+  *Aparência:* Cinquenta e nove anos, alta e de postura rígida, cabelo preto grisalho preso em coque
+    baixo, luvas de algodão branco que ela troca antes de tocar em qualquer peso e uma chave grande
+    de bronze presa por dentro da roupa.
+  *Jeito:* Toca nos originais só de luva e não deixa ninguém tocar de jeito nenhum.
+  *O que faz:* Carrega uma das três chaves da Câmara dos Pesos-Mestres e não sabe quem carrega as
+    outras duas, o que é o desenho do cargo e não uma falha.
+  *Gancho:* ✦ Um peso-mestre está três grãos leve, e ela ainda não decidiu a quem contar.
+
 **Núcleo**
 
-- **Sala dos Padrões** *(Arquivo)*: Os pesos-mestres, em bronze selado. Cópias circulam pelo
-  continente; os originais não saem da sala. ✦
+- **Sala dos Padrões** *(Arquivo, Especial)*: Os pesos-mestres, em bronze selado. Cópias circulam
+  pelo continente; os originais não saem da sala. ✦
   *Quem responde:* ✦ **Guarda-padrões Awena Zibu**, que carrega uma das três chaves e não sabe quem
     carrega as outras duas.
 - **Escola de Escribas** *(Instituição, Relevante)*: Forma os escribas que fazem a contabilidade de
@@ -2929,6 +10808,25 @@ o cheiro do lugar é de sabão e cola.
 **Gente daqui.** ✦ **Mestra de folha Odila Papp**, que reconhece de que moinho saiu uma folha pelo
 toque; **Tinteiro Vasco**, que faz a tinta que não desbota e cobra por isso.
 
+**Gente**
+
+- **Odila Papp, a Mestra de Folha** *(Mestra de folha)*
+  *Aparência:* Cinquenta e cinco anos, alta e de dedos muito sensíveis, cabelo grisalho preso com
+    fita de linho, avental claro de papeleira e a mania de esfregar a folha entre polegar e
+    indicador antes de qualquer palavra.
+  *Jeito:* Reconhece de que moinho saiu uma folha só pelo toque, de olhos fechados.
+  *O que faz:* Todo documento copiado em Zigwa nasce da folha que sai daqui, o que faz da vila o
+    começo material de todo padrão do continente.
+  *Gancho:* Chegou-lhe uma folha que ela não reconhece, e não existe moinho novo declarado em lugar
+    nenhum.
+- **Tinteiro Vasco** *(Fabricante de tinta)*
+  *Aparência:* Quarenta e um anos, magro e de mãos pretas até o pulso, cabelo escuro preso com um
+    cordão, avental impermeável e um cheiro forte de fuligem e goma que entra no cômodo antes dele.
+  *Jeito:* Cobra caro e explica o preço em detalhe, mesmo sem lhe perguntarem.
+  *O que faz:* Faz a tinta que não desbota, usada nos registros oficiais dos vinte e seis reinos, e
+    cobra por isso o que quiser.
+  *Gancho:* Alguém copiou a fórmula dele mal, e há documentos oficiais desbotando em três reinos.
+
 **Núcleo**
 
 - **Moinhos de Trapo** *(Ofício, Importante)*: ✦ Sete moinhos de água em série que desfiam trapo,
@@ -2983,6 +10881,17 @@ ler, e apostas ali são sobre peso de coisas.
 **Gente daqui.** ✦ **Conferente-mor Bibi Tara**, cujo sobrenome é o nome da aldeia e ninguém sabe
 qual veio antes.
 
+**Gente**
+
+- **Bibi Tara, a Conferente** *(Conferente-mor)*
+  *Aparência:* Quarenta e três anos, atarracada e de voz firme, cabelo castanho preso com dois
+    palitos, casaco cinza de conferente e um jogo de pesos de bolso que ela leva num estojo de couro
+    forrado de veludo.
+  *Jeito:* Pesa a carroça vazia antes da carregada e anota os dois números.
+  *O que faz:* Sobrinha da velha da Régua Torta, confere o peso de tudo que entra e sai de Zigwa e
+    hospeda os carroceiros que esperam conferência.
+  *Gancho:* Uma carroça pesou vazia mais do que devia, duas vezes, e ela guardou os dois registros.
+
 **Núcleo**
 
 - **Balança de Tara** *(Instituição, Importante)*: ✦ Balança coberta no meio da rua, por onde passa
@@ -3002,6 +10911,666 @@ qual veio antes.
   *Quem responde:* ✦ **Trapeiro-mor Silo Papp**, que descarrega aqui e é conferido pela balança de
     Tara como qualquer outro.
 
+#### Prumo · *Vila*
+
+**Região.** Sul, na encosta calcária
+
+**População.** ~600
+
+**Origem.** ✦ Fundada por instrumentistas que precisavam de rocha estável e clima seco para calibrar
+o que fabricavam.
+
+**Economia.** ✦ Fabricação de instrumento de medida: balança, prumo, esquadro, compasso e a corrente
+de bronze de aferição.
+
+**Cultura.** ✦ Vila obcecada por precisão, onde discussão de bar é sobre dilatação térmica.
+Considera Zigwa capital burocrática e a si mesma capital técnica.
+
+**Arquitetura.** Oficinas de teto alto com janela ao norte, luz constante, e casas atrás delas.
+
+**Relação com o reino.** ✦ Fabrica os instrumentos que a Câmara dos Pesos-Mestres usa para aferir o
+continente.
+
+**Gente daqui.** ✦ **Instrumentista-mor Ovo Kesse**, irmão do arquivista, que faz a corrente de
+bronze de três em três anos.
+
+**Gente**
+
+- **Ovo Kesse, o Instrumentista** *(Instrumentista-mor)*
+  *Aparência:* Cinquenta e oito anos, careca e redondo, óculos de aumento presos numa armação na
+    testa, avental de feltro, mãos muito limpas e uma corrente de bronze de aferição enrolada num
+    carretel atrás dele.
+  *Jeito:* Mede tudo que lhe cai na mão, inclusive comida.
+  *O que faz:* Irmão do arquivista, fabrica balança, prumo, esquadro, compasso e refaz a corrente de
+    bronze de aferição de três em três anos.
+  *Gancho:* A corrente nova saiu com um elo a mais e ele destruiu as duas primeiras tentativas antes
+    de dizer isso a alguém.
+
+**Núcleo**
+
+- **Oficina da Corrente** *(Oficina, Especial)*: ✦ Onde se fabrica a corrente de bronze de aferição,
+  o instrumento com que se confere o Campo das Léguas e, por ele, a noção de distância do
+  continente. Uma corrente leva três anos para ficar pronta e só se faz uma por vez.
+  *Quem responde:* ✦ **Instrumentista-mor Ovo Kesse**, irmão do arquivista, que está na quarta
+    corrente da vida e diz que a terceira foi a melhor.
+  *Oferta:* Corrente de aferição, não vendida: entregue à Câmara e substituída a cada trinta anos.
+  *Segredo:* ✦ A corrente em uso hoje foi feita pelo pai dele, e Ovo desconfia que ela esteja dois
+    dedos longa. Não disse a ninguém.
+- **Sala de Luz Norte** *(Oficina, Relevante)*: ✦ Oficinas com janela voltada ao norte, para ter luz
+  constante o dia inteiro sem sol direto. É onde se gravam as marcações finas de balança e esquadro,
+  trabalho que exige que a mão não trema e que a luz não mude.
+  *Quem responde:* ✦ **Gravadora Nima Kesse**, sobrinha do instrumentista, que grava marcação de um
+    décimo de grão e perde a visão de perto aos poucos.
+  *Oferta:* Balança de precisão 20 po; esquadro aferido 6 po; compasso 4 po.
+
+**Arredores**
+
+- **Pedreira de Referência** *(Pedreira, Comum)*: ✦ De onde sai o calcário estável usado como base
+  de bancada de calibração: pedra que não incha, não racha e não muda com a umidade. Vende pouco e
+  caro, e cada bloco leva a data de extração gravada.
+  *Distância:* Vinte minutos, encosta acima
+  *Quem responde:* ✦ **Pedreiro Fero Kesse**, que extrai dois blocos por mês e recusa encomenda
+    maior.
+
+#### Selo Quebrado · *Aldeia*
+
+**Região.** Fora da estrada, a nordeste
+
+**População.** ~110
+
+**Origem.** ✦ Formada por escribas expulsos da escola por falsificação, que se juntaram longe o
+suficiente para não ofender e perto o suficiente para trabalhar.
+
+**Economia.** ✦ Cópia rápida, restauro de documento danificado e, oficialmente não, a reconstituição
+de documento perdido.
+
+**Cultura.** ✦ Aldeia de gente muito boa naquilo que a fez ser expulsa, que hoje presta um serviço
+que Zigwa precisa e não pode reconhecer.
+
+**Arquitetura.** Casas modestas com uma sala clara cada, e nenhuma placa em porta nenhuma.
+
+**Relação com o reino.** ✦ Quando a Casa das Cópias tem um documento ilegível, manda para cá sem
+registrar que mandou.
+
+**Gente daqui.** ✦ **Copista Aurelio**, expulso há trinta anos, que restaura documento queimado
+melhor que qualquer um vivo.
+
+**Gente**
+
+- **Copista Aurelio** *(Restaurador de documento)*
+  *Aparência:* Cinquenta e cinco anos, magro e de postura curvada sobre a mesa, óculos de lente
+    dupla, cabelo grisalho ralo, meias-luvas de algodão e um jogo de penas cortadas em ângulos
+    diferentes, uma por época de escrita.
+  *Jeito:* Imita a letra do original de propósito e avisa que está imitando.
+  *O que faz:* Copia rápido, restaura documento danificado e, oficialmente não, reconstitui selo
+    quebrado quando um documento precisa continuar existindo.
+  *Gancho:* Ele reconstituiu um selo de uma casa extinta e não perguntou para quê.
+
+**Núcleo**
+
+- **Salas Claras** *(Oficina, Importante)*: ✦ Onze casas, onze salas claras, onze copistas.
+  Restauram documento queimado, molhado e comido de traça, e reconstituem o que já não existe, o que
+  é a parte que ninguém escreve em contrato. O trabalho é impecável e é por isso que assusta.
+  *Quem responde:* ✦ **Copista Aurelio**, expulso da escola há trinta anos, que restaura documento
+    queimado melhor que qualquer um vivo.
+  *Oferta:* Restauro de documento 15 po; cópia urgente 3 po; reconstituição, preço combinado e
+    nenhum recibo.
+  *Gancho:* A Casa das Cópias manda trabalho para cá e não registra que manda. Se isso vazar, a
+    confiança do continente inteiro em Zigwa balança. ✦
+
+**Arredores**
+
+- **Fornalha de Descarte** *(Local abandonado, Relevante)*: ✦ Um forno de tijolo onde se queima o
+  que não pode existir: rascunho, tentativa, prova de mão. Acende-se toda sexta-feira e a aldeia
+  inteira leva o próprio maço, sem comentar o que tem dentro.
+  *Distância:* Cinco minutos, atrás da última casa
+  *Quem responde:* ✦ **Aurelio**, que acende o fogo e é sempre o último a ir embora.
+  *Segredo:* ✦ Nem tudo que vai para o forno queima. Aurelio guarda o que julga que a história vai
+    querer, e não diz onde.
+- **Horta dos Onze** *(Recurso, Comum)*: ✦ Uma horta comunitária que alimenta a aldeia, cuidada em
+  rodízio. É a coisa mais honesta do lugar e a que os moradores mencionam primeiro quando alguém
+  pergunta do que eles vivem.
+  *Distância:* Ao redor das casas
+  *Quem responde:* ✦ **Horteleira Duna**, mulher de Aurelio, que nunca foi escriba e é a única
+    pessoa da aldeia com registro limpo.
+
+#### Régua · *Vila*
+
+**Região.** Norte, junto à escola
+
+**População.** ~600
+
+**Origem.** ✦ Vila que cresceu em torno dos alojamentos dos alunos de fora.
+
+**Economia.** Hospedagem de estudante, cópia paga e o comércio de material de escrita.
+
+**Cultura.** Vila jovem, barulhenta e cheia de aprendiz de escriba de sete reinos.
+
+**Arquitetura.** Casas de estudante altas e estreitas, com janela grande para norte em todas elas, e
+uma sala de cópia comunal em cada quarteirão.
+
+**Relação com o reino.** Alimenta e aloja a Escola de Escribas.
+
+**Gente daqui.** ✦ **Alojadeira Sena Kobi**, a reitora, que administra as duas coisas.
+
+**Gente**
+
+- **Sena Kobi** *(Reitora)*
+  *Aparência:* Sessenta anos, alta e magra, cabelo grisalho preso em coque baixo, túnica cinza de
+    reitora sem qualquer enfeite, óculos de leitura numa corrente e uma régua de bronze que ela usa
+    para apontar.
+  *Jeito:* Corrige com a régua e elogia uma vez por ano, em data fixa.
+  *O que faz:* Dirige a Escola de Escribas e aloja os alunos vindos de sete reinos.
+  *Gancho:* Ela expulsou um aluno por falsificação há trinta anos, e ele hoje mora em Selo Quebrado
+    e restaura documento melhor que qualquer um.
+
+**Núcleo**
+
+- **Alojamentos da Escola** *(Estalagem, Relevante)*: ✦ Quatro casarões de alojamento onde os alunos
+  de fora vivem durante os dois anos de formação, em quartos de quatro e com regra de silêncio das
+  nove às cinco.
+  *Quem responde:* ✦ **Alojadeira Sena Kobi**, a reitora, que administra as duas coisas.
+
+#### Pena Longa · *Aldeia*
+
+**Região.** Leste, junto ao juncal
+
+**População.** ~170
+
+**Origem.** ✦ Aldeia dos que colhem e preparam pena e cálamo de escrita.
+
+**Economia.** Pena de ganso, cálamo de junco e o corte de bico.
+
+**Cultura.** Gente de dedo fino que corta bico de pena em dezoito formatos diferentes.
+
+**Arquitetura.** Casas baixas de alvenaria com galpões de seleção envidraçados, gansos soltos entre
+as construções e feixes de junco secando pendurados nos beirais.
+
+**Relação com o reino.** Fornece o instrumento de escrita do continente.
+
+**Gente daqui.** ✦ **Peneira Alma Kesse**, prima do arquivista.
+
+**Gente**
+
+- **Alma Kesse** *(Peneira)*
+  *Aparência:* Quarenta e quatro anos, curvada de tanto copiar, cabelo castanho preso com uma pena
+    atravessada, dedo médio direito com um calo enorme e manga direita sempre mais manchada que a
+    esquerda.
+  *Jeito:* Corta bico de pena de olhos fechados e critica letra alheia sem ser perguntada.
+  *O que faz:* Fornece pena e cálamo à escola, à Casa das Cópias e a meio continente.
+  *Gancho:* Ela reconheceu o corte de bico usado num documento suspeito e o corte é de Selo
+    Quebrado.
+
+**Núcleo**
+
+- **Oficina de Bicos** *(Ofício, Relevante)*: ✦ Onde a pena é curada, endurecida em areia quente e
+  cortada em dezoito formatos, cada um para um tipo de letra. Escriba experiente reconhece o corte à
+  distância.
+  *Quem responde:* ✦ **Peneira Alma Kesse**, prima do arquivista.
+
+#### Nível · *Aldeia*
+
+**Região.** Sul, junto ao Campo das Léguas
+
+**População.** ~140
+
+**Origem.** ✦ Aldeia dos que mantêm o campo de calibração.
+
+**Economia.** Manutenção de marcos, aferição de trena e a hospedagem de cartógrafo.
+
+**Cultura.** Cento e quarenta pessoas obcecadas por milímetro.
+
+**Arquitetura.** Casas de pedra alinhadas com precisão obsessiva ao longo de uma rua reta, e marcos
+de aferição de bronze cravados nas esquinas.
+
+**Relação com o reino.** Mantém a referência de distância do continente.
+
+**Gente daqui.** **Aferidora Petra Kesse**, que confere os marcos com corrente de bronze.
+
+**Gente**
+
+- **Petra Kesse** *(Aferidora)*
+  *Aparência:* Trinta e sete anos, baixa e meticulosa, cabelo preto cortado reto na altura do
+    queixo, colete de couro com bolsos medidos e um fio de prumo pendurado no cinto.
+  *Jeito:* Confere duas vezes e anota as duas, mesmo quando dão igual.
+  *O que faz:* Mantém a referência de légua do continente inteiro, conferindo os marcos com corrente
+    de bronze.
+  *Gancho:* O terceiro marco está deslocado dois dedos, ela sabe, e ainda não decidiu se foi
+    terremoto ou mão humana.
+
+**Núcleo**
+
+- **Casa da Corrente** *(Instituição, Relevante)*: ✦ Onde a corrente de bronze de aferição é
+  guardada em caixa lacrada, retirada duas vezes por ano para conferir os marcos do Campo das
+  Léguas.
+  *Quem responde:* **Aferidora Petra Kesse**, que confere os marcos com corrente de bronze.
+
+#### Selo Real · *Distrito*
+
+**Região.** Centro da cidade, ao lado da Câmara
+
+**População.** ~900
+
+**Origem.** ✦ Bairro dos que fabricam e guardam os selos oficiais.
+
+**Economia.** Gravação de selo, lacre e o registro de matriz.
+
+**Cultura.** Ofício hereditário com um protocolo de segurança que beira a paranoia.
+
+**Arquitetura.** Quarteirão murado com oficinas de gravação de janela alta, cofres de matriz no
+subsolo e uma única porta de entrada guardada dia e noite.
+
+**Relação com o reino.** Guarda as matrizes com que o continente lacra documento.
+
+**Gente daqui.** ✦ **Gravador-mor Doro Kesse**, o arquivista-mor da Casa das Cópias.
+
+**Gente**
+
+- **Doro Kesse** *(Gravador-mor e arquivista)*
+  *Aparência:* Cinquenta e dois anos, gordo e solene, casaco escuro abotoado, cabelo grisalho ralo
+    penteado sobre a calva, luvas de algodão e uma caixa de selos que ele abre com duas mãos.
+  *Jeito:* Guarda terceiras vias e afirma, com orgulho ofendido, nunca ter lido nenhuma.
+  *O que faz:* Fabrica e guarda as matrizes de selo do continente e administra a Casa das Cópias.
+  *Gancho:* Ele manda documento ilegível para Selo Quebrado e não registra que manda, o que
+    contradiz tudo que ele diz sobre si mesmo.
+
+**Núcleo**
+
+- **Sala das Matrizes** *(Arquivo, Relevante)*: ✦ Onde ficam as matrizes de selo de dezoito reinos,
+  cada uma em caixa própria, com registro de todo uso. Uma matriz perdida invalidaria mil
+  documentos.
+  *Quem responde:* ✦ **Gravador-mor Doro Kesse**, o arquivista-mor da Casa das Cópias.
+
+#### Tinta Preta · *Aldeia*
+
+**Região.** Junto ao carvalhal, a oeste
+
+**População.** ~150
+
+**Origem.** ✦ Aldeia que colhe noz-de-galha para a tinta permanente.
+
+**Economia.** Colheita de galha, extração de tanino e o fornecimento à Casa da Tinta.
+
+**Cultura.** Trabalho sazonal de subir em árvore, feito por gente pequena e ágil.
+
+**Arquitetura.** Galpões de fervura com chaminés baixas, tanques de tanino a céu aberto e casas
+caiadas de branco que ficam manchadas de preto na base.
+
+**Relação com o reino.** Sem a galha daqui, a tinta permanente acaba.
+
+**Gente daqui.** ✦ **Galheira Nima Papp**, prima da mestra de folha.
+
+**Gente**
+
+- **Nima Papp** *(Galheira)*
+  *Aparência:* Trinta e nove anos, mãos e antebraços permanentemente pretos, cabelo escuro preso sob
+    lenço, avental de couro duro e o hábito de cheirar a tinta antes de aprovar a fornada.
+  *Jeito:* Sobe em árvore aos cinquenta anos e ri de quem se oferece para ajudar.
+  *O que faz:* Colhe a galha que faz a tinta permanente de todo documento oficial do continente.
+  *Gancho:* Vasco, o tinteiro, compra dela um segundo tipo de galha que ela não sabe para que serve.
+
+**Núcleo**
+
+- **Carvalhal das Galhas** *(Recurso, Relevante)*: ✦ Um carvalhal cultivado especificamente para
+  produzir noz-de-galha, o ingrediente da tinta que não desbota. As árvores são inoculadas à mão.
+  *Quem responde:* ✦ **Galheira Nima Papp**, prima da mestra de folha.
+
+#### Prensa · *Vila*
+
+**Região.** Junto a Papelaria, rio abaixo
+
+**População.** ~380
+
+**Origem.** ✦ Vila que prensa e alisa a folha depois da secagem.
+
+**Economia.** Prensagem, alisamento e o corte de folha em formato padrão.
+
+**Cultura.** Gente que mede folha com gabarito e discute margem com fervor.
+
+**Arquitetura.** Galpões compridos de teto alto com prensas de parafuso em fila, e varais de folha
+secando ocupando os andares superiores das casas.
+
+**Relação com o reino.** Dá à folha de Zigwa o formato que o continente adotou.
+
+**Gente daqui.** ✦ **Prenseira Odila Papp**, a mestra de folha.
+
+**Gente**
+
+- **Odila Papp** *(Mestra de folha)*
+  *Aparência:* Quarenta e seis anos, forte de braço, cabelo castanho grisalho preso com um prego de
+    madeira, avental de impressora e uma cicatriz achatada no polegar esquerdo.
+  *Jeito:* Reconhece de que moinho saiu uma folha só pelo toque.
+  *O que faz:* Comanda a produção de papel do continente, do trapo à folha cortada.
+  *Gancho:* Ela detectou folha falsificada em circulação, com fibra que não é de nenhum moinho dela.
+
+**Núcleo**
+
+- **Prensas de Parafuso** *(Oficina, Relevante)*: ✦ Doze prensas de parafuso que alisam a folha e
+  definem o formato padrão de documento usado em dezoito reinos.
+  *Quem responde:* ✦ **Prenseira Odila Papp**, a mestra de folha.
+
+#### Grão de Bronze · *Aldeia*
+
+**Região.** Junto a Prumo, encosta sul
+
+**População.** ~120
+
+**Origem.** ✦ Aldeia dos fundidores de peso-padrão.
+
+**Economia.** Fundição de peso de bronze, calibração e a marcação de peso oficial.
+
+**Cultura.** Trabalham com tolerância de um grão e consideram isso generoso.
+
+**Arquitetura.** Oficinas de fundição pequenas e limpíssimas, cada uma com sua sala de calibração
+fechada, e casas com piso nivelado a prumo por princípio.
+
+**Relação com o reino.** Fabrica os pesos que o continente usa.
+
+**Gente daqui.** ✦ **Fundidor Ovo Kesse**, o instrumentista-mor.
+
+**Gente**
+
+- **Ovo Kesse** *(Instrumentista-mor)*
+  *Aparência:* Cinquenta e cinco anos, careca e redondo, óculos de aumento presos na testa, avental
+    de feltro, mãos muito limpas e uma pinça de latão que ele usa até para pegar pão.
+  *Jeito:* Está na quarta corrente de aferição da vida e diz que a terceira foi a melhor.
+  *O que faz:* Funde os pesos-padrão e fabrica a corrente de aferição do continente.
+  *Gancho:* Ele desconfia que a corrente em uso, feita pelo pai, esteja dois dedos longa, e não
+    disse a ninguém.
+
+**Núcleo**
+
+- **Forno de Pesos** *(Ofício, Relevante)*: ✦ Um forno pequeno e preciso onde se fundem pesos de
+  bronze, ajustados por raspagem até o grão exato. Cada peso leva a marca do ano e do fundidor.
+  *Quem responde:* ✦ **Fundidor Ovo Kesse**, o instrumentista-mor.
+
+#### Vinte Léguas · *Posto*
+
+**Região.** Fim do Campo das Léguas
+
+**População.** ~40
+
+**Origem.** ✦ Posto no marco final do campo de calibração.
+
+**Economia.** Hospedagem de cartógrafo e a conferência de trena.
+
+**Cultura.** Quarenta pessoas que passam o dia vendo gente medir estrada.
+
+**Arquitetura.** Uma casa de pouso comprida no fim do campo de aferição, com um marco de bronze na
+porta e um galpão de trenas de corrente enroladas em carretéis.
+
+**Relação com o reino.** Marca o fim da referência oficial de distância.
+
+**Gente daqui.** ✦ **Postaleiro Fero Kesse**, o pedreiro de Prumo.
+
+**Gente**
+
+- **Fero Kesse** *(Postaleiro e pedreiro)*
+  *Aparência:* Trinta e quatro anos, magro e de perna comprida, botas gastas nos calcanhares, casaco
+    curto de mensageiro, cabelo preto curto e uma roda de medir estrada que ele empurra a pé.
+  *Jeito:* Grava a data de cada conferência com o mesmo cinzel há trinta anos.
+  *O que faz:* Cuida do marco final e hospeda os cartógrafos que vêm calibrar instrumento.
+  *Gancho:* Uma das cento e doze datas foi gravada com outro cinzel, num ano em que ele não estava
+    aqui.
+
+**Núcleo**
+
+- **Marco Final** *(Marco, Relevante)*: ✦ O último marco do Campo das Léguas, com a data de cada
+  conferência gravada na lateral. São cento e doze datas.
+  *Quem responde:* ✦ **Postaleiro Fero Kesse**, o pedreiro de Prumo.
+
+#### Cola · *Aldeia*
+
+**Região.** Rio abaixo de Papelaria
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia que ferve osso e pele para fazer a cola do papel e da encadernação.
+
+**Economia.** Cola animal, goma e o acabamento de encadernação.
+
+**Cultura.** Cheira mal e todo mundo finge que não.
+
+**Arquitetura.** Galpões de fervura de osso com chaminés altas, tanques cobertos de tela e casas
+afastadas rio acima, sempre contra o vento.
+
+**Relação com o reino.** Sem a cola daqui, a folha se desfaz e o livro descose.
+
+**Gente daqui.** ✦ **Coleira Duna Papp**, prima da mestra de folha.
+
+**Gente**
+
+- **Duna Papp** *(Coleira)*
+  *Aparência:* Quarenta e um anos, baixa, cabelo ruivo preso em dois nós, avental grudento, dedos
+    que colam no que tocam e um cheiro adocicado de osso fervido que ela já não sente.
+  *Jeito:* Diz que o cheiro é o preço da memória escrita e não aceita reclamação.
+  *O que faz:* Produz a cola de toda encadernação do continente.
+  *Gancho:* Ela recebeu encomenda de cola resistente à água, que ninguém precisa para livro.
+
+**Núcleo**
+
+- **Caldeiras de Cola** *(Ofício, Relevante)*: ✦ Caldeiras onde osso e apara de couro viram cola de
+  encadernação. O cheiro é o preço de todo livro que existe no continente.
+  *Quem responde:* ✦ **Coleira Duna Papp**, prima da mestra de folha.
+
+#### Traça · *Aldeia*
+
+**Região.** Junto à Casa das Cópias
+
+**População.** ~90
+
+**Origem.** ✦ Aldeia dos restauradores oficiais, criada para conter o que Selo Quebrado faz sem
+autorização.
+
+**Economia.** Restauro autorizado, dedetização de arquivo e a conservação preventiva.
+
+**Cultura.** Rivalizam com Selo Quebrado e são piores no ofício, o que os irrita.
+
+**Arquitetura.** Casas de paredes duplas e piso elevado contra a umidade, com câmaras de defumação
+de arquivo e nenhuma madeira exposta em lugar nenhum.
+
+**Relação com o reino.** Faz oficialmente o que a aldeia proibida faz melhor.
+
+**Gente daqui.** ✦ **Restaurador Ilo Kesse**, primo do arquivista-mor.
+
+**Gente**
+
+- **Ilo Kesse** *(Restaurador oficial)*
+  *Aparência:* Sessenta e sete anos, esquelético, cabelo branco ralo, casaco cinza de arquivista
+    comido nas mangas, óculos redondos e um pincel de crina macia que ele usa para tocar em papel
+    velho.
+  *Jeito:* Sabe que é pior que Aurelio e trabalha o dobro por causa disso.
+  *O que faz:* Faz a conservação preventiva do arquivo do continente.
+  *Gancho:* Ele reconhece o trabalho de Aurelio quando um documento volta de Selo Quebrado, e nunca
+    denunciou.
+
+**Núcleo**
+
+- **Oficina de Conservação** *(Oficina, Relevante)*: ✦ Onde documentos são limpos, achatados e
+  protegidos contra traça e umidade. Restauro pesado, por regra, não se faz aqui, e todo mundo sabe
+  para onde vai.
+  *Quem responde:* ✦ **Restaurador Ilo Kesse**, primo do arquivista-mor.
+
+#### Régua Torta · *Aldeia*
+
+**Região.** Fora da estrada, a nordeste
+
+**População.** ~80
+
+**Origem.** ✦ Aldeia de instrumentistas reprovados, vizinha de Selo Quebrado.
+
+**Economia.** Fabricação de instrumento de segunda linha e conserto barato.
+
+**Cultura.** Gente que faz balança que serve e não afere, e vende barato a quem não pode mais.
+
+**Arquitetura.** Oficinas de fundo de quintal fora da estrada principal, com instrumentos pendurados
+nas cercas e nenhuma placa de fachada em lugar nenhum.
+
+**Relação com o reino.** Atende o mercado que Prumo despreza.
+
+**Gente daqui.** ✦ **Instrumentista Bibi Tara, a Velha**, tia da conferente.
+
+**Gente**
+
+- **Bibi Tara, a Velha** *(Instrumentista)*
+  *Aparência:* Setenta e quatro anos, pequena e curvada, cabelo branco preso com um lápis, xale de
+    lã sobre vestido escuro e uma régua torta de madeira que ela guarda como prova de um erro
+    alheio.
+  *Jeito:* Avisa o cliente que o instrumento não é aferido, sempre, antes de vender.
+  *O que faz:* Fabrica instrumento de segunda linha para quem não pode pagar Prumo.
+  *Gancho:* Ela reconhece cada instrumento que sai daqui, e um deles apareceu conferindo carga
+    oficial em Gawic.
+
+**Núcleo**
+
+- **Bancada dos Reprovados** *(Oficina, Relevante)*: ✦ Onde se fazem balanças e réguas que funcionam
+  bem o suficiente e não passam na aferição de Prumo. Vendem-se baratas, com aviso honesto.
+  *Quem responde:* ✦ **Instrumentista Bibi Tara, a Velha**, tia da conferente.
+
+#### Pedra de Escrever · *Aldeia*
+
+**Região.** Sul, junto a um veio de ardósia
+
+**População.** ~130
+
+**Origem.** ✦ Fundada sobre um veio de ardósia que se corta em placa fina.
+
+**Economia.** Ardósia de escrita, giz e a lousa das escolas do continente.
+
+**Cultura.** Aldeia que fornece a superfície em que as crianças aprendem a escrever.
+
+**Arquitetura.** Casas construídas com placas de ardósia sobrepostas, telhados da mesma pedra e
+pilhas de lousa cortada empilhadas em todo canteiro.
+
+**Relação com o reino.** Toda escola de Aedros usa lousa daqui.
+
+**Gente daqui.** ✦ **Ardosieira Vanda Beq**, irmã do taverneiro da Meia Medida.
+
+**Gente**
+
+- **Vanda Beq** *(Ardosieira)*
+  *Aparência:* Quarenta e oito anos, robusta, mãos brancas de pó de ardósia, cabelo preto preso sob
+    pano, avental de pedreira e uma placa de ardósia pendurada no peito em que ela escreve em vez de
+    repetir.
+  *Jeito:* Pesa a bagagem dos hóspedes por brincadeira e a ardósia por ofício.
+  *O que faz:* Produz a lousa em que o continente aprende a escrever.
+  *Gancho:* Ela achou, numa placa lascada, uma inscrição antiga dentro da pedra, o que é impossível.
+
+**Núcleo**
+
+- **Corte de Ardósia** *(Pedreira, Relevante)*: ✦ Onde a ardósia é lascada em placas de dois dedos
+  de espessura, alisada com areia e emoldurada em madeira. Uma lousa dura uma geração de alunos.
+  *Quem responde:* ✦ **Ardosieira Vanda Beq**, irmã do taverneiro da Meia Medida.
+
+#### Livro Fechado · *Aldeia*
+
+**Região.** Colina isolada, a leste
+
+**População.** ~60
+
+**Origem.** ✦ Aldeia de encadernadores que trabalham por encomenda fechada.
+
+**Economia.** Encadernação fina, capa de couro e o dourado a folha.
+
+**Cultura.** Sessenta pessoas que fazem livro para durar séculos e não leem nenhum.
+
+**Arquitetura.** Casas de pedra sem janela para a rua, com pátio interno iluminado, e oficinas de
+dourar isoladas do vento por corredores em cotovelo.
+
+**Relação com o reino.** Encaderna o que Zigwa guarda e o que os reinos mandam guardar.
+
+**Gente daqui.** ✦ **Encadernadora Sina Kobi**, prima da reitora.
+
+**Gente**
+
+- **Sina Kobi** *(Encadernadora)*
+  *Aparência:* Cinquenta e um anos, alta e discreta, vestido cinza de gola alta, cabelo grisalho em
+    trança presa na nuca, e uma chave de arquivo que ela usa por baixo do casaco, nunca à vista.
+  *Jeito:* Encaderna sem ler e diz que ler estraga a concentração.
+  *O que faz:* Encaderna os registros oficiais do continente, com capa de couro e dourado a folha.
+  *Gancho:* Ela encadernou um volume cujas páginas estavam em branco, por encomenda paga em dobro, e
+    entregou sem perguntar.
+
+**Núcleo**
+
+- **Ateliê de Encadernação** *(Oficina, Relevante)*: ✦ Onde se costura caderno, se aplica capa de
+  couro de Lantbruk e se doura letra a folha. Um livro daqui aguenta trezentos anos de manuseio.
+  *Quem responde:* ✦ **Encadernadora Sina Kobi**, prima da reitora.
+
+#### Marca d'Água · *Vila*
+
+**Região.** Ilha no rio, junto a Papelaria
+
+**População.** ~200
+
+**Origem.** ✦ Vila que produz o papel com marca d'água usado em documento oficial.
+
+**Economia.** Papel com marca, filigrana e o controle de falsificação.
+
+**Cultura.** Gente que guarda o segredo das formas de marca como quem guarda cofre.
+
+**Arquitetura.** Galpões de tinas sobre a água da ilha, com passarelas de tábua ligando um ao outro
+e um único acesso por ponte, controlado.
+
+**Relação com o reino.** É o que impede a falsificação de documento no continente.
+
+**Gente daqui.** ✦ **Mestra de marca Silo Papp**, o trapeiro-mor, que também dirige a marca.
+
+**Gente**
+
+- **Silo Papp** *(Mestre de marca)*
+  *Aparência:* Trinta e seis anos, magro, braços molhados até o cotovelo o dia inteiro, cabelo
+    castanho preso com fita, avental impermeável e uma forma de papel que ele nunca deixa outro
+    segurar.
+  *Jeito:* Organiza as rotas de trapo e guarda o segredo das formas, duas funções que não combinam.
+  *O que faz:* Produz o papel com marca d'água de todo documento oficial do continente.
+  *Gancho:* Uma forma antiga não foi destruída na última troca, e ele descobriu isso três anos
+    depois.
+
+**Núcleo**
+
+- **Formas de Filigrana** *(Oficina, Relevante)*: ✦ Formas de arame que imprimem marca d'água na
+  folha úmida, guardadas em cofre e trocadas a cada cinco anos. A forma antiga é destruída na frente
+  de testemunhas.
+  *Quem responde:* ✦ **Mestra de marca Silo Papp**, o trapeiro-mor, que também dirige a marca.
+
+#### Cifra · *Aldeia*
+
+**Região.** Colina a sudeste, isolada por escolha
+
+**População.** ~70
+
+**Origem.** ✦ Fundada por escribas que estudam escrita cifrada para proteger correspondência
+oficial.
+
+**Economia.** Cifragem, decifração e o treino de correspondentes de reino.
+
+**Cultura.** Setenta pessoas que conversam entre si em código por hábito, o que torna a vila
+impossível de espionar.
+
+**Arquitetura.** Casas iguais dispostas sem lógica aparente na colina, sem nome de rua e sem número,
+o que a aldeia considera a primeira camada de proteção.
+
+**Relação com o reino.** Protege a correspondência entre os reinos e a Casa das Sete Mesas.
+
+**Gente daqui.** ✦ **Cifradora-mor Awena Zibu, a Moça**, sobrinha da guarda-padrões.
+
+**Gente**
+
+- **Awena Zibu, a Moça** *(Cifradora-mor)*
+  *Aparência:* Trinta anos, miúda e de olhos rápidos, cabelo preto cortado curto, roupa cinza sem
+    qualquer marca distintiva e um caderno de folhas soltas que ela embaralha antes de guardar.
+  *Jeito:* Fala por metades de frase e espera que você complete, o que é insuportável.
+  *O que faz:* Cria e troca as cifras usadas na correspondência entre os reinos e o Alto dos
+    Emissários.
+  *Gancho:* Ela interceptou uma mensagem cifrada com uma chave que Zigwa aposentou há quarenta anos.
+
+**Núcleo**
+
+- **Sala das Chaves** *(Instituição, Relevante)*: ✦ Onde se guardam as chaves de cifra usadas na
+  correspondência entre reinos, trocadas a cada estação e memorizadas, nunca escritas por inteiro.
+  *Quem responde:* ✦ **Cifradora-mor Awena Zibu, a Moça**, sobrinha da guarda-padrões.
+
 #### Estradas e rotas
 
 - **Estrada dos Selos** *(Estrada principal)*: ✦ Curta, bem cuidada e com marcos de distância
@@ -3014,6 +11583,16 @@ qual veio antes.
   para quem quiser ler no caminho.
   *Liga:* Zigwa a Papelaria, seguindo o rio
   *Perigo:* Nenhum.
+- **Estrada dos Instrumentos** *(Estrada secundária)*: ✦ Meia jornada de estrada tão bem nivelada
+  que serve, ela própria, de instrumento: os fabricantes calibram nível de bolha usando trechos dela
+  como referência, o que a torna a estrada mais medida do mundo.
+  *Liga:* Zigwa a Prumo
+  *Perigo:* Nenhum, e há multa por abrir buraco nela.
+- **Caminho Sem Placa** *(Trilha)*: ✦ Não aparece em mapa nenhum de Zigwa, o que é notável num reino
+  que mede tudo. Duas horas de caminho de terra que todo escriba da capital sabe fazer e nenhum
+  admite conhecer.
+  *Liga:* Zigwa a Selo Quebrado
+  *Perigo:* Nenhum físico. O risco aqui é reputacional.
 
 **Ganchos em aberto**
 
@@ -3068,52 +11647,83 @@ alto, mais antigo o dinheiro.
 **Gente daqui.** Rei **Ezequiel**; **Timonthe**, da Espadas e Javalis; **Aurora Astrid**, armeira;
 **Norki**, alquimista.
 
+**Gente**
+
+- **Ezequiel** *(Rei de Surass)*
+  *Aparência:* ✦ Homem na casa dos trinta e poucos, alto e de porte de quem foi treinado para a
+    coroa, cabelo castanho escuro preso atrás, barba curta bem aparada, casaco azul-escuro com o
+    brasão da casa e um jeito de olhar para a porta durante audiências longas.
+  *Jeito:* Recompensa antes de perguntar o preço, e depois quer saber o preço.
+  *O que faz:* Rei de Surass na Era da Redenção, filho de Arthur II e Diana, sobrinho de Örm; é a
+    ele que o grupo entrega tudo ao voltar, e é dele a recompensa.
+  *Gancho:* Uma criança apareceu na corte dele com uma carta, e o que estava escrito nela mudou a
+    rota do grupo.
+- **Timonthe** *(Dono da Espadas e Javalis)*
+  *Aparência:* Um metro e oitenta, barriga de cerveja e bigode de encanador; casaco puído de couro
+    sobre camisa que já foi branca e um pano de balcão jogado no ombro esquerdo.
+  *Jeito:* Arbitra as apostas de lógica da casa e nunca aposta nas próprias.
+  *O que faz:* Um dos onze da Guerra Esquecida; hoje toca a taverna Espadas e Javalis na capital,
+    onde Norki costuma estar.
+  *Gancho:* Foi numa taverna que ele entrou para um grupo pela primeira vez, e ele repara em quem
+    chega sozinho.
+- **Aurora Astrid** *(Armeira)*
+  *Aparência:* Guerreira rúnica dos onze, hoje na meia-idade; cicatriz atravessando o rosto desde os
+    dezoito anos, cabelo louro escuro preso em trança curta, roupa de oficina sobre braços marcados
+    de runa e o cavalo **Ajax** no estábulo dos fundos.
+  *Jeito:* Testa a lâmina no próprio antebraço, de raspão, antes de vender.
+  *O que faz:* Foi ela quem arrancou o cristal do peito de **Edward**; depois da guerra abriu casa
+    de armas em Surass e vende para quem sabe segurar.
+  *Gancho:* Ela reconhece uma runa que anda aparecendo em armas novas e não diz de onde a conhece.
+- **Norki** *(Alquimista)*
+  *Aparência:* Meio-elfo de traços finos e olhar cansado, pernas paralisadas pela ferida necrótica
+    que **Ishtar** não conseguiu fechar; cabelo claro preso atrás, cadeira de rodas de madeira e
+    ferro construída por ele mesmo e luvas de trabalho manchadas de reagente.
+  *Jeito:* Trabalha de costas para a porta e responde sem se virar.
+  *O que faz:* Alquimista formado pelo *Guia do conhecimento da alquimia* de um velho viajante; foi
+    criado como filho por **Edward** e escolheu o outro lado. Costuma estar na Espadas e Javalis.
+  *Gancho:* A ferida não fecha, e ele parou de procurar quem a feche.
+
 **Núcleo**
 
-- **Praça central** *(Coração da capital)*: Fonte no meio, árvores por todo lado e gente o dia
-  inteiro, boa parte da economia do reino se concentra nela.
+- **Praça central** *(Coração da capital, Importante)*: Fonte no meio, árvores por todo lado e gente
+  o dia inteiro, boa parte da economia do reino se concentra nela.
   *Quem responde:* ✦ **Mestra de praça Odila Renn**, cargo do Parlamento, que responde pela fonte,
     pelas árvores e pela ordem das barracas.
-- **Banco da Praça** *(Serviço)*: Um velho senhor à mesa, com pergaminho e pena. Abrir conta custa
-  10 po (ou o lucro inicial da poupança, se acima de 7 po); 10% de juros a cada 7 dias, e sacar
-  antes zera a contagem.
+- **Banco da Praça** *(Serviço, Relevante)*: Um velho senhor à mesa, com pergaminho e pena. Abrir
+  conta custa 10 po (ou o lucro inicial da poupança, se acima de 7 po); 10% de juros a cada 7 dias,
+  e sacar antes zera a contagem.
   *Quem responde:* O velho senhor de pergaminho e pena que atende à mesa, ✦ **Anselmo Bravo**, que
     abre conta por 10 po e direciona cada pessoa para onde ela precisa ir.
-- **Taverna Espadas e Javalis** *(Taverna)*: Dono: **Timonthe**, um dos onze da Guerra Esquecida,
-  1,80 m, barriga de cerveja e bigode de encanador. Norki costuma estar lá. Cerveja artesanal 3 pp ·
-  javali (serve 7) 10 po · peixe (serve 4) 4 po, além da carta longa de bebidas.
+- **Taverna Espadas e Javalis** *(Taverna, Especial)*: Dono: **Timonthe**, um dos onze da Guerra
+  Esquecida, 1,80 m, barriga de cerveja e bigode de encanador. Norki costuma estar lá. Cerveja
+  artesanal 3 pp · javali (serve 7) 10 po · peixe (serve 4) 4 po, além da carta longa de bebidas.
   *Quem responde:* **Timonthe**, um dos onze da Guerra Esquecida: 1,80 m, barriga de cerveja e
     bigode de encanador. **Norki** costuma estar lá.
-- **Biblioteca** *(Instituição)*: Administrada por um senhor de samue. Mapa do reino (1 h), livros
-  sobre o reino (2 h), economia pré-guerra (4 h), ligações entre reinos (6 h), economia pós-guerra
-  (6 h), a guerra (8 h, 10 h para conhecer os guerreiros), outros planos (10 h + Percepção) e as
-  shinjus de Balthazar.
+- **Biblioteca** *(Instituição, Relevante)*: Administrada por um senhor de samue. Mapa do reino (1
+  h), livros sobre o reino (2 h), economia pré-guerra (4 h), ligações entre reinos (6 h), economia
+  pós-guerra (6 h), a guerra (8 h, 10 h para conhecer os guerreiros), outros planos (10 h +
+  Percepção) e as shinjus de Balthazar.
   *Quem responde:* O senhor de samue, ✦ **bibliotecário-chefe Ubaldo Sen**, que administra a casa e
     guarda a **Ala Crowley** nos fundos.
-- **Eremita Artesão** *(Forja)*: Senhora morena, forte, cabelo castanho curto e uma runa no rosto
-  que ninguém identificou. Armaduras leves e médias, escudos e armas simples, inclusive a Espada de
-  absorção (1.800 po).
+- **Eremita Artesão** *(Forja, Importante)*: Senhora morena, forte, cabelo castanho curto e uma runa
+  no rosto que ninguém identificou. Armaduras leves e médias, escudos e armas simples, inclusive a
+  Espada de absorção (1.800 po).
   *Quem responde:* A senhora morena de cabelo castanho curto e uma runa no rosto que ninguém
     identificou. ✦ Atende por **Eremita** e nunca deu outro nome.
-- **Mercado** *(Comércio)*: Atrás da praça: material de construção, tavernas, mercadores e a lista
-  completa de equipamento de aventura, munição, poções e pedras mágicas.
+- **Mercado** *(Comércio, Relevante)*: Atrás da praça: material de construção, tavernas, mercadores
+  e a lista completa de equipamento de aventura, munição, poções e pedras mágicas.
   *Quem responde:* ✦ **Feitor de mercado Caio Renn**, irmão da mestra de praça, que aluga ponto por
     dia e conhece o estoque de todo mundo.
-- **Q'Zarafet** *(Loja de guerreiros)*: Armadura de bronze +1 de escudo (50 po), Espada de absorção
-  (100 po, 1/3 do dano aplicado), Ampulheta de Chronos (200 po), bota de couro +1 iniciativa (10
-  po), flechas de prata +1 de dano (5 pb).
+- **Q'Zarafet** *(Loja de guerreiros, Relevante)*: Armadura de bronze +1 de escudo (50 po), Espada
+  de absorção (100 po, 1/3 do dano aplicado), Ampulheta de Chronos (200 po), bota de couro +1
+  iniciativa (10 po), flechas de prata +1 de dano (5 pb).
   *Quem responde:* ✦ **Q'Zarafet** em pessoa, mercador de armas de sotaque carregado, que dá o
     próprio nome à loja e trata cada cliente por *guerreiro*.
-- **Yılan Nặng** *(Loja de poções)*: Sangue de Yuan-Ti (10 pp), slime (2 pb), veneno de cobra (5
-  pb), sangue de unicórnio retirado com consentimento (15 pp), pó de fada (10 pp), espinhos de Grell
-  (5 pb), sangue de morcego (3 pb).
+- **Yılan Nặng** *(Loja de poções, Relevante)*: Sangue de Yuan-Ti (10 pp), slime (2 pb), veneno de
+  cobra (5 pb), sangue de unicórnio retirado com consentimento (15 pp), pó de fada (10 pp), espinhos
+  de Grell (5 pb), sangue de morcego (3 pb).
   *Quem responde:* ✦ **Boticária Yılan**, que dá nome à casa, vende reagente por peça e exige saber
     para que serve antes de vender sangue de unicórnio.
-- **Koryng** *(Vila mineira)*: Onde a party encontrou orcs escravizando crianças e as cartas de
-  **"Z"**, que são de **Zoe Hurt**, e onde fica uma das entradas para a sede da Ordem da Flor de
-  Lis.
-  *Quem responde:* ✦ **Ferrina Bosc**, dona da casa de pouso, que sobreviveu à ocupação orc e ficou,
-    e a quem a vila recorre para tudo.
 - **Casa do Parlamento** *(Prédio público, Importante)*: Criado em 1652 para administrar Surass
   enquanto **Khaleesi** não tinha idade, e nunca mais desfeito. Foi o Parlamento que criou **Arthur
   II**, e é dele que **Ezequiel** herdou um reino que funciona sozinho. ✦ Invoca o nome de **Lecas**
@@ -3198,7 +11808,21 @@ nem pagando a mais.
 **Relação com o reino.** Abastece as forjas da capital e guarda uma das entradas da Ordem da Flor de
 Lis.
 
+**Nas sessões.** Onde a party encontrou orcs escravizando crianças e as cartas de **"Z"**, que são
+de **Zoe Hurt**, e onde fica uma das entradas para a sede da Ordem da Flor de Lis.
+
 **Gente daqui.** **Ferrina Bosc**, da casa de pouso; **Duarte Sil**, feitor de mina.
+
+**Gente**
+
+- **Ferrina Bosc** *(Dona da casa de pouso)*
+  *Aparência:* Cinquenta e cinco anos, seca e de olhar direto, cabelo grisalho cortado curto,
+    cicatriz de corda no pescoço que ela não cobre, avental de estalagem e uma barra de ferro atrás
+    da porta que todo mundo sabe que está lá.
+  *Jeito:* Não fecha a porta da casa de pouso, nem à noite, nem no inverno.
+  *O que faz:* Sobreviveu à ocupação orc de Koryng e ficou; hoje a vila recorre a ela para tudo,
+    inclusive para o que o feitor de mina devia resolver.
+  *Gancho:* Foi na casa dela que as cartas de **"Z"** ficaram guardadas antes de serem achadas.
 
 **Núcleo**
 
@@ -3235,6 +11859,17 @@ Lis.
     retomada e não deixa ninguém copiá-las.
   *Gancho:* Zoe continua ativa e continua anônima. Quem procurar a coruja **Aysha** encontra Zoe;
     quem procurar Zoe não encontra nada. ✦
+- **Taverna da Vila** *(Taverna, Relevante)*: ✦ Chama-se **A Cesta**, apelido que pegou depois que a
+  moça da taverna entregou uma cesta de frutas ao grupo que trouxe as crianças de volta da mina. O
+  nome antigo caiu em desuso e ninguém mais lembra dele.
+  *Onde fica:* Meio da rua única, em frente à casa de pouso
+  *Quem responde:* ✦ **Wilma Bosc**, filha de Ferrina, a moça que entregou a cesta e hoje toca a
+    casa.
+  *Oferta:* Cerveja de raiz 2 pp; ensopado 3 pp; fruta da estação, sempre de graça para criança.
+  *Reputação:* Desde a retomada da mina, a casa não cobra de quem trabalha nas frentes no primeiro
+    dia de volta.
+  *Gancho:* Wilma dá fruta de graça a toda criança que entra, e faz isso desde o dia das sete que
+    voltaram.
 
 **Arredores**
 
@@ -3273,6 +11908,17 @@ fila da capital.
 
 **Gente daqui.** ✦ **Capitã do porto Ilma Vasque**, que já foi contramestre de navio de imigrantes;
 **Mestre de rede Corvo Sim**, dono da maior frota de pesca do reino.
+
+**Gente**
+
+- **Corvo Sim** *(Mestre de rede)*
+  *Aparência:* Quarenta e seis anos, magro e nodoso, pele escura de sol, cabelo preto preso num rabo
+    curto, mãos cortadas de linha em todos os dedos e uma agulha de remendo de rede espetada na
+    gola.
+  *Jeito:* Remenda rede enquanto negocia e não olha para cima nenhuma vez.
+  *O que faz:* Dono da maior frota de pesca do reino, decide quantos barcos saem e, portanto, o
+    preço do peixe em três reinos.
+  *Gancho:* Dois dos barcos dele saem à noite e voltam com a rede seca.
 
 **Núcleo**
 
@@ -3323,6 +11969,17 @@ o reino não admite fazer.
 **Gente daqui.** ✦ **Sargento Bruna Aumont**, que tem o mesmo sobrenome do guarda-campo de Eilimoor
 e prefere não falar disso.
 
+**Gente**
+
+- **Cabo Tomé Val** *(Cabo da guarnição)*
+  *Aparência:* Trinta e um anos, atarracado e de rosto redondo, cabelo preto rente, cota de couro
+    tacheada mal ajustada, capa vermelha desbotada e um caderno de passagem que ele preenche com
+    letra de criança.
+  *Jeito:* Anota placa, nome e carga de cada carroça e lê tudo de volta em voz alta.
+  *O que faz:* Primo da mestra serradora de Val do Cedro, registra quem sobe e desce a estrada da
+    pedreira sob ordem do Parlamento.
+  *Gancho:* Ele registrou três carroças que a sargento mandou não registrar, e guardou a folha.
+
 **Núcleo**
 
 - **Pátio de Armas** *(Prédio público, Comum)*: ✦ Construído como praça de manobra da guarnição e
@@ -3347,6 +12004,644 @@ e prefere não falar disso.
   *Quem responde:* ✦ **Bruna Aumont**, que faz a inspeção anual, vê o guarda do outro lado e não o
     cumprimenta, como manda o costume dos dois reinos.
 
+#### Val do Cedro · *Vila*
+
+**Região.** Interior sul, no vale florestado
+
+**População.** ~700
+
+**Origem.** ✦ Fundada por lenhadores no vale de onde saía a madeira que Surass exportava sem dizer
+de onde vinha.
+
+**Economia.** ✦ Madeira, resina e carvão, com corte hoje fiscalizado pelo Parlamento.
+
+**Cultura.** ✦ Vila que carrega, sem saber direito, o peso da versão pública da Guerra Esquecida:
+foi a madeira daqui que serviu de pretexto para tudo.
+
+**Arquitetura.** Casas de tábua larga, telhado de duas águas e serraria no centro, não na periferia.
+
+**Relação com o reino.** ✦ Depois de 1652 passou a ser vigiada, e ninguém na vila entende exatamente
+por quê.
+
+**Gente daqui.** ✦ **Mestra serradora Bruna Val**, que corta por talhão numerado desde que o
+Parlamento exigiu; ✦ **Resineiro Velho Cedro**, que sangra árvore há sessenta anos.
+
+**Gente**
+
+- **Bruna Val** *(Mestra serradora)*
+  *Aparência:* Quarenta e três anos, forte e coberta de serragem, cabelo preto preso com um lenço
+    verde, camisa de trabalho de mangas arregaçadas, e uma marreta de marcação com o número do
+    talhão gravado na cabeça.
+  *Jeito:* Numera o talhão em voz alta antes do primeiro corte, mesmo sozinha.
+  *O que faz:* Corta madeira por talhão numerado desde que o Parlamento exigiu, e conhece a idade de
+    cada trecho da floresta.
+  *Gancho:* Um talhão foi cortado fora da ordem e a marreta dela não esteve lá.
+- **Velho Cedro** *(Resineiro)*
+  *Aparência:* Setenta e nove anos, esquelético e coberto de resina que lhe endurece a roupa, barba
+    branca grudada em tufos, faca de sangria presa por um cordão ao pulso e pés descalços cheios de
+    casca.
+  *Jeito:* Fala com as árvores pelo nome antes de sangrá-las.
+  *O que faz:* Sangra árvore há sessenta anos e fornece a resina e o breu com que os calafates de
+    Thalassa vedam casco.
+  *Gancho:* Ele parou de sangrar um trecho inteiro dizendo que as árvores de lá estão respondendo
+    diferente.
+
+**Núcleo**
+
+- **Serraria do Vale** *(Ofício, Importante)*: ✦ No centro da vila, não na periferia, porque em Val
+  do Cedro a serraria veio antes das casas. Corta por talhão numerado desde que o Parlamento exigiu
+  registro de origem, exigência que ninguém na vila entende e todos cumprem.
+  *Quem responde:* ✦ **Mestra serradora Bruna Val**, que assina o registro de cada tora e guarda
+    cópia por medo, não por obrigação.
+  *Oferta:* Tábua por metro 2 po; tora bruta 10 po; corte sob medida 5 pp.
+
+**Arredores**
+
+- **Talhão Sete** *(Floresta, Especial)*: ✦ Um talhão que consta no registro do Parlamento como
+  *interditado* desde 1652, sem que nenhum documento explique o motivo. A vila não corta ali, não
+  caça ali e não passa por ali, e a única justificativa que dão é que sempre foi assim.
+  *Distância:* Duas horas vale adentro
+  *Quem responde:* ✦ Formalmente o Parlamento de Surass. Na prática, ninguém, e é **Bruna Val** quem
+    confere as estacas de limite uma vez por ano.
+  *Segredo:* ✦ As árvores do Talhão Sete são visivelmente mais velhas que as do resto do vale, e
+    nenhuma delas é cedro.
+- **Resinal** *(Recurso, Comum)*: ✦ Onde as árvores são sangradas para resina, que vira breu para os
+  estaleiros de Agnath e verniz para os luthiers de Vau do Bardo. Sangrar bem é ofício: erra-se e a
+  árvore morre.
+  *Distância:* Quarenta minutos, encosta leste
+  *Quem responde:* ✦ **Resineiro Velho Cedro**, sessenta anos de ofício, que sangra oitocentas
+    árvores por temporada e não perdeu nenhuma.
+  *Oferta:* Barril de resina 8 po; breu refinado 12 po.
+
+#### Angra Torta · *Aldeia*
+
+**Região.** Costa sul, enseada pequena
+
+**População.** ~180
+
+**Origem.** ✦ Ocupada por pescadores expulsos das docas grandes quando o porto cresceu e não coube
+mais bote pequeno.
+
+**Economia.** ✦ Pesca costeira, coleta de marisco e o conserto de rede da frota grande.
+
+**Cultura.** ✦ Aldeia ressentida com a capital e orgulhosa de comer melhor que ela. Fala-se de
+Surass como quem fala de um parente rico e antipático.
+
+**Arquitetura.** Casas de madeira encostadas na pedra da enseada, com secador de rede ocupando toda
+a praia.
+
+**Relação com o reino.** ✦ Conserta a rede da frota que a expulsou, e cobra bem por isso.
+
+**Gente daqui.** ✦ **Rendeira-mor Ilva Torta**, que conserta rede grande em dois dias e cobra o
+preço de quem sabe que é insubstituível.
+
+**Gente**
+
+- **Ilva Torta** *(Rendeira-mor)*
+  *Aparência:* Cinquenta e dois anos, robusta e de mãos cortadas de linha, cabelo grisalho preso sob
+    lenço azul, saia de trabalho enrolada na cintura e uma agulha de rede de osso presa na gola.
+  *Jeito:* Conserta a rede alheia enquanto discute o preço do conserto.
+  *O que faz:* Comanda a pesca costeira, a coleta de marisco e o conserto das redes da frota grande
+    da capital.
+  *Gancho:* Uma rede da frota voltou rasgada de um jeito que não é de pedra nem de rocha.
+
+**Núcleo**
+
+- **Secadores de Rede** *(Ofício, Relevante)*: ✦ Toda a praia da enseada é ocupada por estruturas de
+  secagem e conserto de rede, inclusive as redes grandes da frota de Marfim e das docas da capital.
+  É trabalho de dedo fino e paciência, e a aldeia detém um nó que ninguém copiou.
+  *Quem responde:* ✦ **Rendeira-mor Ilva Torta**, que conserta rede grande em dois dias e cobra o
+    preço de quem sabe que é insubstituível.
+  *Oferta:* Conserto de rede grande 15 po; rede nova de bote 25 po; ensino do nó, recusado.
+
+**Arredores**
+
+- **Marisqueiras da Angra** *(Recurso, Comum)*: ✦ Lajes cobertas de marisco que aparecem duas vezes
+  ao dia. Sustentam a aldeia e são o motivo de os moradores dizerem, com razão, que comem melhor que
+  a capital.
+  *Distância:* Na maré baixa, a pé desde a aldeia
+  *Quem responde:* ✦ **Mariscadeira Dona Peixe**, que divide as lajes por família e arbitra as raras
+    disputas com um remo.
+- **Pedra do Naufrágio** *(Local perigoso, Relevante)*: ✦ Uma laje submersa a meio metro que já
+  abriu casco de barco grande que tentou entrar na angra. A aldeia não sinaliza, e a explicação que
+  dão é que barco grande não tem o que fazer ali de todo jeito.
+  *Distância:* Vinte minutos de bote, na boca da enseada
+  *Quem responde:* ✦ **Ilva Torta**, que já salvou duas tripulações e continua sem sinalizar a
+    pedra.
+
+#### Cidade Alta · *Distrito*
+
+**Região.** Topo da encosta, acima das docas
+
+**População.** ~3.000
+
+**Origem.** ✦ Bairro do dinheiro velho, das famílias que enriqueceram antes da guerra.
+
+**Economia.** Renda de propriedade, armação de navio e financiamento de rota.
+
+**Cultura.** Quanto mais alto se mora, mais antigo é o dinheiro, e todo mundo em Surass sabe ler um
+endereço.
+
+**Arquitetura.** Casarões de pedra clara com sacadas de ferro voltadas para o mar, ruas em degraus
+largos e muros de jardim que escondem tudo do nível da rua.
+
+**Relação com o reino.** É onde o Parlamento recruta e onde o rei quase nunca vai.
+
+**Gente daqui.** ✦ **Armadora Ivelise Renn**, prima da mestra de praça.
+
+**Gente**
+
+- **Ivelise Renn** *(Armadora)*
+  *Aparência:* Sessenta anos, magra, cabelo branco preso num coque tão apertado que puxa as
+    sobrancelhas; veste azul-escuro e um broche de âncora de prata gasta.
+  *Jeito:* Recebe de pé, ouve a proposta inteira e responde em uma frase.
+  *O que faz:* Financia rotas por cotas e tem participação em quase todo navio que sai de Surass.
+  *Gancho:* Ela financiou a última viagem de madeira antes de 1650 e guarda a cota original, com a
+    origem escrita naquela mesma palavra ilegível.
+
+**Núcleo**
+
+- **Casas de Armação** *(Instituição financeira, Importante)*: ✦ Escritórios onde se financia viagem
+  de navio por cotas: dez investidores dividem lucro e risco de uma rota, prática que sustenta o
+  comércio de longo curso.
+  *Quem responde:* ✦ **Ivelise Renn**, armadora.
+
+#### Cais Velho · *Distrito*
+
+**Região.** Frente de água antiga, ao sul das Docas Grandes
+
+**População.** ~2.200
+
+**Origem.** ✦ O porto original de Surass, de quando ainda era ancoradouro de pescador.
+
+**Economia.** Pesca de frota pequena, cabotagem e comércio miúdo de beira-cais.
+
+**Cultura.** Bairro barulhento e antigo, orgulhoso de ser a Surass que existia antes do dinheiro.
+
+**Arquitetura.** Armazéns baixos de pedra encostados na água, com cais de tábua remendado em trechos
+e vielas estreitas demais para carroça.
+
+**Relação com o reino.** É de onde a cidade veio, e a cidade nova finge não lembrar.
+
+**Gente daqui.** **Mestre de cais Rulf Danner**.
+
+**Gente**
+
+- **Rulf Danner** *(Mestre de cais)*
+  *Aparência:* Cinquenta e poucos, barrigudo, rosto vermelho de sol e vento, mãos grossas e um
+    chapéu de couro que ele nunca tira, nem dentro de casa.
+  *Jeito:* Fala alto, ri antes da piada e cobra na hora.
+  *O que faz:* Administra o cais velho e conhece cada casco que entra e sai da cidade.
+  *Gancho:* Ele reconheceu um navio de casco de guerra sem bandeira e não anotou a passagem no
+    livro.
+
+**Núcleo**
+
+- **Rampa dos Pescadores** *(Porto, Relevante)*: ✦ A rampa de pedra original, gasta em côncavo por
+  três séculos de quilha arrastada. Ainda é usada por bote pequeno, ao lado de docas modernas que a
+  ignoram.
+  *Quem responde:* **Rulf Danner**, mestre de cais.
+- **Taverna Casa do Bill** *(Taverna, Especial)*: Taverna do porto de Surass, cheia a qualquer hora,
+  onde a party parou na Sessão 20 no dia em que a cidade estava agitada por um assassinato.
+  *Onde fica:* Primeira rua depois da rampa dos pescadores
+  *Quem responde:* **Bill**, o dono, que dá nome à casa, e **Malbrus**, que atende o balcão.
+  *Oferta:* Cerveja 2 pp; peixe frito 3 pp; cama nos fundos 4 pp.
+  *Reputação:* Casa de marinheiro e de estivador, barulhenta e sem cerimônia.
+  *Gancho:* **Carlisle** frequenta a casa e bebe constantemente. ⚠️ O material de mesa registra o
+    nome sem explicar como, já que Carlisle Al-Ghul fundou a Liga das Sombras por volta de 1100 EC.
+
+#### Talha · *Vila*
+
+**Região.** Encosta sul, acima de Angra Torta
+
+**População.** ~600
+
+**Origem.** ✦ Vila de entalhadores e carpinteiros navais que atendem os armadores da Cidade Alta.
+
+**Economia.** Carpintaria de bordo, mastreação e acabamento fino de camarote.
+
+**Cultura.** Artesãos que trabalham para gente rica e vivem modestamente, com um orgulho seco.
+
+**Arquitetura.** Oficinas abertas com pórticos altos para erguer mastro, pilhas de tábua curando à
+sombra e casas de carpinteiro com varanda de tábua encaixada sem prego.
+
+**Relação com o reino.** Faz o interior dos navios que Agnath constrói por fora.
+
+**Gente daqui.** ✦ **Mestre carpinteiro Bento Val**, primo da serradora de Val do Cedro.
+
+**Gente**
+
+- **Bento Val** *(Mestre carpinteiro)*
+  *Aparência:* Quarenta anos, alto e curvado do ofício, barba aparada e um lápis de carpinteiro
+    permanentemente atrás da orelha; falta-lhe metade do dedo mínimo esquerdo.
+  *Jeito:* Mede três vezes e corta uma, e diz isso em voz alta toda vez.
+  *O que faz:* Faz o acabamento interno dos navios encomendados pelos armadores.
+  *Gancho:* Ele instalou um escaninho falso num camarote a pedido de um cliente e nunca soube o que
+    foi guardado ali.
+
+**Núcleo**
+
+- **Oficina de Camarotes** *(Oficina, Relevante)*: ✦ Onde se monta o interior de navio: camarote,
+  escaninho, mesa de cartas. Trabalha-se em escala reduzida e depois se monta a bordo, peça por
+  peça.
+  *Quem responde:* ✦ **Bento Val**, mestre carpinteiro.
+
+#### Rede Alta · *Aldeia*
+
+**Região.** Costa norte, entre Marfim e a capital
+
+**População.** ~190
+
+**Origem.** ✦ Aldeia de pescadores de rede alta, técnica que exige penhasco e paciência.
+
+**Economia.** Pesca de penhasco, coleta de ovo de ave marinha e venda de peixe fresco.
+
+**Cultura.** Gente que pesca de cima, com rede baixada por corda, e acha isso normal.
+
+**Arquitetura.** Casas agarradas ao penhasco em patamares, ligadas por escadas talhadas na rocha,
+com guinchos de corda para subir peixe e cesto de ovo.
+
+**Relação com o reino.** Abastece a capital com o peixe que chega mais fresco.
+
+**Gente daqui.** ✦ **Rendeira Ilva Vasque**, prima da capitã do porto de Marfim.
+
+**Gente**
+
+- **Ilva Vasque** *(Rendeira de penhasco)*
+  *Aparência:* Trinta e cinco anos, baixa e muito forte de ombros, pele curtida, cabelo curto por
+    praticidade e uma cicatriz de corda atravessando a palma direita.
+  *Jeito:* Fala pouco e olha o mar enquanto conversa, sempre.
+  *O que faz:* Comanda a pesca de penhasco e decide quando o mar permite trabalhar.
+  *Gancho:* Ela viu, do alto do penhasco, luz respondendo do mar aberto na mesma cadência do farol
+    da Ilhota.
+
+**Arredores**
+
+- **Penhascos de Rede** *(Recurso, Relevante)*: ✦ Penhascos de onde as redes são baixadas por corda
+  até o mar e içadas cheias. Mau tempo custa rede, e às vezes custa pescador.
+  *Distância:* Dez minutos a pé, na borda
+  *Quem responde:* ✦ **Ilva Vasque**, rendeira.
+
+#### Porto Franco · *Vila*
+
+**Região.** Enseada a sudoeste da capital
+
+**População.** ~700
+
+**Origem.** ✦ Ancoradouro alternativo, criado quando as Docas Grandes começaram a cobrar caro.
+
+**Economia.** Atracação barata, armazenagem e comércio de carga de terceira.
+
+**Cultura.** Vila que atende quem não pode pagar a capital e é vigiada por isso.
+
+**Arquitetura.** Um cais comprido e simples de estacaria, armazéns de tábua sem pintura e um arruado
+de hospedaria barata paralelo à água.
+
+**Relação com o reino.** Alivia o porto principal e incomoda o Parlamento.
+
+**Gente daqui.** ✦ **Ancoradora Nel Danner**, filha do mestre de cais.
+
+**Gente**
+
+- **Nel Danner** *(Ancoradora)*
+  *Aparência:* Vinte e oito anos, magra e sardenta, cabelo ruivo trançado, calça de lona e uma faca
+    de marinheiro no cinto que ela usa para tudo menos briga.
+  *Jeito:* Negocia rápido e cobra adiantado, sempre com um sorriso.
+  *O que faz:* Administra o ancoradouro barato e conhece todo capitão que evita a capital.
+  *Gancho:* O Parlamento quer fechar o Porto Franco e ela tem cartas de apoio de doze capitães de
+    outros reinos.
+
+**Núcleo**
+
+- **Ancoradouro de Fora** *(Porto, Importante)*: ✦ Cais de madeira com dezoito postes, sem guindaste
+  e sem burocracia, onde se atraca por um quarto do preço da capital e se descarrega no braço.
+  *Quem responde:* ✦ **Nel Danner**, ancoradora.
+
+#### Cal Branca · *Aldeia*
+
+**Região.** Interior, junto à segunda pedreira de calcário
+
+**População.** ~160
+
+**Origem.** ✦ Aberta quando a pedreira de Pedra Franca não deu conta da capital.
+
+**Economia.** Calcário, cal e brita para as estradas do reino.
+
+**Cultura.** Aldeia branca de pó, que faz piada com a vizinha por causa do nome parecido.
+
+**Arquitetura.** Fornos de cal cônicos alinhados na encosta e casas caiadas tantas vezes que o
+reboco arredondou todos os cantos.
+
+**Relação com o reino.** Fornece a cal das construções da capital.
+
+**Gente daqui.** ✦ **Caieira Sula Aumont**, prima da sargento.
+
+**Gente**
+
+- **Sula Aumont** *(Caieira)*
+  *Aparência:* Cinquenta anos, robusta, sobrancelhas e cílios permanentemente brancos de cal, voz
+    rouca de respirar pó há trinta anos.
+  *Jeito:* Ri de tudo, inclusive da própria tosse.
+  *O que faz:* Comanda o forno de cal que abastece a capital.
+  *Gancho:* Recebeu encomenda de cal em quantidade de obra grande, e não há obra grande registrada
+    em Surass.
+
+**Núcleo**
+
+- **Forno de Cal Grande** *(Ofício, Relevante)*: ✦ Forno contínuo de doze metros que queima calcário
+  dia e noite e abastece a capital inteira de cal para argamassa.
+  *Quem responde:* ✦ **Sula Aumont**, caieira.
+
+#### Vale Fundo · *Aldeia*
+
+**Região.** Interior, além de Val do Cedro
+
+**População.** ~140
+
+**Origem.** ✦ Aldeia de caçadores e apanhadores no vale mais fundo do reino.
+
+**Economia.** Caça, pele, mel silvestre e coleta de cogumelo.
+
+**Cultura.** Gente de mato que desce à vila uma vez por mês e volta no mesmo dia.
+
+**Arquitetura.** Cabanas de tronco em clareiras separadas, com defumadouros de caça e apiários entre
+elas, e nenhuma rua ligando uma à outra.
+
+**Relação com o reino.** É a ocupação mais interior de Surass.
+
+**Gente daqui.** ✦ **Caçador Nilo Val**, irmão da serradora.
+
+**Gente**
+
+- **Nilo Val** *(Caçador)*
+  *Aparência:* Sessenta anos, seco e nervoso, barba grisalha por fazer, veste couro pardo e anda com
+    um arco curto que ele mesmo fez aos dezoito.
+  *Jeito:* Não olha nos olhos e responde antes de a pergunta terminar.
+  *O que faz:* Caça e coleta no vale mais fundo do reino, e conhece as trilhas marcadas por entalhe.
+  *Gancho:* Ele diz que os entalhes do Talhão Sete são mais antigos que os das outras trilhas e que
+    ninguém da família os fez.
+
+**Arredores**
+
+- **Trilhas de Caça** *(Local natural, Relevante)*: ✦ Trilhas marcadas por entalhe em árvore,
+  conhecidas por quatro famílias e por mais ninguém. O entalhe indica o que se caça em cada trecho e
+  em que estação.
+  *Distância:* De vinte minutos a meio dia, vale adentro
+  *Quem responde:* ✦ **Nilo Val**, caçador.
+
+#### Torre da Ponta · *Posto*
+
+**Região.** Ponta norte da baía
+
+**População.** ~50
+
+**Origem.** ✦ Torre de sinal que avisa a capital sobre navio chegando.
+
+**Economia.** Vigia, sinalização por bandeira e a venda de aviso antecipado.
+
+**Cultura.** Cinquenta pessoas em turnos, com a melhor vista e o pior vento do reino.
+
+**Arquitetura.** Uma torre redonda de pedra na ponta do cabo, com mastro de bandeiras no alto,
+abrigo de dois cômodos na base e um muro em ferradura contra o vento.
+
+**Relação com o reino.** Dá à capital duas horas de aviso sobre quem chega.
+
+**Gente daqui.** ✦ **Vigia-mor Caio Renn**, o feitor de mercado.
+
+**Gente**
+
+- **Caio Renn** *(Vigia-mor)*
+  *Aparência:* Quarenta anos, elegante demais para o posto, casaco bom sempre salpicado de sal,
+    luneta de Aurora pendurada no pescoço por uma correia de couro.
+  *Jeito:* Educado e frio, trata todo mundo por senhor.
+  *O que faz:* Administra a torre de sinais e o mercado da praça, o que lhe dá informação comercial
+    antes de todos.
+  *Gancho:* Ele vende aviso antecipado a comerciantes por fora, o que é ilegal e lucrativo.
+
+**Núcleo**
+
+- **Torre de Sinais** *(Posto de guarda, Importante)*: ✦ Torre de pedra com mastro de bandeira, de
+  onde se sinaliza à cidade o tipo, o porte e a bandeira de cada navio avistado, num código de
+  dezoito combinações.
+  *Quem responde:* ✦ **Caio Renn**, vigia-mor.
+
+#### Alfândega Velha · *Distrito*
+
+**Região.** Junto às Docas Grandes
+
+**População.** ~900
+
+**Origem.** ✦ Bairro dos conferentes e escrivães do porto.
+
+**Economia.** Conferência de carga, tributo portuário e despacho aduaneiro.
+
+**Cultura.** Gente que sabe o valor de tudo que entra na cidade e guarda isso em livro.
+
+**Arquitetura.** Um edifício comprido de pedra com arcada corrida virada para as docas, balanças
+fixas embutidas no piso e pátios murados de retenção nos fundos.
+
+**Relação com o reino.** É o cofre de informação comercial de Surass.
+
+**Gente daqui.** ✦ **Conferente-mor Odila Renn**, a mestra de praça.
+
+**Gente**
+
+- **Odila Renn** *(Mestra de praça e conferente-mor)*
+  *Aparência:* Cinquenta e cinco anos, baixa, cabelo grisalho cortado reto na altura do queixo,
+    óculos de lente de Aurora presos por fita, dedos manchados de tinta permanente.
+  *Jeito:* Fala devagar, pergunta duas vezes e anota a segunda resposta.
+  *O que faz:* Confere toda carga do porto e guarda os livros do porto desde 1600.
+  *Gancho:* Ela tentou decifrar a palavra ilegível da coluna de origem e concluiu que não é palavra
+    nenhuma: é um símbolo.
+
+**Núcleo**
+
+- **Livros do Porto** *(Arquivo, Especial)*: ✦ Registros de toda carga que entrou e saiu de Surass
+  desde 1600, inclusive os de 1650 a 1652, que existem e cuja coluna de origem traz sempre a mesma
+  palavra ilegível.
+  *Quem responde:* ✦ **Odila Renn**, conferente-mor.
+  *Segredo:* ✦ Não é palavra: é um símbolo, e não pertence a nenhum alfabeto conhecido no
+    continente.
+
+#### Koryng de Cima · *Aldeia*
+
+**Região.** Serra acima de Koryng
+
+**População.** ~120
+
+**Origem.** ✦ Assentamento de mineiros que abriram frente nova acima da vila principal.
+
+**Economia.** Extração em frente nova e lenha para escora.
+
+**Cultura.** Gente que não estava em Koryng na época da ocupação orc e é tratada com desconfiança
+por isso.
+
+**Arquitetura.** Casas de pedra e tábua na encosta acima da mina, com pilhas de escora de madeira
+empilhadas em toda esquina.
+
+**Relação com o reino.** Divide com Koryng o veio da serra.
+
+**Gente daqui.** **Feitor Duarte Sil**, nomeado pelo Parlamento.
+
+**Gente**
+
+- **Duarte Sil** *(Feitor de mina)*
+  *Aparência:* Trinta e oito anos, careca precoce, sobrancelha grossa, casaco de couro do Parlamento
+    com o brasão descosido de propósito, para não parecer autoridade.
+  *Jeito:* Conta os mineiros na entrada e na saída, um por um, em voz alta.
+  *O que faz:* Administra as duas frentes de Koryng em nome do Parlamento.
+  *Gancho:* As duas contagens bateram todos os dias em seis anos, exceto em três, e ele guardou
+    essas três datas.
+
+**Arredores**
+
+- **Frente Alta** *(Mina, Relevante)*: ✦ Frente aberta há seis anos, acima da mina principal, com
+  escoramento novo e padrão de segurança imposto pelo Parlamento depois da retomada.
+  *Distância:* Vinte minutos acima da vila
+  *Quem responde:* **Duarte Sil**, feitor.
+
+#### Marfim Novo · *Distrito*
+
+**Região.** Extensão norte de Marfim
+
+**População.** ~800
+
+**Origem.** ✦ Bairro erguido quando Marfim cresceu além do paredão.
+
+**Economia.** Estaleiro de reparo, salga de peixe e comércio de aparelho de pesca.
+
+**Cultura.** Bairro novo e barulhento que se acha o futuro do reino, e talvez esteja certo.
+
+**Arquitetura.** Rampas de reparo de pedra abertas para a enseada, galpões de salga de teto baixo e
+casas de tábua construídas depressa e todas iguais.
+
+**Relação com o reino.** Absorve o crescimento que a capital não comporta.
+
+**Gente daqui.** **Capitã do porto Ilma Vasque**.
+
+**Gente**
+
+- **Ilma Vasque** *(Capitã do porto)*
+  *Aparência:* Quarenta e cinco anos, alta, ombros largos, cabelo preto grisalho preso num rabo,
+    tatuagem de rota costeira no antebraço esquerdo e um sotaque que ninguém identifica.
+  *Jeito:* Direta ao ponto da grosseria, e generosa quando ninguém está olhando.
+  *O que faz:* Administra o segundo porto do reino e conhece metade dos capitães do eixo pelo nome.
+  *Gancho:* Ela veio num navio de imigrantes em 1736, no mesmo comboio que trouxe a passageira que
+    acordou gritando.
+
+**Núcleo**
+
+- **Carreiras de Reparo** *(Estaleiro, Importante)*: ✦ Quatro rampas onde casco médio é varado e
+  consertado em dias, não em semanas, o que faz capitães desviarem da capital para cá.
+  *Quem responde:* **Ilma Vasque**, capitã do porto.
+
+#### Ilhota do Farol · *Aldeia*
+
+**Região.** Ilhota na boca da enseada de Marfim
+
+**População.** ~40
+
+**Origem.** ✦ Ocupada pelas famílias que revezam o farol.
+
+**Economia.** Farol, refino de óleo de peixe e pesca de linha.
+
+**Cultura.** Quarenta pessoas em turnos de quinze dias, com a lista de espera mais longa do reino.
+
+**Arquitetura.** Um farol de pedra tronco-cônico e três construções encostadas na base, ligadas a
+ele por muro coberto para se atravessar na tempestade.
+
+**Relação com o reino.** Guia a cabotagem entre a capital e o norte.
+
+**Gente daqui.** **Faroleira Nel Vasque**, sobrinha da capitã do porto.
+
+**Gente**
+
+- **Nel Vasque** *(Faroleira)*
+  *Aparência:* Vinte e seis anos, pálida de quem dorme de dia, cabelo louro sujo preso com um pedaço
+    de linha de pesca, olheiras fundas e um caderno sempre no bolso.
+  *Jeito:* Fala pouco com gente e muito sozinha, e admite isso sem constrangimento.
+  *O que faz:* Mantém o farol aceso e está no terceiro turno seguido por vontade própria.
+  *Gancho:* Registrou luz respondendo do mar aberto em três noites diferentes, e a rendeira de Rede
+    Alta viu o mesmo.
+
+**Núcleo**
+
+- **Torre do Farol** *(Farol, Importante)*: ✦ Torre baixa de pedra com lente de Aurora e óleo de
+  Hikåån, acesa todas as noites. O turno é de quinze dias e é o cargo mais bem pago e mais solitário
+  do reino.
+  *Quem responde:* **Nel Vasque**, faroleira.
+
+#### Ponte Real · *Aldeia*
+
+**Região.** Rio a leste, na Estrada Real
+
+**População.** ~230
+
+**Origem.** ✦ Aldeia em torno da ponte que a Estrada Real atravessa.
+
+**Economia.** Pedágio, ferraria de estrada e hospedagem de comboio.
+
+**Cultura.** Aldeia que viu passar exército em 1650 e comboio de queijo desde então.
+
+**Arquitetura.** Uma ponte de pedra de cinco arcos, casa de pedágio numa cabeceira e um arruado de
+ferraria e hospedagem ao longo da estrada.
+
+**Relação com o reino.** É o ponto obrigatório entre a capital e a fronteira.
+
+**Gente daqui.** **Sargento Bruna Aumont**, de Pedra Franca.
+
+**Gente**
+
+- **Bruna Aumont** *(Sargento e pontoneira)*
+  *Aparência:* Quarenta e dois anos, cabelo castanho preso, uniforme sempre impecável, uma cicatriz
+    fina no queixo que ela diz ter sido queda de cavalo.
+  *Jeito:* Cumprimenta pelo posto e nunca pelo nome, inclusive parentes.
+  *O que faz:* Comanda a guarnição de Pedra Franca e o pedágio da Ponte Real.
+  *Gancho:* Tem o mesmo sobrenome do guarda-campo de Eilimoor e prefere não falar disso.
+
+**Núcleo**
+
+- **Ponte de Três Arcos** *(Ponte, Relevante)*: ✦ Construída para mover exército em 1650 e usada
+  desde então para mover comida. As marcas de roda de canhão ainda estão no calçamento.
+  *Quem responde:* **Bruna Aumont**, sargento.
+
+#### Angra Funda · *Aldeia*
+
+**Região.** Costa sul, além de Angra Torta
+
+**População.** ~90
+
+**Origem.** ✦ Última ocupação da costa sul, numa enseada que só dá para bote pequeno.
+
+**Economia.** Pesca de linha, marisco e salvamento de carga à deriva.
+
+**Cultura.** Noventa pessoas na parte mais isolada da costa do reino.
+
+**Arquitetura.** Casas de pedra em socalcos sobre uma angra estreita, com rampas de barco talhadas
+na rocha e paióis de carga recolhida do mar nos fundos.
+
+**Relação com o reino.** É onde vem parar o que o mar leva da capital.
+
+**Gente daqui.** ✦ **Mariscadeira Dona Peixe**, que responde pelas duas angras.
+
+**Gente**
+
+- **Dona Peixe** *(Mariscadeira)*
+  *Aparência:* Sessenta e sete anos, curvada, mãos deformadas de artrite e de maré fria, lenço na
+    cabeça e um remo curto que usa como bengala e como argumento.
+  *Jeito:* Arbitra disputa batendo o remo no chão uma vez, e não há segunda.
+  *O que faz:* Divide as lajes de marisco entre as famílias e responde pelas duas angras.
+  *Gancho:* Guarda uma caixa lacrada que o mar trouxe há dois anos e não abriu, porque ninguém veio
+    reclamar.
+
+**Arredores**
+
+- **Praia de Salvados** *(Local natural, Relevante)*: ✦ Praia onde a corrente deposita o que se
+  perde na costa. A regra é a mesma de Ponta Vaga: carga se divide, gente se devolve, e devolver
+  custa do próprio bolso.
+  *Distância:* Quinze minutos pela pedra
+  *Quem responde:* ✦ **Dona Peixe**, mariscadeira.
+
 #### Estradas e rotas
 
 - **Estrada Real de Surass** *(Estrada principal)*: ✦ Calçada em pedra até a metade e de terra
@@ -3367,6 +12662,15 @@ e prefere não falar disso.
   *Liga:* Surass a Marfim e adiante a Agnath
   *Perigo:* Baixo, mas o trecho do paredão de Marfim tem corrente traiçoeira e já engoliu barco de
     gente experiente.
+- **Estrada do Cedro** *(Estrada de carga)*: ✦ Um dia de estrada de terra batida, larga o bastante
+  para tora longa. Tem um posto do Parlamento no meio, criado depois de 1652, onde toda carga de
+  madeira é registrada por talhão de origem.
+  *Liga:* Surass a Val do Cedro
+  *Perigo:* Baixo. O posto atrasa mais do que qualquer bandido atrasaria.
+- **Vereda da Angra** *(Trilha costeira)*: ✦ Três horas pela pedra, com dois trechos que a maré alta
+  cobre. Não passa carroça, e é por isso que a aldeia continua sendo aldeia.
+  *Liga:* Surass a Angra Torta, contornando a costa sul
+  *Perigo:* Moderado nos trechos de maré, e a aldeia não avisa forasteiro por princípio.
 
 **Ganchos em aberto**
 
@@ -3406,12 +12710,27 @@ ninguém se surpreende mais.
 
 **Gente daqui.** **Ivo Renne**, piloto-mor; **Zilda** não é daqui, mas todo mundo do rio a conhece.
 
+**Gente**
+
+- **Nila Renne** *(Mestra de pilotos)*
+  *Aparência:* Cinquenta e um anos, alta e de voz seca, cabelo castanho grisalho preso em trança
+    única, casaco de oleado azul-escuro e um caderno de trechos do rio que ela usa para ensinar e
+    nunca para consultar.
+  *Jeito:* Faz o aluno recitar o trecho de cor antes de deixá-lo pegar na vara.
+  *O que faz:* Irmã do piloto-mor, forma os pilotos de Pótamis e é ela quem aprova ou reprova quem
+    pode conduzir casco no trecho difícil.
+  *Gancho:* Ela reprovou o próprio sobrinho três vezes, e a família de Foz Larga aprovou ele assim
+    mesmo.
+- **Dorva Cav** *(Mestra de pedágio)*
+  *Aparência:* Quarenta e sete anos, seca e direta, cabelo preto com fios brancos preso em trança
+    única, casaco cinza de bom pano e uma caixa de ferro presa à cintura por corrente curta.
+  *Jeito:* Cobra o pedágio antes de a barcaça encostar e nunca depois.
+  *O que faz:* Recolhe o pedágio de tudo que atravessa Pótamis, o que faz dela quem melhor conhece o
+    volume real de comércio do rio.
+  *Gancho:* Há um frete mensal que atravessa e não aparece na caixa dela.
+
 **Núcleo**
 
-- **Escada de Águas** *(Obra)*: Sequência de comportas que vence o desnível até o interior.
-  Construída em pedra de Rysengard. ✦
-  *Quem responde:* ✦ **Mestre de comportas Teo Renne**, tio do piloto-mor, que abre e fecha os
-    degraus na ordem e não aceita pressa.
 - **Casa dos Pilotos** *(Guilda, Importante)*: Guarda as cartas de banco de areia, que mudam a cada
   cheia e das quais nenhuma cópia sai da casa. ✦ Ser piloto de Pótamis se herda: a carta se decora,
   não se lê, e o filho aprende o rio de cor antes de aprender a escrever.
@@ -3498,6 +12817,26 @@ comportas.
 **Gente daqui.** ✦ **Comporteira Sara Ilm**, que opera o pior desnível; **Barbeiro Tino**, que corta
 cabelo no tempo exato de uma comporta encher.
 
+**Gente**
+
+- **Sara Ilm, a Comporteira** *(Comporteira do desnível grande)*
+  *Aparência:* Trinta e sete anos, baixa e de braços fortes, cabelo castanho encharcado preso sob
+    boina, casaco de oleado curto e a mesma manivela de comporta atravessada nas costas o dia
+    inteiro.
+  *Jeito:* Cronometra a enchente da comporta e anuncia o tempo restante em voz alta.
+  *O que faz:* Opera o pior desnível de Pótamis, onde a barcaça leva mais tempo e onde nasceu todo o
+    comércio de espera da vila.
+  *Gancho:* Ela deixou uma comporta encher lentamente de propósito e ninguém reclamou, o que a
+    assustou.
+- **Barbeiro Tino** *(Barbeiro)*
+  *Aparência:* Quarenta e nove anos, magro e falante, bigode fino cuidado ao extremo, avental branco
+    engomado, navalha de cabo de osso e um espelho de mão rachado que ele mostra ao cliente no fim,
+    sempre do mesmo ângulo.
+  *Jeito:* Corta cabelo no tempo exato de uma comporta encher, e se orgulha disso mais que do corte.
+  *O que faz:* Atende quem espera a comporta, o que faz dele o homem que mais ouve confissão de
+    barqueiro no rio inteiro.
+  *Gancho:* Ele sabe de um frete que atravessa Pótamis todo mês sem passar pelo pedágio.
+
 **Núcleo**
 
 - **Rua da Espera** *(Bairro, Relevante)*: ✦ A rua que acompanha o canal e onde todo o comércio da
@@ -3545,6 +12884,16 @@ décadas.
 **Gente daqui.** ✦ **Cesteira-mor Vitória Junco**, que trança um cesto de carga em meio dia e
 conhece o braço morto melhor que qualquer piloto conhece o rio.
 
+**Gente**
+
+- **Telhador Bras Junco** *(Cobridor de telhado)*
+  *Aparência:* Quarenta e um anos, magro e queimado, cabelo castanho preso com uma tira de palha,
+    camisa aberta e as mãos cortadas de junco em cortes finos que ele já não sente.
+  *Jeito:* Sobe no telhado descalço e desce quando termina, nunca antes.
+  *O que faz:* Cobre de junco metade das casas de Pótamis e conhece o estado do telhado de todas
+    elas.
+  *Gancho:* Ele foi pago para cobrir um galpão que não existe em registro nenhum de Pótamis.
+
 **Núcleo**
 
 - **Casario de Esteira** *(Bairro, Comum)*: ✦ Palafitas com paredes de esteira trançada, refeitas a
@@ -3562,6 +12911,659 @@ conhece o braço morto melhor que qualquer piloto conhece o rio.
   *Quem responde:* ✦ **Vitória Junco**, cesteira-mor, que define quais canais ficam abertos e quais
     deixam fechar.
 
+#### Foz Larga · *Cidade secundária*
+
+**Região.** Onde o rio encontra o mar, meio dia a jusante
+
+**População.** ~2.200
+
+**Origem.** ✦ Cresceu na barra, onde o navio de mar espera maré para entrar no rio.
+
+**Economia.** ✦ Ancoradouro de espera, praticagem de barra e o comércio de quem fica preso
+esperando.
+
+**Cultura.** ✦ Cidade de gente que espera maré: nasceu ali um jeito de falar arrastado e um hábito
+de marcar encontro por maré e não por hora.
+
+**Arquitetura.** Casario baixo espalhado pela margem, com dezenas de trapiches particulares
+avançando na água.
+
+**Relação com o reino.** ✦ Divide poder com a capital: a Casa dos Pilotos manda no rio, mas quem
+controla a barra é Foz Larga.
+
+**Gente daqui.** ✦ **Prático de barra Duro Renne**, primo do piloto-mor, que os dois lados da
+família disputam.
+
+**Gente**
+
+- **Duro Renne** *(Prático de barra)*
+  *Aparência:* Quarenta e sete anos, baixo e de pernas arqueadas de vida em convés, cabelo castanho
+    grisalho eriçado, casaco curto de oleado e uma vara de sondar barra que ele apoia no ombro como
+    quem apoia um remo.
+  *Jeito:* Não sobe em barco que não tenha nome pintado na proa.
+  *O que faz:* Primo do piloto-mor, é quem leva os cascos pela barra de Foz Larga, trabalho que os
+    dois lados da família disputam desde que os avós brigaram.
+  *Gancho:* Ele encalhou um navio de propósito, e o dono do navio pagou por isso.
+
+**Núcleo**
+
+- **Fundeadouro de Espera** *(Porto, Importante)*: ✦ Onde os navios de mar esperam maré para entrar
+  no rio. Chega a ter trinta embarcações fundeadas ao mesmo tempo, e a cidade toda vive de vender a
+  elas: água, comida, conserto, notícia e distração.
+  *Quem responde:* ✦ **Prático de barra Duro Renne**, primo do piloto-mor, que organiza a ordem de
+    entrada e é disputado pelos dois lados da família.
+  *Oferta:* Praticagem de barra 12 po; fundeio 1 po ao dia; abastecimento de água 5 pp.
+- **Trapiches Particulares** *(Bairro, Relevante)*: ✦ Dezenas de trapiches de madeira avançando na
+  água, cada um de uma família, cada um com o próprio negócio na ponta: taverna, conserto, venda de
+  peixe, prostíbulo, capela. É uma cidade construída para fora, sobre a água.
+  *Quem responde:* ✦ **Mestra de trapiches Bela Foz**, que cobra a licença de construção e nunca
+    negou nenhuma.
+  *Oferta:* Licença de trapiche 10 po; aluguel de ponta de trapiche 2 po ao mês.
+
+**Arredores**
+
+- **Banco da Barra** *(Local perigoso, Importante)*: ✦ O banco de areia móvel que fecha a barra e
+  que muda de posição a cada cheia grande. É a razão de a praticagem existir e o motivo de Foz Larga
+  nunca ter virado porto de verdade, apesar de estar no lugar certo.
+  *Distância:* Meia hora de bote, na boca do rio
+  *Quem responde:* ✦ **Duro Renne**, cuja memória atualizada do banco é o ativo mais valioso da
+    cidade.
+
+#### Ilha do Meio-Rio · *Aldeia*
+
+**Região.** Ilha fluvial entre a capital e a Escada
+
+**População.** ~130
+
+**Origem.** ✦ Ocupada por famílias que cuidam das balizas do canal e vivem do que o rio deposita.
+
+**Economia.** ✦ Manutenção de balizas, extração de areia e a horta de várzea mais produtiva do
+reino.
+
+**Cultura.** ✦ Aldeia inteiramente cercada de água, com um sino que toca quando o nível sobe e todo
+mundo sabe o que fazer.
+
+**Arquitetura.** Casas sobre aterro construído à mão ao longo de gerações, cada família responsável
+pelo seu pedaço de aterro.
+
+**Relação com o reino.** ✦ Se as balizas apagarem, o canal fica intransitável de noite e o comércio
+do rio para.
+
+**Gente daqui.** ✦ **Balizeira Vita Ilm**, prima da comporteira, que acende e confere as dezoito
+balizas do canal toda noite.
+
+**Gente**
+
+- **Vita Ilm** *(Balizeira)*
+  *Aparência:* Trinta e nove anos, forte de remo e queimada de sol, cabelo preto preso com barbante,
+    colete de oleado sobre camisa clara e uma vara de baliza pintada de vermelho e branco
+    atravessada na canoa.
+  *Jeito:* Repinta as balizas antes que descasquem e reclama de quem espera descascar.
+  *O que faz:* Prima da comporteira, mantém as balizas que impedem que as barcaças encalhem, e
+    cultiva a horta de várzea mais produtiva do reino.
+  *Gancho:* Uma baliza foi movida três braças e não foi por ela.
+
+**Núcleo**
+
+- **Aterro das Famílias** *(Obra, Relevante)*: ✦ A ilha inteira foi alteada à mão, cesto por cesto,
+  ao longo de gerações. Cada família é responsável por manter o próprio trecho de aterro, e a altura
+  do aterro de cada casa conta a história de quanto aquela família trabalhou.
+  *Quem responde:* ✦ **Vita Ilm**, que mede a altura dos aterros uma vez por ano e envergonha quem
+    deixou baixar.
+
+**Arredores**
+
+- **As Dezoito Balizas** *(Obra, Especial)*: ✦ Dezoito postes com lamparina protegida, acesos toda
+  noite por uma aldeia de cento e trinta pessoas, marcando o canal navegável entre os bancos. Nunca
+  falharam duas noites seguidas em cem anos.
+  *Distância:* Ao longo de todo o canal, até uma hora de bote
+  *Quem responde:* ✦ **Balizeira Vita Ilm**, prima da comporteira, que percorre as dezoito de bote
+    toda noite, acende e confere.
+  *Gancho:* Se as balizas apagarem por três noites, o rio para e a Casa dos Pilotos perde o
+    monopólio da carta de bancos. Alguém já fez essa conta. ✦
+- **Areais** *(Recurso, Comum)*: ✦ De onde se extrai a areia que vira argamassa em meio reino e
+  vidro em Salar. É trabalho de pá e canoa, e a extração é limitada por acordo: tirar demais afina a
+  ilha, e a aldeia sabe exatamente o que isso significaria.
+  *Distância:* Nas pontas da ilha, dez minutos a pé
+  *Quem responde:* ✦ **Areeiro Cabo Ilm**, irmão da balizeira, que mede o volume extraído e para
+    quando chega ao limite, mesmo com comprador esperando.
+
+#### Escada Alta · *Vila*
+
+**Região.** Primeiro degrau da Escada de Águas
+
+**População.** ~700
+
+**Origem.** ✦ Vila da primeira comporta, onde a barcaça começa a subida.
+
+**Economia.** Operação de comporta, carga e comércio de partida.
+
+**Cultura.** Vila do começo da jornada, onde tudo é otimismo e cálculo de tempo.
+
+**Arquitetura.** Comportas de pedra em degraus com casas de operação em cada eclusa, e um arruado de
+comércio ao longo do caminho de sirga.
+
+**Relação com o reino.** Abre a Escada de Águas todo dia ao amanhecer.
+
+**Gente daqui.** ✦ **Comporteira Aro Ilm, a Moça**, filha do mestre de roldana.
+
+**Gente**
+
+- **Aro Ilm, a Moça** *(Comporteira)*
+  *Aparência:* Vinte e dois anos, baixa e musculosa dos braços, cabelo preso em lenço encharcado,
+    botas sempre molhadas e uma chave de comporta pendurada numa corrente de bronze no pescoço.
+  *Jeito:* Cronometra tudo em voz alta, inclusive conversa.
+  *O que faz:* Opera a primeira comporta e é a mais nova da família a receber o posto.
+  *Gancho:* É uma das quatro pessoas que sabem consertar o mecanismo, e a única com menos de
+    cinquenta anos.
+
+**Núcleo**
+
+- **Primeira Comporta** *(Obra, Importante)*: ✦ A comporta de entrada da Escada, a mais movimentada
+  das quatro, que abre ao amanhecer e fecha ao anoitecer sem exceção há duzentos anos.
+  *Quem responde:* ✦ **Aro Ilm, a Moça**, comporteira.
+
+#### Foz Menor · *Aldeia*
+
+**Região.** Braço secundário do delta
+
+**População.** ~200
+
+**Origem.** ✦ Aldeia num braço que a maré enche e esvazia duas vezes ao dia.
+
+**Economia.** Pesca de armadilha de maré, camarão e junco de esteira.
+
+**Cultura.** Vivem pelo relógio da maré e marcam encontro por altura de água.
+
+**Arquitetura.** Palafitas de madeira sobre o braço de maré, ligadas por passarelas, com armadilhas
+de junco fixas na água à frente de cada casa.
+
+**Relação com o reino.** Complementa o abastecimento de peixe da capital.
+
+**Gente daqui.** ✦ **Armadilheiro Cabo Renne**, primo do piloto-mor.
+
+**Gente**
+
+- **Cabo Renne** *(Armadilheiro)*
+  *Aparência:* Cinquenta anos, pele muito escura de sol de rio, magro, quase sempre sem camisa,
+    chapéu de palha rasgado e um assobio que os cães da aldeia obedecem.
+  *Jeito:* Marca encontro por altura de maré e considera relógio uma invenção arrogante.
+  *O que faz:* Pesca com armadilhas de maré e abastece a capital de peixe e camarão.
+  *Gancho:* Encontrou uma armadilha cheia de peixe morto sem ferimento nenhum, três vezes no último
+    ano, sempre no mesmo ponto.
+
+**Arredores**
+
+- **Currais de Maré** *(Recurso, Relevante)*: ✦ Cercados de junco que a maré enche e esvazia,
+  prendendo peixe sem rede e sem barco. Exige ler a maré e nada mais.
+  *Distância:* Na maré baixa, a pé desde as casas
+  *Quem responde:* ✦ **Cabo Renne**, armadilheiro.
+
+#### Casco Novo · *Vila*
+
+**Região.** Margem, acima da capital
+
+**População.** ~450
+
+**Origem.** ✦ Vila de construtores de barcaça de rio.
+
+**Economia.** Construção e reparo de barcaça, calafetagem e remo de tangão.
+
+**Cultura.** Constroem embarcação de fundo chato que Agnath acha primitiva e não sabe fazer.
+
+**Arquitetura.** Carreiras de tábua descendo até a água, galpões de calafetagem sempre fumegando e
+casas de carpinteiro com estoque de remo em pé na varanda.
+
+**Relação com o reino.** Toda barcaça do rio nasce aqui.
+
+**Gente daqui.** ✦ **Construtora Nel Renne**, do Calado Baixo.
+
+**Gente**
+
+- **Nel Renne** *(Construtora de barcaças)*
+  *Aparência:* Trinta e nove anos, cabelo castanho crespo preso com fita, braços fortes, avental de
+    couro cheio de queimadura de breu e um metro de madeira dobrável no bolso.
+  *Jeito:* Conta história enquanto trabalha e nunca perde o fio de nenhuma das duas coisas.
+  *O que faz:* Constrói e conserta as barcaças que sobem e descem o rio.
+  *Gancho:* Recebeu encomenda de uma barcaça com calado ainda mais raso que o normal, sem explicação
+    de para quê.
+
+**Núcleo**
+
+- **Rampa de Barcaças** *(Estaleiro, Importante)*: ✦ Onde as barcaças de fundo chato são construídas
+  e reparadas. O fundo chato é o que permite passar sobre banco de areia, e é o segredo do rio.
+  *Quem responde:* ✦ **Nel Renne**, construtora.
+
+#### Areal · *Aldeia*
+
+**Região.** Ponta de banco de areia estabilizado
+
+**População.** ~130
+
+**Origem.** ✦ Aldeia construída sobre um banco que parou de se mover há sessenta anos.
+
+**Economia.** Extração de areia, olaria e pesca de fundo.
+
+**Cultura.** Gente que mora sobre areia e sabe que o rio pode retomar o terreno em qualquer cheia.
+
+**Arquitetura.** Casas baixas sobre pilares de tijolo, com montes de areia peneirada entre elas e um
+forno de olaria queimando na ponta do banco.
+
+**Relação com o reino.** Fornece areia para argamassa e para o vidro de Salar.
+
+**Gente daqui.** ✦ **Areeiro Cabo Ilm**, irmão da balizeira.
+
+**Gente**
+
+- **Cabo Ilm** *(Areeiro)*
+  *Aparência:* Quarenta e cinco anos, corpo seco e pele avermelhada, cabelo raspado por causa da
+    areia, pás nas mãos e um par de olhos que estão sempre medindo o nível da água.
+  *Jeito:* Para de trabalhar no limite acordado mesmo com comprador esperando e pagando.
+  *O que faz:* Extrai a areia da ilha e mede o volume retirado todo mês.
+  *Gancho:* O banco começou a se mover de novo neste ano, e ele ainda não contou à aldeia.
+
+**Arredores**
+
+- **Bancos Estáveis** *(Recurso, Relevante)*: ✦ Banco de areia que a corrente parou de mover, de
+  onde se extrai areia com limite acordado: tirar demais afina a ilha.
+  *Distância:* Nas pontas da ilha, dez minutos
+  *Quem responde:* ✦ **Cabo Ilm**, areeiro.
+
+#### Remanso · *Vila*
+
+**Região.** Curva larga do rio, água parada
+
+**População.** ~380
+
+**Origem.** ✦ Fundada num remanso onde a barcaça pode fundear sem corrente.
+
+**Economia.** Fundeadouro de espera, conserto e comércio de espera.
+
+**Cultura.** Vila calma num rio corrido, o que atrai quem quer descansar e quem quer se esconder.
+
+**Arquitetura.** Um fundeadouro de água parada com pontões flutuantes ligados à margem, e uma vila
+de tábua construída sobre os próprios pontões.
+
+**Relação com o reino.** É o único ponto do rio onde se para sem amarrar.
+
+**Gente daqui.** ✦ **Fundeadora Vita Renne**, prima da construtora.
+
+**Gente**
+
+- **Vita Renne** *(Fundeadora)*
+  *Aparência:* Trinta e três anos, cabelo louro escuro sempre solto, corpo forte, sorriso fácil e
+    uma tatuagem de anzol atrás da orelha esquerda.
+  *Jeito:* Recebe todo mundo bem e lembra de tudo que ouviu.
+  *O que faz:* Administra o fundeadouro e sabe quem passa a noite no rio e com quem.
+  *Gancho:* Viu a mesma barcaça sem marca fundeada três noites em três meses, sempre na lua nova.
+
+**Núcleo**
+
+- **Fundeadouro do Remanso** *(Porto, Relevante)*: ✦ Trecho de água parada com fundo bom de
+  ancoragem, onde barcaça passa a noite sem amarração. É o único do rio inteiro.
+  *Quem responde:* ✦ **Vita Renne**, fundeadora.
+
+#### Barranco · *Aldeia*
+
+**Região.** Barranca alta, margem oposta
+
+**População.** ~150
+
+**Origem.** ✦ Aldeia no barranco de onde se avista o rio por léguas.
+
+**Economia.** Vigia de cheia, olaria de barranco e pesca de anzol.
+
+**Cultura.** Gente que passa o dia olhando o rio e prevê cheia pela cor da água.
+
+**Arquitetura.** Casas de tijolo aparente no alto da barranca, escadas talhadas descendo até a água
+e um mastro de aviso de cheia no ponto mais alto.
+
+**Relação com o reino.** Avisa a capital e a Escada com meio dia de antecedência.
+
+**Gente daqui.** ✦ **Vigia de cheia Nio Junco**, primo da cesteira.
+
+**Gente**
+
+- **Nio Junco** *(Vigia de cheia)*
+  *Aparência:* Sessenta anos, magro, olhos claros muito atentos, veste sempre a mesma camisa
+    desbotada e carrega um bastão graduado que usa para medir e para andar.
+  *Jeito:* Fala do rio como quem fala de um parente difícil.
+  *O que faz:* Lê o nível e a cor da água e avisa a capital sobre cheia.
+  *Gancho:* A cor da água mudou no ano passado e ele não tem palavra para descrever a mudança.
+
+**Núcleo**
+
+- **Posto de Cheia** *(Posto de guarda, Importante)*: ✦ Um poste graduado fincado na barranca, lido
+  três vezes ao dia. Quando a água passa da marca vermelha, a aldeia toca o sino e a Escada fecha.
+  *Quem responde:* ✦ **Nio Junco**, vigia de cheia.
+
+#### Cesto · *Aldeia*
+
+**Região.** Braço morto, acima de Junco
+
+**População.** ~90
+
+**Origem.** ✦ Segunda aldeia do braço morto, formada por famílias que saíram de Junco.
+
+**Economia.** Cestaria fina, esteira e armadilha de pesca de junco.
+
+**Cultura.** Trançam em roda e cantam para marcar o ritmo.
+
+**Arquitetura.** Casas de junco trançado sobre estrado, com galpões de cestaria abertos e armadilhas
+de pesca de todos os tamanhos penduradas nos beirais.
+
+**Relação com o reino.** Faz o cesto de carga que sobe e desce o rio.
+
+**Gente daqui.** **Cesteira-mor Vitória Junco**.
+
+**Gente**
+
+- **Vitória Junco** *(Cesteira-mor)*
+  *Aparência:* Cinquenta e cinco anos, mãos calejadas e velozes, cabelo preto com fios brancos preso
+    em coque, colar de contas de junco seco e um jeito de olhar de baixo para cima que desarma.
+  *Jeito:* Tranca sem olhar e olha nos olhos enquanto conversa.
+  *O que faz:* Comanda a cestaria das duas aldeias do braço morto.
+  *Gancho:* Conhece o braço morto melhor que qualquer piloto conhece o rio, e a Casa dos Pilotos
+    nunca a consultou.
+
+**Núcleo**
+
+- **Roda de Trança** *(Ofício, Relevante)*: ✦ Alpendre onde a aldeia tranca em roda, com o junco de
+  molho em tanques ao lado. Um cesto de carga sai em meio dia e dura cinco anos.
+  *Quem responde:* **Vitória Junco**, cesteira-mor.
+
+#### Comporta Quatro · *Aldeia*
+
+**Região.** Quarto degrau da Escada
+
+**População.** ~250
+
+**Origem.** ✦ Aldeia da última comporta, onde a barcaça termina a subida.
+
+**Economia.** Operação de comporta, descanso de tripulação e comércio de chegada.
+
+**Cultura.** Vila do fim da subida, onde a tripulação comemora com meio dia de atraso acumulado.
+
+**Arquitetura.** Uma eclusa de pedra com casa de operação em cima do próprio muro, alojamentos de
+tripulação em fila e uma taverna colada na comporta.
+
+**Relação com o reino.** Fecha a Escada e libera o rio de cima.
+
+**Gente daqui.** **Comporteira Sara Ilm**.
+
+**Gente**
+
+- **Sara Ilm** *(Comporteira)*
+  *Aparência:* Trinta e sete anos, robusta, cabelo castanho curto encharcado o tempo todo, cicatriz
+    de corrente no ombro direito e uma voz que corta o barulho da água.
+  *Jeito:* Grita a ordem da fila e não repete duas vezes.
+  *O que faz:* Opera o pior desnível da Escada e regula, de fato, o comércio de Meia Escada.
+  *Gancho:* Adiantou a fila de uma barcaça uma vez, há dez anos, e nunca disse por quê.
+
+**Núcleo**
+
+- **Última Comporta** *(Obra, Importante)*: ✦ A comporta do quarto degrau, com o maior desnível dos
+  quatro. Subir por ela leva o dobro do tempo das outras e é onde a fila realmente se forma.
+  *Quem responde:* **Sara Ilm**, comporteira.
+
+#### Sirga · *Aldeia*
+
+**Região.** Margem, ao longo do caminho de sirga
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia dos sirgadores, que puxam barcaça da margem quando não há vento.
+
+**Economia.** Sirga de barcaça, criação de boi de tração e conserto de cabo.
+
+**Cultura.** Trabalho de ombro e corda, feito por gente e por boi na mesma cadência.
+
+**Arquitetura.** Um caminho de sirga calçado ao longo da margem, com currais de boi de tração a cada
+meia légua e casas de sirgador viradas para o rio.
+
+**Relação com o reino.** Sem sirga, a barcaça carregada não sobe trecho de correnteza.
+
+**Gente daqui.** **Sirgador-mor Bruno Cav**, o armazenista das Duas Águas.
+
+**Gente**
+
+- **Bruno Cav** *(Sirgador-mor)*
+  *Aparência:* Quarenta e oito anos, tronco enorme, pernas arqueadas de puxar corda a vida toda,
+    careca queimada de sol e uma corda fina amarrada no pulso, por superstição.
+  *Jeito:* Puxa junto com a equipe mesmo sendo o chefe, e considera isso óbvio.
+  *O que faz:* Comanda a sirga e o armazém de transbordo.
+  *Gancho:* Sabe de cor o peso de cada carga que passou em vinte anos, e nota quando um manifesto
+    mente.
+
+**Arredores**
+
+- **Caminho de Sirga** *(Obra, Relevante)*: ✦ Caminho de terra batida por onde bois e homens puxam a
+  barcaça contra a correnteza nos trechos sem vento.
+  *Distância:* Ao longo da margem, léguas de extensão
+  *Quem responde:* **Bruno Cav**, sirgador-mor.
+
+#### Várzea · *Aldeia*
+
+**Região.** Ilha fluvial abaixo da capital
+
+**População.** ~140
+
+**Origem.** ✦ Ilha ocupada por famílias que cultivam a terra fértil deixada pela cheia.
+
+**Economia.** Cultivo de várzea, melancia e fumo de rio.
+
+**Cultura.** Aldeia que planta no que a cheia deixa e desmonta o que a cheia leva.
+
+**Arquitetura.** Casas sobre aterro na ilha, com estufas de fumo e roças que somem na cheia e voltam
+na vazante, reconstruídas todo ano sem reclamação.
+
+**Relação com o reino.** Abastece a capital de fruta e verdura.
+
+**Gente daqui.** ✦ **Lavradora Ada Ilm**, prima da balizeira.
+
+**Gente**
+
+- **Ada Ilm** *(Lavradora de várzea)*
+  *Aparência:* Quarenta anos, descalça sempre, saia arregaçada e amarrada no joelho, pele escura,
+    cabelo trançado com fita vermelha e um facão que ela usa com delicadeza surpreendente.
+  *Jeito:* Planta olhando a marca da cheia anterior e nunca erra a data de colher.
+  *O que faz:* Cultiva a várzea que alimenta a capital de fruta e verdura.
+  *Gancho:* A marca da última cheia ficou dois palmos acima da anterior, e ela mudou o calendário de
+    plantio sem avisar ninguém.
+
+**Arredores**
+
+- **Várzea de Cultivo** *(Recurso, Relevante)*: ✦ Terra deixada pela cheia, adubada de graça uma vez
+  por ano, onde se planta melancia, abóbora e fumo. A colheita corre contra o calendário da próxima
+  cheia.
+  *Distância:* Cobre a ilha inteira
+  *Quem responde:* ✦ **Ada Ilm**, lavradora.
+
+#### Pilotagem · *Distrito*
+
+**Região.** Junto à Casa dos Pilotos, na capital
+
+**População.** ~600
+
+**Origem.** ✦ Bairro das famílias de piloto, hereditário há gerações.
+
+**Economia.** Pilotagem, ensino de carta de bancos e memorização de rio.
+
+**Cultura.** Bairro fechado onde o ofício se herda e forasteiro não entra na profissão.
+
+**Arquitetura.** Um quarteirão de casas de piloto com terraços virados para o rio, e uma sala de
+cartas de bancos com o traçado do rio pintado no chão em escala.
+
+**Relação com o reino.** Guarda o conhecimento que faz o rio navegável.
+
+**Gente daqui.** **Piloto-mor Ivo Renne**, quarta geração.
+
+**Gente**
+
+- **Ivo Renne** *(Piloto-mor)*
+  *Aparência:* Sessenta e dois anos, rosto largo e queimado, olhos apertados de tanto mirar o brilho
+    da água, mãos enormes e uma túnica azul da guilda que ele usa até para dormir, segundo a
+    família.
+  *Jeito:* Reconhece o trecho de rio pelo som da água no casco, de olhos fechados, e faz
+    demonstração quando duvidam.
+  *O que faz:* Comanda a Casa dos Pilotos e detém a memória viva dos bancos de areia.
+  *Gancho:* A cheia deste ano mudou o leito de um jeito que nenhuma carta antiga previa, e três
+    pilotos velhos discordam sobre o que fazer.
+
+**Núcleo**
+
+- **Sala das Cartas** *(Arquivo, Especial)*: ✦ Onde as cartas de banco de areia são desenhadas e
+  destruídas a cada cheia. Nenhuma cópia sai da casa, e o aprendizado é por memorização, nunca por
+  leitura.
+  *Quem responde:* **Ivo Renne**, piloto-mor.
+
+#### Peixe Seco · *Aldeia*
+
+**Região.** Margem ensolarada, abaixo do delta
+
+**População.** ~120
+
+**Origem.** ✦ Aldeia que seca peixe ao sol, técnica trazida do interior.
+
+**Economia.** Secagem de peixe de rio, farinha de peixe e comércio com Kahayopan.
+
+**Cultura.** Cheira a peixe seco de longe e a aldeia jura que não sente.
+
+**Arquitetura.** Varais de peixe cobrindo toda a margem ensolarada, galpões de farinha de peixe
+atrás deles e casas afastadas por causa do cheiro.
+
+**Relação com o reino.** Fornece proteína barata ao rio inteiro.
+
+**Gente daqui.** ✦ **Secadora Nita Cav**, prima do sirgador-mor.
+
+**Gente**
+
+- **Nita Cav** *(Secadora de peixe)*
+  *Aparência:* Cinquenta e dois anos, pequena e rápida, lenço amarrado cobrindo o cabelo, mãos
+    permanentemente cheirando a peixe e um riso alto que se ouve do outro lado do rio.
+  *Jeito:* Fala mal de todo mundo com afeto genuíno.
+  *O que faz:* Seca e vende o peixe que alimenta as tripulações do rio.
+  *Gancho:* Troca produto com Kahayopan por fora do registro e conhece canais do mangue que os mapas
+    não têm.
+
+**Núcleo**
+
+- **Varais de Sol** *(Ofício, Comum)*: ✦ Varais abertos onde o peixe seca ao sol direto, diferente
+  da defumação de Boca de Rio. O produto é mais duro, mais barato e viaja mais longe.
+  *Quem responde:* ✦ **Nita Cav**, secadora.
+
+#### Roldana · *Aldeia*
+
+**Região.** Junto às Comportas do Meio
+
+**População.** ~100
+
+**Origem.** ✦ Aldeia das quatro famílias que sabem consertar o mecanismo da Escada.
+
+**Economia.** Manutenção de comporta, fundição de peça e segredo de ofício.
+
+**Cultura.** Cem pessoas que detêm um conhecimento que não está escrito em lugar nenhum.
+
+**Arquitetura.** Oficinas de fundição pequenas e fechadas, com pátios murados, e casas onde o ofício
+é passado de pai para filho e a porta fica trancada.
+
+**Relação com o reino.** Se as quatro famílias sumirem, ninguém em Aedros conserta a Escada de
+Águas.
+
+**Gente daqui.** **Mestre de roldana Aro Ilm**.
+
+**Gente**
+
+- **Aro Ilm** *(Mestre de roldana)*
+  *Aparência:* Setenta anos, mãos deformadas mas firmes, um olho embaçado, avental de couro rígido
+    de graxa e um cachimbo apagado permanentemente no canto da boca.
+  *Jeito:* Responde a pergunta técnica com outra pergunta técnica, para testar quem pergunta.
+  *O que faz:* Conserta o mecanismo das comportas, junto com mais três famílias.
+  *Gancho:* A corte já mandou escribas de Zigwa registrarem o método duas vezes, e nas duas ele os
+    expulsou.
+
+**Núcleo**
+
+- **Oficina das Engrenagens** *(Oficina, Especial)*: ✦ Onde se forjam e ajustam roldana,
+  cremalheira, corrente e viga de contrapeso das quatro comportas. Nada é desenhado; tudo é ensinado
+  de pai para filho.
+  *Quem responde:* **Aro Ilm**, mestre de roldana.
+  *Segredo:* ✦ Se as quatro famílias sumissem, ninguém em Aedros saberia consertar a Escada de
+    Águas.
+
+#### Ermida do Rio · *Santuário*
+
+**Região.** Ilhota consagrada, acima da capital
+
+**População.** ~30
+
+**Origem.** ✦ Ermida de Kyrion na forma fluvial, mantida por irmãos que também são barqueiros.
+
+**Economia.** Culto, bênção de barcaça e resgate de afogado.
+
+**Cultura.** Trinta irmãos que rezam pedindo cheia na medida, nem seca nem enxurrada.
+
+**Arquitetura.** Uma ermida de pedra numa ilhota, com escadaria que a maré do rio cobre e descobre,
+e um sino que se toca quando um corpo é recolhido.
+
+**Relação com o reino.** É onde se pede pelo rio e onde os afogados são velados.
+
+**Gente daqui.** **Sacerdotisa Vira Loam**, que também é barqueira.
+
+**Gente**
+
+- **Vira Loam** *(Sacerdotisa e barqueira)*
+  *Aparência:* Quarenta e quatro anos, alta e ossuda, cabeça raspada, túnica cinza de barqueiro e
+    pés descalços permanentemente sujos de barro do rio.
+  *Jeito:* Celebra com os pés na água e não aceita rito em terra seca.
+  *O que faz:* Preside a ermida e resgata afogado quando é chamada, o que é frequente.
+  *Gancho:* Recebeu para velar três corpos que não se afogaram no rio, e sabe disso porque estavam
+    salgados.
+
+**Núcleo**
+
+- **Altar da Areia** *(Templo de Kyrion, Relevante)*: ✦ Altar onde a oferenda é um punhado de areia
+  devolvido à água, no lugar exato de onde foi tirado. Quem tira areia do rio e não devolve, dizem
+  os irmãos, dá azar à própria barcaça.
+  *Quem responde:* **Vira Loam**, sacerdotisa.
+
+#### Ponte de Corda · *Aldeia*
+
+**Região.** Estreito do rio, acima da Escada
+
+**População.** ~95
+
+**Origem.** ✦ Aldeia que mantém a única travessia de pedestre do alto rio.
+
+**Economia.** Pedágio de travessia, corda e conserto de tábua.
+
+**Cultura.** Noventa e cinco pessoas cuja obrigação coletiva é que a ponte não caia, o que nunca
+aconteceu em oitenta anos.
+
+**Arquitetura.** Uma ponte suspensa de corda e tábua sobre o estreito, com torres de amarração de
+madeira nas duas margens e casas de pedágio coladas nelas.
+
+**Relação com o reino.** É a única ligação entre as duas margens do alto rio sem barco.
+
+**Gente daqui.** ✦ **Cordeiro-mor Ivo Junco**, primo da cesteira.
+
+**Gente**
+
+- **Ivo Junco** *(Cordeiro-mor)*
+  *Aparência:* Trinta e oito anos, magro e ágil, pés descalços e calejados, cabelo preto amarrado
+    com tira de couro, e uma corda fina enrolada no ombro que nunca sai dali.
+  *Jeito:* Atravessa a ponte correndo para provar que é segura, sempre que alguém hesita.
+  *O que faz:* Mantém e inspeciona a ponte de corda, trocando os cabos por rodízio anual.
+  *Gancho:* Ele achou um cabo cortado, não gasto, no ano passado, e substituiu sem falar com
+    ninguém.
+
+**Núcleo**
+
+- **A Ponte de Corda** *(Ponte, Relevante)*: ✦ Uma ponte suspensa de corda e tábua, de sessenta
+  metros, que balança e nunca cedeu em oitenta anos. Passa uma pessoa de cada vez, e carga vai nas
+  costas.
+  *Quem responde:* ✦ **Ivo Junco**, cordeiro-mor.
+
 #### Estradas e rotas
 
 - **Escada de Águas** *(Via fluvial)*: A obra que define o reino: quatro degraus de pedra de
@@ -3576,6 +13578,15 @@ conhece o braço morto melhor que qualquer piloto conhece o rio.
   *Liga:* Pótamis à aldeia de Junco
   *Perigo:* Moderado: bancos de areia móveis, e a Casa dos Pilotos se recusa a cartografar o braço
     morto por considerá-lo trabalho perdido.
+- **Barra de Pótamis** *(Via marítima)*: ✦ Só se atravessa em maré cheia e com prático a bordo.
+  Navio que erra a janela espera doze horas fundeado, e é dessa espera que Foz Larga vive.
+  *Liga:* O mar aberto ao rio, por Foz Larga
+  *Perigo:* Alto sem prático. A barra tem banco móvel e já engoliu navio carregado.
+- **Canal Balizado** *(Via fluvial)*: ✦ Dezoito balizas acesas todas as noites marcam o canal
+  navegável entre os bancos de areia. É a obra de sinalização mais antiga do continente e é mantida
+  por uma aldeia de cento e trinta pessoas.
+  *Liga:* Foz Larga à capital e à Escada de Águas, passando pela Ilha do Meio-Rio
+  *Perigo:* Baixo com as balizas acesas, alto sem elas, o que aconteceu duas vezes em cem anos.
 
 **Ganchos em aberto**
 
@@ -3614,10 +13625,30 @@ alcança.
 
 **Gente daqui.** **Nerea Calis**, sacerdotisa-mor; **Odiel Vant**, mestre de timoneiros.
 
+**Gente**
+
+- **Nerea Calis** *(Sacerdotisa-mor de Kyrion)*
+  *Aparência:* Cinquenta e cinco anos, alta e serena, pele curtida de sal, cabelo grisalho solto até
+    o meio das costas, túnica azul-esverdeada que arrasta na água do átrio duas vezes por dia e pés
+    sempre descalços e sempre molhados.
+  *Jeito:* Interrompe qualquer conversa quando a maré vira, e retoma exatamente na palavra em que
+    parou.
+  *O que faz:* Conduz o maior templo do continente, construído para que a maré entre e saia do
+    átrio, e é ela quem declara quando uma rota nova recebe bênção.
+  *Gancho:* A maré entrou fora de hora três vezes este ano, e ela não registrou nenhuma.
+- **Odiel Vant** *(Mestre de timoneiros)*
+  *Aparência:* Sessenta e um anos, robusto e de barba branca curta, uma perna que ele arrasta desde
+    um naufrágio, casaco azul-escuro de bom pano com botões de osso e um compasso de latão que ele
+    abre e fecha enquanto pensa.
+  *Jeito:* Pergunta ao timoneiro o que ele faria, e reprova quem responde rápido demais.
+  *O que faz:* Forma os timoneiros de longo curso de Thalassa, o que significa que quase todo navio
+    que abre rota nova em Aedros tem um aluno dele ao leme.
+  *Gancho:* Um aluno dele voltou sozinho de uma rota nova e não quis dizer para onde ela ia.
+
 **Núcleo**
 
-- **Templo da Maré** *(Templo de Kyrion)*: O maior do continente, construído de forma que a maré
-  entra e sai do átrio duas vezes por dia.
+- **Templo da Maré** *(Templo de Kyrion, Importante)*: O maior do continente, construído de forma
+  que a maré entra e sai do átrio duas vezes por dia.
   *Quem responde:* ✦ **Sacerdotisa-mor Nerea Calis**, que preside descalça, com água pela canela.
 - **Rol das Rotas** *(Arquivo, Importante)*: Registro de toda rota aberta desde a fundação, com o
   nome de quem a abriu, e que serve também de memorial dos afogados. ✦ Abrir rota nova é o maior
@@ -3706,6 +13737,27 @@ mar aberto.
 **Gente daqui.** ✦ **Vigia-mor Beto Sarn**, que reconhece navio pelo perfil da vela a três léguas;
 **Sorel Mai** manda buscar aqui os corpos que a corrente traz.
 
+**Gente**
+
+- **Beto Sarn** *(Vigia-mor)*
+  *Aparência:* Quarenta e seis anos, magro e de olhos claros permanentemente semicerrados, pele
+    descascada de sol e sal, casaco azul-escuro de vigia e uma luneta apoiada num tripé fixo que ele
+    nunca desmonta.
+  *Jeito:* Anuncia o navio pelo perfil da vela antes que a bandeira seja visível.
+  *O que faz:* Reconhece navio a três léguas e cobra a taxa que Thalassa paga de bom grado para
+    saber quem está chegando antes de chegar.
+  *Gancho:* Ele avistou três vezes o mesmo casco de guerra sem bandeira e registrou apenas a
+    primeira. ✦
+- **Sorel Mai** *(Chefe de salvamento)*
+  *Aparência:* Cinquenta e dois anos, robusta e de mãos calejadas de remo, cabelo grisalho preso em
+    coque baixo, casaco de oleado preto e uma corda de resgate com boia de cortiça enrolada ao
+    ombro.
+  *Jeito:* Manda buscar corpo antes de perguntar de quem é.
+  *O que faz:* Comanda o salvamento da ponta e recolhe os corpos que a corrente traz para a enseada,
+    trabalho que a cidade prefere não olhar.
+  *Gancho:* A corrente trouxe, três vezes este ano, gente que não embarcou em porto nenhum do
+    continente.
+
 **Núcleo**
 
 - **Torre de Vigia** *(Posto de guarda, Importante)*: ✦ Torre de pedra baixa e larga, feita para não
@@ -3750,6 +13802,18 @@ cidade ri.
 **Gente daqui.** ✦ **Mariscadeira Onda Calis**, parenta distante da sacerdotisa e que nunca pôs os
 pés no Templo da Maré.
 
+**Gente**
+
+- **Onda Calis, a Mariscadeira** *(Mariscadeira-mor)*
+  *Aparência:* Quarenta e quatro anos, magra e de pele curtida, cabelo preto grisalho preso com um
+    pano, saia amarrada na cintura, joelhos cheios de cicatriz de rocha e um facão curto de soltar
+    marisco preso na perna.
+  *Jeito:* Fala da maré como quem fala de uma vizinha inconveniente.
+  *O que faz:* Parenta distante da sacerdotisa-mor, colhe marisco, sal de maré e a alga que se come
+    e engrossa tinta; nunca pôs os pés no Templo da Maré.
+  *Gancho:* A alga cresceu fora de época este ano, e a prima do Alto da Tábua já tinha previsto
+    isso.
+
 **Núcleo**
 
 - **Tanques de Alga** *(Recurso, Comum)*: ✦ Poças de maré adaptadas onde se cultiva a alga que a
@@ -3775,6 +13839,660 @@ pés no Templo da Maré.
   *Quem responde:* ✦ **Velha Bina**, que trabalha os tabuleiros desde os nove anos e hoje tem
     oitenta e dois.
 
+#### Enseada das Quilhas · *Vila*
+
+**Região.** Sul da baía, atrás do promontório
+
+**População.** ~750
+
+**Origem.** ✦ Fundada por famílias de armadores que precisavam de água abrigada para invernar a
+frota.
+
+**Economia.** ✦ Invernagem de navio, calafate e a fabricação de cabo de âncora.
+
+**Cultura.** ✦ Vila que trabalha no inverno e descansa no verão, ao contrário do resto do reino.
+Casamento em Enseada das Quilhas se marca em julho.
+
+**Arquitetura.** Galpões abertos para o mar, com navios inteiros abrigados dentro no inverno.
+
+**Relação com o reino.** ✦ Guarda a frota de Thalassa seis meses por ano, o que a torna
+estrategicamente intocável.
+
+**Gente daqui.** ✦ **Calafate-mor Teo Vant**, irmão do mestre de timoneiros, que veda casco com
+estopa e breu de Val do Cedro.
+
+**Gente**
+
+- **Teo Vant** *(Calafate-mor)*
+  *Aparência:* Cinquenta e cinco anos, atarracado e de mãos pretas de breu, cabelo grisalho rente,
+    avental de couro rígido de tanto piche e um ferro de calafate que ele apoia no ombro como quem
+    apoia uma arma.
+  *Jeito:* Bate no casco com o punho e diz onde está a fresta.
+  *O que faz:* Irmão do mestre de timoneiros, veda casco com estopa e breu de Val do Cedro e
+    responde pela invernagem dos navios de longo curso.
+  *Gancho:* Ele calafetou, sem registrar, um casco que entrou de noite e saiu antes do amanhecer.
+
+**Núcleo**
+
+- **Galpões de Invernagem** *(Estaleiro, Importante)*: ✦ Galpões abertos para o mar onde os navios
+  de Thalassa passam o inverno inteiro, abrigados do vento que arrebentaria o casco. Ver um galpão
+  desses aberto, com um navio inteiro dentro, é a imagem que a vila vende para quem visita.
+  *Quem responde:* ✦ **Calafate-mor Teo Vant**, irmão do mestre de timoneiros, que distribui os
+    galpões por sorteio e não por dinheiro.
+  *Oferta:* Invernagem 40 po pela temporada; calafetagem 20 po; substituição de cabo de âncora 15
+    po.
+- **Cordoaria de Âncora** *(Ofício, Relevante)*: ✦ Onde se trança o cabo de âncora, grosso como um
+  braço, num galpão comprido de duzentos passos porque o cabo é trançado inteiro, sem emenda. Emenda
+  em cabo de âncora é considerada crime moral na vila.
+  *Quem responde:* ✦ **Cordoeira Sina Vant**, filha do calafate, que percorre os duzentos passos
+    umas quarenta vezes por cabo.
+  *Oferta:* Cabo de âncora 30 po; cabo de amarração 8 po.
+
+**Arredores**
+
+- **Praia de Carena** *(Local natural, Comum)*: ✦ Praia de inclinação suave onde os cascos são
+  deitados na maré baixa para limpeza de fundo. Trabalha-se com a água na canela e um relógio na
+  cabeça: quando a maré vira, acabou o expediente, com serviço pronto ou não.
+  *Distância:* Quinze minutos a pé, do outro lado da enseada
+  *Quem responde:* ✦ **Teo Vant**, que marca as carenagens pela tábua do Alto e nunca marca duas no
+    mesmo dia.
+
+#### Alto da Tábua · *Aldeia*
+
+**Região.** Colina sobre a cidade
+
+**População.** ~140
+
+**Origem.** ✦ Cresceu em volta da oficina onde se calcula e se entalha a tábua de marés do reino.
+
+**Economia.** ✦ Cálculo e entalhe de tábuas de maré, vendidas a todo o eixo portuário.
+
+**Cultura.** ✦ Aldeia de gente que sabe a hora da maré de cor por três anos à frente e acha isso
+normal. Vive de números e de paciência.
+
+**Arquitetura.** Casas pequenas em volta de uma oficina grande com o teto aberto para observação.
+
+**Relação com o reino.** ✦ Casamento, rito e comércio de Thalassa são marcados pela tábua que sai
+daqui.
+
+**Gente daqui.** ✦ **Mestra de marés Onda Calis**, prima da mariscadeira de Ilha Rasa, que calcula
+três anos à frente e nunca errou um dia.
+
+**Gente**
+
+- **Onda Calis, a Mestra de Marés** *(Mestra de marés)*
+  *Aparência:* Cinquenta e um anos, alta e de postura reta, cabelo grisalho preso em coque, óculos
+    de leitura numa corrente, casaco azul-escuro de bom pano e uma tábua de maré entalhada que ela
+    apoia na mesa como quem apoia lei.
+  *Jeito:* Responde qualquer pergunta de hora com a maré correspondente, mesmo em terra firme.
+  *O que faz:* Prima da mariscadeira, calcula e entalha as tábuas de maré vendidas a todo o eixo
+    portuário, três anos à frente, e nunca errou um dia.
+  *Gancho:* Os cálculos dela para o ano que vem não fecham, e ela refez tudo três vezes.
+
+**Núcleo**
+
+- **Oficina das Marés** *(Instituição, Especial)*: ✦ Onde se calcula e se entalha a tábua de marés
+  que rege a vida do reino: casamento, rito, saída de frota e carenagem. Os cálculos vão três anos à
+  frente, são conferidos por três pessoas e entalhados em madeira, nunca escritos em papel.
+  *Quem responde:* ✦ **Mestra de marés Onda Calis**, prima da mariscadeira, que nunca errou um dia e
+    treina a sucessora desde os sete anos dela.
+  *Oferta:* Tábua de maré de um ano 5 po; tábua de três anos 12 po; consulta avulsa, cortesia.
+  *Segredo:* ✦ Há uma discrepância de vinte minutos acumulada nos últimos quarenta anos que ela
+    conhece, corrige à mão e nunca explicou.
+
+**Arredores**
+
+- **Terraço de Observação** *(Marco, Comum)*: ✦ De onde se observa a entrada da baía e se cronometra
+  a maré real contra a calculada. É também o melhor ponto de vista do reino, e a cidade sobe até
+  aqui em dia de frota chegando.
+  *Distância:* Cinco minutos acima da oficina
+  *Quem responde:* ✦ **Onda Calis**, que cronometra toda maré cheia com uma ampulheta de areia de
+    Ilha do Meio-Rio.
+- **Escada dos Trezentos e Sessenta** *(Obra, Comum)*: ✦ Trezentos e sessenta degraus de pedra
+  ligando a cidade à aldeia. Quem sobe conta, por costume, e a piada de Thalassa é que ninguém nunca
+  chegou ao mesmo número duas vezes.
+  *Distância:* Liga a aldeia à cidade, uma hora
+  *Quem responde:* ✦ **Pedreiro Nolo Calis**, que repõe degrau gasto e jura que são trezentos e
+    sessenta e um.
+
+#### Maré Alta · *Distrito*
+
+**Região.** Anfiteatro sobre a baía, nível superior
+
+**População.** ~3.200
+
+**Origem.** ✦ Bairro das famílias de armador e dos capitães de longo curso.
+
+**Economia.** Armação de frota, seguro marítimo e a compra de rota registrada no Rol.
+
+**Cultura.** Mede-se prestígio por rotas abertas na família, não por dinheiro.
+
+**Arquitetura.** Casarões em anfiteatro sobre a baía, todos com terraço virado para a água, e
+escadarias públicas largas descendo em linha reta até o nível do mar.
+
+**Relação com o reino.** É de onde saem as expedições que abrem rota nova.
+
+**Gente daqui.** ✦ **Armadora Sela Calis**, prima da sacerdotisa-mor.
+
+**Gente**
+
+- **Sela Calis** *(Armadora)*
+  *Aparência:* Cinquenta e dois anos, alta e ereta, pele muito bronzeada, cabelo grisalho curto,
+    argola de ouro numa orelha só e um casaco de lona encerada que ela usa em qualquer clima.
+  *Jeito:* Fala em milhas e em marés, nunca em dias.
+  *O que faz:* Financia expedições de rota nova e tem quatro nomes de família inscritos no Rol das
+    Rotas.
+  *Gancho:* Ela quer financiar uma expedição para uma rota que consta no Rol e não leva a lugar
+    nenhum que exista em mapa atual.
+
+**Núcleo**
+
+- **Casas de Rota** *(Instituição, Importante)*: ✦ Escritórios que financiam expedições de rota
+  nova. Abrir rota é o maior feito possível em Thalassa, e aqui se calcula quanto custa tentar.
+  *Quem responde:* ✦ **Sela Calis**, armadora.
+
+#### Fundo de Baía · *Distrito*
+
+**Região.** Nível inferior, onde a maré alcança
+
+**População.** ~2.400
+
+**Origem.** ✦ Bairro que alaga duas vezes por dia e foi construído para isso.
+
+**Economia.** Comércio de maré, oficina de aparelho e o mercado que abre entre marés.
+
+**Cultura.** Casas com o térreo vazio e a vida no primeiro andar, e ninguém acha isso estranho.
+
+**Arquitetura.** Construções de pedra com o térreo projetado para alagar, portas de madeira dupla e
+um mercado que monta e desmonta entre uma maré e outra.
+
+**Relação com o reino.** É o bairro mais barato e o mais perto do templo.
+
+**Gente daqui.** ✦ **Mestre de bairro Doro Vant**, primo do mestre de timoneiros.
+
+**Gente**
+
+- **Doro Vant** *(Mestre de bairro)*
+  *Aparência:* Quarenta e cinco anos, baixo e atarracado, calça sempre arregaçada até o joelho, pés
+    descalços e uma barba curta encaracolada pelo sal.
+  *Jeito:* Marca tudo pela tábua de marés e ri de quem chega no horário errado.
+  *O que faz:* Organiza o mercado que abre e fecha conforme a água, e resolve as brigas do bairro.
+  *Gancho:* A maré passou da marca do térreo três vezes este ano, coisa que a tábua não previa.
+
+**Núcleo**
+
+- **Mercado entre Marés** *(Mercado, Relevante)*: ✦ Mercado que abre quando a água desce e fecha
+  quando sobe, duas vezes por dia, com barracas desmontáveis e preço que cai perto do fim.
+  *Quem responde:* ✦ **Doro Vant**, mestre de bairro.
+
+#### Rol Novo · *Vila*
+
+**Região.** Encosta a leste do templo
+
+**População.** ~500
+
+**Origem.** ✦ Vila dos escribas e cartógrafos que servem o Rol das Rotas.
+
+**Economia.** Cartografia, cópia de rota e o registro de expedição.
+
+**Cultura.** Gente que desenha o mar e nunca navegou, e é motivo de piada eterna no porto.
+
+**Arquitetura.** Casas de cartógrafo com janelões e mesas de desenho fixas no piso, e um arquivo de
+rotas de paredes duplas contra umidade.
+
+**Relação com o reino.** Mantém o registro que dá sentido a toda a cultura de Thalassa.
+
+**Gente daqui.** ✦ **Cartógrafa Mira Verd**, filha do arquivista de rotas.
+
+**Gente**
+
+- **Mira Verd** *(Cartógrafa)*
+  *Aparência:* Vinte e nove anos, pequena, olhos apertados de trabalho fino, dedos manchados de
+    tinta e uma lupa de Aurora pendurada por um cordão trançado.
+  *Jeito:* Desenha enquanto conversa e não erra nem uma linha nem uma resposta.
+  *O que faz:* Copia e desenha as rotas inscritas no Rol, e treina os aprendizes.
+  *Gancho:* Ela copiou uma rota anterior a 0 EC e o traçado atravessa terra firme em três pontos.
+
+**Núcleo**
+
+- **Mesas de Carta** *(Oficina, Importante)*: ✦ Onde as rotas do Rol são copiadas e desenhadas, com
+  luz do norte e réguas de Prumo. Uma carta leva três meses e é conferida por dois cartógrafos.
+  *Quem responde:* ✦ **Mira Verd**, cartógrafa.
+  *Segredo:* ✦ Há uma rota anterior a 0 EC cujo traçado atravessa terra firme em três pontos.
+
+#### Quebra-Mar · *Vila*
+
+**Região.** Sobre o molhe de pedra da baía
+
+**População.** ~600
+
+**Origem.** ✦ Cresceu sobre e ao redor do molhe construído há duzentos anos.
+
+**Economia.** Manutenção do molhe, pesca de pedra e o socorro na boca da baía.
+
+**Cultura.** Vivem em cima de uma obra e a tratam como parente idoso: com cuidado e sem ilusão.
+
+**Arquitetura.** Casas construídas sobre o próprio molhe de pedra, sem quintal e sem recuo, com
+anéis de amarração cravados nas paredes externas.
+
+**Relação com o reino.** Sem o molhe, a baía não é abrigada e Thalassa não existe.
+
+**Gente daqui.** ✦ **Mestre de molhe Egil Sarn**, primo da mestra de casco de Agnath.
+
+**Gente**
+
+- **Egil Sarn** *(Mestre de molhe)*
+  *Aparência:* Sessenta anos, ombros enormes, mãos como pás, cabelo branco cortado a faca e uma
+    perna que ele arrasta desde uma pedra que cedeu há quinze anos.
+  *Jeito:* Bate na pedra com um martelo e escuta antes de dizer qualquer coisa.
+  *O que faz:* Mantém o molhe que protege a baía, repondo blocos de vinte toneladas.
+  *Gancho:* Ele identificou três blocos que se moveram um palmo no último ano, e a corrente não
+    deveria conseguir movê-los.
+
+**Núcleo**
+
+- **O Molhe** *(Obra, Importante)*: ✦ Molhe de pedra de duzentos anos que torna a baía abrigada.
+  Blocos de vinte toneladas repostos por guindaste de madeira e paciência.
+  *Quem responde:* ✦ **Egil Sarn**, mestre de molhe.
+  *Gancho:* Três blocos se moveram um palmo no último ano, e a corrente não deveria conseguir movê-
+    los. ✦
+
+#### Vela Branca · *Vila*
+
+**Região.** Praia norte, junto ao estaleiro de velas
+
+**População.** ~420
+
+**Origem.** ✦ Vila que cresceu ao redor do galpão de velas.
+
+**Economia.** Corte e costura de vela, remendo e a lona tratada.
+
+**Cultura.** Trabalho de mulheres e de velhos, sentados em fila, cantando para marcar a agulha.
+
+**Arquitetura.** Galpões de corte compridos com piso liso e sem coluna nenhuma, para estender pano
+inteiro, e casas de veleiro com varal de lona no telhado.
+
+**Relação com o reino.** Veste de pano metade do eixo portuário.
+
+**Gente daqui.** **Mestra veleira Ondina Calis**, que não pisa no templo.
+
+**Gente**
+
+- **Ondina Calis** *(Mestra veleira)*
+  *Aparência:* Cinquenta e oito anos, dedos tortos de agulha, óculos redondos que ela empurra com o
+    pulso, avental de lona e um dedal de bronze que nunca sai do polegar.
+  *Jeito:* Não pisa no templo e não explica por quê, e a irmã é a sacerdotisa-mor.
+  *O que faz:* Corta e costura a vela de metade do eixo portuário, com sete pares de mãos por peça
+    grande.
+  *Gancho:* Ela recebeu encomenda de vela escura, sem branqueamento, o que só serve para não ser
+    vista à noite.
+
+**Núcleo**
+
+- **Galpão das Velas** *(Ofício, Relevante)*: ✦ Galpão comprido onde a vela é cortada e costurada no
+  chão, por até dez pessoas de uma vez. Uma vela grande leva três semanas.
+  *Quem responde:* **Ondina Calis**, mestra veleira.
+
+#### Ancoradouro Fundo · *Vila*
+
+**Região.** Boca sul da baía, água funda
+
+**População.** ~700
+
+**Origem.** ✦ Onde os navios de maior calado fundeiam sem entrar na baía.
+
+**Economia.** Fundeio de navio grande, transbordo por barcaça e o abastecimento.
+
+**Cultura.** Vila que atende o que não cabe em lugar nenhum, e cobra por isso.
+
+**Arquitetura.** Cais curto e alto para água funda, com guindastes de mastro em fila e armazéns de
+abastecimento colados à água.
+
+**Relação com o reino.** Recebe o navio grande que a baía não comporta.
+
+**Gente daqui.** ✦ **Fundeador Ovo Vant**, irmão do mestre de bairro.
+
+**Gente**
+
+- **Ovo Vant** *(Fundeador)*
+  *Aparência:* Trinta e três anos, magro e nervoso, cabelo cortado rente, cicatriz de anzol no lábio
+    e um apito de osso pendurado no pescoço que ele usa para chamar barcaça.
+  *Jeito:* Apita em vez de gritar, inclusive em conversa comum.
+  *O que faz:* Organiza o fundeio dos navios de grande calado e o transbordo para dentro da baía.
+  *Gancho:* Um navio de casco de guerra sem bandeira fundeou aqui e recusou transbordo, ficou três
+    dias e saiu vazio.
+
+**Núcleo**
+
+- **Fundeadouro Grande** *(Porto, Relevante)*: ✦ Água funda o bastante para navio de grande calado,
+  fora da baía, com transbordo por barcaça até a cidade.
+  *Quem responde:* ✦ **Ovo Vant**, fundeador.
+
+#### Fio de Prumo · *Aldeia*
+
+**Região.** Costa oeste, junto aos bancos de sonda
+
+**População.** ~180
+
+**Origem.** ✦ Aldeia dos sondadores, que medem a profundidade das rotas de entrada.
+
+**Economia.** Sondagem de fundo, medição de canal e a venda de dados ao Rol.
+
+**Cultura.** Gente que passa o dia baixando chumbo na água e anotando números.
+
+**Arquitetura.** Casas de sondador na costa aberta, com prumos de todos os pesos pendurados nas
+fachadas e um pátio de cordas graduadas esticadas ao sol.
+
+**Relação com o reino.** Fornece os dados que fazem a carta de entrada da baía.
+
+**Gente daqui.** ✦ **Sondador Nilo Verd**, primo da cartógrafa.
+
+**Gente**
+
+- **Nilo Verd** *(Sondador)*
+  *Aparência:* Quarenta anos, queimado de sol num lado só do rosto por trabalhar sempre de perfil ao
+    vento, cabelo ralo, mãos com calo de linha e um chumbo de sonda amarrado ao cinto.
+  *Jeito:* Conta números em voz alta o tempo todo, mesmo fora do trabalho.
+  *O que faz:* Mede a profundidade das rotas de entrada e vende os dados ao Rol das Rotas.
+  *Gancho:* Uma sonda dele bateu em fundo firme onde a carta marca cem braças, e ele repetiu quatro
+    vezes.
+
+**Arredores**
+
+- **Bancos de Sonda** *(Local natural, Relevante)*: ✦ Trecho de fundo irregular onde se treinam e se
+  aferem as sondagens do reino. A carta de entrada da baía é feita aqui, braça por braça.
+  *Distância:* Meia hora de barco
+  *Quem responde:* ✦ **Nilo Verd**, sondador.
+
+#### Casa do Sal · *Aldeia*
+
+**Região.** Praia leste, tabuleiros de evaporação
+
+**População.** ~160
+
+**Origem.** ✦ Salinas de maré abertas para reduzir a dependência do sal de Salar.
+
+**Economia.** Sal grosso de maré, salga de peixe e a conserva.
+
+**Cultura.** Trabalho de sol e pá, com a pele arruinada como marca de ofício.
+
+**Arquitetura.** Tabuleiros de evaporação em xadrez tomando a praia inteira, e casas de pedra baixa
+nas bordas, com telhado plano onde o sal termina de secar.
+
+**Relação com o reino.** Complementa o sal caro que vem do deserto.
+
+**Gente daqui.** ✦ **Salineira Bina Calis**, prima da mariscadeira de Ilha Rasa.
+
+**Gente**
+
+- **Bina Calis** *(Salineira)*
+  *Aparência:* Quarenta e sete anos, pele rachada nas mãos e nos antebraços, chapéu de aba enorme,
+    saia amarrada e uma pá de madeira que ela carrega como se fosse leve.
+  *Jeito:* Prova o sal com a ponta da língua a cada tabuleiro, por hábito.
+  *O que faz:* Produz o sal grosso que reduz a dependência do sal de Salar.
+  *Gancho:* O sal de um tabuleiro saiu amargo neste ano, e ela nunca viu isso em vinte e dois anos.
+
+**Arredores**
+
+- **Tabuleiros de Sal** *(Recurso, Comum)*: ✦ Tabuleiros rasos onde a maré entra e evapora, dando
+  sal grosso e cinzento que não compete com o de Salar e serve muito bem para peixe.
+  *Distância:* Dez minutos pela praia
+  *Quem responde:* ✦ **Bina Calis**, salineira.
+
+#### Ponta de Fora · *Posto*
+
+**Região.** Cabo sul, fora da baía
+
+**População.** ~60
+
+**Origem.** ✦ Posto de vigia que cobre o rumo sul, complementar a Ponta Vaga.
+
+**Economia.** Vigia, sinal de fumaça e o socorro de naufrágio.
+
+**Cultura.** Sessenta pessoas em turnos que se revezam olhando um horizonte vazio.
+
+**Arquitetura.** Um posto de pedra no cabo exposto, com fornalha de sinal de fumaça, abrigo
+semienterrado e um guincho de salvamento voltado para o mar aberto.
+
+**Relação com o reino.** Cobre o ângulo que Ponta Vaga não alcança.
+
+**Gente daqui.** ✦ **Vigia Sorel Mai, o Moço**, sobrinho da guardiã da Casa dos Afogados.
+
+**Gente**
+
+- **Sorel Mai, o Moço** *(Vigia)*
+  *Aparência:* Vinte e quatro anos, alto e desengonçado, cabelo escuro sempre no rosto, capa de lã
+    encharcada de sereno e um caderno de capa de couro amarrado com barbante.
+  *Jeito:* Anota tudo que vê, inclusive o que não interessa a ninguém.
+  *O que faz:* Vigia o rumo sul e sinaliza para a cidade e para Ponta Vaga.
+  *Gancho:* O caderno dele registra quatro passagens de um mesmo navio sem bandeira, sempre em lua
+    nova.
+
+**Núcleo**
+
+- **Vigia do Sul** *(Posto de guarda, Relevante)*: ✦ Posto que cobre o rumo sul, com fogueira de
+  sinal e um caderno de registro que ninguém pediu e que existe há sete anos.
+  *Quem responde:* ✦ **Sorel Mai, o Moço**, vigia.
+
+#### Corda Longa · *Aldeia*
+
+**Região.** Interior, junto ao canhamal
+
+**População.** ~140
+
+**Origem.** ✦ Aldeia que planta cânhamo e tranca corda para a frota.
+
+**Economia.** Cânhamo, corda de amarração e cabo fino.
+
+**Cultura.** Gente de terra num reino de mar, que se sente subestimada com razão.
+
+**Arquitetura.** Uma corredoria de corda de trezentos passos a céu aberto, coberta só em trechos,
+com casas de cordoeiro dispostas ao longo dela.
+
+**Relação com o reino.** Fornece a corda que amarra tudo em Thalassa.
+
+**Gente daqui.** ✦ **Cordoeira Sina Vant**, filha do calafate de Enseada das Quilhas.
+
+**Gente**
+
+- **Sina Vant** *(Cordoeira)*
+  *Aparência:* Trinta e um anos, forte de ombros, cabelo castanho preso em duas tranças, palmas
+    cheias de fibra encravada e um cheiro permanente de cânhamo verde.
+  *Jeito:* Percorre os duzentos passos do galpão umas quarenta vezes por cabo e conta em voz alta.
+  *O que faz:* Tranca cabo de âncora sem emenda, o que na vila é questão de honra.
+  *Gancho:* Ela recusou trançar um cabo de comprimento estranho para um cliente que não quis dizer a
+    finalidade.
+
+**Arredores**
+
+- **Canhamal do Interior** *(Recurso, Comum)*: ✦ Plantação de cânhamo que abastece a cordoaria da
+  baía. Colhe-se duas vezes por ano e a fibra é curtida em tanques de água doce.
+  *Distância:* Quinze minutos, cercando a aldeia
+  *Quem responde:* ✦ **Sina Vant**, cordoeira.
+
+#### Morro do Rol · *Aldeia*
+
+**Região.** Colina atrás do templo
+
+**População.** ~120
+
+**Origem.** ✦ Aldeia dos memorialistas dos afogados, que cuidam da lista do Rol.
+
+**Economia.** Registro funerário, talha de nome e a manutenção do memorial.
+
+**Cultura.** Cento e vinte pessoas que sabem de cor os nomes de três séculos de afogados.
+
+**Arquitetura.** Um memorial de placas de pedra cobrindo a encosta inteira, com casas de talhador na
+base e um caminho de degraus subindo até o alto.
+
+**Relação com o reino.** Guarda a metade triste do Rol das Rotas.
+
+**Gente daqui.** ✦ **Memorialista Damião Verd, o Velho**, pai do arquivista.
+
+**Gente**
+
+- **Damião Verd, o Velho** *(Memorialista)*
+  *Aparência:* Setenta e oito anos, curvado, mãos trêmulas que ficam firmes quando pegam o cinzel,
+    óculos grossos e uma túnica cinza puída nos cotovelos.
+  *Jeito:* Recita nomes em voz baixa enquanto trabalha, e nunca perde o lugar.
+  *O que faz:* Talha os nomes dos afogados no memorial e guarda a lista de três séculos.
+  *Gancho:* Ele talhou quatro nomes este ano de gente que não morreu em naufrágio registrado.
+
+**Núcleo**
+
+- **Memorial dos Afogados** *(Memorial, Importante)*: ✦ Muro comprido com os nomes de três séculos
+  de afogados, talhados um a um. É a outra metade do Rol das Rotas: quem abriu caminho e quem ficou
+  nele.
+  *Quem responde:* ✦ **Damião Verd, o Velho**, memorialista.
+  *Segredo:* ✦ Quatro nomes talhados este ano são de gente que não morreu em naufrágio registrado.
+
+#### Água Doce · *Aldeia*
+
+**Região.** Nascente na encosta oeste
+
+**População.** ~190
+
+**Origem.** ✦ A única fonte de água doce abundante do reino, o que decidiu onde a cidade seria
+construída.
+
+**Economia.** Abastecimento de água, aguada de navio e a lavanderia da cidade.
+
+**Cultura.** Aldeia que controla a água num reino cercado de sal, e sabe o peso disso.
+
+**Arquitetura.** Casas em volta de um reservatório murado, com bicas públicas em cada esquina e
+tanques de lavanderia escalonados na encosta.
+
+**Relação com o reino.** Toda frota que sai faz aguada aqui antes de partir.
+
+**Gente daqui.** ✦ **Aguadeira Onda Vant**, prima do mestre de bairro.
+
+**Gente**
+
+- **Onda Vant** *(Aguadeira)*
+  *Aparência:* Trinta e seis anos, cabelo preto liso preso com um pente de osso, braços fortes de
+    carregar barril, avental molhado e um caneco de metal preso ao cinto por um gancho.
+  *Jeito:* Oferece água a todo mundo que chega, sempre, antes de qualquer conversa.
+  *O que faz:* Controla a aguada dos navios e o abastecimento da cidade.
+  *Gancho:* A nascente diminuiu um dedo desde a primavera, e ela mediu por três meses antes de
+    aceitar que era real.
+
+**Arredores**
+
+- **Nascente da Cidade** *(Recurso, Importante)*: ✦ A única fonte de água doce abundante do reino, e
+  a razão de a cidade estar onde está. Toda frota faz aguada aqui antes de partir.
+  *Distância:* Vinte minutos encosta acima
+  *Quem responde:* ✦ **Onda Vant**, aguadeira.
+  *Gancho:* A vazão caiu um dedo desde a primavera. ✦
+
+#### Casco Fundo · *Aldeia*
+
+**Região.** Praia sul, fora do molhe
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia dos mergulhadores de casco, que trabalham debaixo d'água.
+
+**Economia.** Limpeza de fundo, recuperação de âncora perdida e o mergulho de resgate.
+
+**Cultura.** Gente que prende a respiração por dois minutos e considera isso ofício comum.
+
+**Arquitetura.** Casas de mergulhador na praia exposta, com galpões de âncora recuperada e pesos de
+mergulho empilhados como se fossem lenha.
+
+**Relação com o reino.** Recupera o que a baía engole.
+
+**Gente daqui.** ✦ **Mergulhador Teo Sarn**, primo do mestre de molhe.
+
+**Gente**
+
+- **Teo Sarn** *(Mergulhador de casco)*
+  *Aparência:* Vinte e sete anos, peito enorme e cintura fina, cabelo raspado, olhos permanentemente
+    vermelhos e uma faca curta amarrada na panturrilha.
+  *Jeito:* Fala pouco e respira fundo antes de qualquer frase longa, por hábito.
+  *O que faz:* Limpa fundo de casco e recupera âncora e carga perdida na baía.
+  *Gancho:* Ele viu, no fundo da baía, uma estrutura de pedra que não é do molhe e não consta em
+    registro nenhum.
+
+**Arredores**
+
+- **Fundo da Baía** *(Local misterioso, Especial)*: ✦ Onde os mergulhadores recuperam âncora e
+  carga. ✦ Há, a doze braças, uma estrutura de pedra encaixada que não pertence ao molhe e não
+  consta em registro nenhum do reino.
+  *Distância:* Vinte minutos de barco e um mergulho
+  *Quem responde:* ✦ **Teo Sarn**, mergulhador.
+  *Segredo:* ✦ A pedra é encaixada sem argamassa, na mesma técnica das paredes de Osso Branco, em
+    Haubergeron.
+
+#### Kyrion Menor · *Santuário*
+
+**Região.** Ilhota consagrada na boca da baía
+
+**População.** ~40
+
+**Origem.** ✦ Ermida anterior ao Templo da Maré, mantida por irmãos que recusam a mudança.
+
+**Economia.** Culto antigo, bênção de partida e a guarda dos ritos originais.
+
+**Cultura.** Quarenta irmãos que praticam o rito como era antes de o templo grande existir.
+
+**Arquitetura.** Um templo antigo de pedra escura numa ilhota, de planta muito mais simples que o da
+cidade, com o átrio aberto direto para o mar.
+
+**Relação com o reino.** É o culto velho que o templo novo tolera e não menciona.
+
+**Gente daqui.** ✦ **Sacerdote Bran Oleiro**, ex-timoneiro, que serve nas duas casas.
+
+**Gente**
+
+- **Bran Oleiro** *(Sacerdote)*
+  *Aparência:* Sessenta e cinco anos, rosto de couro, uma tatuagem de âncora desbotada no antebraço,
+    túnica azul curta e pés descalços com dedos deformados de trinta anos de convés.
+  *Jeito:* Celebra com a maré subindo e para de falar quando a água toca os pés.
+  *O que faz:* Mantém o rito original de Kyrion na ermida anterior ao templo grande.
+  *Gancho:* Ele diz que o rito antigo pedia uma coisa a mais, que o templo novo tirou, e não diz o
+    quê.
+
+**Núcleo**
+
+- **Ermida Antiga** *(Templo de Kyrion, Relevante)*: ✦ Ermida anterior ao Templo da Maré, onde o
+  rito é praticado como era antes. O templo grande tolera a existência dela e nunca a menciona.
+  *Quem responde:* **Bran Oleiro**, sacerdote.
+
+#### Cais dos Peregrinos · *Vila*
+
+**Região.** Frente de água ao lado do templo
+
+**População.** ~800
+
+**Origem.** ✦ Vila que recebe os peregrinos de todo o eixo portuário.
+
+**Economia.** Hospedagem, alimentação e a venda de oferenda de barco em miniatura.
+
+**Cultura.** Vila que vive de fé alheia e trata isso como comércio honesto.
+
+**Arquitetura.** Hospedarias de três andares coladas umas nas outras ao longo do cais, com lojinhas
+de oferenda no térreo e sacadas que quase se tocam sobre a rua.
+
+**Relação com o reino.** Recebe os que vêm ver a maré entrar no átrio.
+
+**Gente daqui.** ✦ **Hospedeira Nerea Calis, a Moça**, sobrinha da sacerdotisa-mor.
+
+**Gente**
+
+- **Nerea Calis, a Moça** *(Hospedeira)*
+  *Aparência:* Vinte e cinco anos, cabelo castanho claro trançado com fita azul, rosto redondo e
+    queimado de sol, avental limpo e as mãos sempre cheirando a pão.
+  *Jeito:* Decora o nome de cada peregrino e cumprimenta pelo nome no ano seguinte.
+  *O que faz:* Hospeda e alimenta os peregrinos que vêm ver a maré entrar no templo.
+  *Gancho:* Ela guarda a lista dos que vieram e nota que a mesma pessoa vem quatro vezes por ano, o
+    que não é peregrinação.
+
+**Núcleo**
+
+- **Cais de Oferendas** *(Mercado, Comum)*: ✦ Onde se vendem os barcos de miniatura, as flores e as
+  pérolas que os peregrinos lançam à água. Um barquinho custa 5 pb e leva o nome de quem oferece.
+  *Quem responde:* ✦ **Nerea Calis, a Moça**, hospedeira.
+
 #### Estradas e rotas
 
 - **Rota das Marés** *(Rota marítima)*: ✦ A saída da baía só é segura em duas janelas de maré por
@@ -3788,6 +14506,17 @@ pés no Templo da Maré.
   *Liga:* Thalassa à Ilha Rasa
   *Perigo:* Baixo no verão, moderado no inverno, quando já houve atraso de quinze dias e a aldeia
     comeu o que tinha.
+- **Contorno do Promontório** *(Rota costeira)*: ✦ Duas horas de barco contornando o promontório, ou
+  meia jornada a pé por cima dele. No inverno, quando a frota inteira se recolhe, o contorno vira um
+  desfile de navios entrando um atrás do outro.
+  *Liga:* Thalassa à Enseada das Quilhas
+  *Perigo:* Baixo por dentro da baía, e o trecho externo do promontório é onde se aprende a
+    respeitar vento de través.
+- **Subida da Tábua** *(Trilha)*: ✦ Uma hora de escada de pedra subindo a colina, com trezentos e
+  sessenta degraus contados. Quem sobe buscar tábua nova conta os degraus no caminho, por costume, e
+  o número virou piada da cidade.
+  *Liga:* Thalassa a Alto da Tábua
+  *Perigo:* Nenhum além do fôlego.
 
 **Ganchos em aberto**
 
@@ -3825,14 +14554,26 @@ encontram.
 
 **Gente daqui.** **Ivone Sarn**, mestra de casco; **Oleg Vand**, do Pátio da Madeira.
 
+**Gente**
+
+- **Oleg Vand** *(Mestre do Pátio da Madeira)*
+  *Aparência:* Cinquenta e oito anos, alto e pesado, barba loura grisalha cerrada, casaco de armazém
+    sobre camisa de linho grosso, serragem no ombro o ano inteiro e um formão de marcação que ele
+    usa para riscar as toras aprovadas.
+  *Jeito:* Cheira a tora antes de aceitar, e recusa em silêncio.
+  *O que faz:* Responde por toda a madeira que chega ao maior estaleiro do continente, e sabe de
+    onde vem cada tora que entrou no pátio nos últimos trinta anos.
+  *Gancho:* Antes da guerra chegava aqui a madeira que Surass exportava sem dizer de onde vinha, e
+    Oleg tem os riscos dessas toras. ✦
+
 **Núcleo**
 
-- **As Carreiras** *(Estaleiro)*: Nove rampas de pedra viradas para a enseada. A mais antiga não
-  recebe casco há décadas e ninguém a desmonta. ✦
+- **As Carreiras** *(Estaleiro, Importante)*: Nove rampas de pedra viradas para a enseada. A mais
+  antiga não recebe casco há décadas e ninguém a desmonta. ✦
   *Quem responde:* ✦ **Mestra Ivone Sarn**, da Casa dos Mestres de Casco, que distribui as nove
     rampas por ordem de encomenda.
-- **Pátio da Madeira** *(Depósito)*: Onde chega a madeira do continente, e onde, antes da guerra,
-  chegava a madeira que Surass exportava sem dizer de onde vinha. ✦
+- **Pátio da Madeira** *(Depósito, Relevante)*: Onde chega a madeira do continente, e onde, antes da
+  guerra, chegava a madeira que Surass exportava sem dizer de onde vinha. ✦
   *Quem responde:* ✦ **Pátrio Oleg Vand**, que recebe a madeira do continente e mantém o livro de
     procedência, hoje com muito mais cuidado do que antes da guerra.
 - **Carreira Primeira** *(Estaleiro, Importante)*: A rampa que não recebe casco há décadas e que
@@ -3906,6 +14647,17 @@ Alqueive na corte como se fosse bairro da cidade.
 **Gente daqui.** ✦ **Mestra florestal Sara Alqueive**, que decide o talhão do ano; **Velho Tronco**,
 que plantou mais árvores do que qualquer pessoa viva do continente.
 
+**Gente**
+
+- **Velho Tronco** *(Plantador)*
+  *Aparência:* Oitenta e quatro anos, encurvado a ponto de olhar para o chão o tempo todo, barba
+    branca curta, casaco de lã remendado em nove lugares e um saco de mudas às costas que ele
+    carrega mesmo sem forças.
+  *Jeito:* Planta enquanto conversa e não interrompe o plantio por ninguém.
+  *O que faz:* Plantou mais árvores do que qualquer pessoa viva do continente, e conhece cada uma
+    pelo ano.
+  *Gancho:* Ele planta há dez anos num terreno que não é de Agnath e nunca pediu licença a ninguém.
+
 **Arredores**
 
 - **Talhões de Alqueive** *(Recurso, Importante)*: ✦ A floresta dividida em trinta talhões, cortados
@@ -3950,6 +14702,16 @@ naufrágio organizado.
 **Gente daqui.** ✦ **Prático-mor Zé da Barra**, que não usa outro nome; **Desmanchadora Ivete
 Tass**, prima do dono da Quilha Seca.
 
+**Gente**
+
+- **Zé da Barra** *(Prático-mor)*
+  *Aparência:* Cinquenta e nove anos, atarracado e de pernas arqueadas, cabelo grisalho ralo sob
+    boina de lã, casaco de oleado remendado e um cachimbo apagado que ele mastiga em vez de fumar.
+  *Jeito:* Sobe a bordo, olha para o casco e diz o calado sem medir.
+  *O que faz:* Leva os navios pela barra rasa de Agnath e decide o que entra e o que espera, o que
+    faz dele o gargalo do maior estaleiro do continente.
+  *Gancho:* Ele recusou entrar num casco duas vezes e não deu motivo nas duas.
+
 **Núcleo**
 
 - **Cova de Desmanche** *(Estaleiro, Relevante)*: ✦ Onde os cascos condenados são varados e
@@ -3973,6 +14735,663 @@ Tass**, prima do dono da Quilha Seca.
   *Quem responde:* ✦ **Desmanchadora Ivete Tass**, que avalia cada encalhe e decide se vale a pena
     rebocar, quase sempre decidindo que não.
 
+#### Ferro d'Água · *Vila*
+
+**Região.** Norte, na foz de um riacho
+
+**População.** ~400
+
+**Origem.** ✦ Fundada por ferreiros navais que precisavam de água corrente para o fole hidráulico e
+não cabiam na cidade.
+
+**Economia.** ✦ Ferragem naval: cavilha, cinta, leme, âncora e a corrente de amarração.
+
+**Cultura.** ✦ Vila barulhenta o dia inteiro, onde ninguém escuta bem depois dos quarenta e todos
+falam alto por hábito.
+
+**Arquitetura.** Forjas ao longo do riacho, cada uma com sua roda d'água, e casas mais acima por
+causa do barulho.
+
+**Relação com o reino.** ✦ Toda ferragem dos navios de Agnath sai daqui; a cidade fornece a madeira,
+a vila fornece o metal.
+
+**Gente daqui.** ✦ **Ferreira naval Duna Sarn**, prima da mestra de casco, que forja âncora de
+duzentos quilos.
+
+**Gente**
+
+- **Oleg Tass** *(Mestre de âncora)*
+  *Aparência:* Cinquenta e cinco anos, enorme de ombros e já duro de coluna, barba grisalha curta,
+    avental de couro furado de fagulha e uma âncora pequena de bronze pendurada no pescoço, que ele
+    diz ser a primeira que fez.
+  *Jeito:* Pesa a âncora acabada na balança grande e anuncia o peso como quem anuncia nascimento.
+  *O que faz:* Trabalha ao lado da ferreira naval e responde pela fundição das âncoras pesadas e das
+    cintas de casco do estaleiro.
+  *Gancho:* Ele fundiu uma âncora de peso que nenhum navio conhecido levanta, e recebeu por ela em
+    ouro.
+
+**Núcleo**
+
+- **Forjas do Riacho** *(Ferraria, Importante)*: ✦ Nove forjas ao longo do riacho, cada uma com roda
+  d'água movendo fole e martelo. Produzem a ferragem de todo navio construído em Agnath, e o barulho
+  conjunto é audível a meia hora de distância.
+  *Quem responde:* ✦ **Ferreira naval Duna Sarn**, prima da mestra de casco, que forja âncora de
+    duzentos quilos e tem a audição arruinada aos trinta e oito.
+  *Oferta:* Âncora 45 po; jogo de cavilhas para casco médio 30 po; corrente de amarração 2 po o
+    metro.
+- **Poço de Têmpera** *(Oficina, Comum)*: ✦ Um tanque alimentado direto pelo riacho onde se tempera
+  a ferragem naval, que precisa aguentar sal e não pode ficar quebradiça. A técnica é diferente da
+  de Água Fria, em Von Born, e as duas vilas discutem por carta há décadas sobre qual é melhor.
+  *Quem responde:* ✦ **Temperador Ovo Sarn**, irmão da ferreira, que mantém a correspondência com
+    Von Born e nunca cedeu um ponto.
+
+**Arredores**
+
+- **Roda Quebrada** *(Local abandonado, Comum)*: ✦ Os restos da décima forja, cuja roda d'água
+  arrebentou há vinte anos e levou a estrutura junto. Ninguém reconstruiu por respeito ao ferreiro
+  que morreu ali, e o eixo de ferro continua atravessado no riacho.
+  *Distância:* Dez minutos riacho acima
+  *Quem responde:* ✦ **Duna Sarn**, que decidiu não reconstruir e mantém o local limpo.
+
+#### Marinha Seca · *Aldeia*
+
+**Região.** Interior, um dia da costa
+
+**População.** ~160
+
+**Origem.** ✦ Aldeia de gente do mar que ficou aleijada no ofício e foi viver longe da água, num
+vale que a comunidade comprou junto.
+
+**Economia.** ✦ Cultivo de cânhamo e linho para vela e cabo, e o entalhe de mascarão de proa.
+
+**Cultura.** ✦ Todo mundo ali já foi do mar e não volta. Fala-se de navio o tempo todo e ninguém
+quer ver um.
+
+**Arquitetura.** Casas com pátio central, plantação de cânhamo em volta, e nenhuma janela voltada
+para o rumo do mar.
+
+**Relação com o reino.** ✦ Fornece a fibra de que Agnath e Thalassa dependem para vela e cabo.
+
+**Gente daqui.** ✦ **Entalhador Zé Manco**, que perdeu a perna numa carreira e entalha mascarão de
+proa que ninguém iguala.
+
+**Gente**
+
+- **Zé Manco** *(Entalhador de mascarão)*
+  *Aparência:* Sessenta e um anos, magro e coxo da perna direita, cabelo branco comprido preso
+    atrás, avental cheio de goivas em bolsos separados e um mascarão pela metade sempre na bancada,
+    virado para a parede.
+  *Jeito:* Entalha o rosto do mascarão de costas para a porta e não deixa ninguém ver antes de
+    acabar.
+  *O que faz:* Entalha os mascarões de proa dos navios de Agnath e cultiva, junto com a aldeia, o
+    cânhamo e o linho de vela e cabo.
+  *Gancho:* Ele entalha há dois anos um mascarão que ninguém encomendou.
+
+**Núcleo**
+
+- **Oficina de Mascarões** *(Ofício, Especial)*: ✦ Onde se entalham os mascarões de proa dos navios
+  de Agnath. Zé Manco entalha de memória o rosto de gente que morreu no mar, a pedido das famílias,
+  e há navios navegando com o rosto de um afogado na proa sem que a tripulação saiba.
+  *Quem responde:* ✦ **Entalhador Zé Manco**, que perdeu a perna numa carreira e nunca mais viu o
+    mar de perto.
+  *Oferta:* Mascarão simples 40 po; mascarão com rosto de pessoa real 90 po e três meses.
+  *Segredo:* ✦ Ele guarda os moldes de todos os rostos que entalhou, e são cento e doze.
+
+**Arredores**
+
+- **Canhamais** *(Recurso, Importante)*: ✦ Plantações de cânhamo e linho que dão a fibra de toda
+  vela e todo cabo do eixo portuário. Plantadas e colhidas por gente que passou a vida no mar e hoje
+  trabalha de joelhos na terra, o que a aldeia trata com um humor pesado e afetuoso.
+  *Distância:* Cercam a aldeia, dez minutos
+  *Quem responde:* ✦ **Lavradora Bela Manca**, ex-contramestre, que perdeu a mão direita e planta
+    com a esquerda.
+  *Oferta:* Fardo de fibra 6 po; fio de cânhamo pronto 10 po.
+- **Vale sem Vista** *(Local natural, Comum)*: ✦ Um vale fechado escolhido de propósito: de nenhum
+  ponto dele se enxerga o mar. A comunidade comprou o vale junto, há sessenta anos, e a exigência de
+  não ver o horizonte foi o único critério da compra.
+  *Distância:* A aldeia inteira está dentro dele
+  *Quem responde:* ✦ **Bela Manca**, que preside a associação de moradores, que ainda existe e ainda
+    se reúne.
+
+#### Nove Rampas · *Distrito*
+
+**Região.** Frente de água, em torno das carreiras
+
+**População.** ~2.600
+
+**Origem.** ✦ O distrito das carreiras, onde a cidade começou.
+
+**Economia.** Construção de casco, montagem de cavername e o acabamento de convés.
+
+**Cultura.** Bairro onde o barulho de malho é o relógio, e o silêncio significa que alguém morreu.
+
+**Arquitetura.** Nove rampas de pedra descendo para a enseada, com pórticos de madeira altíssimos
+sobre elas e galpões de cavername encostados nas laterais.
+
+**Relação com o reino.** É o coração produtivo do reino.
+
+**Gente daqui.** **Mestra Ivone Sarn**, dezessete cascos vivos, nenhum perdido.
+
+**Gente**
+
+- **Ivone Sarn** *(Mestra de casco)*
+  *Aparência:* Cinquenta e um anos, alta, cabelo castanho grisalho preso num nó, mãos com serragem
+    incrustada nas rugas, avental de couro e um compasso de ponta seca no bolso do peito.
+  *Jeito:* Passa a mão na madeira antes de aprovar qualquer peça, sempre.
+  *O que faz:* Distribui as nove rampas por ordem de encomenda e responde pela guilda dos mestres de
+    casco.
+  *Gancho:* Uma tábua da Carreira Primeira foi serrada e levada, e o corte é recente e feito por
+    quem sabe.
+
+**Núcleo**
+
+- **Carreiras Ativas** *(Estaleiro, Importante)*: ✦ Oito das nove rampas em uso simultâneo, com
+  cascos em estágios diferentes. A nona é a Carreira Primeira, que ninguém usa e ninguém desmonta.
+  *Quem responde:* **Ivone Sarn**, mestra de casco.
+
+#### Cavername · *Vila*
+
+**Região.** Interior, junto ao pátio de curvatura
+
+**População.** ~500
+
+**Origem.** ✦ Vila dos que curvam a madeira a vapor para as cavernas do casco.
+
+**Economia.** Curvatura a vapor, gabarito e o corte de peça curva.
+
+**Cultura.** Ofício de precisão e paciência: uma peça curvada errado é meio ano de árvore perdido.
+
+**Arquitetura.** Galpões de vapor com caldeiras de encurvar madeira, pátios de gabaritos desenhados
+em tamanho real no chão de pedra e casas ao redor do pátio.
+
+**Relação com o reino.** Faz a estrutura interna dos navios que a cidade monta.
+
+**Gente daqui.** ✦ **Mestre curvador Rilo Sarn**, sobrinho da mestra de casco.
+
+**Gente**
+
+- **Rilo Sarn** *(Mestre curvador)*
+  *Aparência:* Trinta e seis anos, rosto vermelho e permanentemente úmido de vapor, cabelo colado na
+    testa, camisa aberta e antebraços cheios de queimaduras pequenas e antigas.
+  *Jeito:* Fala com a madeira enquanto curva, em voz baixa e sem constrangimento.
+  *O que faz:* Curva a vapor as peças que formam o cavername dos cascos.
+  *Gancho:* Ele recebeu gabarito de uma peça curva de dimensão que não corresponde a nenhum navio
+    mercante.
+
+**Núcleo**
+
+- **Pátio de Curvatura** *(Oficina, Importante)*: ✦ Caixas de vapor onde a madeira é amolecida e
+  curvada em gabarito. Uma peça errada é meio ano de árvore perdido, e o erro é público.
+  *Quem responde:* ✦ **Rilo Sarn**, mestre curvador.
+
+#### Breu · *Aldeia*
+
+**Região.** Costa a sul, junto aos fornos
+
+**População.** ~170
+
+**Origem.** ✦ Aldeia que refina a resina de Val do Cedro em breu de calafeto.
+
+**Economia.** Refino de breu, alcatrão e a estopa de calafeto.
+
+**Cultura.** Cheira a alcatrão a meia légua e os moradores riem de quem franze o nariz.
+
+**Arquitetura.** Fornos de alcatrão de tijolo escurecido, tonéis de breu enterrados até a boca e
+casas de pedra que já nasceram manchadas de preto.
+
+**Relação com o reino.** Sem o breu daqui, nenhum casco de Agnath fica estanque.
+
+**Gente daqui.** ✦ **Breeiro Nuno Falc**, primo do serrador.
+
+**Gente**
+
+- **Nuno Falc** *(Breeiro)*
+  *Aparência:* Quarenta e três anos, pele escurecida pelo alcatrão nas mãos e nos braços, cabelo
+    curto crespo, avental rígido de piche e um cheiro que entra no cômodo antes dele.
+  *Jeito:* Testa o ponto do breu com o dedo molhado e nunca se queimou, segundo ele.
+  *O que faz:* Refina a resina que veda todo casco construído no reino.
+  *Gancho:* Ele nota que a resina de Val do Cedro mudou de cor nos últimos dois anos, e não sabe se
+    é a árvore ou o corte.
+
+**Núcleo**
+
+- **Fornos de Breu** *(Ofício, Relevante)*: ✦ Onde a resina de Val do Cedro vira breu de calafeto e
+  alcatrão de cobertura. O cheiro é a assinatura da aldeia e chega antes dela.
+  *Quem responde:* ✦ **Nuno Falc**, breeiro.
+
+#### Enxó · *Vila*
+
+**Região.** Encosta acima do Pátio da Madeira
+
+**População.** ~450
+
+**Origem.** ✦ Vila dos desbastadores, que dão a forma bruta às peças de casco.
+
+**Economia.** Desbaste a enxó, corte grosso e a preparação de tora.
+
+**Cultura.** Trabalho de braço e olho, sem régua: o desbastador vê a peça dentro da tora.
+
+**Arquitetura.** Galpões abertos com toras apoiadas em cavaletes, cavacos cobrindo o chão de toda a
+aldeia e casas de tábua bruta desbastada a enxó.
+
+**Relação com o reino.** É a primeira etapa de todo casco do reino.
+
+**Gente daqui.** ✦ **Desbastadora Oda Vand**, filha do pátrio da madeira.
+
+**Gente**
+
+- **Oda Vand** *(Desbastadora)*
+  *Aparência:* Vinte e nove anos, ombros largos, cabelo louro escuro cortado curto e desigual por
+    ela mesma, bíceps marcados, e uma enxó de cabo curto que ela afia três vezes ao dia.
+  *Jeito:* Anda em volta da tora duas vezes antes de dar o primeiro golpe.
+  *O que faz:* Dá a forma bruta às peças de casco, trabalhando sem gabarito.
+  *Gancho:* Ela desbastou por encomenda uma peça que só serve para reforço de proa de navio de
+    guerra.
+
+**Núcleo**
+
+- **Pátio de Desbaste** *(Oficina, Relevante)*: ✦ Onde a tora vira peça bruta a golpe de enxó, sem
+  régua e sem gabarito, por gente que enxerga a peça dentro da madeira.
+  *Quem responde:* ✦ **Oda Vand**, desbastadora.
+
+#### Prancha · *Aldeia*
+
+**Região.** Junto à Serraria da Maré
+
+**População.** ~200
+
+**Origem.** ✦ Aldeia dos serradores que trabalham nas duas janelas de maré por dia.
+
+**Economia.** Serragem de tábua, prancha de convés e o corte sob medida.
+
+**Cultura.** Trabalham duas vezes ao dia e param no resto, o que faz deles a gente mais bem
+descansada do reino.
+
+**Arquitetura.** Serrarias movidas pela maré junto à água, pilhas de tábua curando à sombra em
+fileiras numeradas e casas de tábua sobre pilares.
+
+**Relação com o reino.** Corta tudo que a serra de maré consegue cortar.
+
+**Gente daqui.** ✦ **Serrador Falc Vand**, primo da desbastadora.
+
+**Gente**
+
+- **Falc Vand** *(Serrador)*
+  *Aparência:* Cinquenta anos, orelhas grandes e surdez parcial do barulho da serra, cabelo branco
+    precoce, camisa de linho puída e um lápis de carpinteiro atrás de cada orelha.
+  *Jeito:* Fala alto sem perceber e pede que repitam sem constrangimento.
+  *O que faz:* Opera a serra movida a maré, que trabalha duas vezes ao dia e para no resto.
+  *Gancho:* A maré tem chegado com quinze minutos de diferença da tábua há dois meses, e ele já
+    reclamou com Alto da Tábua.
+
+**Núcleo**
+
+- **Serra de Duas Marés** *(Ofício, Relevante)*: ✦ A serra movida pela maré, que trabalha duas vezes
+  ao dia e para no resto do tempo. Corta prancha de convés e tábua de forro.
+  *Quem responde:* ✦ **Falc Vand**, serrador.
+
+#### Fogo de Água · *Aldeia*
+
+**Região.** Riacho acima de Ferro d'Água
+
+**População.** ~150
+
+**Origem.** ✦ Extensão de Ferro d'Água, para as forjas que não couberam no riacho de baixo.
+
+**Economia.** Ferragem miúda, prego de cobre e a rebitagem.
+
+**Cultura.** Vila barulhenta como a vizinha e mais nova, o que gera piada e rivalidade.
+
+**Arquitetura.** Oficinas pequenas ao longo do riacho, cada uma com seu fole hidráulico, e casas com
+bigorna de rebite na varanda.
+
+**Relação com o reino.** Faz o prego de cobre que não enferruja em água salgada.
+
+**Gente daqui.** ✦ **Ferreiro Ovo Sarn**, o temperador, irmão da ferreira naval.
+
+**Gente**
+
+- **Ovo Sarn** *(Temperador)*
+  *Aparência:* Trinta e nove anos, careca com queimadura antiga no couro cabeludo, sobrancelhas
+    chamuscadas, avental de couro e óculos de vidro escuro que ele usa na forja e esquece no rosto.
+  *Jeito:* Mantém correspondência técnica com Von Born e nunca cedeu um ponto de discussão.
+  *O que faz:* Tempera a ferragem naval, que precisa aguentar sal sem ficar quebradiça.
+  *Gancho:* Ele encomendou de Von Born uma amostra de aço temperado em Água Fria e não gostou do que
+    descobriu.
+
+**Núcleo**
+
+- **Forjas de Cobre** *(Ferraria, Relevante)*: ✦ Onde se faz o prego de cobre que não enferruja em
+  água salgada, único no continente. Um casco leva oito mil deles.
+  *Quem responde:* ✦ **Ovo Sarn**, temperador.
+
+#### Estopa · *Aldeia*
+
+**Região.** Junto aos canhamais de Marinha Seca
+
+**População.** ~130
+
+**Origem.** ✦ Aldeia que desfia cabo velho para fazer estopa de calafeto.
+
+**Economia.** Desfiar cabo, estopa e o reaproveitamento de fibra.
+
+**Cultura.** Trabalho monótono feito em roda, com histórias contadas em turnos.
+
+**Arquitetura.** Galpões abertos onde cabos velhos são desfiados no chão, com montes de estopa
+cobertos de lona e casas ao redor cheirando a cânhamo velho.
+
+**Relação com o reino.** Fornece a estopa que veda as juntas de todo casco.
+
+**Gente daqui.** ✦ **Estopeira Bela Manca**, ex-contramestre, que planta com a mão esquerda.
+
+**Gente**
+
+- **Bela Manca** *(Estopeira e lavradora)*
+  *Aparência:* Cinquenta e cinco anos, coto do braço direito enfaixado em couro, cabelo grisalho
+    preso com um prego dobrado, postura de convés e um jeito de olhar o horizonte mesmo dentro de
+    casa.
+  *Jeito:* Trabalha mais rápido com uma mão que muita gente com duas, e faz questão de mostrar.
+  *O que faz:* Desfia cabo velho para estopa e cultiva o cânhamo do vale.
+  *Gancho:* Ela reconheceu, num cabo velho comprado a peso, o nó de trabalho de Ilha das Redes, em
+    Hikåån.
+
+**Núcleo**
+
+- **Roda de Estopa** *(Ofício, Comum)*: ✦ Roda onde o cabo velho é desfiado em estopa, com histórias
+  contadas em turnos para o trabalho não parar.
+  *Quem responde:* ✦ **Bela Manca**, estopeira.
+
+#### Quilha · *Vila*
+
+**Região.** Praia oeste, junto às carreiras novas
+
+**População.** ~600
+
+**Origem.** ✦ Vila aberta quando as nove rampas ficaram pequenas.
+
+**Economia.** Construção de casco pequeno e médio, e o reparo rápido.
+
+**Cultura.** Vila jovem que constrói mais rápido e com menos cerimônia que a cidade.
+
+**Arquitetura.** Carreiras menores de tábua na praia, com cascos em construção sempre à vista e
+casas de carpinteiro construídas como se fossem cascos virados.
+
+**Relação com o reino.** Absorve a encomenda que a cidade não comporta.
+
+**Gente daqui.** ✦ **Mestre Bento Tass**, filho do dono da Quilha Seca.
+
+**Gente**
+
+- **Bento Tass** *(Mestre de casco)*
+  *Aparência:* Trinta e três anos, barba ruiva cerrada, chapéu de lona, camisa sempre suja de breu e
+    uma trena de linho enrolada no punho como pulseira.
+  *Jeito:* Promete prazo curto e cumpre, o que na cidade é considerado deselegante.
+  *O que faz:* Constrói casco pequeno e médio na praia oeste, fora do sistema das nove rampas.
+  *Gancho:* Ele aceitou uma encomenda de casco reforçado sem perguntar a finalidade, e agora está
+    desconfiado.
+
+**Núcleo**
+
+- **Carreiras da Praia** *(Estaleiro, Relevante)*: ✦ Rampas de areia batida onde se constrói casco
+  pequeno e médio, com prazo mais curto e menos cerimônia que na cidade.
+  *Quem responde:* ✦ **Bento Tass**, mestre de casco.
+
+#### Verga · *Aldeia*
+
+**Região.** Interior, junto ao bosque de mastro
+
+**População.** ~160
+
+**Origem.** ✦ Aldeia dos que cortam e preparam mastro e verga.
+
+**Economia.** Mastro, verga e a madeira longa e reta.
+
+**Cultura.** Cento e sessenta pessoas que passam a vida procurando a árvore perfeitamente reta.
+
+**Arquitetura.** Galpões compridos e estreitos, feitos do comprimento do mastro maior, e casas
+baixas ao lado deles que parecem menores do que são.
+
+**Relação com o reino.** Fornece o mastro, a peça mais rara e mais cara de um navio.
+
+**Gente daqui.** **Mestra florestal Sara Alqueive**, que decide o talhão do ano.
+
+**Gente**
+
+- **Sara Alqueive** *(Mestra florestal)*
+  *Aparência:* Quarenta e sete anos, magra e alta, pele curtida, cabelo preto trançado com fita
+    verde, botas até o joelho e um machado pequeno de marcação que ela usa como bengala em terreno
+    ruim.
+  *Jeito:* Indefere pedido de encomenda olhando nos olhos e sem justificar duas vezes.
+  *O que faz:* Decide o talhão do ano e marca as árvores de mastro, reservadas com décadas de
+    antecedência.
+  *Gancho:* Três carvalhos marcados para 1790 foram cortados, com corte limpo, feito por quem
+    conhece o método.
+
+**Arredores**
+
+- **Bosque de Mastro** *(Floresta, Importante)*: ✦ Talhão de árvores altas e retas reservadas para
+  mastro, marcadas com décadas de antecedência. Um mastro bom leva noventa anos.
+  *Distância:* Uma hora a pé, talhão reservado
+  *Quem responde:* **Sara Alqueive**, mestra florestal.
+  *Gancho:* Três carvalhos marcados para 1790 foram cortados por alguém que conhece o método de
+    marcação. ✦
+
+#### Leme · *Aldeia*
+
+**Região.** Junto às forjas de Ferro d'Água
+
+**População.** ~140
+
+**Origem.** ✦ Aldeia especializada em leme, cadaste e ferragem de governo.
+
+**Economia.** Leme, madre, cana e a ferragem de governo do navio.
+
+**Cultura.** Gente que faz a peça de que depende a vida da tripulação e leva isso a sério demais.
+
+**Arquitetura.** Forjas de peça grande com pórticos de içamento, pátios com lemes prontos apoiados
+em cavaletes e casas com portas largas demais.
+
+**Relação com o reino.** Sem leme, o casco é um barril.
+
+**Gente daqui.** ✦ **Ferreira naval Duna Sarn**, prima da mestra de casco.
+
+**Gente**
+
+- **Duna Sarn** *(Ferreira naval)*
+  *Aparência:* Trinta e oito anos, surda de um ouvido, cabelo preso em lenço vermelho, braços
+    enormes, mãos cheias de cicatriz de faísca e um martelo de dois quilos que ela chama de leve.
+  *Jeito:* Testa cada peça com um golpe e escuta o som, e reprova pelo som.
+  *O que faz:* Forja âncora, leme e ferragem de governo para os cascos do reino.
+  *Gancho:* Ela forjou um leme de dimensão militar e a encomenda veio pela cidade, com selo em
+    ordem.
+
+**Núcleo**
+
+- **Oficina de Lemes** *(Oficina, Relevante)*: ✦ Onde se monta o conjunto de governo: madre, leme,
+  cana e ferragem. A peça de que depende a vida da tripulação, e a aldeia inteira sabe disso.
+  *Quem responde:* ✦ **Duna Sarn**, ferreira naval.
+
+#### Cabo Torto · *Posto*
+
+**Região.** Cabo a norte da enseada
+
+**População.** ~50
+
+**Origem.** ✦ Posto de vigia e sinal para a entrada da enseada.
+
+**Economia.** Vigia, sinal de bandeira e o socorro na barra.
+
+**Cultura.** Cinquenta pessoas em turnos, com a única vista limpa do reino.
+
+**Arquitetura.** Uma torre baixa de pedra no cabo, com mastro de bandeiras, e três casas de vigia
+abrigadas atrás de um muro em ferradura.
+
+**Relação com o reino.** Avisa a cidade sobre casco chegando para reparo.
+
+**Gente daqui.** ✦ **Vigia Ivete Tass**, a desmanchadora de Boca Rasa.
+
+**Gente**
+
+- **Ivete Tass** *(Vigia e desmanchadora)*
+  *Aparência:* Quarenta e nove anos, seca e forte, cabelo cinza cortado curto, um olho azul e outro
+    esverdeado, e um pé-de-cabra que ela carrega para todo lado, inclusive à mesa.
+  *Jeito:* Avalia se vale a pena rebocar em dez segundos e quase sempre decide que não.
+  *O que faz:* Vigia a entrada da enseada e decide o destino dos cascos encalhados.
+  *Gancho:* Ela avistou um casco de guerra sem bandeira entrando de noite para reparo e não
+    sinalizou à cidade.
+
+**Núcleo**
+
+- **Vigia da Enseada** *(Posto de guarda, Relevante)*: ✦ Posto com a única vista limpa da entrada.
+  Sinaliza à cidade o casco que chega para reparo, e às vezes escolhe não sinalizar.
+  *Quem responde:* ✦ **Ivete Tass**, vigia.
+
+#### Casa de Bordo · *Vila*
+
+**Região.** Junto às Nove Rampas
+
+**População.** ~700
+
+**Origem.** ✦ Bairro dos que equipam o navio depois de pronto.
+
+**Economia.** Aparelho de bordo, lampião de convés, louça de bordo e a cozinha de navio.
+
+**Cultura.** Gente que pensa em como se vive dentro de um casco, coisa que os construtores esquecem.
+
+**Arquitetura.** Lojas de fachada estreita e vitrine de vidro grosso ao longo de uma rua só, com
+oficinas de lampião e louça nos fundos de cada uma.
+
+**Relação com o reino.** Termina o que as carreiras começam.
+
+**Gente daqui.** ✦ **Equipadora Nel Tass**, prima do mestre de Quilha.
+
+**Gente**
+
+- **Nel Tass** *(Equipadora de bordo)*
+  *Aparência:* Trinta e cinco anos, baixa, cabelo escuro preso num coque bagunçado, óculos de lente
+    única presos por fita, e um cinto de ferramenta com dezoito bolsos que ela mandou fazer.
+  *Jeito:* Pergunta ao capitão quantas horas ele dorme antes de projetar o camarote.
+  *O que faz:* Equipa o interior dos navios: fogão de bordo, lampião, louça e escaninho.
+  *Gancho:* Ela equipou um casco com beliches para o triplo da tripulação necessária e não perguntou
+    por quê.
+
+**Núcleo**
+
+- **Armazém de Bordo** *(Comércio, Relevante)*: ✦ Onde se compra tudo que vai dentro de um navio:
+  fogão de ferro, lampião, louça grossa, rede, baú de marujo e escaninho sob medida.
+  *Quem responde:* ✦ **Nel Tass**, equipadora.
+
+#### Areia Preta · *Aldeia*
+
+**Região.** Praia norte, areia escura
+
+**População.** ~120
+
+**Origem.** ✦ Aldeia que extrai areia de fundição e mineral de praia.
+
+**Economia.** Areia de fundição, mineral pesado e a lavagem de areia.
+
+**Cultura.** Gente coberta de pó escuro que faz piada de ser confundida com breeiro.
+
+**Arquitetura.** Casas de pedra na praia escura, com canaletas de lavagem de areia descendo até o
+mar e montes de areia preta secando em pirâmides.
+
+**Relação com o reino.** Fornece a areia de moldagem das forjas navais.
+
+**Gente daqui.** ✦ **Areeira Runa Falc**, prima do breeiro.
+
+**Gente**
+
+- **Runa Falc** *(Areeira)*
+  *Aparência:* Trinta e um anos, pele escura de sol e de pó, cabelo trançado com contas de vidro de
+    Salar, calça arregaçada e sempre com uma bateia de madeira debaixo do braço.
+  *Jeito:* Lava areia cantando e para de cantar quando encontra algo diferente.
+  *O que faz:* Extrai e lava a areia de fundição usada nos moldes das forjas navais.
+  *Gancho:* Ela achou grão de metal amarelo na bateia três vezes este ano e não contou a ninguém.
+
+**Arredores**
+
+- **Praia de Areia Preta** *(Recurso, Comum)*: ✦ Areia escura e pesada, usada em molde de fundição.
+  Lava-se em bateia para separar o mineral, e o rejeito volta para a praia.
+  *Distância:* Dez minutos pela praia
+  *Quem responde:* ✦ **Runa Falc**, areeira.
+  *Segredo:* ✦ Apareceu grão de metal amarelo na bateia três vezes este ano.
+
+#### Ermida do Casco · *Santuário*
+
+**Região.** Colina sobre as carreiras
+
+**População.** ~35
+
+**Origem.** ✦ Ermida de Kyrion e Bessemer juntos, o que só existe em Agnath.
+
+**Economia.** Culto, bênção de quilha e o registro de batismo de navio.
+
+**Cultura.** Trinta e cinco irmãos que abençoam a quilha antes do primeiro prego e o casco antes da
+primeira viagem.
+
+**Arquitetura.** Ermida de madeira construída como um casco virado ao contrário, com quilha no lugar
+da cumeeira, sobre a colina das carreiras.
+
+**Relação com o reino.** Nenhuma quilha é assentada sem bênção, nem por quem não crê.
+
+**Gente daqui.** ✦ **Irmão-mor Berno Tass**, o carpinteiro da Quilha Seca.
+
+**Gente**
+
+- **Berno Tass** *(Irmão-mor)*
+  *Aparência:* Sessenta e dois anos, mãos de carpinteiro cobertas de cicatriz, hábito marrom curto
+    sobre calça de trabalho, e um prego de cobre pendurado no pescoço por um cordão.
+  *Jeito:* Abençoa com um prego de cobre na mão e crava o prego na quilha ao terminar.
+  *O que faz:* Abençoa quilha e casco, e mantém o registro de batismo dos navios do reino.
+  *Gancho:* Ele se recusou a abençoar uma quilha este ano, pela primeira vez em quarenta anos, e não
+    disse o motivo.
+
+**Núcleo**
+
+- **Altar da Quilha** *(Templo, Relevante)*: ✦ Altar duplo de Kyrion e Bessemer, único no
+  continente, onde a quilha é abençoada antes do primeiro prego e o casco antes da primeira viagem.
+  *Quem responde:* ✦ **Berno Tass**, irmão-mor.
+  *Gancho:* Ele recusou abençoar uma quilha este ano, pela primeira vez em quarenta anos, e não
+    disse por quê. ✦
+
+#### Doca Nova · *Vila*
+
+**Região.** Enseada menor ao sul
+
+**População.** ~550
+
+**Origem.** ✦ Extensão da Doca de Reparo Rápido, que cresceu além do previsto.
+
+**Economia.** Reparo noturno, atracação sem registro e o conserto de emergência.
+
+**Cultura.** Trabalha-se de noite, com tocha, e cobra-se o dobro sem constrangimento.
+
+**Arquitetura.** Um cais de tábua sem placa nenhuma numa enseada menor, com galpões de reparo
+iluminados a noite inteira e nenhum livro de registro à vista.
+
+**Relação com o reino.** Atende quem não quer constar em lista de porto grande.
+
+**Gente daqui.** ✦ **Capataz Rilo Sarn**, que trabalha de noite e não anota nome de navio.
+
+**Gente**
+
+- **Rilo Sarn, o Noturno** *(Capataz de doca)*
+  *Aparência:* Quarenta anos, olheiras permanentes, barba por fazer, casaco escuro com capuz e um
+    lampião de furta-fogo que ele mantém quase fechado mesmo quando não precisa.
+  *Jeito:* Cumprimenta pelo aperto de mão e não pergunta nome.
+  *O que faz:* Comanda o reparo noturno na doca que não registra atracação.
+  *Gancho:* O mesmo casco de guerra sem bandeira fez reparo aqui três vezes no último ano, e ele
+    sabe o formato do dano.
+
+**Núcleo**
+
+- **Doca Noturna** *(Porto, Especial)*: ✦ Reparo feito à noite, com tocha, cobrando o dobro e sem
+  registrar nome de navio. É onde atraca quem prefere não figurar em lista de porto grande.
+  *Quem responde:* ✦ **Rilo Sarn, o Noturno**, capataz.
+  *Segredo:* ✦ O casco de guerra sem bandeira já reparou aqui três vezes, e o dano é sempre no mesmo
+    bordo.
+
 #### Estradas e rotas
 
 - **Estrada da Madeira** *(Estrada de carga)*: ✦ Dois dias, com trechos de estrada de toras onde o
@@ -3986,6 +15405,15 @@ Tass**, prima do dono da Quilha Seca.
   o que a aldeia considera uma honra e cobra como serviço.
   *Liga:* As carreiras de Agnath ao mar aberto, passando por Boca Rasa
   *Perigo:* Alto sem prático. Com prático, nenhum registro de perda em quarenta anos.
+- **Caminho do Riacho** *(Trilha de carga)*: ✦ Três horas seguindo o riacho, ouvindo os malhos das
+  forjas antes de ver a vila. É o percurso mais barulhento do continente na última meia hora.
+  *Liga:* Agnath a Ferro d'Água
+  *Perigo:* Baixo.
+- **Estrada do Cânhamo** *(Estrada rural)*: ✦ Um dia de estrada para dentro, afastando-se do mar, o
+  que é psicologicamente estranho para todo marinheiro que a percorre. Os carregamentos de fibra
+  fazem o caminho de volta em fardos altos que balançam.
+  *Liga:* Agnath a Marinha Seca
+  *Perigo:* Baixo.
 
 **Ganchos em aberto**
 
@@ -4027,6 +15455,26 @@ longe do centro, mais barato.
 
 **Gente daqui.** **Corvo Danz**, mestre de arena; **Ilma Ost**, banqueira das apostas; **Vex
 Aluar**, boticária do Fôlego.
+
+**Gente**
+
+- **Corvo Danz** *(Mestre de arena)*
+  *Aparência:* Quarenta e nove anos, alto e magro, roupa preta de corte teatral, cabelo escuro
+    puxado para trás com óleo, uma cicatriz limpa cruzando o queixo e luvas que ele não tira nem
+    para comer.
+  *Jeito:* Apresenta o combatente com nome, apelido e defeito, sempre nessa ordem.
+  *O que faz:* Comanda a arena que sustenta a economia do reino e decide quem luta, contra quem e em
+    que noite, o que move mais dinheiro que a luta em si.
+  *Gancho:* Ele marcou uma luta para daqui a três meses e ainda não anunciou os dois nomes.
+- **Ilma Ost** *(Banqueira das apostas)*
+  *Aparência:* Quarenta e quatro anos, baixa e larga, cabelo ruivo escuro preso com dois grampos de
+    latão, vestido escuro de bolsos internos, um ábaco de contas de osso na mesa e o hábito de
+    contar moeda com a mão esquerda enquanto escreve com a direita.
+  *Jeito:* Repete a aposta em voz alta antes de aceitar, palavra por palavra.
+  *O que faz:* Fecha e paga as apostas da arena, e por isso é ela, não o mestre de arena, quem sabe
+    primeiro quando uma luta está combinada.
+  *Gancho:* Ela vem recusando apostas altas em um combatente específico, e não diz qual é o
+    problema.
 
 **Núcleo**
 
@@ -4121,6 +15569,26 @@ escondem os favoritos antes da temporada.
 **Gente daqui.** ✦ **Treinadora Sela Renk**, irmã do mestre do Pátio dos Treinos Abertos, com quem
 não se fala há doze anos; **Cavalariço Ubal**, que cria cavalo para as provas montadas.
 
+**Gente**
+
+- **Sela Renk** *(Treinadora de lutadores)*
+  *Aparência:* Quarenta e sete anos, musculosa e de nariz visivelmente quebrado mais de uma vez,
+    cabelo castanho curto, faixas nas mãos que ela enrola todo dia mesmo sem treinar e um bastão de
+    correção que ela usa nas costelas dos alunos.
+  *Jeito:* Não diz o nome do irmão em voz alta há doze anos.
+  *O que faz:* Treina os lutadores que sobem à arena e cria os cavalos usados nas provas montadas,
+    junto com o cavalariço.
+  *Gancho:* O irmão dela, do Pátio dos Treinos Abertos, mandou um aluno se inscrever com o sobrenome
+    dela.
+- **Cavalariço Ubal** *(Criador de cavalo de arena)*
+  *Aparência:* Cinquenta e nove anos, magro e de pernas arqueadas, pele escura, cabelo grisalho
+    preso num rabo curto, colete de couro sem camisa por baixo e um cabresto que ele carrega no
+    ombro como cachecol.
+  *Jeito:* Fala com o cavalo antes de falar com o dono, sem exceção.
+  *O que faz:* Cria os cavalos das provas montadas de Persoutéz e decide qual animal aguenta qual
+    prova.
+  *Gancho:* Ele se recusou a entregar um cavalo para uma prova marcada, e a prova continua marcada.
+
 **Núcleo**
 
 - **Pátios de Areia** *(Local de treino, Importante)*: ✦ Seis pátios de areia batida onde os
@@ -4164,6 +15632,24 @@ que a arena finge não ver.
 **Gente daqui.** ✦ **Um homem que se apresenta como Sr. Nada**, que recebe as cargas; ✦ **Horteleira
 Dinha**, que planta de verdade e é a única pessoa honesta do lugar.
 
+**Gente**
+
+- **Sr. Nada** *(Repassador de mercadoria)*
+  *Aparência:* Idade entre quarenta e sessenta, estatura mediana, roupa de bom corte sem nenhum
+    detalhe memorável, cabelo castanho comum, rosto que ninguém consegue descrever depois e luvas
+    finas que ele nunca tira.
+  *Jeito:* Apresenta-se com esse nome e sorri quando alguém acha graça.
+  *O que faz:* Recebe e repassa a mercadoria que não convém declarar, sob a fachada de uma horta que
+    ninguém rega.
+  *Gancho:* Ele paga em moeda de três reinos diferentes e nunca na moeda de Persoutéz.
+- **Horteleira Dinha** *(Horteleira da fachada)*
+  *Aparência:* Sessenta e seis anos, pequena e curvada, cabelo branco sob chapéu de palha furado,
+    avental de horta e uma regadeira que ela carrega vazia pela aldeia todas as manhãs.
+  *Jeito:* Rega uma horta que não tem plantação e cumprimenta todo mundo pelo nome.
+  *O que faz:* Mantém a fachada agrícola de Fim de Rota, e é quem sabe qual carga chegou em qual
+    noite.
+  *Gancho:* Ela começou a plantar de verdade este ano, e ninguém entende o que isso significa.
+
 **Núcleo**
 
 - **Galpões de Fim de Rota** *(Local clandestino, Especial)*: ✦ Dois galpões grandes demais para uma
@@ -4189,6 +15675,654 @@ Dinha**, que planta de verdade e é a única pessoa honesta do lugar.
   *Quem responde:* ✦ **Horteleira Dinha** toca a olaria junto com a horta, e é a única pessoa ali
     que gostaria que a olaria desse lucro.
 
+#### Poeira · *Vila*
+
+**Região.** Norte, junto às pedreiras de areia
+
+**População.** ~500
+
+**Origem.** ✦ Fundada por fornecedores de areia de arena, que é um produto específico e mais
+exigente do que parece.
+
+**Economia.** ✦ Extração e peneiramento de areia de arena, além de tijolo e reboco.
+
+**Cultura.** ✦ Vila coberta de pó branco onde todo mundo tem o mesmo tom de roupa. Orgulham-se de
+que o chão em que os campeões sangram é feito por eles.
+
+**Arquitetura.** Casas baixas de tijolo cru com pátios de peneiramento, tudo da mesma cor da areia.
+
+**Relação com o reino.** ✦ A arena precisa de areia trocada duas vezes por temporada, e é sempre
+daqui.
+
+**Gente daqui.** ✦ **Peneireira Vasta Renk**, prima da treinadora de Recinto, que classifica areia
+por granulação de olho.
+
+**Gente**
+
+- **Vasta Renk** *(Peneireira de areia)*
+  *Aparência:* Quarenta anos, coberta de pó fino que lhe deixa cílios e sobrancelhas alaranjados,
+    cabelo preso sob pano vermelho, lenço no rosto puxado para baixo ao falar e peneiras de aro de
+    madeira empilhadas às costas.
+  *Jeito:* Classifica a areia por granulação de olho e aposta dinheiro nisso.
+  *O que faz:* Prima da treinadora, produz a areia da arena, o tijolo e o reboco que sustentam o
+    reino inteiro por baixo do espetáculo.
+  *Gancho:* Pediram-lhe areia de uma granulação que não serve para arena nem para obra.
+
+**Núcleo**
+
+- **Pátios de Peneiramento** *(Recurso, Relevante)*: ✦ Onde a areia é peneirada e classificada por
+  granulação. Areia de arena precisa ser grossa o bastante para não voar e fina o bastante para não
+  cortar, e essa medida é o segredo comercial da vila.
+  *Quem responde:* ✦ **Peneireira Vasta Renk**, prima da treinadora de Recinto, que classifica de
+    olho e nunca aceitou treinar sucessor de fora da família.
+  *Oferta:* Carga de areia de arena 8 po; areia de construção 2 po; tijolo cru, o milheiro, 5 po.
+- **Poço de Lavagem** *(Obra, Comum)*: ✦ Um tanque grande onde a vila inteira se lava ao fim do
+  expediente, porque ninguém entra em casa coberto de areia. É o ponto social do lugar, e as
+  decisões da vila são tomadas ali, dentro d'água.
+  *Quem responde:* ✦ **Vasta Renk**, que preside o tanque como quem preside assembleia.
+
+**Arredores**
+
+- **Pedreiras de Areia** *(Pedreira, Comum)*: ✦ Barrancos de arenito friável cortados a pá, de onde
+  sai tudo que a vila vende. O trabalho é simples, o pó é constante e a maioria dos trabalhadores
+  tosse depois dos cinquenta.
+  *Distância:* Vinte minutos, atrás da vila
+  *Quem responde:* ✦ **Barranqueiro Odo Renk**, marido da peneireira, que abre frente nova todo ano
+    e fecha a anterior.
+
+#### Corte Antiga · *Aldeia*
+
+**Região.** Leste, na ruína do primeiro circuito
+
+**População.** ~120
+
+**Origem.** ✦ Ocupada por famílias que moram dentro e em volta das ruínas da arena original,
+anterior à atual.
+
+**Economia.** ✦ Guia de visitantes, venda de relíquia duvidosa e criação de galinha.
+
+**Cultura.** ✦ Aldeia que vive de um passado que ninguém mais lembra direito, com uma memória oral
+riquíssima e bastante inventada.
+
+**Arquitetura.** Casas construídas dentro dos vãos das arquibancadas antigas, aproveitando os arcos
+de pedra.
+
+**Relação com o reino.** ✦ A cidade a ignora, os historiadores a procuram, e o Livro das Vitórias
+começa com nomes que só existem aqui.
+
+**Gente daqui.** ✦ **Contadora de histórias Nona Fiel**, prima do escrivão de arena, que sabe cento
+e nove nomes de campeões que não constam em registro nenhum.
+
+**Gente**
+
+- **Nona Fiel** *(Contadora de histórias)*
+  *Aparência:* Setenta e nove anos, minúscula e de voz surpreendentemente forte, cabelo branco preso
+    com um pente de osso, xale bordado sobre vestido preto e uma caixa de relíquias duvidosas aberta
+    no colo o dia inteiro.
+  *Jeito:* Conta a mesma história de três formas e cobra por cada uma.
+  *O que faz:* Guia visitantes pelas ruínas da corte antiga e vende relíquia de autenticidade
+    discutível a quem quer acreditar.
+  *Gancho:* Uma das relíquias da caixa dela é verdadeira, e ela sabe qual.
+
+**Núcleo**
+
+- **Arquibancadas Antigas** *(Ruína, Especial)*: ✦ As arquibancadas em arco da primeira arena de
+  Persoutéz, hoje habitadas: cada vão virou casa, e as famílias moram dentro da estrutura que já
+  assistiu a séculos de circuito. A pista central virou horta comunal.
+  *Quem responde:* ✦ **Contadora de histórias Nona Fiel**, prima do escrivão de arena, que ocupa o
+    vão mais alto e cobra por visita guiada.
+  *Oferta:* Visita guiada 5 pp; relíquia autenticada por ela, 2 po e nenhuma garantia.
+- **Lista dos Esquecidos** *(Registro, Importante)*: ✦ Cento e nove nomes de campeões da arena
+  original, transmitidos oralmente por gerações e que não constam no Livro das Vitórias. Nona os
+  recita de cor, sempre na mesma ordem, e o escrivão da cidade se recusa a registrá-los sem prova.
+  *Quem responde:* ✦ **Nona Fiel**, que aprendeu a lista com a avó e ensina a uma sobrinha de nove
+    anos.
+  *Gancho:* Três dos cento e nove nomes aparecem em documentos de Zigwa. Se o resto for verdade, o
+    Livro das Vitórias está incompleto em três séculos. ✦
+
+**Arredores**
+
+- **Pista Coberta de Horta** *(Recurso, Comum)*: ✦ A antiga pista de combate, hoje uma horta comunal
+  onde a aldeia planta o que come. O solo é excepcionalmente fértil, e a explicação que a aldeia dá
+  para isso é o tipo de coisa que se conta baixo.
+  *Distância:* No centro das ruínas
+  *Quem responde:* ✦ **Horteleiro Fiel Velho**, irmão de Nona, que planta e não gosta de discutir
+    por que a terra é boa.
+
+#### Anel Primeiro · *Distrito*
+
+**Região.** Anel colado à arena
+
+**População.** ~2.800
+
+**Origem.** ✦ O anel mais antigo, construído junto com a arena atual.
+
+**Economia.** Camarote, aposta de alto valor e hospedagem de patrono.
+
+**Cultura.** Bairro caro onde se compra vista para a areia e onde ninguém luta.
+
+**Arquitetura.** Um anel de construções coladas à arena, com camarotes voltados para dentro e
+fachada cega para fora, e escadas privativas para cada casa de patrono.
+
+**Relação com o reino.** É onde os patronos moram durante o circuito.
+
+**Gente daqui.** ✦ **Camaroteira Ilma Ost, a Moça**, filha da banqueira.
+
+**Gente**
+
+- **Ilma Ost, a Moça** *(Camaroteira)*
+  *Aparência:* Trinta anos, cabelo preto liso preso com uma pena de prata, vestido escuro de corte
+    severo, unhas curtas e um leque que ela usa para apontar em vez de abanar.
+  *Jeito:* Nunca assiste à luta: assiste à plateia.
+  *O que faz:* Aluga camarote e organiza os encontros que decidem patrocínio antes de a temporada
+    começar.
+  *Gancho:* Ela sabe quais patronos apostaram contra os próprios lutadores e guarda isso como
+    capital.
+
+**Núcleo**
+
+- **Camarotes Altos** *(Entretenimento, Relevante)*: ✦ Vinte e quatro camarotes com vista para a
+  areia, alugados por temporada. É onde o patrocínio é decidido, entre uma luta e outra.
+  *Quem responde:* ✦ **Ilma Ost, a Moça**, camaroteira.
+
+#### Anel do Meio · *Distrito*
+
+**Região.** Segundo anel
+
+**População.** ~4.000
+
+**Origem.** ✦ Anel de comércio e serviço, entre os camarotes e a moradia popular.
+
+**Economia.** Comércio de equipamento, casas de aposta miúda e taverna.
+
+**Cultura.** Bairro de gente que vive da arena sem entrar nela.
+
+**Arquitetura.** Ruas circulares concêntricas com lojas de porta larga, tavernas de esquina e casas
+de aposta de fachada pintada em cores fortes.
+
+**Relação com o reino.** É o coração comercial de Persoutéz.
+
+**Gente daqui.** ✦ **Mercador Osvaldo Fiel**, primo do escrivão de arena.
+
+**Gente**
+
+- **Osvaldo Fiel** *(Mercador de equipamento)*
+  *Aparência:* Quarenta e cinco anos, gordo e ágil, cabeça raspada e brilhante, anéis em quatro
+    dedos e um avental de couro que ele usa sobre roupa cara.
+  *Jeito:* Vende a arma e o conserto dela na mesma frase.
+  *O que faz:* Fornece equipamento de luta e de treino, e financia a compra em parcelas descontadas
+    do prêmio.
+  *Gancho:* Ele financia equipamento a lutadores e fica com parte do prêmio, o que é legal e o torna
+    dono de metade das carreiras.
+
+**Núcleo**
+
+- **Rua do Equipamento** *(Comércio, Relevante)*: ✦ Rua inteira de lojas de arma, armadura e
+  bandagem, com financiamento descontado do prêmio. Um lutador pode chegar sem nada e sair equipado
+  devendo três temporadas.
+  *Quem responde:* ✦ **Osvaldo Fiel**, mercador.
+
+#### Anel de Fora · *Distrito*
+
+**Região.** Terceiro anel, o mais externo
+
+**População.** ~3.500
+
+**Origem.** ✦ Onde mora quem trabalha para a arena e não ganha com ela.
+
+**Economia.** Serviço, limpeza, cozinha e o trabalho braçal do circuito.
+
+**Cultura.** Bairro pobre e bem-humorado, que assiste às lutas de longe e sabe o resultado antes de
+todo mundo.
+
+**Arquitetura.** Cortiços de dois e três andares em quarteirões densos, cozinhas comunais no térreo
+e varais atravessando as vielas de lado a lado.
+
+**Relação com o reino.** É a mão de obra que faz o circuito acontecer.
+
+**Gente daqui.** ✦ **Chefe de turma Grete Danz**, do fosso.
+
+**Gente**
+
+- **Grete Danz** *(Chefe de fosso e de turma)*
+  *Aparência:* Cinquenta anos, braços grossos, cabelo grisalho amarrado com tira de couro, nariz
+    quebrado duas vezes e uma chave de argola presa ao cinto com trinta chaves.
+  *Jeito:* Controla quem entra e finge não ver o que entra junto.
+  *O que faz:* Comanda os vestiários e a turma de serviço do anel externo.
+  *Gancho:* Ela sabe exatamente por onde entram os preparados no fosso e nunca foi perguntada
+    oficialmente.
+
+**Núcleo**
+
+- **Barracões de Serviço** *(Bairro, Comum)*: ✦ Onde mora a turma que limpa, cozinha e carrega para
+  o circuito. Sabem o resultado das lutas antes da plateia, porque veem quem sai andando.
+  *Quem responde:* ✦ **Grete Danz**, chefe de turma.
+
+#### Sangue Seco · *Vila*
+
+**Região.** Norte, junto ao cemitério dos lutadores
+
+**População.** ~350
+
+**Origem.** ✦ Vila que cresceu ao redor do cemitério de quem morre na areia.
+
+**Economia.** Funerária, lápide e o registro de morte de arena.
+
+**Cultura.** Trezentas e cinquenta pessoas que enterram estranhos e sabem o nome de todos.
+
+**Arquitetura.** Um cemitério de lápides padronizadas cobrindo a encosta, com oficinas de talha na
+entrada e casas de agente funerário ao longo do muro.
+
+**Relação com o reino.** Recebe os que a arena não devolve vivos.
+
+**Gente daqui.** ✦ **Coveiro Bento Fiel, o Velho**, pai do escrivão.
+
+**Gente**
+
+- **Bento Fiel, o Velho** *(Coveiro)*
+  *Aparência:* Setenta anos, magro, mãos de dedos longos e sujos de terra, casaco preto puído e um
+    chapéu de aba curta que ele tira ao falar com qualquer pessoa.
+  *Jeito:* Enterra estranho como se fosse parente, e cobra o mesmo de todos.
+  *O que faz:* Enterra e registra os mortos da arena, com nome ou sem.
+  *Gancho:* Ele enterrou quatro lutadores com o mesmo sintoma nos últimos dois anos: coração parado
+    sem ferimento grave.
+
+**Núcleo**
+
+- **Cemitério da Areia** *(Cemitério, Importante)*: ✦ Onde são enterrados os que morrem na arena,
+  com nome quando há nome. São trezentas e onze sepulturas em cento e sessenta anos.
+  *Quem responde:* ✦ **Bento Fiel, o Velho**, coveiro.
+  *Segredo:* ✦ Quatro dos últimos dois anos morreram com o coração parado e sem ferimento grave.
+
+#### Copo Torto · *Vila*
+
+**Região.** Sul, junto à estrada dos portos
+
+**População.** ~600
+
+**Origem.** ✦ Vila de taverna e hospedagem para quem chega ao circuito.
+
+**Economia.** Bebida, cama barata e a aposta de rua.
+
+**Cultura.** Vila que enche na temporada e esvazia depois, com uma economia de festa.
+
+**Arquitetura.** Tavernas coladas umas nas outras ao longo da estrada, com dormitórios coletivos no
+andar de cima e nenhuma janela virada para o fundo.
+
+**Relação com o reino.** É a primeira parada de quem vem de fora para lutar.
+
+**Gente daqui.** ✦ **Taverneiro Teodor Vasq**, o do Segundo Lugar.
+
+**Gente**
+
+- **Teodor Vasq** *(Taverneiro)*
+  *Aparência:* Quarenta e dois anos, ombro esquerdo mais baixo que o direito de uma fratura mal
+    curada, cabelo castanho ralo, avental limpo e uma caneca própria pendurada no cinto.
+  *Jeito:* Não pergunta como foi a luta, nunca, e é por isso que enche.
+  *O que faz:* Hospeda quem perdeu e ainda não juntou dinheiro para ir embora.
+  *Gancho:* Perdeu na primeira rodada nove anos seguidos e sabe o nome de todos que fizeram o mesmo.
+
+**Núcleo**
+
+- **Casa das Camas Baratas** *(Estalagem, Comum)*: ✦ Dormitório coletivo de quem chegou para lutar e
+  ainda não lutou, ou já lutou e não pode ir embora. Nunca se pergunta como foi.
+  *Quem responde:* ✦ **Teodor Vasq**, taverneiro.
+
+#### Pedra de Aposta · *Aldeia*
+
+**Região.** Leste, junto à estrada de Växtz
+
+**População.** ~200
+
+**Origem.** ✦ Aldeia onde as apostas de fora da cidade são registradas.
+
+**Economia.** Registro de aposta rural, corretagem e o pagamento de prêmio.
+
+**Cultura.** Gente que lida com dinheiro alheio e tem uma reputação de honestidade calculada.
+
+**Arquitetura.** Uma pedra chata no centro onde as apostas rurais são registradas em voz alta, e
+casas baixas de barro dispostas em anel ao redor dela.
+
+**Relação com o reino.** Leva a arena a quem não pode ir até ela.
+
+**Gente daqui.** ✦ **Corretora Vasta Ost**, prima da banqueira.
+
+**Gente**
+
+- **Vasta Ost** *(Corretora de apostas)*
+  *Aparência:* Trinta e oito anos, ruiva de cabelo curto, sardas, óculos de aro fino e um caderno de
+    capa dura que ela nunca larga, nem para comer.
+  *Jeito:* Paga prêmio no dia, sempre, mesmo quando dói.
+  *O que faz:* Registra e paga apostas feitas fora da cidade, com uma rede de treze aldeias.
+  *Gancho:* O volume de aposta rural triplicou em duas temporadas e ela não sabe de onde vem o
+    dinheiro.
+
+**Núcleo**
+
+- **Mesa de Registro Rural** *(Instituição financeira, Relevante)*: ✦ Onde as apostas das treze
+  aldeias são registradas e pagas. Paga-se no dia, sempre, e é isso que sustenta a rede.
+  *Quem responde:* ✦ **Vasta Ost**, corretora.
+  *Gancho:* O volume triplicou em duas temporadas e ninguém sabe de onde vem o dinheiro. ✦
+
+#### Cinza de Areia · *Aldeia*
+
+**Região.** Oeste, junto ao descarte da arena
+
+**População.** ~140
+
+**Origem.** ✦ Aldeia que recebe a areia usada da arena, trocada duas vezes por temporada.
+
+**Economia.** Lavagem e reaproveitamento de areia, e a olaria.
+
+**Cultura.** Vivem do que a arena descarta e sabem o que a areia carrega.
+
+**Arquitetura.** Tanques de lavagem em degraus, montes de areia classificada por granulação e um
+forno de olaria alimentado com o resto que não presta.
+
+**Relação com o reino.** Fecha o ciclo da areia de Poeira.
+
+**Gente daqui.** ✦ **Lavadeira de areia Odila Renk**, prima da treinadora.
+
+**Gente**
+
+- **Odila Renk** *(Lavadeira de areia)*
+  *Aparência:* Trinta e três anos, corpo forte, cabelo castanho escondido sob um pano, mãos
+    permanentemente rachadas e uma peneira de aro de ferro que ela carrega nas costas.
+  *Jeito:* Cata o que aparece na areia e guarda numa caixa, sem contar a ninguém.
+  *O que faz:* Lava e reaproveita a areia descartada pela arena.
+  *Gancho:* A caixa dela tem dentes, anéis, uma medalha de patrono e três frascos vazios de vidro
+    escuro.
+
+**Núcleo**
+
+- **Tanques de Lavagem** *(Ofício, Comum)*: ✦ Onde a areia usada da arena é lavada e peneirada para
+  reaproveitamento. O que aparece na peneira não é discutido em voz alta.
+  *Quem responde:* ✦ **Odila Renk**, lavadeira de areia.
+
+#### Ferro de Arena · *Vila*
+
+**Região.** Norte, junto às forjas
+
+**População.** ~500
+
+**Origem.** ✦ Vila das forjas que fazem arma de arena, sem gume ou com gume, conforme a regra do
+ano.
+
+**Economia.** Arma de circuito, armadura leve e o conserto entre rodadas.
+
+**Cultura.** Ferreiros que fazem arma para machucar sem matar, o que é mais difícil do que parece.
+
+**Arquitetura.** Forjas abertas para a rua para que o cliente veja o conserto sendo feito, com armas
+de circuito penduradas na fachada como mostruário.
+
+**Relação com o reino.** Fornece o equipamento oficial do circuito.
+
+**Gente daqui.** ✦ **Ferreiro Olav Renk**, o mestre do Pátio dos Treinos Abertos.
+
+**Gente**
+
+- **Olav Renk** *(Ferreiro de arena)*
+  *Aparência:* Quarenta e sete anos, careca, barba grisalha rala, cotovelo esquerdo travado numa
+    posição estranha, e um par de tenazes que ele usa até para pegar pão.
+  *Jeito:* Faz arma que fere e não mata, e considera isso a maior habilidade do ofício.
+  *O que faz:* Fabrica o equipamento oficial do circuito e conserta entre rodadas.
+  *Gancho:* Ele não se fala com a irmã, treinadora em Recinto, há doze anos, e ninguém sabe o
+    motivo.
+
+**Núcleo**
+
+- **Forjas do Circuito** *(Ferraria, Relevante)*: ✦ Onde se faz a arma oficial do circuito,
+  calibrada para ferir sem matar, com gume regulado pela regra do ano.
+  *Quem responde:* ✦ **Olav Renk**, ferreiro.
+
+#### Cal de Osso · *Aldeia*
+
+**Região.** Sudoeste, junto ao matadouro
+
+**População.** ~180
+
+**Origem.** ✦ Aldeia que abastece a cidade de carne e aproveita o osso.
+
+**Economia.** Abate, cola de osso e o caldo que sustenta os lutadores em treino.
+
+**Cultura.** Fornecem a comida dos atletas e discutem nutrição com uma seriedade cômica.
+
+**Arquitetura.** Galpões de abate com canaletas, caldeirões de cola de osso sempre no fogo e casas
+afastadas o quanto o vento exige.
+
+**Relação com o reino.** Alimenta Recinto e os alojamentos da cidade.
+
+**Gente daqui.** ✦ **Açougueira Sela Renk, a Moça**, sobrinha da treinadora.
+
+**Gente**
+
+- **Sela Renk, a Moça** *(Açougueira)*
+  *Aparência:* Vinte e seis anos, alta e larga de ombros, cabelo preso em rede, avental branco
+    impecável apesar do ofício e um cutelo que ela afia entre cada corte.
+  *Jeito:* Discute dieta de atleta com quem quiser e com quem não quiser.
+  *O que faz:* Abastece Recinto e os alojamentos com carne e caldo de osso.
+  *Gancho:* Ela nota que certos lutadores mudam de dieta de um mês para o outro, e sempre os mesmos
+    vencem depois.
+
+**Núcleo**
+
+- **Caldeiras de Osso** *(Ofício, Comum)*: ✦ Onde o osso vira caldo e cola. O caldo alimenta os
+  alojamentos de treino e é o segredo mal guardado da resistência dos lutadores de Recinto.
+  *Quem responde:* ✦ **Sela Renk, a Moça**, açougueira.
+
+#### Bandeira · *Aldeia*
+
+**Região.** Junto ao Anel de Fora
+
+**População.** ~160
+
+**Origem.** ✦ Aldeia dos que fazem bandeira, estandarte e insígnia de casa.
+
+**Economia.** Tecido pintado, insígnia e o registro heráldico das casas de luta.
+
+**Cultura.** Gente que pinta símbolo alheio e conhece a história de cada casa.
+
+**Arquitetura.** Casas com terraços de secagem de tecido pintado, varais de estandarte por toda
+parte e um registro heráldico numa sala térrea de porta aberta.
+
+**Relação com o reino.** Registra quem é quem no circuito.
+
+**Gente daqui.** ✦ **Pintora Nona Fiel, a Moça**, sobrinha da contadora de histórias.
+
+**Gente**
+
+- **Nona Fiel, a Moça** *(Pintora de estandartes)*
+  *Aparência:* Dezenove anos, magra, dedos manchados de tinta em cores diferentes, cabelo curto
+    tingido de vermelho e um avental cheio de pincéis presos por elástico.
+  *Jeito:* Aprende a lista dos cento e nove nomes com a tia, três por ano.
+  *O que faz:* Pinta estandarte e insígnia das casas de luta e registra a heráldica do circuito.
+  *Gancho:* Ela pintou uma insígnia que a tia reconheceu da lista dos esquecidos, encomendada por
+    alguém que não sabia disso.
+
+**Núcleo**
+
+- **Ateliê de Estandartes** *(Ofício, Comum)*: ✦ Onde se pintam as insígnias das casas de luta e se
+  guarda o registro heráldico do circuito, que remonta a duzentos anos.
+  *Quem responde:* ✦ **Nona Fiel, a Moça**, pintora.
+
+#### Vinte Rodadas · *Vila*
+
+**Região.** Sul da arena, alojamento de lutadores
+
+**População.** ~700
+
+**Origem.** ✦ Vila de alojamentos coletivos para lutadores em temporada.
+
+**Economia.** Alojamento, massagem, bandagem e o cuidado de lesão.
+
+**Cultura.** Setecentas pessoas machucadas ao mesmo tempo, com um humor que assusta forasteiro.
+
+**Arquitetura.** Alojamentos compridos com camas em fila, salas de massagem de piso de pedra e um
+pátio de treino coberto no centro do conjunto.
+
+**Relação com o reino.** É onde vive quem está no circuito.
+
+**Gente daqui.** ✦ **Massagista Vex Aluar**, a boticária do Fôlego.
+
+**Gente**
+
+- **Vex Aluar** *(Boticária e massagista)*
+  *Aparência:* Cinquenta e cinco anos, baixa, cabelo branco preso em coque, óculos que ela empurra
+    com o antebraço porque as mãos estão sempre oleosas, e um cheiro de cânfora que a precede.
+  *Jeito:* Avisa o preço biológico antes de vender e vende do mesmo jeito.
+  *O que faz:* Trata lesão de lutador e vende, a quem chega com o nome certo, os preparados que vêm
+    das rotas do sul.
+  *Gancho:* Ela sabe quais preparados param o coração e continua vendendo, porque quem não comprar
+    dela compra pior.
+
+**Núcleo**
+
+- **Alojamentos de Temporada** *(Estalagem, Importante)*: ✦ Dormitórios coletivos com salas de
+  massagem e bandagem, onde vive quem está no circuito. Cheira a cânfora e a suor o ano inteiro.
+  *Quem responde:* ✦ **Vex Aluar**, boticária.
+
+#### Poço da Arena · *Aldeia*
+
+**Região.** Sob o anel primeiro, nível de serviço
+
+**População.** ~250
+
+**Origem.** ✦ Assentamento de serviço nas galerias sob a arena.
+
+**Economia.** Manutenção de subsolo, drenagem e a limpeza pós-luta.
+
+**Cultura.** Duzentas e cinquenta pessoas que nunca veem uma luta e conhecem cada mancha da areia.
+
+**Arquitetura.** Galerias de serviço sob o anel primeiro, com canais de drenagem, jaulas vazias
+reaproveitadas como depósito e moradias em nichos laterais.
+
+**Relação com o reino.** Mantém a arena funcionando por baixo.
+
+**Gente daqui.** ✦ **Chefe de subsolo Corvo Danz, o Moço**, filho do mestre de arena.
+
+**Gente**
+
+- **Corvo Danz, o Moço** *(Chefe de subsolo)*
+  *Aparência:* Vinte e oito anos, pálido de trabalhar sem sol, cabelo preto liso, roupa cinza sempre
+    limpa demais para o serviço e uma lanterna de furta-fogo pendurada no cinto.
+  *Jeito:* Fala baixo e sabe o nome de todo mundo que trabalha embaixo.
+  *O que faz:* Comanda a manutenção das galerias sob a arena e a drenagem.
+  *Gancho:* Há uma galeria sob o fosso que não consta na planta e que ele encontrou aos dezessete
+    anos.
+
+**Núcleo**
+
+- **Galerias de Baixo** *(Obra, Especial)*: ✦ Rede de galerias de serviço sob a arena, para drenagem
+  e circulação. ✦ Há uma galeria sob o fosso que não consta em planta nenhuma.
+  *Quem responde:* ✦ **Corvo Danz, o Moço**, chefe de subsolo.
+  *Segredo:* ✦ A galeria não mapeada sai do fosso e termina fora do anel externo, o que significa
+    que alguém pode entrar e sair da arena sem ser visto.
+
+#### Fim de Temporada · *Aldeia*
+
+**Região.** Estrada norte, saída da cidade
+
+**População.** ~190
+
+**Origem.** ✦ Última parada de quem vai embora depois do circuito.
+
+**Economia.** Hospedagem, venda de equipamento usado e o transporte de saída.
+
+**Cultura.** Aldeia melancólica que vive de despedida e de leilão de sonho abandonado.
+
+**Arquitetura.** Hospedarias baratas ao longo da estrada de saída, com lojas de equipamento usado no
+térreo e pátios de carroça atrás.
+
+**Relação com o reino.** É por onde saem os que desistiram.
+
+**Gente daqui.** ✦ **Leiloeira Bina Vasq**, prima do taverneiro.
+
+**Gente**
+
+- **Bina Vasq** *(Leiloeira)*
+  *Aparência:* Quarenta anos, cabelo castanho com mecha branca na frente, xale sempre no ombro, voz
+    alta de pregão e uma balança de mão para pesar metal usado.
+  *Jeito:* Paga em dinheiro na hora e nunca discute o valor sentimental.
+  *O que faz:* Compra e leiloa o equipamento de quem desistiu do circuito.
+  *Gancho:* Ela comprou de volta, três vezes, a mesma armadura, de três donos diferentes.
+
+**Núcleo**
+
+- **Leilão de Fim** *(Mercado, Comum)*: ✦ Onde o equipamento de quem desistiu é leiloado. Compra-se
+  armadura boa por um terço do preço e uma história junto, de graça.
+  *Quem responde:* ✦ **Bina Vasq**, leiloeira.
+
+#### Alqueire de Fora · *Fazenda*
+
+**Região.** Nordeste, campo aberto
+
+**População.** ~300
+
+**Origem.** ✦ Fazendas que alimentam a cidade durante a temporada.
+
+**Economia.** Grão, hortaliça e o abastecimento sazonal.
+
+**Cultura.** Fazendeiros que trabalham o ano inteiro para três meses de venda boa.
+
+**Arquitetura.** Casa-sede de alvenaria com celeiros ao redor e casas de trabalhador sazonal
+enfileiradas, vazias metade do ano.
+
+**Relação com o reino.** Alimenta a cidade quando ela triplica de população.
+
+**Gente daqui.** ✦ **Fazendeiro Odo Renk**, o barranqueiro de Poeira, que também planta.
+
+**Gente**
+
+- **Odo Renk** *(Fazendeiro e barranqueiro)*
+  *Aparência:* Cinquenta e dois anos, magro e curvado, tosse seca crônica de pó de areia, chapéu de
+    palha desfiado e mãos com unhas permanentemente brancas.
+  *Jeito:* Reclama do pó e continua abrindo frente nova todo ano.
+  *O que faz:* Planta para a temporada e extrai areia em Poeira, alternando conforme o calendário.
+  *Gancho:* Ele arrenda terra de gente que nunca aparece para receber, e o dinheiro é retirado por
+    um intermediário.
+
+**Arredores**
+
+- **Campos da Temporada** *(Recurso, Comum)*: ✦ Lavouras que existem para os três meses de circuito,
+  quando a cidade triplica de população e o preço da comida dobra.
+  *Distância:* Meia hora a nordeste
+  *Quem responde:* ✦ **Odo Renk**, fazendeiro.
+
+#### Ermida do Justo · *Santuário*
+
+**Região.** Colina a leste da arena
+
+**População.** ~45
+
+**Origem.** ✦ Ermida de Lecas erguida por lutadores aposentados, dedicada à luta justa.
+
+**Economia.** Culto, arbitragem informal e o registro de juramento de lutador.
+
+**Cultura.** Quarenta e cinco irmãos, todos ex-lutadores, que arbitram disputa fora da arena.
+
+**Arquitetura.** Ermida de pedra com um pátio de juramento aberto na frente, onde o piso tem um
+círculo gravado que os lutadores pisam antes de subir à arena.
+
+**Relação com o reino.** É a consciência que a arena não tem.
+
+**Gente daqui.** ✦ **Irmão-mor Bento Fiel**, o escrivão de arena.
+
+**Gente**
+
+- **Bento Fiel** *(Escrivão de arena e irmão-mor)*
+  *Aparência:* Cinquenta e cinco anos, um braço mais curto que o outro por fratura antiga, cabelo
+    grisalho curto, hábito cinza sobre roupa comum e um livro de registro sempre debaixo do braço.
+  *Jeito:* Lê o registro em voz alta ao fim da temporada e já se recusou a corrigir três nomes.
+  *O que faz:* Registra as vitórias e preside a ermida dedicada à luta justa.
+  *Gancho:* Três dos cento e nove nomes da lista de Corte Antiga aparecem em documentos de Zigwa, e
+    ele sabe disso e não registrou.
+
+**Núcleo**
+
+- **Altar da Medida** *(Templo, Relevante)*: ✦ Altar de Lecas onde os lutadores juram luta justa
+  antes do circuito. O juramento não é obrigatório, e quem não jura é notado.
+  *Quem responde:* ✦ **Bento Fiel**, irmão-mor.
+
 #### Estradas e rotas
 
 - **Anel de Fora** *(Estrada circular)*: ✦ A cidade é feita de anéis, e o de fora é uma estrada
@@ -4201,6 +16335,15 @@ Dinha**, que planta de verdade e é a única pessoa honesta do lugar.
   consome e não declara.
   *Liga:* Fim de Rota aos portos do sul, e daí a Persoutéz
   *Perigo:* Baixo, e não por acaso: quem usa essa estrada tem interesse em que nada aconteça nela.
+- **Caminho da Areia** *(Estrada de carga)*: ✦ Duas horas de carroça, e reconhece-se de longe pela
+  nuvem branca. A areia é transportada em cesto coberto para não voar, e mesmo assim voa.
+  *Liga:* Persoutéz a Poeira
+  *Perigo:* Baixo, e a única reclamação é dos moradores da estrada, que vivem cobertos de pó.
+- **Vereda da Corte Antiga** *(Trilha)*: ✦ Três horas a leste, por uma trilha que passa sobre o
+  traçado da estrada original da primeira arena, ainda visível em trechos. Historiadores pagam guia
+  para andar devagar por ela.
+  *Liga:* Persoutéz a Corte Antiga
+  *Perigo:* Nenhum.
 
 **Ganchos em aberto**
 
@@ -4241,6 +16384,27 @@ o vento.
 
 **Gente daqui.** **Runa Ilvo**, mestra salgadeira; **Egil Norn**, mestre de frota.
 
+**Gente**
+
+- **Torva Ilvo** *(Mestra de barrica)*
+  *Aparência:* Quarenta e seis anos, forte de braço e de mãos rachadas de salmoura, cabelo louro-
+    acinzentado preso sob touca de lã, avental de couro impermeável e um martelo de aro de barrica
+    preso ao cinto.
+  *Jeito:* Bate no aro de cada barrica antes de liberar a carga, e reprova pelo som.
+  *O que faz:* Irmã da mestra salgadeira, responde pelas barricas em que o peixe salgado de Hikåån
+    atravessa o continente inteiro sem estragar.
+  *Gancho:* Uma barrica voltou de Rysengard com o aro intacto e o peixe perdido, e ela não consegue
+    explicar.
+- **Halvar Norn** *(Mestre de porto)*
+  *Aparência:* Cinquenta e três anos, atarracado e de rosto vermelho de vento, barba loura grisalha
+    curta, capote encerado e uma prancheta de conferência amarrada ao antebraço para escrever de pé
+    no cais.
+  *Jeito:* Confere a partilha na descarga e não deixa nenhuma tripulação sair antes do último
+    número.
+  *O que faz:* Irmão do mestre de frota, controla a descarga e a distribuição do pescado no cais,
+    ponto em que a pesca vira comércio.
+  *Gancho:* Um barco descarregou duas vezes na mesma noite e só a primeira descarga foi conferida.
+
 **Núcleo**
 
 - **Casas de Salga** *(Ofício, Importante)*: Galpões de conserva ao longo da orla, alimentados pelo
@@ -4252,8 +16416,8 @@ o vento.
   *Oferta:* Peixe salgado por barril 3 po; encomenda para viagem longa 8 po; salga de pescado do
     cliente 1 po por barril.
   *Gancho:* O preço do sal subiu em Salar, e Hikåån tem estoque para dois meses. ✦
-- **A Sineta da Frota** *(Marco)*: Toca uma vez na saída e uma vez na volta. Quando toca três vezes,
-  faltou barco. ✦
+- **A Sineta da Frota** *(Marco, Importante)*: Toca uma vez na saída e uma vez na volta. Quando toca
+  três vezes, faltou barco. ✦
   *Quem responde:* ✦ **Sineira Alva Ket**, filha da taverneira, cargo vitalício da vila: é ela que
     toca uma vez na saída, uma na volta e três quando falta barco.
 - **Cais das Frotas** *(Porto, Relevante)*: A sineta toca uma vez na saída e uma vez na volta.
@@ -4329,6 +16493,18 @@ de igual para igual apesar do tamanho.
 **Gente daqui.** ✦ **Secador-mor Ove Norn**, primo do mestre de frota, que sabe pelo toque se o
 peixe está no ponto.
 
+**Gente**
+
+- **Ove Norn** *(Secador-mor)*
+  *Aparência:* Cinquenta e três anos, magro e de mãos frias, cabelo louro-acinzentado preso atrás,
+    capote de lã encerada e uma vara de pendurar peixe que ele usa também como bengala nas pedras
+    molhadas.
+  *Jeito:* Toca o peixe com as costas da mão e diz quantos dias faltam.
+  *O que faz:* Primo do mestre de frota, comanda a secagem de peixe ao ar, sem sal, no microclima
+    que só existe naquele braço de mar.
+  *Gancho:* O vento do braço mudou de comportamento neste ano e a secagem está três dias mais
+    rápida.
+
 **Núcleo**
 
 - **Varais do Fiorde** *(Ofício, Importante)*: ✦ Estruturas de madeira cobrindo o fiorde inteiro,
@@ -4370,6 +16546,17 @@ reino fora do sistema de frotas.
 **Gente daqui.** ✦ **Matriarca Hedda Cabo**, oitenta anos, que ainda sai de barco e ainda decide
 tudo.
 
+**Gente**
+
+- **Hedda Cabo** *(Matriarca)*
+  *Aparência:* Sessenta e quatro anos, larga e de rosto vermelho de vento, cabelo louro-branco preso
+    sob touca de lã, capote encerado e um lampião de óleo de peixe aceso na janela que ela nunca
+    deixa apagar.
+  *Jeito:* Mantém a luz acesa na janela mesmo com a frota inteira em casa.
+  *O que faz:* Comanda a aldeia que produz o óleo e a lamparina que iluminam o continente frio,
+    incluindo as minas de Rysengard.
+  *Gancho:* Ela acende a luz por um barco que não volta há onze anos.
+
 **Núcleo**
 
 - **Casa do Óleo** *(Oficina, Relevante)*: ✦ Onde o fígado de peixe vira o óleo que acende metade
@@ -4394,6 +16581,658 @@ tudo.
   *Quem responde:* ✦ **Matriarca Hedda Cabo**, que conta os ninhos antes da colheita e desiste do
     ano se a conta cair.
 
+#### Cabo Norte · *Vila*
+
+**Região.** Extremo norte da costa, onde o mar já é de gelo
+
+**População.** ~300
+
+**Origem.** ✦ Base de caça de foca e de baleia pequena, ocupada há duzentos anos por famílias que
+aguentam o inverno mais duro da costa.
+
+**Economia.** ✦ Caça de foca, óleo pesado e o marfim de dente que Kahayopan revende sem dizer de
+onde veio.
+
+**Cultura.** ✦ Comunidade dura, silenciosa e extremamente hospitaleira com quem chega, porque quem
+chega ali chegou com dificuldade.
+
+**Arquitetura.** Casas semienterradas de pedra e turfa, com telhado de costela de baleia coberto de
+couro.
+
+**Relação com o reino.** ✦ Fornece o óleo pesado que a cidade não produz e recebe grão e ferramenta
+em troca.
+
+**Gente daqui.** ✦ **Caçadora-mor Signe Norn**, prima do mestre de frota, que lidera a caça e
+reparte por família.
+
+**Gente**
+
+- **Signe Norn** *(Caçadora-mor)*
+  *Aparência:* Quarenta e quatro anos, alta e de rosto duro, cabelo louro trançado sob capuz de pele
+    de foca, casaco impermeável de intestino costurado e um arpão curto que ela mantém apoiado na
+    dobra do braço.
+  *Jeito:* Reparte a caça por família em voz alta, na praia, antes de tirar a própria parte.
+  *O que faz:* Lidera a caça de foca que rende o óleo pesado e o marfim de dente que Kahayopan
+    revende sem dizer de onde veio.
+  *Gancho:* Ela recusou uma encomenda de marfim grande demais e a encomenda foi atendida por outra
+    mão.
+
+**Núcleo**
+
+- **Casas de Turfa** *(Bairro, Relevante)*: ✦ Casas semienterradas com telhado de costela de baleia
+  coberto de couro e turfa, que aguentam o inverno mais duro da costa. Dentro é quente, escuro e
+  cheira a óleo, e visitante que passa uma noite entende por que a vila existe.
+  *Quem responde:* ✦ **Construtor Ove Norn**, primo do secador de Fiorde Fundo, que levanta uma casa
+    nova a cada três anos, quando nasce família.
+
+**Arredores**
+
+- **Praia de Caça** *(Recurso, Importante)*: ✦ Onde as focas se juntam e onde a vila caça, uma vez
+  por estação, com uma cota decidida em assembleia e nunca ultrapassada. Caçar fora da cota é a
+  única coisa que a vila pune com expulsão.
+  *Distância:* Meia hora a pé pelo gelo
+  *Quem responde:* ✦ **Caçadora-mor Signe Norn**, prima do mestre de frota, que define a cota
+    contando os animais antes.
+  *Oferta:* Óleo pesado por barril 15 po; couro de foca 4 po; marfim de dente, vendido só a
+    Kahayopan.
+- **Gelo de Fora** *(Local perigoso, Relevante)*: ✦ O gelo marinho que se forma além da praia e que
+  muda de espessura sem avisar. Anda-se sobre ele com vara de sondagem, sempre, e há um dito local:
+  *o gelo não engana, quem engana é a pressa*.
+  *Distância:* Começa onde a praia acaba
+  *Quem responde:* ✦ **Signe Norn**, que testa o gelo antes de cada caça e já cancelou temporada
+    inteira por causa dele.
+
+#### Ilha das Redes · *Aldeia*
+
+**Região.** Ilhota a uma hora de barco
+
+**População.** ~90
+
+**Origem.** ✦ Ocupada por famílias que fabricam e reparam rede longe do vento da costa.
+
+**Economia.** ✦ Fabricação de rede, corda fina e o nó específico que a frota usa.
+
+**Cultura.** ✦ Noventa pessoas numa ilhota, todas parentes, que trabalham em silêncio e cantam à
+noite. O canto é ouvido da costa quando o vento vira.
+
+**Arquitetura.** Um único casarão comprido dividido por família, com o galpão de rede ocupando
+metade.
+
+**Relação com o reino.** ✦ Toda rede da frota de Hikåån vem daqui, e a aldeia nunca aumentou o preço
+em quarenta anos.
+
+**Gente daqui.** ✦ **Rendeira Alva Ilvo**, filha da mestra salgadeira, que fabrica rede de arrasto
+de quarenta metros.
+
+**Gente**
+
+- **Alva Ilvo, a Rendeira** *(Rendeira de frota)*
+  *Aparência:* Quarenta e um anos, magra e de dedos velozes, cabelo louro escuro preso com uma
+    agulha de rede, casaco de lã sobre camisa de linho e um novelo de corda fina que ela desenrola
+    com o pé enquanto trabalha.
+  *Jeito:* Ensina o nó da frota a qualquer um e depois diz que ninguém aprende de verdade.
+  *O que faz:* Prima da sineira, fabrica a rede, a corda fina e o nó específico que a frota de
+    Hikåån usa e que ninguém de fora consegue imitar direito.
+  *Gancho:* Apareceu uma rede com o nó da frota num porto do sul, e não saiu daqui.
+
+**Núcleo**
+
+- **Galpão de Redes** *(Ofício, Importante)*: ✦ Metade do casarão da aldeia é galpão de rede:
+  quarenta metros de arrasto trançados no chão, por dez pessoas ao mesmo tempo, num trabalho que
+  exige silêncio absoluto para não errar a contagem de malha.
+  *Quem responde:* ✦ **Rendeira Alva Ilvo**, filha da mestra salgadeira, que conta malha em voz
+    baixa e nunca aumentou o preço em quarenta anos.
+  *Oferta:* Rede de arrasto 60 po; rede de bote 20 po; conserto 5 po.
+- **Sino da Ilha** *(Marco, Comum)*: ✦ Um sino que responde ao sino da cidade duas vezes ao dia.
+  Quando os dois não se ouvem, o vento está forte demais e ninguém atravessa. É o sistema de
+  segurança mais simples e mais eficaz do eixo portuário.
+  *Quem responde:* ✦ **Sineiro Pequeno Odd**, menino de onze anos, que tem a única obrigação fixa da
+    aldeia e não falta.
+
+**Arredores**
+
+- **Pedras de Canto** *(Local natural, Comum)*: ✦ Um agrupamento de pedras onde a aldeia se reúne
+  para cantar à noite. O som atravessa a água e é ouvido da costa quando o vento vira, e os
+  pescadores da cidade dizem que dá para saber o humor da ilha pelo canto.
+  *Distância:* Dez minutos, na ponta da ilhota
+  *Quem responde:* ✦ **Alva Ilvo**, que puxa o canto e escolhe o repertório conforme o dia que a
+    aldeia teve.
+
+#### Salga Alta · *Distrito*
+
+**Região.** Orla central, acima das casas de salga
+
+**População.** ~1.400
+
+**Origem.** ✦ Bairro das famílias salgadeiras, acima da linha de maré.
+
+**Economia.** Administração de salga, negociação de sal e o contrato de frota.
+
+**Cultura.** Bairro onde se decide o preço do peixe do continente e se fala baixo sobre isso.
+
+**Arquitetura.** Casas de madeira sobre embasamento de pedra na parte alta da orla, com escritórios
+de contrato no térreo e depósitos de sal atrás.
+
+**Relação com o reino.** É o centro econômico do reino.
+
+**Gente daqui.** **Mestra salgadeira Runa Ilvo**.
+
+**Gente**
+
+- **Runa Ilvo** *(Mestra salgadeira)*
+  *Aparência:* Cinquenta e três anos, mãos ressecadas e rachadas de sal, cabelo louro-acinzentado
+    preso em coque, casaco de lã grossa e um pequeno gancho de peixe pendurado como broche.
+  *Jeito:* Prova o peixe salgado com a ponta da faca e decide em silêncio.
+  *O que faz:* Negocia direto com as caravanas do deserto e define o preço da salga do reino.
+  *Gancho:* O preço do sal subiu em Salar e ela tem estoque para dois meses, sem plano para o
+    terceiro.
+
+**Núcleo**
+
+- **Mesa da Salga** *(Instituição, Importante)*: ✦ Onde se negocia o preço do sal com as caravanas e
+  o preço do peixe com o continente. É a mesa que decide quanto custa comer peixe em Aedros.
+  *Quem responde:* **Runa Ilvo**, mestra salgadeira.
+
+#### Rede Baixa · *Distrito*
+
+**Região.** Orla, ao nível da água
+
+**População.** ~1.100
+
+**Origem.** ✦ Bairro dos pescadores de frota, colado ao cais.
+
+**Economia.** Pesca de frota, partilha e o conserto de aparelho.
+
+**Cultura.** Bairro que esvazia por semanas quando a frota sai e enche de uma vez quando volta.
+
+**Arquitetura.** Barracões abertos ao nível da água, com estrados de partilha e varais de rede que
+ocupam toda a frente da praia.
+
+**Relação com o reino.** É de onde sai a tripulação da frota.
+
+**Gente daqui.** **Mestre de frota Egil Norn**.
+
+**Gente**
+
+- **Egil Norn** *(Mestre de frota)*
+  *Aparência:* Cinquenta e oito anos, rosto rachado de frio, barba branca curta, gorro de lã que ele
+    nunca tira, casaco de couro engordurado e os dois dedos mínimos perdidos por congelamento.
+  *Jeito:* Lê o vento em silêncio por meia hora antes de decidir a saída.
+  *O que faz:* Decide o dia em que a frota sai e responde por isso diante de todas as famílias.
+  *Gancho:* Ele adiou a saída duas vezes este ano por um sinal no vento que ninguém mais soube ler.
+
+**Núcleo**
+
+- **Cais de Partilha** *(Porto, Relevante)*: ✦ Onde a frota atraca e a pesca é dividida em voz alta,
+  com escriba e balança aferida, na frente de todas as famílias.
+  *Quem responde:* **Egil Norn**, mestre de frota.
+
+#### Barril · *Vila*
+
+**Região.** Norte da orla, junto à tanoaria
+
+**População.** ~400
+
+**Origem.** ✦ Vila da tanoaria que faz o barril de salga.
+
+**Economia.** Barril, aro e a madeira tratada para conserva.
+
+**Cultura.** Fazem barril que aguenta sal por anos, o que é ofício diferente de barril de vinho.
+
+**Arquitetura.** Tanoarias de teto alto com aduelas em pilhas cônicas, e casas de tanoeiro com aro
+de barril pregado na porta como número.
+
+**Relação com o reino.** Sem barril, a salga não viaja.
+
+**Gente daqui.** ✦ **Tanoeiro Odd Ilvo**, filho da mestra salgadeira.
+
+**Gente**
+
+- **Odd Ilvo** *(Tanoeiro e escriba de partilha)*
+  *Aparência:* Trinta e um anos, alto e desengonçado, óculos redondos herdados, mãos com calo de
+    enxó e de pena ao mesmo tempo, casaco bom de lã sobre roupa de trabalho.
+  *Jeito:* Lê a divisão da pesca em voz alta no cais e não aceita interrupção.
+  *O que faz:* Faz barril de salga e conduz a partilha da pesca, formado em Zigwa.
+  *Gancho:* Ele detectou uma partilha que não fechava e o erro apontava para um barco que já não
+    existe.
+
+**Núcleo**
+
+- **Tanoaria de Salga** *(Ofício, Relevante)*: ✦ Onde se faz o barril que aguenta sal por anos sem
+  apodrecer, com aduela tratada e aro de ferro galvanizado a fogo.
+  *Quem responde:* ✦ **Odd Ilvo**, tanoeiro.
+
+#### Vento Norte · *Aldeia*
+
+**Região.** Costa norte, exposta
+
+**População.** ~150
+
+**Origem.** ✦ Aldeia de pescadores de inverno, que saem quando a frota não sai.
+
+**Economia.** Pesca de inverno, linha longa e o peixe de mercado alto.
+
+**Cultura.** Gente que pesca no pior mar do ano por preço melhor, e sabe a conta que está fazendo.
+
+**Arquitetura.** Casas de turfa e pedra semienterradas contra o vento, com entrada em túnel e varais
+de linha longa presos entre elas.
+
+**Relação com o reino.** Abastece o reino no vazio entre temporadas de frota.
+
+**Gente daqui.** ✦ **Pescadora Alva Norn**, prima do mestre de frota.
+
+**Gente**
+
+- **Alva Norn** *(Pescadora de inverno)*
+  *Aparência:* Trinta e sete anos, rosto queimado de vento, cabelo ruivo escuro preso sob capuz de
+    lã, luvas sem dedos e um anzol grande preso na gola como enfeite e como ferramenta.
+  *Jeito:* Sai com mar que os outros recusam e volta sempre, o que a torna insuportavelmente
+    confiante.
+  *O que faz:* Pesca no inverno, quando a frota não sai, e vende ao preço alto do vazio.
+  *Gancho:* Ela pescou um peixe que ninguém do reino reconheceu e o vendeu antes de perguntar a
+    alguém.
+
+**Arredores**
+
+- **Pesqueiros de Inverno** *(Recurso, Relevante)*: ✦ Pontos de pesca de linha longa usados quando a
+  frota não sai. Mar pior, preço melhor, e a conta é feita por cada família.
+  *Distância:* Duas horas de bote, mar aberto
+  *Quem responde:* ✦ **Alva Norn**, pescadora.
+
+#### Ilha do Sino · *Aldeia*
+
+**Região.** Ilhota entre a cidade e a Ilha das Redes
+
+**População.** ~70
+
+**Origem.** ✦ Ilhota que serve de repetidora do sinal de sino entre a costa e a Ilha das Redes.
+
+**Economia.** Sinalização, pesca de linha e a criação de cabra.
+
+**Cultura.** Setenta pessoas cuja obrigação é ouvir e repetir, e que têm o melhor ouvido do reino.
+
+**Arquitetura.** Um sino sob pórtico de pedra no ponto mais alto da ilhota, e casas de pedra baixa
+ao redor, com currais de cabra aproveitando as fendas.
+
+**Relação com o reino.** É o elo sonoro entre a cidade e a ilha.
+
+**Gente daqui.** ✦ **Sineira Alva Ket**, filha da taverneira das Três Badaladas.
+
+**Gente**
+
+- **Alva Ket** *(Sineira)*
+  *Aparência:* Vinte e três anos, pequena e ágil, cabelo preto curto molhado quase sempre, casaco de
+    lã dois números maior e uma corda de sino calejando a palma direita.
+  *Jeito:* Repete o sinal em três segundos, sempre, e cronometra a si mesma.
+  *O que faz:* Repete o sinal de sino entre a costa e a Ilha das Redes, o que mantém a travessia
+    segura.
+  *Gancho:* Ela ouviu um sino que não era nem o da cidade nem o da ilha, três vezes, sempre com
+    neblina.
+
+**Núcleo**
+
+- **Sino Repetidor** *(Marco, Relevante)*: ✦ Um sino de bronze que repete o sinal entre a costa e a
+  Ilha das Redes. Se os três sinos não se ouvem em sequência, ninguém atravessa.
+  *Quem responde:* ✦ **Alva Ket**, sineira.
+
+#### Escama · *Vila*
+
+**Região.** Orla sul, junto aos limpadores
+
+**População.** ~500
+
+**Origem.** ✦ Vila dos que limpam e preparam o peixe antes da salga.
+
+**Economia.** Limpeza, evisceração e o aproveitamento de resíduo.
+
+**Cultura.** Trabalho rápido de faca, feito em pé por doze horas, com música alta para marcar ritmo.
+
+**Arquitetura.** Galpões de limpeza de piso inclinado e canaletas que despejam direto no mar, com
+casas em fila atrás, todas com o mesmo cheiro.
+
+**Relação com o reino.** É a etapa entre o cais e a salga.
+
+**Gente daqui.** ✦ **Limpadora-mor Sina Ket**, prima da sineira.
+
+**Gente**
+
+- **Sina Ket** *(Limpadora-mor)*
+  *Aparência:* Quarenta e um anos, braços fortes e cheios de cortes finos e antigos, cabelo preso
+    sob touca de pano, botas de borracha até o joelho e uma faca de lâmina fina que ela troca a cada
+    dois meses.
+  *Jeito:* Limpa um peixe em nove segundos e conta em voz alta quando alguém duvida.
+  *O que faz:* Comanda o galpão de limpeza que prepara todo o pescado do reino.
+  *Gancho:* Ela encontrou algo no estômago de um bacalhau que não deveria estar no mar daquela
+    região.
+
+**Núcleo**
+
+- **Galpão de Limpeza** *(Ofício, Relevante)*: ✦ Galpão comprido onde o pescado é limpo em pé, doze
+  horas por turno, com música alta marcando o ritmo das facas.
+  *Quem responde:* ✦ **Sina Ket**, limpadora-mor.
+
+#### Cabo Manso · *Aldeia*
+
+**Região.** Enseada abrigada a leste
+
+**População.** ~180
+
+**Origem.** ✦ Aldeia de pesca costeira em água calma, para quem não aguenta mais o alto mar.
+
+**Economia.** Pesca costeira, marisco e a criação de mexilhão em corda.
+
+**Cultura.** Aldeia dos aposentados do mar aberto, que ainda trabalham e já não arriscam.
+
+**Arquitetura.** Casas de madeira na enseada abrigada, com cordas de mexilhão suspensas na água à
+frente de cada uma, como um cultivo submerso.
+
+**Relação com o reino.** Acolhe quem envelheceu na frota.
+
+**Gente daqui.** ✦ **Mexilhoeiro Ove Norn, o Velho**, tio do secador de Fiorde Fundo.
+
+**Gente**
+
+- **Ove Norn, o Velho** *(Mexilhoeiro)*
+  *Aparência:* Setenta e um anos, curvado, mãos deformadas de frio, barba branca amarelada de fumo,
+    cachimbo permanente e um casaco remendado em nove lugares diferentes.
+  *Jeito:* Conta a mesma história do naufrágio de 1712 com detalhes diferentes toda vez.
+  *O que faz:* Cria mexilhão em corda suspensa, técnica que ele trouxe de uma viagem a Kahayopan.
+  *Gancho:* O naufrágio que ele conta não consta em registro nenhum do Rol das Rotas.
+
+**Arredores**
+
+- **Cordas de Mexilhão** *(Recurso, Comum)*: ✦ Cordas suspensas na água calma onde o mexilhão cresce
+  sozinho, técnica trazida de Kahayopan há quarenta anos.
+  *Distância:* Dez minutos de bote
+  *Quem responde:* ✦ **Ove Norn, o Velho**, mexilhoeiro.
+
+#### Pedra Cega · *Posto*
+
+**Região.** Recife ao largo, torre baixa
+
+**População.** ~40
+
+**Origem.** ✦ Posto de vigia sobre um recife que já engoliu quatro barcos.
+
+**Economia.** Vigia, sinal de fogo e o socorro imediato.
+
+**Cultura.** Quarenta pessoas vivendo sobre uma pedra que mata, para que ela pare de matar.
+
+**Arquitetura.** Uma torre baixa de pedra sobre o recife, com fornalha de sinal no topo e uma base
+que a maré cobre parcialmente duas vezes por dia.
+
+**Relação com o reino.** Guarda o pior ponto da costa do reino.
+
+**Gente daqui.** ✦ **Vigia Signe Norn, a Moça**, sobrinha da caçadora de Cabo Norte.
+
+**Gente**
+
+- **Signe Norn, a Moça** *(Vigia de recife)*
+  *Aparência:* Vinte e cinco anos, cabelo louro quase branco cortado curto, olhos muito claros,
+    casaco de peles de foca e uma corneta de bronze pendurada no ombro.
+  *Jeito:* Toca a corneta antes de o barco perceber o perigo, e acerta a distância no ouvido.
+  *O que faz:* Vigia o recife que já engoliu quatro barcos e avisa quem se aproxima demais.
+  *Gancho:* Ela avistou um barco que ignorou a corneta, passou o recife sem raspar e sumiu no
+    nevoeiro.
+
+**Arredores**
+
+- **O Recife** *(Local perigoso, Importante)*: ✦ Recife raso que já engoliu quatro barcos, invisível
+  na maré alta. A torre existe para que ele pare de engolir, e há dezenove anos não engole.
+  *Distância:* Está debaixo do posto
+  *Quem responde:* ✦ **Signe Norn, a Moça**, vigia.
+  *Gancho:* Um barco ignorou a corneta, passou o recife sem raspar e sumiu no nevoeiro. ✦
+
+#### Fumo Frio · *Vila*
+
+**Região.** Junto ao Fiorde Fundo
+
+**População.** ~300
+
+**Origem.** ✦ Vila que defuma o peixe que o fiorde não seca ao ar.
+
+**Economia.** Defumação a frio, com lenha de bétula, e a conserva em azeite.
+
+**Cultura.** Cheira a fumaça doce e é o único lugar quente da costa no inverno.
+
+**Arquitetura.** Defumadouros altos de tábua com fendas de tiragem reguláveis, e casas encostadas
+neles para aproveitar o pouco calor que escapa.
+
+**Relação com o reino.** Complementa a técnica de secagem do fiorde.
+
+**Gente daqui.** ✦ **Defumadora Maren Norn**, a construtora de botes, que faz as duas coisas.
+
+**Gente**
+
+- **Maren Norn** *(Defumadora e construtora)*
+  *Aparência:* Quarenta e quatro anos, forte, cabelo castanho trançado com fita azul desbotada,
+    cheiro permanente de fumaça de bétula e serragem grudada no avental.
+  *Jeito:* Constrói bote no verão e defuma no inverno, e diz que as duas coisas são a mesma
+    paciência.
+  *O que faz:* Defuma peixe a frio e constrói o bote raso de dois remadores.
+  *Gancho:* Ela construiu um bote com quilha reforçada por encomenda e não perguntou para que mar.
+
+**Núcleo**
+
+- **Fumeiros de Bétula** *(Ofício, Relevante)*: ✦ Fumeiros de defumação a frio, com lenha de bétula
+  trazida do interior. O peixe fica meses sem estragar e vale mais que o salgado.
+  *Quem responde:* ✦ **Maren Norn**, defumadora.
+
+#### Alga Parda · *Aldeia*
+
+**Região.** Costa rochosa a sudeste
+
+**População.** ~120
+
+**Origem.** ✦ Aldeia que colhe alga para comida, adubo e engrossante.
+
+**Economia.** Alga parda, adubo marinho e o comércio com Zigwa.
+
+**Cultura.** Colhem na maré baixa e secam em pedra, num calendário que só eles entendem.
+
+**Arquitetura.** Casas de pedra na costa rochosa com terreiros de secagem de alga cobrindo cada
+plano horizontal disponível, inclusive os telhados.
+
+**Relação com o reino.** Vende alga a Zigwa e adubo às hortas do continente.
+
+**Gente daqui.** ✦ **Algueira Onda Ilvo**, prima da mestra salgadeira.
+
+**Gente**
+
+- **Onda Ilvo** *(Algueira)*
+  *Aparência:* Trinta e quatro anos, pele salpicada de manchas claras de sol e sal, cabelo preso com
+    um pedaço de rede, saia de lona amarrada e uma faca curva presa na coxa.
+  *Jeito:* Colhe cantando um calendário de marés em forma de música.
+  *O que faz:* Colhe e seca alga parda, vendida como comida, adubo e engrossante de tinta.
+  *Gancho:* Ela troca cartas com a mariscadeira de Ilha Rasa, em Thalassa, sobre uma alga que
+    apareceu nas duas costas ao mesmo tempo.
+
+**Arredores**
+
+- **Pedras de Secagem** *(Recurso, Comum)*: ✦ Lajes onde a alga é estendida para secar ao vento. O
+  calendário de colheita é cantado, não escrito, e só os locais entendem.
+  *Distância:* Na maré baixa, a pé
+  *Quem responde:* ✦ **Onda Ilvo**, algueira.
+
+#### Osso de Baleia · *Aldeia*
+
+**Região.** Praia norte, além de Cabo Norte
+
+**População.** ~90
+
+**Origem.** ✦ Aldeia que aproveita o que encalha: baleia, foca e o que o mar traz grande.
+
+**Economia.** Óleo, osso trabalhado e barbatana.
+
+**Cultura.** Noventa pessoas que esperam o mar entregar e trabalham semanas quando entrega.
+
+**Arquitetura.** Casas cujas vigas de cumeeira são costelas de baleia, com pórticos de mandíbula na
+entrada da aldeia e caldeirões de óleo na praia.
+
+**Relação com o reino.** Fornece osso e óleo pesado ao reino.
+
+**Gente daqui.** ✦ **Osseira Hedda Cabo, a Moça**, neta da matriarca de Pedra do Cabo.
+
+**Gente**
+
+- **Hedda Cabo, a Moça** *(Osseira)*
+  *Aparência:* Vinte e nove anos, alta e ossuda, cabelo escuro raspado dos lados, casaco de couro de
+    foca, e um cinto de ferramenta com serras de osso de tamanhos diferentes.
+  *Jeito:* Trabalha em silêncio absoluto e canta sozinha quando termina uma peça.
+  *O que faz:* Trabalha osso de baleia em cabo, agulha, botão e estrutura de telhado.
+  *Gancho:* Encalhou uma baleia com marca de arpão que não é de nenhum arpão usado no reino.
+
+**Arredores**
+
+- **Praia dos Encalhes** *(Local natural, Relevante)*: ✦ Trecho de praia onde a corrente deposita o
+  que morre grande no mar. Uma baleia encalhada sustenta a aldeia por dois anos.
+  *Distância:* Quinze minutos pela praia
+  *Quem responde:* ✦ **Hedda Cabo, a Moça**, osseira.
+  *Gancho:* A última tinha marca de arpão que não corresponde a nenhum arpão usado no reino. ✦
+
+#### Rede Nova · *Aldeia*
+
+**Região.** Ilhota vizinha à Ilha das Redes
+
+**População.** ~80
+
+**Origem.** ✦ Extensão da Ilha das Redes, para as famílias que não couberam no casarão.
+
+**Economia.** Rede de bote, linha de anzol e o conserto miúdo.
+
+**Cultura.** Oitenta pessoas que trançam o dia inteiro e discutem malha com a ilha vizinha.
+
+**Arquitetura.** Casas pequenas de madeira na ilhota, com oficinas de rede ocupando a sala principal
+de cada uma e nenhum galpão separado.
+
+**Relação com o reino.** Complementa a produção da Ilha das Redes.
+
+**Gente daqui.** ✦ **Rendeira Ranka Ilvo**, prima da rendeira da ilha.
+
+**Gente**
+
+- **Ranka Ilvo** *(Rendeira)*
+  *Aparência:* Vinte e sete anos, dedos velozes e finos, cabelo castanho preso com dois palitos de
+    osso, xale de lã sobre camisa de linho e uma agulha de rede sempre atrás da orelha.
+  *Jeito:* Conta malha em voz baixa e perde a conta se alguém fala com ela.
+  *O que faz:* Tranca rede de bote e linha, complementando a produção da ilha maior.
+  *Gancho:* Ela recebeu encomenda de rede de malha grossa demais para peixe e não perguntou para que
+    serviria.
+
+**Núcleo**
+
+- **Galpão da Rede Nova** *(Ofício, Comum)*: ✦ Galpão menor onde se trança rede de bote e linha de
+  anzol, complementando o arrasto da ilha vizinha.
+  *Quem responde:* ✦ **Ranka Ilvo**, rendeira.
+
+#### Cais do Gelo · *Vila*
+
+**Região.** Norte da orla, junto ao depósito frio
+
+**População.** ~350
+
+**Origem.** ✦ Vila que armazena peixe em gelo trazido de Chammonix.
+
+**Economia.** Armazenagem fria, gelo importado e a expedição de peixe fresco.
+
+**Cultura.** Vila que trabalha agasalhada dentro de galpões mais frios que a rua.
+
+**Arquitetura.** Depósitos frios de paredes duplas isoladas com serragem, com portas pesadas e cais
+próprio para expedição rápida.
+
+**Relação com o reino.** Permite mandar peixe fresco a Lasthope.
+
+**Gente daqui.** ✦ **Geleiro Ivar Vellin, o Moço**, sobrinho do cortador de gelo de Montehara.
+
+**Gente**
+
+- **Ivar Vellin, o Moço** *(Geleiro)*
+  *Aparência:* Trinta e dois anos, robusto, nariz permanentemente vermelho, luvas grossas amarradas
+    ao pulso por cordão, gorro de pele e a barba com cristais de gelo em dia de trabalho.
+  *Jeito:* Diz que se acostuma ao frio e bate os pés o tempo todo.
+  *O que faz:* Recebe o gelo de Montehara e mantém a câmara fria que permite exportar peixe fresco.
+  *Gancho:* Um bloco de gelo chegou com algo congelado dentro, e ele o vendeu antes de olhar
+    direito.
+
+**Núcleo**
+
+- **Câmara Fria** *(Armazém, Importante)*: ✦ Galpão isolado com serragem e gelo de Montehara, onde o
+  peixe fresco aguenta a viagem até Lasthope. É a única câmara fria do eixo portuário.
+  *Quem responde:* ✦ **Ivar Vellin, o Moço**, geleiro.
+
+#### Sino Mudo · *Aldeia*
+
+**Região.** Enseada isolada a oeste
+
+**População.** ~60
+
+**Origem.** ✦ Aldeia de famílias que perderam todos os homens numa mesma saída de frota.
+
+**Economia.** Pesca de linha, tecelagem de lã e a manutenção do memorial.
+
+**Cultura.** Não tocam sino, por decisão coletiva, desde a perda. O nome é literal.
+
+**Arquitetura.** Casas de pedra numa enseada isolada, com teares nas salas e um sino sem badalo no
+centro da aldeia, mantido assim de propósito.
+
+**Relação com o reino.** É a ferida aberta do sistema de frotas.
+
+**Gente daqui.** ✦ **Anciã Olva Ket**, a taverneira das Três Badaladas, que responde pelas duas
+casas.
+
+**Gente**
+
+- **Olva Ket** *(Anciã e taverneira)*
+  *Aparência:* Sessenta e dois anos, baixa e larga, vestido preto que ela usa há vinte e dois anos,
+    xale cinza, cabelo branco preso com pente de osso e olhos que não desviam nunca.
+  *Jeito:* Abre a taverna de graça na noite de três badaladas e ninguém canta.
+  *O que faz:* Toca a taverna do porto e responde pela aldeia que decidiu não tocar sino.
+  *Gancho:* Ela perdeu marido e dois irmãos em três badaladas diferentes, e guarda o registro de
+    todas as perdas do reino.
+
+**Núcleo**
+
+- **Memorial das Três Badaladas** *(Memorial, Especial)*: ✦ Uma parede com o nome de cada pessoa
+  perdida em saída de frota, agrupada por ano. O ano de 1724 tem trinta e um nomes e é o motivo de a
+  aldeia não tocar sino.
+  *Quem responde:* ✦ **Olva Ket**, anciã.
+  *Segredo:* ✦ Ela guarda um registro paralelo de corpos devolvidos pelo mar sem saída de frota
+    correspondente. São sete.
+
+#### Ermida da Maré Fria · *Santuário*
+
+**Região.** Rochedo sobre a orla
+
+**População.** ~35
+
+**Origem.** ✦ Ermida de Kyrion e Örm juntos, para o mar que dá e o mar que leva.
+
+**Economia.** Culto, bênção de frota e o velório de afogado.
+
+**Cultura.** Trinta e cinco irmãos que rezam pela saída e pela volta, e velam quem não volta.
+
+**Arquitetura.** Ermida de pedra sobre o rochedo, com nave aberta para o mar de um lado só, e um
+piso de placas com o nome de cada afogado.
+
+**Relação com o reino.** É onde a vila reza quando a sineta toca três vezes.
+
+**Gente daqui.** ✦ **Sacerdotisa Runa Ket**, prima da taverneira.
+
+**Gente**
+
+- **Runa Ket** *(Sacerdotisa)*
+  *Aparência:* Quarenta e oito anos, magra, cabelo grisalho cortado curto e desigual, hábito azul-
+    escuro sobre casaco de lã, pés em tamancos de madeira e um búzio grande pendurado no cinto.
+  *Jeito:* Toca o búzio em vez de sino, porque em Hikåån sino é agouro.
+  *O que faz:* Preside a ermida dupla e vela os afogados do reino.
+  *Gancho:* Ela velou dois corpos que voltaram do mar sem que houvesse saída de frota registrada.
+
+**Núcleo**
+
+- **Altar do Búzio** *(Templo, Relevante)*: ✦ Altar duplo de Kyrion e Örm, onde se toca búzio em vez
+  de sino, porque em Hikåån sino é agouro. Reza-se pela saída e pela volta na mesma cerimônia.
+  *Quem responde:* ✦ **Runa Ket**, sacerdotisa.
+
 #### Estradas e rotas
 
 - **Rota das Frotas** *(Rota marítima)*: ✦ Semanas em mar aberto, com a frota inteira saindo junta e
@@ -4406,6 +17245,16 @@ tudo.
   mundo em Hikåån sabe a hora.
   *Liga:* Hikåån a Fiorde Fundo e a Pedra do Cabo
   *Perigo:* Moderado: os dois trechos cobertos pela maré já mataram gente apressada.
+- **Costa de Gelo** *(Rota costeira)*: ✦ Dois dias de navegação costeira ou quatro por terra, e no
+  auge do inverno nenhum dos dois é possível: o cabo fica isolado por até seis semanas, com provisão
+  calculada para dez.
+  *Liga:* Hikåån a Cabo Norte
+  *Perigo:* Alto no inverno. A vila já passou onze semanas isolada e sobreviveu comendo o que caçou.
+- **Travessia das Redes** *(Rota marítima)*: ✦ Uma hora de barco em mar aberto, feita quase todo
+  dia, com um sino na ilha que responde ao sino da cidade. Quando os dois sinos não se ouvem,
+  ninguém atravessa.
+  *Liga:* Hikåån à Ilha das Redes
+  *Perigo:* Moderado: o canal pega vento de través e já virou barco de gente experiente.
 
 **Ganchos em aberto**
 
@@ -4445,6 +17294,18 @@ cores fortes.
 
 **Gente daqui.** **Awit Sarangan**, tabelião-mor; **Liwa Sarangan**, cambista; **Datu Ilaw**,
 estalajadeiro.
+
+**Gente**
+
+- **Datu Ilaw** *(Estalajadeiro)*
+  *Aparência:* Cinquenta e um anos, gordo e cordial, pele morena, cabelo preto grisalho preso num
+    coque baixo, camisa larga bordada na gola e um molho de chaves de quartos que ele faz tilintar
+    de propósito ao atravessar o salão.
+  *Jeito:* Trata todo hóspede pelo nome do porto de onde veio, e nunca erra o porto.
+  *O que faz:* Hospeda quem chega ao ancoradouro sem dono, o que faz da casa dele o lugar onde
+    negócio de origem discutível encontra tabelião.
+  *Gancho:* Um quarto do fundo está pago há dois anos por alguém que nunca apareceu para dormir
+    nele.
 
 **Núcleo**
 
@@ -4536,6 +17397,17 @@ registra em caderno.
 **Gente daqui.** ✦ **Faroleiro-mor Ramon Ilaw**, primo do estalajadeiro, que anota cada atraso de
 pagamento desde 1721.
 
+**Gente**
+
+- **Ramon Ilaw** *(Faroleiro-mor)*
+  *Aparência:* Cinquenta e sete anos, magro e queimado, pele morena, cabelo preto grisalho amarrado
+    com um pano, camisa larga de linho e um livro-caixa encardido que ele leva até para o alto do
+    farol.
+  *Jeito:* Anota o atraso de pagamento na frente do devedor e lê o total em voz alta.
+  *O que faz:* Primo do estalajadeiro, mantém o farol e a pilotagem de entrada, e anota cada atraso
+    de pagamento desde 1721.
+  *Gancho:* Há um nome no livro dele com quarenta anos de atraso que continua sendo cobrado.
+
 **Núcleo**
 
 - **Farol de Lampeão** *(Farol, Importante)*: ✦ Torre de pedra e cal, com lente comprada de
@@ -4584,6 +17456,18 @@ com a própria cultura.
 **Gente daqui.** ✦ **A Guia**, mulher de idade indeterminada que atravessa o mangue no escuro e
 cobra caro por isso.
 
+**Gente**
+
+- **Carvoeiro Tandu** *(Carvoeiro de mangue)*
+  *Aparência:* Quarenta e nove anos, magro e enegrecido de fuligem que a chuva não tira, pele
+    escura, cabelo preto grisalho preso com fibra, calça arregaçada até a coxa e pés permanentemente
+    na lama.
+  *Jeito:* Trabalha com a maré e não com o sol, e chega a qualquer encontro conforme a água.
+  *O que faz:* Faz o carvão de mangue que os fogões do arquipélago queimam, e apanha o caranguejo
+    que a aldeia come e vende.
+  *Gancho:* Ele corta mangue num trecho que a Guia cobra o triplo para atravessar, e nunca explicou
+    como entra lá.
+
 **Núcleo**
 
 - **Passarelas de Ponta Seca** *(Obra, Comum)*: ✦ A aldeia inteira é ligada por passarelas de
@@ -4601,6 +17485,661 @@ cobra caro por isso.
   *Quem responde:* ✦ **A Guia**, que também organiza a produção de carvão porque é a única que sabe
     chegar a todos os fornos.
 
+#### Boca de Rio · *Vila*
+
+**Região.** Foz do rio que desce do interior, ao norte
+
+**População.** ~600
+
+**Origem.** ✦ Fundada por gente do interior que descia o rio para vender e acabou ficando na foz.
+
+**Economia.** ✦ Comércio fluvial com o interior, secagem de peixe e a fabricação de canoa escavada.
+
+**Cultura.** ✦ Vila de duas culturas: rio e mar, que se misturam mal e convivem bem. Fala-se uma
+língua franca própria, que ninguém de fora entende.
+
+**Arquitetura.** Casas de madeira sobre estacas na margem, com canoas amarradas na porta em vez de
+cavalos.
+
+**Relação com o reino.** ✦ É a única ligação de Kahayopan com o interior do continente, o que a
+torna mais importante do que o tamanho sugere.
+
+**Gente daqui.** ✦ **Canoeiro-mor Bantay Ruz**, primo do sacerdote, que escava canoa de tronco único
+de dez metros.
+
+**Gente**
+
+- **Mira Ruz** *(Comerciante de rio)*
+  *Aparência:* Trinta e oito anos, magra e de sorriso rápido, pele morena, cabelo preto solto preso
+    só de um lado, camisa larga de algodão estampado e um remo curto que ela leva ao ombro mesmo em
+    terra.
+  *Jeito:* Fecha negócio dentro da canoa e nunca em terra firme.
+  *O que faz:* Irmã do canoeiro-mor, faz o comércio com as aldeias do interior e é ela quem sabe o
+    que o interior tem antes de o interior descer.
+  *Gancho:* O interior mandou pagar uma dívida em pedra lascada, e ela aceitou.
+
+**Núcleo**
+
+- **Estaleiro de Canoas** *(Ofício, Importante)*: ✦ Onde se escavam canoas de tronco único, algumas
+  com dez metros, capazes de subir o rio carregadas e de aguentar o mar aberto até a cidade. É um
+  ofício que leva quatro meses por canoa e não pode ser apressado.
+  *Quem responde:* ✦ **Canoeiro-mor Bantay Ruz**, primo do sacerdote, que escolhe a árvore um ano
+    antes de derrubá-la.
+  *Oferta:* Canoa de rio 50 po; canoa grande de dez metros 180 po; conserto 6 po.
+- **Secadores de Rio** *(Ofício, Comum)*: ✦ Onde o peixe de rio é seco na fumaça, técnica trazida do
+  interior e diferente da salga do mar. O resultado é mais escuro, mais forte e mais barato, e é o
+  que a cidade come no dia a dia.
+  *Quem responde:* ✦ **Defumadora Tala Ruz**, mãe do canoeiro, que mantém quatro fumeiros acesos o
+    ano inteiro.
+  *Oferta:* Peixe defumado a peso; fardo de viagem 3 po.
+
+**Arredores**
+
+- **Corredeira do Quarto Dia** *(Local perigoso, Relevante)*: ✦ Onde o rio deixa de ser navegável e
+  a canoa precisa ser carregada por terra por meia légua. É o limite prático do território de
+  Kahayopan, e além dele começa terra de ninguém.
+  *Distância:* Quatro dias rio acima
+  *Quem responde:* ✦ **Bantay Ruz**, que conhece o varadouro e cobra para guiar quem quiser passar.
+
+#### Ilha da Quarentena · *Aldeia*
+
+**Região.** Ilhota ao largo, a duas horas
+
+**População.** ~70
+
+**Origem.** ✦ Estabelecida como local de isolamento de tripulação doente, e habitada de forma
+permanente pelos que cuidavam dela.
+
+**Economia.** ✦ Cuidado de doente, isolamento pago e o cultivo de ervas medicinais.
+
+**Cultura.** ✦ Setenta pessoas que escolheram viver perto da doença. São respeitadas e evitadas em
+igual medida, e sabem disso.
+
+**Arquitetura.** Pavilhões separados por distância calculada, com um deles sempre vazio e pronto.
+
+**Relação com o reino.** ✦ Toda tripulação com febre a bordo é mandada para cá antes de entrar na
+baía, e é por isso que Kahayopan nunca teve peste.
+
+**Gente daqui.** ✦ **Curandeira-mor Ligaya Ruz**, irmã do canoeiro, que aprendeu com boticários de
+Persoutéz e de Ervanário.
+
+**Gente**
+
+- **Guardião Bayani** *(Guardião do isolamento)*
+  *Aparência:* Quarenta e quatro anos, alto e taciturno, pele escura, cabeça raspada, camisa larga
+    de linho cru e uma vara comprida que ele usa para manter distância sem precisar tocar em
+    ninguém.
+  *Jeito:* Fala a três passos de distância, sempre, mesmo com quem está são.
+  *O que faz:* Controla quem entra e quem sai da ilha, cobra o isolamento e leva o recado dos
+    doentes ao porto que não os deixa desembarcar.
+  *Gancho:* Ele leva, há sete meses, o mesmo recado de um doente para um destinatário que nunca
+    responde.
+
+**Núcleo**
+
+- **Pavilhões de Isolamento** *(Instituição, Especial)*: ✦ Cinco pavilhões separados por distância
+  calculada, um deles sempre vazio e pronto. Toda tripulação com febre a bordo passa por aqui antes
+  de entrar na baía, e é por isso que Kahayopan nunca teve peste em cento e vinte anos.
+  *Quem responde:* ✦ **Curandeira-mor Ligaya Ruz**, irmã do canoeiro, que aprendeu com boticários de
+    Persoutéz e do Ervanário de Växtz.
+  *Oferta:* Isolamento de tripulação 3 po por pessoa e semana; tratamento incluso; recusa de
+    atendimento, jamais.
+- **Cais que Ninguém Pisa** *(Marco, Comum)*: ✦ O cais onde a carga é deixada e recolhida sem
+  contato entre quem entrega e quem recebe. Há uma linha pintada no chão que nenhum dos dois lados
+  atravessa, e ela não foi repintada em cento e vinte anos porque ninguém pisa nela.
+  *Quem responde:* ✦ **Ligaya Ruz**, que confere a entrega depois que o barco some no horizonte.
+
+**Arredores**
+
+- **Horto das Febres** *(Recurso, Relevante)*: ✦ Cultivo de ervas medicinais em canteiros
+  identificados, muitas trazidas do brejo do Ervanário e aclimatadas com dificuldade. É a
+  farmacopeia mais completa do eixo portuário e não é vendida: é usada.
+  *Distância:* Cinco minutos, atrás dos pavilhões
+  *Quem responde:* ✦ **Ligaya Ruz**, que troca sementes com **Sina Loarr**, do Ervanário, por carta,
+    há dezoito anos.
+
+#### Selo Alto · *Distrito*
+
+**Região.** Parte alta da cidade, sobre o cais novo
+
+**População.** ~1.200
+
+**Origem.** ✦ Bairro dos tabeliães e das casas de registro.
+
+**Economia.** Registro de acordo, guarda selada e a cópia autenticada.
+
+**Cultura.** Bairro silencioso onde se sabe de tudo e não se comenta nada, por profissão.
+
+**Arquitetura.** Casas de madeira nobre sobre pilares altos, com varandas de treliça e cofres de
+guarda selada em salas internas sem janela.
+
+**Relação com o reino.** É onde meio continente guarda um papel que não quer em casa.
+
+**Gente daqui.** **Tabelião-mor Awit Sarangan**.
+
+**Gente**
+
+- **Awit Sarangan** *(Tabelião-mor)*
+  *Aparência:* Sessenta anos, magro e impecável, cabelo preto pintado sem disfarce, túnica cinza
+    abotoada até o pescoço e um selo de latão pendurado numa fita no peito.
+  *Jeito:* Registra tudo e nunca lê em voz alta, nem para o próprio cliente.
+  *O que faz:* Registra acordos que nem o rei de Surass consegue anular, e guarda cópia lacrada por
+    dez anos.
+  *Gancho:* Ele sabe do caderno de atrasos do faroleiro de Lampeão, que é uma cobrança de mais de
+    cem anos com juros implícitos.
+
+**Núcleo**
+
+- **Cartório Alto** *(Cartório, Importante)*: ✦ Onde os acordos são registrados e lacrados por dez
+  anos. Meio continente tem papel guardado aqui e ninguém admite qual.
+  *Quem responde:* **Awit Sarangan**, tabelião-mor.
+
+#### Cais Novo · *Distrito*
+
+**Região.** Frente de água principal
+
+**População.** ~1.100
+
+**Origem.** ✦ Bairro do porto regular, construído há oitenta anos.
+
+**Economia.** Atracação registrada, carga declarada e o comércio formal.
+
+**Cultura.** A metade da cidade que funciona à luz do dia, e faz questão da distinção.
+
+**Arquitetura.** Um cais largo de pedra e madeira com armazéns alinhados, guindastes de mastro em
+fila e uma casa de registro na entrada de cada armazém.
+
+**Relação com o reino.** É a face legal de Kahayopan.
+
+**Gente daqui.** ✦ **Mestre de cais Datu Sarangan**, primo do tabelião.
+
+**Gente**
+
+- **Datu Sarangan** *(Mestre de cais)*
+  *Aparência:* Quarenta e sete anos, atarracado, camisa larga de algodão colorido, sandália de
+    couro, cabelo preto com fios brancos preso num rabo e um livro de atracação preso ao peito por
+    uma correia.
+  *Jeito:* Anota tudo em três línguas e confunde as três de propósito quando não quer responder.
+  *O que faz:* Registra atracação e carga no porto formal.
+  *Gancho:* Ele registra também o que sai do Ancoradouro Velho, sem que ninguém tenha pedido, num
+    caderno separado.
+
+**Núcleo**
+
+- **Livro de Atracação** *(Arquivo, Relevante)*: ✦ Registro de todo navio que atraca no porto
+  formal, em três línguas. Há um segundo caderno, não oficial, com o que sai do Ancoradouro Velho.
+  *Quem responde:* ✦ **Datu Sarangan**, mestre de cais.
+
+#### Mangue Alto · *Vila*
+
+**Região.** Borda do mangue, ao norte
+
+**População.** ~450
+
+**Origem.** ✦ Vila na transição entre a terra firme e o mangue.
+
+**Economia.** Caranguejo, madeira de mangue e o guia de canal.
+
+**Cultura.** Metade da vila entra no mangue e a outra metade nunca entrou.
+
+**Arquitetura.** Palafitas de madeira de mangue sobre a lama, ligadas por passarelas estreitas, com
+cercos de caranguejo submersos entre os pilares.
+
+**Relação com o reino.** É a porta do labirinto de canais.
+
+**Gente daqui.** ✦ **Guia de canal Bantay Ilaw**, primo do estalajadeiro.
+
+**Gente**
+
+- **Bantay Ilaw** *(Guia de canal)*
+  *Aparência:* Trinta e cinco anos, pele muito escura, magro e nervoso, calça arregaçada,
+    tornozeleira de contas e um facão curto amarrado nas costas com tira de couro.
+  *Jeito:* Conta os canais pelos nomes das marés e não pelos rumos.
+  *O que faz:* Guia canoa por dentro do mangue, num labirinto que muda com a água.
+  *Gancho:* Ele encontrou um canal aberto a facão que ninguém da vila abriu.
+
+**Arredores**
+
+- **Boca do Mangue** *(Local natural, Relevante)*: ✦ Onde o labirinto de canais começa. Barco grande
+  não entra, e sem guia ninguém sai. Os canais mudam com a maré e não constam em mapa nenhum, por
+  decisão política.
+  *Distância:* Cinco minutos de canoa
+  *Quem responde:* ✦ **Bantay Ilaw**, guia de canal.
+
+#### Barganha · *Vila*
+
+**Região.** Atrás do cais velho
+
+**População.** ~600
+
+**Origem.** ✦ Vila que cresceu ao redor do mercado de origem discutível.
+
+**Economia.** Comércio de tudo, câmbio de rua e a intermediação.
+
+**Cultura.** Vila poliglota onde ninguém pergunta procedência e todo mundo confere a mercadoria.
+
+**Arquitetura.** Um labirinto de vielas cobertas por toldos remendados, com bancas fixas de madeira
+e casas de dois andares em que o térreo é sempre loja.
+
+**Relação com o reino.** É o coração do comércio que Surass recusa.
+
+**Gente daqui.** ✦ **Feirante-mor Tala Ruz**, prima do sacerdote.
+
+**Gente**
+
+- **Tala Ruz** *(Feirante-mor)*
+  *Aparência:* Cinquenta e dois anos, corpulenta, lenço colorido amarrado na cabeça, argolas de ouro
+    nas duas orelhas, dedos cheios de anéis e uma balança de mão que ela nunca empresta.
+  *Jeito:* Aluga espaço por dia e não pergunta procedência de nada.
+  *O que faz:* Administra o mercado do que Surass recusa.
+  *Gancho:* Apareceu um lote de barras com selo de Ambare e miolo oco, e o vendedor sumiu antes de
+    fechar negócio.
+
+**Núcleo**
+
+- **Mercado de Barganha** *(Mercado, Importante)*: ✦ Onde se vende o que a capital portuária recusa
+  descarregar: carga de origem discutível, animal exótico, remédio não aprovado e livro proibido em
+  três reinos.
+  *Quem responde:* **Tala Ruz**, feirante-mor.
+
+#### Ilha Rasa do Sul · *Aldeia*
+
+**Região.** Ilha ao sul da baía
+
+**População.** ~170
+
+**Origem.** ✦ Ocupada por famílias que criam porco e cabra longe da cidade.
+
+**Economia.** Criação, defumação de carne e o abastecimento de navio.
+
+**Cultura.** Aldeia isolada por escolha, que vem à cidade uma vez por semana e volta no mesmo dia.
+
+**Arquitetura.** Casas de tábua e sapé na ilha, com defumadouros de carne e currais cercados de
+vara, tudo virado para o canal de acesso.
+
+**Relação com o reino.** Abastece de carne os navios que atracam.
+
+**Gente daqui.** ✦ **Criadora Ligaya Ilaw**, prima do faroleiro.
+
+**Gente**
+
+- **Ligaya Ilaw** *(Criadora)*
+  *Aparência:* Quarenta anos, baixa e forte, cabelo preto curto, blusa sem manga mostrando
+    queimaduras de sol antigas e um chapéu cônico de palha que ela usa até dentro de casa.
+  *Jeito:* Fala com os animais em voz alta e com pessoas em voz baixa.
+  *O que faz:* Cria porco e cabra para abastecer navio de longo curso.
+  *Gancho:* Ela vendeu carne para um navio que pediu provisão para quatro meses, o que não
+    corresponde a nenhuma rota conhecida.
+
+**Arredores**
+
+- **Currais da Ilha** *(Recurso, Comum)*: ✦ Currais de porco e cabra que abastecem navio de longo
+  curso, com defumação feita na própria ilha.
+  *Distância:* Quinze minutos a pé da praia
+  *Quem responde:* ✦ **Ligaya Ilaw**, criadora.
+
+#### Baliza · *Aldeia*
+
+**Região.** Canal de entrada, ilhota de baliza
+
+**População.** ~80
+
+**Origem.** ✦ Aldeia que mantém as três boias que balizam o canal.
+
+**Economia.** Manutenção de boia, corrente de fundo e a pilotagem de entrada.
+
+**Cultura.** Oitenta pessoas que passam a vida consertando três boias e conhecem cada elo da
+corrente.
+
+**Arquitetura.** Uma ilhota com galpão de boias, correntes de fundo empilhadas em rolos e três casas
+de baliceiro, todas pintadas de vermelho e branco.
+
+**Relação com o reino.** Sem as boias, entrar de noite é impossível.
+
+**Gente daqui.** ✦ **Balizeira Mina Ilaw**, a construtora de canoa alta.
+
+**Gente**
+
+- **Mina Ilaw** *(Balizeira e construtora)*
+  *Aparência:* Trinta e oito anos, ombros largos de remar, cabelo preso com um pente de madrepérola,
+    camisa masculina de linho e mãos com cicatriz de casco de ostra.
+  *Jeito:* Recusou ensinar o método de curvatura a um mestre de Agnath e conta isso com orgulho.
+  *O que faz:* Mantém as boias do canal e constrói a canoa de alto bordo.
+  *Gancho:* Uma das três boias foi movida cinquenta braças e recolocada, e ela percebeu pela marca
+    da corrente no fundo.
+
+**Arredores**
+
+- **As Três Boias** *(Obra, Importante)*: ✦ Três boias ancoradas por corrente de fundo que balizam a
+  entrada da baía junto com o farol. Entrar de noite sem elas é possível para quem conhece e
+  desaconselhável para todos.
+  *Distância:* Ao longo do canal de entrada
+  *Quem responde:* ✦ **Mina Ilaw**, balizeira.
+  *Gancho:* Uma das boias foi movida cinquenta braças e recolocada. ✦
+
+#### Cinza de Mangue · *Aldeia*
+
+**Região.** Fundo do mangue, a nordeste
+
+**População.** ~130
+
+**Origem.** ✦ Aldeia dos carvoeiros de mangue, dentro do labirinto.
+
+**Economia.** Carvão de mangue e a lenha para os fornos da cidade.
+
+**Cultura.** Vivem onde ninguém acha e trabalham onde ninguém vê, e é isso que buscam.
+
+**Arquitetura.** Fornos de carvão de mangue cobertos de lama no fundo do manguezal, com cabanas
+sobre estacas e passarelas que a maré submerge.
+
+**Relação com o reino.** Fornece o carvão que a cidade queima.
+
+**Gente daqui.** ✦ **A Guia**, mulher de idade indeterminada que atravessa o mangue no escuro.
+
+**Gente**
+
+- **A Guia** *(Guia e chefe de carvoaria)*
+  *Aparência:* Idade impossível de estimar, entre quarenta e setenta; pele escura marcada, cabelo
+    grisalho trançado com fios de rede, dentes muito brancos e olhos que não piscam com frequência.
+  *Jeito:* Não diz o próprio nome e responde por A Guia sem se ofender.
+  *O que faz:* Atravessa o mangue no escuro, organiza os fornos de carvão e esconde quem precisa.
+  *Gancho:* Ela guiou alguém pelo mangue em janeiro e voltou sozinha, e não é a primeira vez.
+
+**Arredores**
+
+- **Fornos do Mangue** *(Recurso, Relevante)*: ✦ Fornos de barro no meio do mangue onde a madeira
+  vira carvão. Trabalho sujo feito por gente que não quer ser encontrada, e por isso ninguém
+  reclama.
+  *Distância:* Vinte minutos por dentro dos canais
+  *Quem responde:* ✦ **A Guia**.
+
+#### Cambista · *Distrito*
+
+**Região.** Ponta do cais novo
+
+**População.** ~700
+
+**Origem.** ✦ Bairro das casas de câmbio, que trocam moeda de qualquer reino.
+
+**Economia.** Câmbio, avaliação de metal e a conversão de favor em crédito.
+
+**Cultura.** Bairro que lida com dinheiro de dezoito reinos e desconfia de todos igualmente.
+
+**Arquitetura.** Casas estreitas de porta gradeada na ponta do cais, com balcões de avaliação de
+metal virados para a rua e nenhuma vitrine.
+
+**Relação com o reino.** É onde a moeda do continente se encontra.
+
+**Gente daqui.** **Cambista Liwa Sarangan**, sobrinha do tabelião, com quem não se fala.
+
+**Gente**
+
+- **Liwa Sarangan** *(Cambista)*
+  *Aparência:* Trinta e quatro anos, cabelo preto liso na altura do ombro, brincos longos de prata,
+    blusa de seda importada e uma lupa de joalheiro pendurada no pescoço por corrente fina.
+  *Jeito:* Avalia metal em silêncio e diz o preço uma única vez.
+  *O que faz:* Troca moeda de qualquer reino e converte favor documentado em crédito.
+  *Gancho:* Ela sabe quem usa qual ilhota do arquipélago para encontro discreto, e trata isso como
+    ativo.
+
+**Núcleo**
+
+- **Casa de Câmbio Grande** *(Instituição financeira, Importante)*: ✦ Troca moeda de qualquer reino,
+  inclusive de reino que já não emite, e aceita metal em barra, pedra lapidada e favor documentado.
+  *Quem responde:* **Liwa Sarangan**, cambista.
+
+#### Cordas do Sul · *Aldeia*
+
+**Região.** Praia sul da baía
+
+**População.** ~150
+
+**Origem.** ✦ Aldeia que faz corda de fibra de coco e de mangue.
+
+**Economia.** Corda vegetal, esteira e o cabo leve para canoa.
+
+**Cultura.** Gente que faz corda que boia, coisa que corda de cânhamo não faz.
+
+**Arquitetura.** Casas de sapé na praia com uma corredoria de corda vegetal esticada ao longo da
+areia, e esteiras secando em toda superfície plana.
+
+**Relação com o reino.** Equipa as canoas e os botes da baía.
+
+**Gente daqui.** ✦ **Cordeira Nanay Ilaw**, mãe do estalajadeiro.
+
+**Gente**
+
+- **Nanay Ilaw** *(Cordeira)*
+  *Aparência:* Sessenta e cinco anos, pequena e encurvada, cabelo branco preso num coque baixo,
+    sarongue estampado desbotado e as mãos mais rápidas da baía apesar da idade.
+  *Jeito:* Chama todo mundo de filho, inclusive gente mais velha que ela.
+  *O que faz:* Faz a corda de fibra que boia, usada em toda canoa da baía.
+  *Gancho:* Ela coordena os sete cozinheiros da Cozinha dos Sete Fogos e sabe o que cada um deixou
+    para trás em outro reino.
+
+**Núcleo**
+
+- **Roda de Fibra** *(Ofício, Comum)*: ✦ Onde a fibra de coco e de mangue vira corda que boia, item
+  que nenhuma cordoaria de cânhamo consegue igualar.
+  *Quem responde:* ✦ **Nanay Ilaw**, cordeira.
+
+#### Doca de Lona · *Vila*
+
+**Região.** Entre os dois ancoradouros
+
+**População.** ~500
+
+**Origem.** ✦ Vila de reparo de vela e de lona, para navios que não querem constar em lista.
+
+**Economia.** Reparo de vela, lona e o remendo noturno.
+
+**Cultura.** Vila que trabalha à noite e dorme de manhã, sem explicar a ninguém.
+
+**Arquitetura.** Galpões de reparo de vela iluminados a lampião a noite inteira, com mesas de corte
+compridas e casas de veleiro nos fundos.
+
+**Relação com o reino.** Serve os dois ancoradouros, o registrado e o velho.
+
+**Gente daqui.** ✦ **Veleira Datu Ruz**, prima da feirante-mor.
+
+**Gente**
+
+- **Datu Ruz** *(Veleira)*
+  *Aparência:* Quarenta e três anos, alta, cabelo curto e crespo grisalho nas têmporas, dedos com
+    dedal em três deles, camisa de lona e uma agulha de vela presa no colarinho.
+  *Jeito:* Remenda de noite e não pergunta por que a pressa.
+  *O que faz:* Conserta vela e lona para os dois ancoradouros.
+  *Gancho:* Ela remendou vela escura, sem branqueamento, duas vezes este ano, e é o tipo de vela que
+    serve para não ser visto.
+
+**Núcleo**
+
+- **Galpão de Lona** *(Ofício, Relevante)*: ✦ Onde vela e lona são remendadas, de noite, para quem
+  tem pressa e não quer explicação. Cobra-se o dobro e não se pergunta nada.
+  *Quem responde:* ✦ **Datu Ruz**, veleira.
+  *Segredo:* ✦ Duas velas escuras, sem branqueamento, foram remendadas aqui este ano.
+
+#### Ilha Seca · *Aldeia*
+
+**Região.** Ilhota árida do arquipélago
+
+**População.** ~60
+
+**Origem.** ✦ Única ilhota do arquipélago com ocupação permanente, por causa de uma cacimba.
+
+**Economia.** Água de cacimba, pesca e o abastecimento de quem passa.
+
+**Cultura.** Sessenta pessoas numa pedra com água, que vendem a água e nada mais.
+
+**Arquitetura.** Poucas casas de pedra na ilhota árida, cada uma com sua cacimba coberta, e um único
+ancoradouro raso onde quem passa reabastece.
+
+**Relação com o reino.** É o único ponto do arquipélago onde se pode fundear e beber.
+
+**Gente daqui.** ✦ **Cacimbeiro Ramon Ruz**, primo do sacerdote.
+
+**Gente**
+
+- **Ramon Ruz** *(Cacimbeiro)*
+  *Aparência:* Cinquenta e um anos, seco, pele descamada de sol e sal, chapéu de palha esfarrapado,
+    camisa aberta e um balde de couro que ele carrega mesmo sem uso.
+  *Jeito:* Vende água e conversa junto, sem cobrar pela segunda.
+  *O que faz:* Mantém a cacimba que abastece quem fundeia no arquipélago.
+  *Gancho:* Ele conhece o horário exato em que o navio sem bandeira fundeia na terceira ilhota,
+    porque compra água dele.
+
+**Núcleo**
+
+- **Cacimba da Ilha** *(Recurso, Relevante)*: ✦ Um poço de água salobra mas potável, o único do
+  arquipélago, que faz da ilhota o único ponto onde se pode fundear e beber.
+  *Quem responde:* ✦ **Ramon Ruz**, cacimbeiro.
+  *Gancho:* Ele sabe o horário exato em que o navio sem bandeira fundeia na terceira ilhota, porque
+    vende água a ele. ✦
+
+#### Barro Novo · *Aldeia*
+
+**Região.** Barranca de argila, rio acima
+
+**População.** ~140
+
+**Origem.** ✦ Aldeia de oleiros que fazem pote de conserva e telha.
+
+**Economia.** Cerâmica, pote de salga e telha vidrada.
+
+**Cultura.** Gente de mão suja de barro que faz a peça mais bonita da baía.
+
+**Arquitetura.** Casas de barro cozido na barranca, com fornos de cerâmica alinhados na margem e
+pilhas de pote e telha vidrada nos quintais.
+
+**Relação com o reino.** Fornece o pote em que o peixe defumado viaja.
+
+**Gente daqui.** ✦ **Oleira Tala Ilaw**, prima da defumadora de Boca de Rio.
+
+**Gente**
+
+- **Tala Ilaw** *(Oleira)*
+  *Aparência:* Vinte e nove anos, cabelo preso com um pano azul, braços cobertos de barro seco até o
+    cotovelo, brinco de argila queimada e um sorriso com um dente lascado.
+  *Jeito:* Assina cada peça com a impressão do próprio polegar.
+  *O que faz:* Faz pote de conserva e telha vidrada para a baía inteira.
+  *Gancho:* Ela achou, cavando argila nova, cacos de cerâmica com um vidrado que ninguém na aldeia
+    sabe fazer.
+
+**Núcleo**
+
+- **Fornos de Barro** *(Ofício, Comum)*: ✦ Onde se fazem pote de conserva e telha vidrada, com
+  esmalte de cinza de mangue que dá um verde característico da baía.
+  *Quem responde:* ✦ **Tala Ilaw**, oleira.
+  *Segredo:* ✦ Apareceram, na argila nova, cacos com um vidrado que ninguém na aldeia sabe
+    reproduzir.
+
+#### Peixe Verde · *Aldeia*
+
+**Região.** Enseada a leste
+
+**População.** ~180
+
+**Origem.** ✦ Aldeia de pesca de recife, com técnica de tarrafa em água rasa.
+
+**Economia.** Peixe de recife, ostra e o comércio com a cidade.
+
+**Cultura.** Pescam em água até a cintura e desprezam quem precisa de barco.
+
+**Arquitetura.** Casas de madeira na enseada, com bancos de ostra demarcados na água por estacas e
+varais de peixe de recife entre as construções.
+
+**Relação com o reino.** Abastece o mercado diário da cidade.
+
+**Gente daqui.** ✦ **Tarrafeiro Bayani Ruz**, o sacerdote, que pesca de manhã.
+
+**Gente**
+
+- **Bayani Ruz** *(Sacerdote e tarrafeiro)*
+  *Aparência:* Quarenta e oito anos, forte, cabelo preto encaracolado curto, túnica branca simples
+    que ele arregaça para pescar e um cordão com uma balança de papel dobrado.
+  *Jeito:* Já se recusou a ouvir três juramentos e nunca explicou os motivos.
+  *O que faz:* Celebra no templo de Elrond do cais e pesca de tarrafa toda manhã.
+  *Gancho:* Os três juramentos que ele recusou envolviam a mesma pessoa, e ele nunca disse o nome.
+
+**Arredores**
+
+- **Recife Raso** *(Recurso, Comum)*: ✦ Recife de água rasa onde se pesca de tarrafa em pé. Dá peixe
+  pequeno em quantidade e ostra grande em época certa.
+  *Distância:* A pé, com água na cintura
+  *Quem responde:* ✦ **Bayani Ruz**, sacerdote e tarrafeiro.
+
+#### Fundo de Baía · *Aldeia*
+
+**Região.** Extremo interno da baía
+
+**População.** ~120
+
+**Origem.** ✦ Aldeia no ponto onde a baía é rasa demais para navio.
+
+**Economia.** Estaleiro de canoa, coleta de ostra e o cultivo de arroz de maré.
+
+**Cultura.** Aldeia mais próxima do rio e mais distante do mar, e se sente das duas coisas.
+
+**Arquitetura.** Estaleiro de canoa a céu aberto com troncos em escavação, e casas sobre pilares na
+borda de arrozais de várzea alagados.
+
+**Relação com o reino.** Faz a transição entre a baía e o Rio de Dentro.
+
+**Gente daqui.** ✦ **Canoeiro Bantay Ruz**, primo do sacerdote.
+
+**Gente**
+
+- **Bantay Ruz** *(Canoeiro-mor)*
+  *Aparência:* Quarenta e cinco anos, tronco largo e cheio de tatuagens espirais de tinta escura,
+    cabelo raspado, sem camisa quase sempre e um enxó curvo que ele afia com pedra do rio.
+  *Jeito:* Escolhe a árvore um ano antes de derrubá-la e visita a árvore escolhida.
+  *O que faz:* Escava canoa de tronco único, algumas com dez metros, para rio e mar.
+  *Gancho:* Ele foi pago para escavar uma canoa que ficaria escondida no mangue, e escavou sem
+    perguntar.
+
+**Arredores**
+
+- **Arrozal de Maré** *(Recurso, Comum)*: ✦ Cultivo de arroz em água salobra, técnica que a aldeia
+  trouxe do rio e adaptou. Rende pouco e é o único arroz do eixo portuário.
+  *Distância:* Dez minutos a pé
+  *Quem responde:* ✦ **Bantay Ruz**, canoeiro-mor.
+
+#### Ermida do Contrato · *Santuário*
+
+**Região.** Colina sobre o cais novo
+
+**População.** ~40
+
+**Origem.** ✦ Ermida de Elrond, mantida por irmãos que também são escrivães.
+
+**Economia.** Culto, testemunho de acordo e a guarda de palavra dada.
+
+**Cultura.** Quarenta irmãos que testemunham acordo sem registrar, o que é o oposto do que a cidade
+faz.
+
+**Arquitetura.** Ermida de madeira aberta nos quatro lados no alto da colina, com um piso de tábua
+polida onde os acordos são ditos em voz alta.
+
+**Relação com o reino.** É a alternativa moral ao registro de papel.
+
+**Gente daqui.** ✦ **Irmã-mor Ligaya Ruz**, a curandeira da Ilha da Quarentena.
+
+**Gente**
+
+- **Ligaya Ruz** *(Curandeira e irmã-mor)*
+  *Aparência:* Cinquenta anos, magra, cabelo preto com uma mecha branca na frente, avental de linho
+    sempre limpo, sandálias e um cheiro de erva amarga que a acompanha.
+  *Jeito:* Nunca recusa atendimento e nunca aceita presente.
+  *O que faz:* Cuida do isolamento na Ilha da Quarentena e testemunha acordos na ermida.
+  *Gancho:* Ela troca sementes por carta com a herbalista do Ervanário há dezoito anos, e uma das
+    sementes veio com bilhete que ela guardou.
+
+**Núcleo**
+
+- **Altar de Papel** *(Templo, Relevante)*: ✦ Altar de Elrond onde os acordos são testemunhados e
+  não registrados, o oposto do que a cidade faz. A única imagem é uma balança de papel dobrado.
+  *Quem responde:* ✦ **Ligaya Ruz**, irmã-mor.
+
 #### Estradas e rotas
 
 - **Entrada de Kahayopan** *(Via marítima)*: ✦ Canal balizado por luz do farol e por três boias que
@@ -4614,6 +18153,17 @@ cobra caro por isso.
   que é uma decisão política e não uma falha.
   *Liga:* Kahayopan a Ponta Seca, por dentro do mangue
   *Perigo:* Alto sem guia. Com guia, apenas caro.
+- **Rio de Dentro** *(Via fluvial)*: ✦ Navegável por canoa até cinco dias rio acima, onde começam as
+  corredeiras. É a única porta de Kahayopan para o interior, e por ela desce madeira, resina e gente
+  que não quer usar estrada.
+  *Liga:* Boca de Rio ao interior do continente
+  *Perigo:* Moderado: corredeira no quarto dia e um trecho de mata fechada onde a canoa passa
+    raspando.
+- **Travessia da Quarentena** *(Rota marítima)*: ✦ Duas horas de barco, feitas por uma tripulação
+  fixa que não desembarca na ilha: a carga é deixada no cais e recolhida depois que o barco sai. O
+  protocolo tem cento e vinte anos e nunca foi quebrado.
+  *Liga:* Kahayopan à Ilha da Quarentena
+  *Perigo:* Baixo em mar, alto em contágio, e é por isso que o protocolo existe.
 
 **Ganchos em aberto**
 
@@ -4662,14 +18212,25 @@ lados opostos.
 **Gente daqui.** **Nahia Duvo**, mestra de cordas; **Sela Otum**, guardiã do fundo; **Duvo Amri**,
 mestre de obra.
 
+**Gente**
+
+- **Duvo Amri** *(Mestre de obra)*
+  *Aparência:* Cinquenta e quatro anos, magro e nervoso, pele escura, cabelo grisalho rente, calos
+    de corda nas duas palmas e um prumo de chumbo pendurado no cinto que ele consulta antes de
+    aprovar qualquer passarela.
+  *Jeito:* Não pisa em obra própria antes de mandar outro pisar, e diz isso na cara.
+  *O que faz:* Responde pelas Pontes do Vão, as escadas e passarelas que descem pelas paredes da
+    cratera nível a nível até onde a luz não chega.
+  *Gancho:* Ele parou a obra no sexto nível e escreveu no livro apenas *não se desce mais*. ✦
+
 **Núcleo**
 
-- **Os portais antigos** *(Ruína)*: Já estavam lá quando a cratera ainda era Garganta do Diabo.
-  Ninguém sabia para onde davam.
+- **Os portais antigos** *(Ruína, Especial)*: Já estavam lá quando a cratera ainda era Garganta do
+  Diabo. Ninguém sabia para onde davam.
   *Quem responde:* ✦ **Guardiã do fundo Sela Otum**, irmã do taverneiro, cargo criado depois que os
     portais mudaram: ela conta quem desce e quem sobe, e a conta nem sempre fecha.
-- **Pontes do Vão** *(Obra)*: Escadas e passarelas que descem pelas paredes da cratera, nível a
-  nível, até onde a luz não chega. ✦
+- **Pontes do Vão** *(Obra, Importante)*: Escadas e passarelas que descem pelas paredes da cratera,
+  nível a nível, até onde a luz não chega. ✦
   *Quem responde:* ✦ **Mestre de obra Duvo Amri**, pai da mestra de cordas, que constrói degrau novo
     todo ano e grava o nome de quem o construiu.
 - **Nível dos Guindastes** *(Obra, Importante)*: ✦ Edimos foi construída dentro de uma cratera, e
@@ -4758,6 +18319,17 @@ depende dela para tudo que vem de fora.
 **Gente daqui.** ✦ **Kaya Amri**, feirante-mor, que é de Borda Alta e trabalha nos três níveis; ✦
 **Cabreiro Nassir**, que conhece cada poço do descampado.
 
+**Gente**
+
+- **Cabreiro Nassir** *(Cabreiro do descampado)*
+  *Aparência:* Cinquenta e um anos, magro e queimado, pele muito escura, turbante desbotado, capote
+    leve de lã crua, sandálias de couro cru e um cajado com uma marca por poço que ele conhece.
+  *Jeito:* Conta os poços com o cajado, batendo no chão uma vez por poço.
+  *O que faz:* Conhece cada poço do descampado que cerca a cratera, o que faz dele a pessoa que
+    decide se um rebanho ou uma caravana sobrevive à borda.
+  *Gancho:* Três poços que ele conhecia há trinta anos secaram no mesmo ano, e um encheu de novo
+    sozinho. ✦
+
 **Arredores**
 
 - **Descampado das Cabras** *(Recurso, Comum)*: ✦ Terreno pedregoso em volta da cratera onde pastam
@@ -4797,6 +18369,17 @@ do fundo passa por eles primeiro.
 **Gente daqui.** ✦ **Ravi Otum**, taverneiro do Sem Horizonte, nascido no nível quatro e que nunca
 subiu à borda; ✦ **Torun Bel**, chefe de manivela.
 
+**Gente**
+
+- **Ravi Otum** *(Guia de descida)*
+  *Aparência:* Trinta e sete anos, magro e ágil, pele escura, cabelo preto raspado nas laterais,
+    corda de descida enrolada do ombro à cintura e uma lamparina de vidro fosco presa ao peito por
+    uma correia.
+  *Jeito:* Cobra por nível descido e não por tempo, e faz o cliente pagar antes.
+  *O que faz:* Guia quem quer descer a cratera, escava e recupera achados dos níveis inferiores, e
+    conhece os degraus até onde a luz chega.
+  *Gancho:* Ele não desce do sexto nível para baixo e diz que ninguém desce.
+
 **Núcleo**
 
 - **Clarabóia** *(Local natural, Relevante)*: ✦ Uma fenda na parede da cratera que deixa entrar uma
@@ -4821,6 +18404,667 @@ subiu à borda; ✦ **Torun Bel**, chefe de manivela.
   *Quem responde:* ✦ **Torun Bel**, o chefe de manivela, que distribui as galerias como se fossem
     moradia, porque são.
 
+#### Sombra Longa · *Vila*
+
+**Região.** Segundo nível, parede oeste
+
+**População.** ~900
+
+**Origem.** ✦ Cresceu na parede que fica na sombra a maior parte do dia, e que por isso é a mais
+habitável da cratera.
+
+**Economia.** ✦ Oficinas, tecelagem e o comércio de sombra: aluga-se posição de trabalho conforme a
+hora do sol.
+
+**Cultura.** ✦ Único lugar de Edimos com clima ameno o dia inteiro, o que fez dele o bairro
+artesanal da cratera e o mais caro.
+
+**Arquitetura.** Sacadas escalonadas com toldo de pano, e passarelas ligando a parede oeste à leste
+sobre o vão.
+
+**Relação com o reino.** ✦ É onde mora quem tem ofício e não tem terra, e onde a cidade compra quase
+tudo que usa.
+
+**Gente daqui.** ✦ **Tecelã-mor Zahra Duvo**, irmã da mestra de cordas, que tece o pano de toldo que
+cobre a cratera inteira.
+
+**Gente**
+
+- **Mestra de cordas Nahia** *(Mestra de cordas)*
+  *Aparência:* Quarenta e três anos, magra e de mãos calejadas em faixas exatas, pele escura, cabelo
+    preto preso em lenço, roupa leve de trabalho e três cordas de espessuras diferentes enroladas do
+    ombro à cintura.
+  *Jeito:* Testa a corda alheia puxando com o pé apoiado na parede, sem pedir licença.
+  *O que faz:* Irmã da tecelã-mor, fabrica e afere as cordas de que dependem todas as descidas na
+    cratera.
+  *Gancho:* Uma corda dela voltou cortada em ângulo limpo, e ninguém corta corda de descida no meio.
+
+**Núcleo**
+
+- **Sacadas de Ofício** *(Bairro, Importante)*: ✦ Sacadas escalonadas na parede oeste, cada uma uma
+  oficina: tecelagem, tanoaria, sapataria, ourivesaria. A sombra permanente permite trabalhar o dia
+  inteiro, e por isso o aluguel aqui é o mais caro da cratera.
+  *Quem responde:* ✦ **Tecelã-mor Zahra Duvo**, irmã da mestra de cordas, que preside a associação
+    de sacadas e define o aluguel.
+  *Oferta:* Aluguel de sacada 3 po ao mês; pano de toldo 8 pp o metro; encomenda de tecido, sob
+    medida.
+- **Toldos da Cratera** *(Obra, Relevante)*: ✦ O sistema de toldos de pano esticados sobre trechos
+  do vão, que dá sombra aos níveis de baixo em horários calculados. É costurado e mantido pela vila,
+  e é a maior obra têxtil do continente.
+  *Quem responde:* ✦ **Zahra Duvo**, que calcula a posição dos toldos conforme a estação e manda
+    reposicionar quatro vezes por ano.
+
+**Arredores**
+
+- **Escada Interna** *(Obra, Comum)*: ✦ Uma escada escavada dentro da própria parede, com respiros a
+  cada vinte degraus, usada por quem não pode pagar guindaste. É mais segura que as passarelas e
+  muito mais cansativa.
+  *Distância:* Liga o segundo nível ao primeiro, vinte minutos
+  *Quem responde:* ✦ **Duvo Amri**, o mestre de obra, que a alargou há dez anos e considera isso a
+    melhor coisa que fez.
+
+#### Boca Velha · *Aldeia*
+
+**Região.** Fenda lateral a meia altura, fora da cratera principal
+
+**População.** ~110
+
+**Origem.** ✦ Ocupada por escavadores que abriram uma fenda lateral procurando outro caminho para o
+fundo e encontraram uma câmara seca.
+
+**Economia.** ✦ Escavação lateral, guarda de explosivo e o armazenamento de água da cidade.
+
+**Cultura.** ✦ Aldeia de gente desconfiada que mora ao lado de tudo o que pode explodir e por isso
+não bebe.
+
+**Arquitetura.** Câmaras escavadas com portas de pedra pesada, e uma única passarela de acesso que
+pode ser retirada.
+
+**Relação com o reino.** ✦ Guarda a água e a pólvora de Edimos, o que a torna a aldeia mais
+estratégica e menos visitada.
+
+**Gente daqui.** ✦ **Guarda-cisterna Idris Amri**, primo do feirante-mor, que dorme ao lado da
+reserva de água da cidade.
+
+**Gente**
+
+- **Idris Amri** *(Guarda-cisterna)*
+  *Aparência:* Quarenta e nove anos, atarracado e de mãos grossas, pele escura, cabelo preto
+    grisalho curto, roupa de trabalho poeirenta e um molho de chaves de cisterna preso ao peito por
+    corrente dupla.
+  *Jeito:* Prova a água da cisterna toda manhã, na frente de quem estiver por perto.
+  *O que faz:* Primo do mestre de obra, guarda a água da cidade e o explosivo da escavação lateral,
+    as duas coisas que Edimos não pode perder.
+  *Gancho:* O nível da cisterna subiu num mês sem chuva. ✦
+
+**Núcleo**
+
+- **Cisterna da Cidade** *(Obra, Especial)*: ✦ A reserva de água de Edimos, numa câmara seca e fria
+  dentro da rocha, abastecida pela chuva rara e por caravana. É o ponto mais estratégico da cratera:
+  quem controla a cisterna controla a cidade, e por isso o acesso é por uma passarela removível.
+  *Quem responde:* ✦ **Guarda-cisterna Idris Amri**, primo do feirante-mor, que dorme ao lado da
+    reserva e recolhe a passarela toda noite.
+  *Gancho:* Se alguém tomar Boca Velha, Edimos se rende em quatro dias sem que um golpe seja
+    desferido. ✦
+
+**Arredores**
+
+- **Paiol** *(Armazém, Relevante)*: ✦ Onde se guarda o explosivo usado na escavação da cratera,
+  deliberadamente longe da água e de tudo o mais. A regra da aldeia é que ninguém bebe, e ela não é
+  moral: é técnica.
+  *Distância:* Dez minutos fenda adentro, o mais longe possível da cisterna
+  *Quem responde:* ✦ **Paioleira Sara Amri**, irmã do guarda-cisterna, que confere o estoque duas
+    vezes ao dia e nunca aceitou visita.
+- **Câmara Seca** *(Local natural, Comum)*: ✦ A câmara natural encontrada pelos escavadores que
+  procuravam outro caminho para o fundo. É seca de um jeito que nenhuma outra parte da cratera é, e
+  é essa secura que permite guardar pólvora e manter água limpa no mesmo lugar.
+  *Distância:* A aldeia inteira está dentro dela
+  *Quem responde:* ✦ **Idris Amri**, que mede a umidade com um punhado de sal exposto e anota o
+    resultado todo dia.
+
+#### Patamar Um · *Distrito*
+
+**Região.** Primeiro nível abaixo da borda
+
+**População.** ~1.800
+
+**Origem.** ✦ O nível dos guindastes e do comércio de superfície, o mais rico da cratera.
+
+**Economia.** Guindaste, despacho de carga e o comércio com quem vem de fora.
+
+**Cultura.** Quem mora aqui vê o céu inteiro e nunca deixa os de baixo esquecerem disso.
+
+**Arquitetura.** Um patamar largo escavado logo abaixo da borda, com guindastes fixos na rocha,
+galpões de despacho e casas de fachada talhada na própria parede.
+
+**Relação com o reino.** É a ponte entre a cratera e o deserto.
+
+**Gente daqui.** **Mestra de cordas Nahia Duvo**.
+
+**Gente**
+
+- **Nahia Duvo** *(Mestra de cordas)*
+  *Aparência:* Quarenta e três anos, braços marcados de corda, cabelo preto trançado bem apertado,
+    calça de couro reforçada e luvas sem dedos que ela nunca tira, nem para comer.
+  *Jeito:* Olha para cima antes de responder qualquer pergunta, por hábito de quem trabalha com
+    carga suspensa.
+  *O que faz:* Comanda os doze guindastes que ligam a cratera ao mundo lá em cima.
+  *Gancho:* Ela cortou a corda de uma carga para salvar um homem e nunca foi cobrada por isso, o que
+    a incomoda até hoje.
+
+**Núcleo**
+
+- **Praça dos Guindastes** *(Obra, Importante)*: ✦ Doze braços de madeira e corda operados por
+  turnos, que sobem e descem tudo o que entra e sai da cratera. O ofício é hereditário porque a
+  corda não perdoa aprendiz.
+  *Quem responde:* **Nahia Duvo**, mestra de cordas.
+
+#### Patamar Dois · *Distrito*
+
+**Região.** Segundo nível
+
+**População.** ~2.400
+
+**Origem.** ✦ Nível do mercado de comida e da moradia de classe média.
+
+**Economia.** Comércio de mantimento, cozinha e o abastecimento dos níveis de baixo.
+
+**Cultura.** O nível mais movimentado, onde a cratera almoça e discute.
+
+**Arquitetura.** Fachadas escavadas em fila, com cozinhas comunais de chaminé canalizada para cima e
+um mercado coberto por toldo permanente.
+
+**Relação com o reino.** Distribui a comida que a Estrada da Borda traz.
+
+**Gente daqui.** ✦ **Feirante-mor Kaya Amri**, de Borda Alta, que trabalha nos três níveis.
+
+**Gente**
+
+- **Kaya Amri** *(Feirante-mor)*
+  *Aparência:* Trinta e nove anos, baixa e larga, cabelo curto pintado de vermelho-tijolo, brincos
+    de argola grandes, avental de feira com bolsos costurados por ela mesma.
+  *Jeito:* Cobra aluguel diferente por nível e defende que isso é justiça, não ganância.
+  *O que faz:* Administra o mercado escalonado nos três níveis e mora na borda, o que ninguém deixa
+    de comentar.
+  *Gancho:* Ela nota que o preço da comida no nível quatro subiu sem que o preço no nível dois
+    mudasse.
+
+**Núcleo**
+
+- **Mercado do Meio** *(Mercado, Relevante)*: ✦ O nível onde se compra comida, e o mais movimentado
+  da cratera entre o amanhecer e o meio-dia.
+  *Quem responde:* ✦ **Kaya Amri**, feirante-mor.
+
+#### Patamar Três · *Distrito*
+
+**Região.** Terceiro nível
+
+**População.** ~2.000
+
+**Origem.** ✦ Nível das oficinas e do trabalho pesado.
+
+**Economia.** Ferraria, cordoaria, oficina de guindaste e o conserto pesado.
+
+**Cultura.** Nível barulhento onde ninguém dorme antes das dez, porque o eco sobe.
+
+**Arquitetura.** Oficinas escavadas fundo na rocha, com chaminés de forja ligadas a poços de tiragem
+e pátios de trabalho projetados sobre o vão.
+
+**Relação com o reino.** Conserta tudo que a cratera usa.
+
+**Gente daqui.** ✦ **Ferreiro Duvo Amri, o Moço**, filho do mestre de obra.
+
+**Gente**
+
+- **Duvo Amri, o Moço** *(Ferreiro de guindaste)*
+  *Aparência:* Vinte e sete anos, alto e magro, cabelo preso com um arame, camisa queimada de faísca
+    em vários pontos e óculos de vidro grosso que ele empurra com o ombro.
+  *Jeito:* Testa peça de guindaste pendurando-se nela, na frente do cliente.
+  *O que faz:* Faz e conserta a ferragem dos guindastes e das pontes do vão.
+  *Gancho:* Ele achou fadiga de metal em três ganchos ao mesmo tempo, o que não deveria acontecer
+    por acaso.
+
+**Núcleo**
+
+- **Oficinas do Três** *(Oficina, Relevante)*: ✦ Ferraria, cordoaria e oficina de guindaste, todas
+  no mesmo nível para que o barulho fique concentrado. O eco sobe e ninguém dorme antes das dez.
+  *Quem responde:* ✦ **Duvo Amri, o Moço**, ferreiro.
+  *Gancho:* Fadiga de metal apareceu em três ganchos ao mesmo tempo. ✦
+
+#### Patamar Quatro · *Distrito*
+
+**Região.** Quarto nível, onde a luz já é escassa
+
+**População.** ~1.500
+
+**Origem.** ✦ Nível do que sobe do fundo, e do comércio que não se explica.
+
+**Economia.** Venda de achados, ferro-velho e o comércio de origem incerta.
+
+**Cultura.** Nível onde as coisas são vendidas sem nome e compradas sem pergunta.
+
+**Arquitetura.** Galerias mal iluminadas com lojas de porta baixa, mercadoria exposta em esteira no
+chão e moradias nos fundos das próprias lojas.
+
+**Relação com o reino.** É onde o fundo encontra a cidade.
+
+**Gente daqui.** ✦ **Negociante Otum, o Quatro**, primo do taverneiro.
+
+**Gente**
+
+- **Otum, o Quatro** *(Negociante de achados)*
+  *Aparência:* Cinquenta anos, pele acinzentada de nunca pegar sol, olhos claros e sensíveis à luz,
+    casaco de couro cru e uma lupa de mão presa ao cinto por corrente.
+  *Jeito:* Compra tudo, examina depois e revende sem contar de onde veio.
+  *O que faz:* Compra e revende o que sobe das escavações do fundo.
+  *Gancho:* Ele comprou três peças que a guardiã do fundo tinha separado na pilha perigosa, e não
+    sabe disso.
+
+**Núcleo**
+
+- **Feira dos Achados** *(Mercado, Especial)*: ✦ Onde se vende o que sobe do fundo: caco, peça de
+  metal que ninguém identifica, pedra trabalhada. Vende-se sem nome e compra-se sem pergunta.
+  *Quem responde:* ✦ **Otum, o Quatro**, negociante.
+  *Segredo:* ✦ Três peças que a guardiã separou como perigosas foram parar aqui, e ninguém dos dois
+    lados sabe.
+
+#### Vão Norte · *Vila*
+
+**Região.** Parede norte, sacadas escalonadas
+
+**População.** ~800
+
+**Origem.** ✦ Ocupação da parede oposta a Sombra Longa, mais exposta ao sol.
+
+**Economia.** Secagem de alimento, curtume seco e o cultivo em vaso.
+
+**Cultura.** Vila que aproveita o sol que Sombra Longa evita, e as duas se acham espertas.
+
+**Arquitetura.** Sacadas escalonadas talhadas na parede norte, com varais de secagem e vasos de
+cultivo em cada uma, ligadas por escadas externas de pedra.
+
+**Relação com o reino.** É a despensa seca da cratera.
+
+**Gente daqui.** ✦ **Secadora Sela Otum, a Moça**, sobrinha da guardiã do fundo.
+
+**Gente**
+
+- **Sela Otum, a Moça** *(Secadora)*
+  *Aparência:* Vinte e quatro anos, pele bronzeada por trabalhar na parede ensolarada, cabelo
+    castanho preso com um pano branco, blusa larga e os antebraços marcados de sal.
+  *Jeito:* Mede o tempo de secagem pela sombra da parede oposta, sem relógio.
+  *O que faz:* Seca carne, fruta e erva na única parede da cratera que pega sol direto.
+  *Gancho:* O horário em que a sombra chega mudou este ano, e ela é a única que percebeu.
+
+**Núcleo**
+
+- **Sacadas de Secagem** *(Ofício, Relevante)*: ✦ Sacadas na única parede da cratera que pega sol
+  direto, onde se seca carne, fruta e erva para o ano inteiro.
+  *Quem responde:* ✦ **Sela Otum, a Moça**, secadora.
+
+#### Corda Longa · *Aldeia*
+
+**Região.** Parede leste, junto às oficinas de corda
+
+**População.** ~300
+
+**Origem.** ✦ Aldeia dos cordoeiros que fabricam a corda dos guindastes.
+
+**Economia.** Corda de guindaste, cabo de içamento e o teste de carga.
+
+**Cultura.** Trezentas pessoas cuja responsabilidade é que nada caia, e que dormem mal.
+
+**Arquitetura.** Oficinas compridas na parede leste, com bancadas de trançar cabo do comprimento do
+vão e um poço de teste de carga aberto no piso.
+
+**Relação com o reino.** Sem eles, a cratera não sobe nem desce nada.
+
+**Gente daqui.** ✦ **Cordoeiro Torun Duvo**, primo da mestra de cordas.
+
+**Gente**
+
+- **Torun Duvo** *(Cordoeiro)*
+  *Aparência:* Quarenta e seis anos, ombros desiguais de trançar sempre do mesmo lado, cabelo
+    grisalho curto, mãos com fibra encravada e uma corda de teste amarrada no cinto.
+  *Jeito:* Corta corda vencida na frente do dono, sem discussão.
+  *O que faz:* Fabrica e testa a corda dos doze guindastes, com rodízio obrigatório de troca.
+  *Gancho:* Ele encontrou uma corda substituída fora do rodízio, com material que não é dele.
+
+**Núcleo**
+
+- **Cordoaria de Guindaste** *(Ofício, Importante)*: ✦ Onde se trança e se testa a corda dos doze
+  guindastes, com rodízio obrigatório de substituição a cada dois anos, usada ou não.
+  *Quem responde:* ✦ **Torun Duvo**, cordoeiro.
+  *Gancho:* Uma corda foi substituída fora do rodízio, com material que não é da cordoaria. ✦
+
+#### Poço Fundo · *Aldeia*
+
+**Região.** Sexto nível, abaixo de Fundo Baixo
+
+**População.** ~90
+
+**Origem.** ✦ A ocupação mais funda da cratera, na frente de escavação atual.
+
+**Economia.** Escavação, remoção de entulho e a busca de achados.
+
+**Cultura.** Noventa pessoas que não veem luz natural há anos e medem o dia pelo turno de manivela.
+
+**Arquitetura.** Câmaras escavadas onde a luz não chega, com lamparinas fixas de óleo, entulho
+empilhado em terraços e moradias em nichos rasos.
+
+**Relação com o reino.** É quem escava, e quem primeiro encontra o que há embaixo.
+
+**Gente daqui.** ✦ **Escavador-mor Ravi Otum, o Moço**, filho do taverneiro.
+
+**Gente**
+
+- **Ravi Otum, o Moço** *(Escavador-mor)*
+  *Aparência:* Trinta e um anos, muito pálido, pupilas grandes de escuro permanente, cabelo preto e
+    liso encharcado de suor, torso nu com pó incrustado nas dobras da pele.
+  *Jeito:* Fala baixo porque no fundo o eco devolve tudo.
+  *O que faz:* Comanda a frente de escavação mais profunda da cratera.
+  *Gancho:* A frente dele bateu em pedra cortada, não em rocha bruta, e ele parou a escavação sem
+    avisar a cidade.
+
+**Núcleo**
+
+- **Frente do Sexto** *(Mina, Especial)*: ✦ A escavação mais profunda da cratera, no ponto onde a
+  rocha deveria continuar bruta.
+  *Quem responde:* ✦ **Ravi Otum, o Moço**, escavador-mor.
+  *Segredo:* ✦ A frente bateu em pedra cortada, encaixada sem argamassa, e ele parou a escavação sem
+    avisar a cidade.
+
+#### Ponte do Vão · *Aldeia*
+
+**Região.** Sobre as passarelas centrais
+
+**População.** ~200
+
+**Origem.** ✦ Aldeia construída sobre e ao redor das quatro passarelas que cruzam o vão.
+
+**Economia.** Manutenção de passarela, pedágio de travessia e o transporte de carga leve.
+
+**Cultura.** Duzentas pessoas que moram sobre um abismo e atravessam correndo por hábito.
+
+**Arquitetura.** Moradias nas cabeceiras das passarelas centrais, com casas de pedágio no meio de
+cada travessia e redes de segurança de corda por baixo.
+
+**Relação com o reino.** Liga as duas paredes da cratera sem passar pelos guindastes.
+
+**Gente daqui.** ✦ **Passadeira Zahra Duvo**, a tecelã-mor, que também fia o cabo das passarelas.
+
+**Gente**
+
+- **Zahra Duvo** *(Tecelã-mor e passadeira)*
+  *Aparência:* Quarenta e um anos, magra e ágil, cabelo preto preso com dois palitos de madeira,
+    xale de tecido próprio sempre no ombro e calos nas palmas de segurar cabo.
+  *Jeito:* Atravessa a passarela mais longa de olhos fechados quando quer provar um ponto.
+  *O que faz:* Tece o pano dos toldos e mantém os cabos das quatro passarelas.
+  *Gancho:* Ela calcula a posição dos toldos quatro vezes por ano, e neste ano os cálculos não
+    fecharam com o sol.
+
+**Núcleo**
+
+- **Quatro Passarelas** *(Obra, Importante)*: ✦ Quatro passarelas de corda e tábua cruzando o vão, a
+  mais longa com noventa metros. Balançam, e nenhuma cedeu em quarenta anos.
+  *Quem responde:* ✦ **Zahra Duvo**, passadeira.
+
+#### Fenda Seca · *Aldeia*
+
+**Região.** Fenda lateral a oeste
+
+**População.** ~130
+
+**Origem.** ✦ Segunda fenda lateral, aberta procurando outro caminho para o fundo.
+
+**Economia.** Armazenagem seca, cultivo de fungo e o depósito de grão.
+
+**Cultura.** Aldeia que vive em corredor estreito e desenvolveu um jeito de andar de lado.
+
+**Arquitetura.** Uma fenda lateral fechada por portas de madeira em série, com câmaras de
+armazenagem numeradas e casas na boca da fenda.
+
+**Relação com o reino.** Guarda a comida seca da cratera, longe da umidade dos níveis fundos.
+
+**Gente daqui.** ✦ **Depositária Sara Amri**, a paioleira de Boca Velha.
+
+**Gente**
+
+- **Sara Amri** *(Depositária)*
+  *Aparência:* Trinta e cinco anos, baixa e compacta, cabelo curto escondido sob touca, roupa cinza
+    sem enfeite e um molho de chaves preso ao pulso por corrente curta.
+  *Jeito:* Confere estoque duas vezes ao dia e nunca aceitou visita no paiol.
+  *O que faz:* Guarda o grão seco da cratera e a pólvora de escavação, em fendas separadas.
+  *Gancho:* Ela recusou uma retirada de pólvora autorizada com selo em ordem, porque a assinatura
+    não batia com a mão.
+
+**Núcleo**
+
+- **Depósito da Fenda** *(Armazém, Relevante)*: ✦ Corredor estreito e seco onde se guarda o grão da
+  cratera, longe da umidade dos níveis fundos.
+  *Quem responde:* ✦ **Sara Amri**, depositária.
+  *Gancho:* Ela recusou uma retirada de pólvora com selo em ordem porque a assinatura não batia com
+    a mão. ✦
+
+#### Escada Norte · *Aldeia*
+
+**Região.** Escadaria escavada na parede norte
+
+**População.** ~160
+
+**Origem.** ✦ Aldeia ao longo da segunda escadaria interna da cratera.
+
+**Economia.** Carregamento a pé, hospedagem de passagem e o conserto de calçado.
+
+**Cultura.** Gente que sobe e desce dois mil degraus por dia e mede distância em fôlego.
+
+**Arquitetura.** Uma escadaria escavada com patamares de descanso a cada cinquenta degraus, e casas
+construídas nos patamares, uma por patamar.
+
+**Relação com o reino.** É a alternativa gratuita ao guindaste.
+
+**Gente daqui.** ✦ **Carregadora Nassira**, prima do cabreiro de Borda Alta.
+
+**Gente**
+
+- **Nassira** *(Carregadora)*
+  *Aparência:* Trinta e três anos, pernas de músculo denso, cabelo raspado nos lados e trançado no
+    alto, cinta larga de couro na cintura e sandálias de sola tripla que ela troca a cada dois
+    meses.
+  *Jeito:* Conta os degraus em voz alta quando está com raiva.
+  *O que faz:* Carrega carga leve pela escadaria para quem não pode pagar guindaste.
+  *Gancho:* Ela levou uma encomenda lacrada do nível seis até a borda, à noite, e foi paga em moeda
+    de Kahayopan.
+
+**Núcleo**
+
+- **Dois Mil Degraus** *(Obra, Relevante)*: ✦ Escadaria escavada na parede norte, com patamares de
+  descanso a cada duzentos degraus. É a alternativa gratuita ao guindaste, e cobra em joelho.
+  *Quem responde:* ✦ **Nassira**, carregadora.
+
+#### Boca Norte · *Aldeia*
+
+**Região.** Fenda norte, saída secundária da cratera
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia numa fenda que sai da cratera pelo lado oposto à Estrada da Borda.
+
+**Economia.** Passagem alternativa, criação de cabra e o comércio com caravana pequena.
+
+**Cultura.** Aldeia da saída dos fundos, usada por quem não quer entrar pela porta.
+
+**Arquitetura.** Cabanas de pedra seca na fenda de saída, com currais de cabra aproveitando as
+paredes naturais e um portão de tronco na boca.
+
+**Relação com o reino.** É a segunda porta de Edimos, e a cidade prefere não pensar nela.
+
+**Gente daqui.** ✦ **Passadeiro Nassir**, o cabreiro de Borda Alta.
+
+**Gente**
+
+- **Nassir** *(Cabreiro e passadeiro)*
+  *Aparência:* Cinquenta e cinco anos, magro e nervoso, barba grisalha comprida, turbante de pano
+    surrado e um cajado com marcas de todos os poços que ele conhece.
+  *Jeito:* Conversa sozinho com as cabras e responde a elas.
+  *O que faz:* Conhece cada poço do descampado e mantém a passagem norte aberta.
+  *Gancho:* Ele aluga o conhecimento dos poços a caravana perdida e, no ano passado, guiou uma que
+    não estava perdida.
+
+**Arredores**
+
+- **Fenda de Saída** *(Passagem, Relevante)*: ✦ Passagem estreita que sai da cratera pelo lado
+  oposto à Estrada da Borda. Não passa carroça, passa mula e gente, e não há posto de registro.
+  *Distância:* Meia hora pela fenda
+  *Quem responde:* ✦ **Nassir**, passadeiro.
+
+#### Nível dos Toldos · *Distrito*
+
+**Região.** Faixa média da parede oeste
+
+**População.** ~900
+
+**Origem.** ✦ Faixa da parede coberta pelos toldos, com clima ameno o dia inteiro.
+
+**Economia.** Oficina de precisão, joalheria e o trabalho que exige mão firme.
+
+**Cultura.** O trecho mais caro da cratera para se morar, por causa da sombra.
+
+**Arquitetura.** Oficinas pequenas de teto baixo na faixa média da parede oeste, todas com toldo de
+pano regulável na frente e bancadas junto à luz.
+
+**Relação com o reino.** É onde se faz o trabalho fino do reino.
+
+**Gente daqui.** ✦ **Joalheira Amina Duvo**, prima da tecelã-mor.
+
+**Gente**
+
+- **Amina Duvo** *(Joalheira)*
+  *Aparência:* Trinta e sete anos, mãos pequenas e firmes, cabelo preso em rede de fio de prata,
+    lupa de joalheiro num aro na testa e um avental de couro com bolso forrado de veludo.
+  *Jeito:* Trabalha só nas quatro horas de sombra plena e recusa encomenda urgente.
+  *O que faz:* Faz joia e peça de precisão com metal e pedra que sobem do fundo.
+  *Gancho:* Ela recebeu para engastar um fragmento de pedra que não é cristal de Montehara e não é
+    gema conhecida.
+
+**Núcleo**
+
+- **Bancadas de Sombra** *(Oficina, Importante)*: ✦ Oficinas de precisão sob os toldos, onde se
+  trabalha nas quatro horas de sombra plena. Joia, engaste e mecanismo fino, tudo com metal que
+  subiu do fundo.
+  *Quem responde:* ✦ **Amina Duvo**, joalheira.
+  *Segredo:* ✦ Ela engastou um fragmento de pedra que não é cristal de Montehara nem gema conhecida.
+
+#### Cisterna Nova · *Aldeia*
+
+**Região.** Fenda leste, reserva secundária
+
+**População.** ~100
+
+**Origem.** ✦ Segunda reserva de água, aberta depois que Boca Velha virou ponto único de falha.
+
+**Economia.** Armazenagem de água e a distribuição por nível.
+
+**Cultura.** Cem pessoas que guardam a segunda cisterna e sabem que existem por causa de um medo.
+
+**Arquitetura.** Uma cisterna escavada em câmara abobadada com escadas de acesso em espiral, e
+moradias de guarda coladas à porta de ferro.
+
+**Relação com o reino.** É a redundância que Edimos criou depois de perceber a própria fragilidade.
+
+**Gente daqui.** ✦ **Guarda-cisterna Idris Amri, o Moço**, sobrinho do guarda de Boca Velha.
+
+**Gente**
+
+- **Idris Amri, o Moço** *(Guarda-cisterna)*
+  *Aparência:* Vinte e seis anos, atarracado, cabelo crespo curto, cicatriz vertical na sobrancelha
+    esquerda, colete de couro e uma vara de medir nível sempre na mão.
+  *Jeito:* Mede o nível quatro vezes ao dia e anota mesmo quando não muda.
+  *O que faz:* Guarda a segunda reserva de água da cratera, criada como redundância.
+  *Gancho:* O nível da cisterna nova baixa mais rápido do que a evaporação explica.
+
+**Núcleo**
+
+- **Segunda Cisterna** *(Obra, Importante)*: ✦ Reserva de água criada depois que a cidade percebeu
+  que Boca Velha era ponto único de falha. Abastecida por caravana e por chuva rara.
+  *Quem responde:* ✦ **Idris Amri, o Moço**, guarda-cisterna.
+  *Gancho:* O nível baixa mais rápido do que a evaporação explica. ✦
+
+#### Portal Menor · *Ruína*
+
+**Região.** Nível cinco, câmara lateral
+
+**População.** ~50
+
+**Origem.** ✦ Assentamento de vigias em torno de um segundo grupo de portais, menor e menos
+estudado.
+
+**Economia.** Vigia, registro de fenômeno e a guarda de acesso.
+
+**Cultura.** Cinquenta pessoas que passam a vida olhando pedra que às vezes responde.
+
+**Arquitetura.** Uma câmara lateral com um portal antigo de pedra encaixada sem argamassa, murada em
+três lados por obra recente e vigiada por um posto de guarda. ✦
+
+**Relação com o reino.** Guarda o que ninguém entende.
+
+**Gente daqui.** **Guardiã do fundo Sela Otum**.
+
+**Gente**
+
+- **Sela Otum** *(Guardiã do fundo)*
+  *Aparência:* Cinquenta e dois anos, alta, cabelo grisalho curto, olho direito leitoso de uma
+    queimadura antiga, casaco pesado de couro e uma corrente com três chaves de câmaras diferentes.
+  *Jeito:* Conta quem desce e quem sobe, e a conta nem sempre fecha.
+  *O que faz:* Controla o acesso ao fundo e confere a pilha de achados perigosos antes de qualquer
+    coisa subir.
+  *Gancho:* Três peças da pilha perigosa são feitas do mesmo material dos portais, e apareceram
+    depois de eles mudarem.
+
+**Núcleo**
+
+- **Os Portais Menores** *(Ruína, Especial)*: ✦ Um segundo grupo de portais antigos, menor e menos
+  estudado que os do fundo. Dois deles pararam de responder quando os grandes começaram, o que
+  ninguém sabe explicar.
+  *Quem responde:* **Sela Otum**, guardiã do fundo.
+  *Segredo:* ✦ O material dos portais menores é idêntico ao das três peças da pilha perigosa.
+
+#### Ermida do Vão · *Santuário*
+
+**Região.** Nicho escavado na parede sul
+
+**População.** ~40
+
+**Origem.** ✦ Ermida de Örm escavada na parede, para quem morre na cratera.
+
+**Economia.** Culto, velório e o registro dos que caem.
+
+**Cultura.** Quarenta irmãos que recolhem corpo do fundo e dizem o nome em voz alta ao subir.
+
+**Arquitetura.** Um nicho escavado na parede sul, com nave aberta para o vão e um parapeito baixo de
+onde se veem todos os níveis abaixo.
+
+**Relação com o reino.** É quem cuida dos que a cratera leva.
+
+**Gente daqui.** ✦ **Irmão-mor Torun Bel**, o chefe de manivela do Poço de Ar.
+
+**Gente**
+
+- **Torun Bel** *(Chefe de manivela e irmão-mor)*
+  *Aparência:* Quarenta e nove anos, tronco enorme e mãos calejadas de manivela, cabeça raspada,
+    tatuagem de espiral no pescoço e um hábito curto marrom sobre calça de trabalho.
+  *Jeito:* Diz o nome do morto em voz alta a cada volta de manivela na subida do corpo.
+  *O que faz:* Comanda os turnos do Poço de Ar e preside a ermida que vela os que caem.
+  *Gancho:* O ar do nível fundo mudou de cheiro depois que os portais mudaram, e os manivelas se
+    recusam a descer mais.
+
+**Núcleo**
+
+- **Nicho de Örm** *(Templo de Örm, Relevante)*: ✦ Ermida escavada na parede sul, onde os corpos
+  recolhidos do fundo são velados. O nome do morto é dito em voz alta a cada volta de manivela
+  durante a subida.
+  *Quem responde:* ✦ **Torun Bel**, irmão-mor.
+
 #### Estradas e rotas
 
 - **Espiral dos Guindastes** *(Via vertical)*: ✦ A combinação de guindastes e das Pontes do Vão que
@@ -4834,6 +19078,16 @@ subiu à borda; ✦ **Torun Bel**, chefe de manivela.
   cratera não se planta nada.
   *Liga:* Borda Alta a Waddis e às rotas do deserto
   *Perigo:* Alto no verão. Perder um dos dois poços é fatal, e já foi.
+- **Passarelas do Vão** *(Via suspensa)*: ✦ Passarelas de corda e tábua atravessando o vão da
+  cratera, que balançam e que os moradores atravessam correndo enquanto forasteiro atravessa
+  engatinhando. São quatro, e a mais longa tem noventa metros.
+  *Liga:* Sombra Longa à parede leste e aos guindastes
+  *Perigo:* Moderado, e o balanço é psicológico: nenhuma passarela cedeu em quarenta anos.
+- **Fenda Lateral** *(Passagem)*: ✦ Uma fenda estreita que sai da parede da cratera e leva à câmara
+  seca onde fica a aldeia. Passa uma pessoa de cada vez e há uma passarela removível no meio, que a
+  aldeia recolhe todas as noites.
+  *Liga:* Edimos a Boca Velha
+  *Perigo:* Baixo, e o controle de acesso é absoluto: ninguém entra em Boca Velha sem ser esperado.
 
 **Ganchos em aberto**
 
@@ -4872,6 +19126,24 @@ do sol.
 **Relação com o reino.** É a sede, e o Poço é a razão de o reino existir.
 
 **Gente daqui.** **Amrán Sadi**, guardião do poço; **Yamina Sadi**, da Casa do Chá Longo.
+
+**Gente**
+
+- **Amrán Sadi, o Aguadeiro** *(Mestre da água)*
+  *Aparência:* Cinquenta e três anos, magro e de pele muito escura, turbante branco imaculado, manto
+    leve de bom tecido e um cantil de prata pendurado ao pescoço que ele nunca oferece a ninguém.
+  *Jeito:* Diz o preço da água antes de dizer bom dia.
+  *O que faz:* Controla a distribuição da água na cidade de travessia, o que faz dele a autoridade
+    real de Waddis, título ou não.
+  *Gancho:* Ele baixou o preço da água este ano pela primeira vez em duas décadas.
+- **Escriba Nura Ould** *(Escriba de caravana)*
+  *Aparência:* Trinta e nove anos, pequena e de olhos vivos, pele escura, cabelo preso em lenço
+    azul-índigo, meias-luvas de linho e uma tábua de escrita presa ao antebraço esquerdo por duas
+    correias.
+  *Jeito:* Anota a composição da caravana antes de perguntar o destino.
+  *O que faz:* Filha do mestre de rumo, registra cada caravana que entra e sai de Waddis, o que faz
+    dela o arquivo vivo do tráfego do deserto.
+  *Gancho:* Uma caravana entrou e não consta em registro nenhum de saída, e faz onze meses.
 
 **Núcleo**
 
@@ -4967,6 +19239,16 @@ vila pequena com poder desproporcional.
 para qual caravana; ✦ **Velho das Tâmaras**, que planta muda em lugares improváveis e às vezes
 acerta.
 
+**Gente**
+
+- **Velho das Tâmaras** *(Plantador de tamareiras)*
+  *Aparência:* Setenta e sete anos, seco e curvado, pele quase preta de sol, barba branca rala,
+    manto claro puído e um saco de mudas amarrado à cintura que ele nunca deixa vazio.
+  *Jeito:* Planta muda em lugares improváveis e volta anos depois para ver.
+  *O que faz:* Planta tamareira onde ninguém acredita que vá pegar, e acerta com frequência
+    suficiente para não ser expulso de lugar nenhum.
+  *Gancho:* Uma tamareira dele pegou num ponto onde não devia haver água. ✦
+
 **Núcleo**
 
 - **As Duas Tamareiras** *(Local natural, Importante)*: ✦ Duas tamareiras enormes que deram nome e
@@ -5015,6 +19297,18 @@ suprimento e a aldeia manda notícia.
 **Gente daqui.** ✦ **Cisterneira Ludmila Fer**, que veio de fora, ficou por um erro de rota e nunca
 mais saiu.
 
+**Gente**
+
+- **Ludmila Fer** *(Cisterneira)*
+  *Aparência:* Quarenta e três anos, magra e de pele escura queimada, manto claro e turbante
+    desbotado, mãos calejadas de corda de balde e uma corda de poço enrolada no ombro que ela nunca
+    deixa em casa.
+  *Jeito:* Mede o nível da cisterna com a corda e anuncia o número para quem chega, antes do bom
+    dia.
+  *O que faz:* Mantém a cisterna e o abrigo de tempestade no vigésimo marco da travessia, o ponto em
+    que uma caravana decide se continua ou volta.
+  *Gancho:* A cisterna dela encheu depois de uma noite sem chuva nenhuma. ✦
+
 **Núcleo**
 
 - **Cisterna do Vinte** *(Obra, Importante)*: ✦ Cisterna coberta que junta a chuva rara e a mantém
@@ -5033,6 +19327,661 @@ mais saiu.
   *Quem responde:* ✦ **Cisterneira Ludmila Fer**, que passa lá uma vez por mês para conferir se o
     teto aguentou mais um mês.
 
+#### Poço Seco · *Aldeia*
+
+**Região.** Rota oeste, junto a um poço que secou
+
+**População.** ~70
+
+**Origem.** ✦ Era parada obrigatória até o poço secar, há trinta anos. Metade da população foi
+embora; a outra metade ficou por teimosia e por não ter para onde ir.
+
+**Economia.** ✦ Cisterna abastecida por caravana, conserto de arreio e a venda de sombra e
+informação.
+
+**Cultura.** ✦ Aldeia em desaparecimento lento, com um humor seco que faz jus ao nome. Contam
+quantos ficaram todo ano, em voz alta, no aniversário da seca.
+
+**Arquitetura.** Casas de tijolo cru, metade delas vazias e sem porta, com areia acumulada por
+dentro.
+
+**Relação com o reino.** ✦ Waddis manda água uma vez por mês e discute internamente se vale a pena
+continuar mandando.
+
+**Gente daqui.** ✦ **Velha Nazira**, que se recusou a sair e conhece as rotas antigas melhor que a
+Escola de Rumo.
+
+**Gente**
+
+- **Velha Nazira** *(Vendedora de sombra e informação)*
+  *Aparência:* Setenta e dois anos, seca e enrugada, olhos claros num rosto muito escuro, manto
+    preto que ela usa mesmo no calor, mãos cheias de pulseiras de latão e um toldo remendado sob o
+    qual ela senta o dia inteiro.
+  *Jeito:* Cobra pela sombra e dá a informação de graça, ou o contrário, conforme a pessoa.
+  *O que faz:* Vive num poço que secou e vende o que sobrou: sombra, água trazida por caravana e a
+    notícia de quem passou por ali.
+  *Gancho:* Ela sabe o nome de todos que passaram no último ano e há um que ela se recusa a dizer.
+
+**Núcleo**
+
+- **O Poço que Secou** *(Ruína, Relevante)*: ✦ Um poço de trinta metros que deu água por duzentos
+  anos e secou numa estação, sem aviso. Está aberto, limpo e vazio, e a aldeia continua tirando a
+  areia dele todo mês, como quem cuida de um doente.
+  *Quem responde:* ✦ **Velha Nazira**, que organiza a limpeza mensal e nunca deixou ninguém tampar o
+    poço.
+  *Gancho:* O poço secou no mesmo ano em que o lençol de Pedra Branca, em Salar, começou a ser
+    medido semanalmente. Ninguém ligou uma coisa à outra. ✦
+- **Casas sem Porta** *(Local abandonado, Comum)*: ✦ Metade da aldeia está vazia desde a seca. As
+  portas foram levadas por quem foi embora, porque madeira vale mais que casa no deserto, e a areia
+  entrou. Servem de abrigo para quem passa e de lembrete para quem ficou.
+  *Quem responde:* ✦ **Nazira**, que varre a areia de duas delas, sempre as mesmas, e não explica
+    quais famílias moravam ali.
+- **Cisterna Trazida** *(Obra, Importante)*: ✦ Um tanque coberto abastecido por caravana uma vez por
+  mês, por conta de Waddis. É a única razão de a aldeia ainda existir, e a discussão sobre continuar
+  abastecendo volta à Casa do Chá Longo todo ano.
+  *Quem responde:* ✦ **Amrán Sadi**, o guardião do poço de Waddis, que autoriza a remessa e nunca
+    votou contra.
+
+#### Areia Cantante · *Vila*
+
+**Região.** Sul do oásis, no campo de dunas altas
+
+**População.** ~300
+
+**Origem.** ✦ Fundada por guias que perceberam que as dunas ali emitem som e que isso serve de
+orientação sonora em tempestade.
+
+**Economia.** ✦ Guias de travessia, criação de cabra do deserto e a venda de cordas de orientação.
+
+**Cultura.** ✦ Vila que ouve o deserto: as dunas grandes rangem em frequências diferentes, e os
+guias reconhecem cada uma. Cegos são valorizados como guias, não tolerados.
+
+**Arquitetura.** Casas escavadas na base das dunas fixas, com entrada em curva para barrar areia.
+
+**Relação com o reino.** ✦ Fornece a Waddis os melhores guias do deserto e uma técnica que ninguém
+mais domina.
+
+**Gente daqui.** ✦ **Guia Cega Samira**, a melhor do deserto, que atravessa pelo som e nunca se
+perdeu.
+
+**Gente**
+
+- **Samira, a Guia Cega** *(Guia de travessia)*
+  *Aparência:* Cinquenta e oito anos, magra e ereta, olhos leitosos e sempre abertos, manto claro
+    sem enfeite, pés descalços mesmo na areia quente e uma corda de orientação enrolada do ombro ao
+    quadril.
+  *Jeito:* Pede silêncio absoluto antes de decidir o rumo, e obtém.
+  *O que faz:* A melhor guia do deserto: atravessa pelo som da areia e nunca se perdeu, o que faz de
+    Areia Cantante a vila que vende corda de orientação para o resto do reino.
+  *Gancho:* Ela diz que a areia mudou de canto numa faixa do deserto e ninguém sabe verificar isso.
+
+**Núcleo**
+
+- **Cordas de Orientação** *(Comércio, Relevante)*: ✦ Cordas com nós espaçados de forma específica,
+  usadas para manter a caravana unida em tempestade: cada nó tem um formato e diz uma coisa. Foi
+  invenção da vila e é vendida em Waddis por três vezes o preço daqui.
+  *Quem responde:* ✦ **Cordeira Halima**, irmã da guia, que trança e ensina o código dos nós junto
+    com a venda.
+  *Oferta:* Corda de caravana 4 po, código incluso; corda longa para trinta pessoas 12 po.
+
+**Arredores**
+
+- **Dunas Cantantes** *(Local natural, Especial)*: ✦ Dunas altas que emitem som grave quando a areia
+  desliza, cada uma numa frequência ligeiramente diferente. Os guias da vila decoram as vozes das
+  dunas e atravessam o campo pelo ouvido, inclusive em tempestade, quando não se enxerga nada.
+  *Distância:* Começam no fim da vila
+  *Quem responde:* ✦ **Guia Cega Samira**, a melhor do deserto, que nomeou dezenove dunas e ensina
+    os nomes às crianças.
+  *Oferta:* Travessia guiada 20 po; aula de escuta, gratuita para quem for da vila.
+- **Cabras de Duna** *(Recurso, Comum)*: ✦ Uma raça pequena e teimosa que come o mato ralo das dunas
+  fixas e dá leite forte. Não serve para carga e serve para viver, e é o único animal criado no
+  interior do campo de dunas.
+  *Distância:* Meia hora, onde houver mato
+  *Quem responde:* ✦ **Cabreira Duna**, que tem esse apelido desde criança e ninguém lembra o nome
+    dela.
+
+#### Anel do Poço · *Distrito*
+
+**Região.** Primeiro anel de casas em torno do Poço
+
+**População.** ~900
+
+**Origem.** ✦ As casas mais antigas, erguidas na primeira geração depois que o poço foi cavado.
+
+**Economia.** Distribuição de água, aluguel de sombra e o comércio de proximidade.
+
+**Cultura.** Morar perto do poço é herança e não compra: nenhuma casa do anel mudou de família em
+duzentos anos.
+
+**Arquitetura.** Casas de tijolo de barro cru encostadas umas nas outras em anel fechado, com
+terraços planos e um pátio central onde a sombra do muro é alugada por hora.
+
+**Relação com o reino.** É o círculo mais próximo da razão de o reino existir.
+
+**Gente daqui.** **Guardião do poço Amrán Sadi**.
+
+**Gente**
+
+- **Amrán Sadi** *(Guardião do poço)*
+  *Aparência:* Sessenta e seis anos, alto e magro, barba branca aparada em ponta, túnica azul-escura
+    de tecido leve, turbante branco impecável e um cajado de tamareira polido pelo uso.
+  *Jeito:* Nega água a ninguém e olha longamente antes de conceder, o que faz o pedinte se explicar
+    sozinho.
+  *O que faz:* Guarda o poço que nunca secou e tem direito de veto sobre quem bebe.
+  *Gancho:* Ele autoriza a remessa mensal de água para Poço Seco há trinta anos e nunca votou
+    contra, contra a opinião do conselho.
+
+**Núcleo**
+
+- **Casas do Anel** *(Bairro, Relevante)*: ✦ Casas de tijolo cru com pátio interno, herdadas e nunca
+  vendidas, dispostas em círculo em torno do poço. Morar aqui é linhagem, não dinheiro.
+  *Quem responde:* **Amrán Sadi**, guardião do poço.
+
+#### Anel de Fora · *Distrito*
+
+**Região.** Segundo anel, além do pátio
+
+**População.** ~1.100
+
+**Origem.** ✦ Onde se instalaram os que chegaram depois, e os que servem às caravanas.
+
+**Economia.** Estalagem, ferraria de caravana e o comércio de reposição.
+
+**Cultura.** Bairro de gente de fora que ficou, com sete línguas faladas em três ruas.
+
+**Arquitetura.** Estalagens de pátio quadrado com currais de camelo no centro, muros altos sem
+janela para a rua e portões largos o bastante para uma caravana inteira.
+
+**Relação com o reino.** Atende quem passa, enquanto o anel de dentro atende quem fica.
+
+**Gente daqui.** ✦ **Estalajadeiro Idris Nawa**, o mercador de odres.
+
+**Gente**
+
+- **Idris Nawa** *(Mercador e estalajadeiro)*
+  *Aparência:* Cinquenta anos, atarracado, pele muito curtida, bigode grosso, colete bordado sobre
+    camisa larga e um molho de chaves de arreio pendurado no ombro.
+  *Jeito:* Vende o que você esqueceu pelo preço de quem sabe que você esqueceu.
+  *O que faz:* Vende odre, tenda, corda e tudo que uma caravana descobre que falta na última hora.
+  *Gancho:* Ele sabe quais caravanas saíram com odre a menos do que deviam, e não avisa.
+
+**Núcleo**
+
+- **Rua das Sete Línguas** *(Bairro, Comum)*: ✦ Três ruas onde se falam sete línguas e se vende tudo
+  que uma caravana precisa. É o bairro mais barulhento do deserto.
+  *Quem responde:* ✦ **Idris Nawa**, mercador.
+
+#### Cova de Sombra · *Aldeia*
+
+**Região.** Depressão a norte do pátio
+
+**População.** ~200
+
+**Origem.** ✦ Aldeia numa depressão que fica na sombra da duna grande até o meio da tarde.
+
+**Economia.** Descanso pago, cozinha de caravana e a criação de galinha.
+
+**Cultura.** Vivem em depressão e chamam o resto do reino de gente do alto.
+
+**Arquitetura.** Casas semienterradas na depressão, com telhado de esteira sobre vigas de tamareira
+e cozinhas comunais a céu aberto entre elas.
+
+**Relação com o reino.** É onde as caravanas dormem de dia no verão.
+
+**Gente daqui.** ✦ **Cozinheira Yamina Sadi**, da Casa do Chá Longo.
+
+**Gente**
+
+- **Yamina Sadi** *(Cozinheira e servidora de chá)*
+  *Aparência:* Quarenta e sete anos, baixa e ágil, cabelo preto trançado com fios de prata, vestido
+    bordado nos punhos, mãos com queimadura de bule e olhos que não perdem detalhe.
+  *Jeito:* Serve três rodadas antes de deixar alguém falar de negócio.
+  *O que faz:* Serve chá e escuta, e tem o mapa comercial mais completo do continente na cabeça.
+  *Gancho:* Ela anota mentalmente as rotas mencionadas por cada caravana e percebeu uma rota nova
+    que ninguém declarou.
+
+**Núcleo**
+
+- **Cozinha de Caravana** *(Restaurante, Comum)*: ✦ Cozinha coletiva na sombra da duna, onde
+  caravana inteira come sentada em tapete, e onde se dorme de dia no verão.
+  *Quem responde:* ✦ **Yamina Sadi**, cozinheira.
+
+#### Marco Dez · *Aldeia*
+
+**Região.** Décimo marco da Rota Sul
+
+**População.** ~70
+
+**Origem.** ✦ Aldeia da primeira cisterna da Rota Sul.
+
+**Economia.** Cisterna, abrigo e o conserto de arreio.
+
+**Cultura.** Setenta pessoas cuja função é existir no meio do nada para que a rota exista.
+
+**Arquitetura.** Uma cisterna coberta de abóbada de tijolo, um abrigo de tempestade de paredes
+duplas e três casas encostadas nele, sem mais nada em léguas.
+
+**Relação com o reino.** É metade do caminho entre Waddis e Marco Vinte.
+
+**Gente daqui.** ✦ **Cisterneira Bahia Fer**, prima da cisterneira do Vinte.
+
+**Gente**
+
+- **Bahia Fer** *(Cisterneira)*
+  *Aparência:* Trinta e oito anos, pele escura rachada nos lábios, cabelo coberto por pano azul,
+    saia de tecido grosso e um cântaro de barro que ela carrega apoiado no quadril.
+  *Jeito:* Mede o nível da cisterna toda manhã e escreve o número na parede, em giz.
+  *O que faz:* Mantém a cisterna do décimo marco, sem a qual a Rota Sul é intransitável no verão.
+  *Gancho:* O nível baixou dois palmos a mais que o normal neste ano e ela mandou aviso a Waddis,
+    que não chegou.
+
+**Núcleo**
+
+- **Cisterna do Dez** *(Obra, Importante)*: ✦ A primeira cisterna da Rota Sul, coberta e com nível
+  medido toda manhã, escrito a giz na parede para quem passar conferir.
+  *Quem responde:* ✦ **Bahia Fer**, cisterneira.
+  *Gancho:* O nível baixou dois palmos além do normal e o aviso mandado a Waddis não chegou. ✦
+
+#### Duna Grande · *Vila*
+
+**Região.** Campo de dunas ao sul
+
+**População.** ~250
+
+**Origem.** ✦ Vila ao pé da maior duna fixa do reino.
+
+**Economia.** Guia de travessia, criação de camelo e o comércio de esteira.
+
+**Cultura.** Vila que usa a duna como ponto de referência para tudo, inclusive endereço.
+
+**Arquitetura.** Casas de barro e esteira que a areia cobre em parte todo ano e que a vila
+desenterra sem reclamar, com currais de camelo cercados de espinheiro.
+
+**Relação com o reino.** É a segunda parada da Travessia Cantante.
+
+**Gente daqui.** ✦ **Guia Halima**, cordeira de orientação, irmã da guia cega.
+
+**Gente**
+
+- **Halima** *(Cordeira de orientação)*
+  *Aparência:* Trinta e cinco anos, alta, cabelo preto preso sob capuz de linho, pulsos cheios de
+    cordinhas trançadas de teste e uma cicatriz de queimadura de corda na palma esquerda.
+  *Jeito:* Ensina o código dos nós junto com a venda, sempre, mesmo quando o cliente tem pressa.
+  *O que faz:* Tranca as cordas de nós que mantêm caravana unida em tempestade.
+  *Gancho:* Ela vendeu uma corda longa, de trinta pessoas, para um grupo que não parecia caravana
+    comercial.
+
+**Arredores**
+
+- **A Duna Maior** *(Local natural, Relevante)*: ✦ A maior duna fixa do reino, usada como referência
+  de posição por todo o deserto. Range em frequência grave quando a areia desliza pela face sul.
+  *Distância:* Está encostada na vila
+  *Quem responde:* ✦ **Halima**, cordeira.
+
+#### Água Amarga · *Aldeia*
+
+**Região.** Poço salobro a leste
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia sobre um poço de água imprópria para beber e boa para curtume.
+
+**Economia.** Curtume de deserto, tingimento e a criação de cabra.
+
+**Cultura.** Vivem de água que ninguém bebe, e fazem piada com isso o tempo todo.
+
+**Arquitetura.** Tanques de curtume e tingimento em degraus junto ao poço salobro, com casas de
+barro manchadas de anil e currais de cabra atrás.
+
+**Relação com o reino.** Fornece couro tratado às caravanas.
+
+**Gente daqui.** ✦ **Curtidora Nazira, a Moça**, sobrinha da velha de Poço Seco.
+
+**Gente**
+
+- **Nazira, a Moça** *(Curtidora)*
+  *Aparência:* Vinte e nove anos, mãos manchadas de tanino até o pulso, cabelo curto sob lenço
+    amarelo, avental de couro cru e brincos de contas de vidro de Salar.
+  *Jeito:* Cheira o couro antes de aprovar e diz que o nariz não mente.
+  *O que faz:* Curte couro com a água amarga do poço, técnica que só funciona ali.
+  *Gancho:* Ela ouviu da tia, em Poço Seco, que o poço de lá secou no mesmo ano em que a água daqui
+    ficou amarga.
+
+**Núcleo**
+
+- **Poço Amargo** *(Recurso, Comum)*: ✦ Poço de água imprópria para beber e perfeita para curtume, o
+  que fez a aldeia existir. Curtir com esta água dá um couro escuro que não racha no sol.
+  *Quem responde:* ✦ **Nazira, a Moça**, curtidora.
+
+#### Sombra Nova · *Aldeia*
+
+**Região.** Onde o Velho plantou a primeira muda que pegou
+
+**População.** ~90
+
+**Origem.** ✦ Aldeia formada em torno da primeira tamareira que o Velho conseguiu fazer vingar no
+descampado.
+
+**Economia.** Tâmara, sombra e o abrigo de meio-dia.
+
+**Cultura.** Noventa pessoas que devem a existência a um homem que plantou por sessenta anos sem
+pedir nada.
+
+**Arquitetura.** Um bosquete jovem de tamareiras plantado em linha, com casas de esteira sob as
+palmas e nenhuma construção de alvenaria ainda.
+
+**Relação com o reino.** É a prova de que o descampado pode ser ocupado.
+
+**Gente daqui.** ✦ **O Velho das Tâmaras**, que não diz o próprio nome.
+
+**Gente**
+
+- **O Velho das Tâmaras** *(Plantador)*
+  *Aparência:* Idade que ninguém sabe, entre setenta e noventa; encurvado, pele como couro velho,
+    barba rala branca, túnica remendada e um saco de mudas amarrado à cintura, sempre cheio.
+  *Jeito:* Planta em lugares improváveis e não volta para ver se pegou.
+  *O que faz:* Plantou mudas por sessenta anos no descampado; onze pegaram e cada uma virou ponto de
+    sombra na rota.
+  *Gancho:* Ele parou de plantar este ano e não disse por quê, e a aldeia inteira está preocupada.
+
+**Arredores**
+
+- **As Onze Tamareiras** *(Local natural, Especial)*: ✦ As onze mudas que vingaram, de sessenta anos
+  de plantio de um homem só. Cada uma virou ponto de sombra numa rota, e nenhuma foi paga por
+  ninguém.
+  *Distância:* Espalhadas por até meio dia de caminhada
+  *Quem responde:* ✦ **O Velho das Tâmaras**.
+  *Gancho:* Ele parou de plantar este ano e não disse por quê. ✦
+
+#### Pedra Furada · *Aldeia*
+
+**Região.** Afloramento rochoso a oeste
+
+**População.** ~130
+
+**Origem.** ✦ Aldeia num afloramento cheio de cavidades naturais que servem de casa.
+
+**Economia.** Pedra de construção, cal e a guarda de mantimento em cavidade fria.
+
+**Cultura.** Moram dentro da pedra e consideram tenda coisa de gente sem raiz.
+
+**Arquitetura.** Casas escavadas no afloramento rochoso, com fachadas de pedra empilhada, e
+cavidades naturais usadas como depósito de mantimento.
+
+**Relação com o reino.** Fornece a pedra com que Waddis constrói.
+
+**Gente daqui.** ✦ **Pedreiro Faris Nawa**, primo do mercador de odres.
+
+**Gente**
+
+- **Faris Nawa** *(Pedreiro)*
+  *Aparência:* Quarenta e dois anos, robusto, poeira branca permanente no cabelo e nas sobrancelhas,
+    camisa sem manga, e um martelo de pedreiro que ele usa como apoio para o queixo enquanto pensa.
+  *Jeito:* Bate na pedra e escuta antes de decidir onde cortar.
+  *O que faz:* Extrai a pedra de construção do reino e escava cavidade nova quando a aldeia cresce.
+  *Gancho:* Ele escavou fundo demais numa cavidade e encontrou ar frio saindo de uma fenda que não
+    leva a lugar nenhum conhecido.
+
+**Núcleo**
+
+- **Cavidades da Pedra** *(Bairro, Relevante)*: ✦ Cavidades naturais no afloramento, ampliadas a
+  martelo, usadas como casa e como despensa fria. Dentro, a temperatura não muda o ano inteiro.
+  *Quem responde:* ✦ **Faris Nawa**, pedreiro.
+  *Segredo:* ✦ Uma cavidade nova revelou uma fenda de onde sai ar frio, e a fenda não leva a lugar
+    nenhum conhecido.
+
+#### Rota Leste · *Aldeia*
+
+**Região.** Primeiro marco da rota para Lantbruk
+
+**População.** ~120
+
+**Origem.** ✦ Aldeia no ponto onde a rota do deserto encontra a estrada de Lantbruk.
+
+**Economia.** Troca de carga entre camelo e boi, e a estalagem de transição.
+
+**Cultura.** Aldeia de duas culturas, do deserto e do pasto, que discutem qual animal é melhor há
+gerações.
+
+**Arquitetura.** Um pátio de baldeação com currais de camelo de um lado e currais de boi do outro, e
+uma estalagem comprida entre os dois.
+
+**Relação com o reino.** É onde o deserto entrega ao verde.
+
+**Gente daqui.** ✦ **Trocadora Ludmila Fer, a Moça**, prima da cisterneira do Vinte.
+
+**Gente**
+
+- **Ludmila Fer, a Moça** *(Trocadora de carga)*
+  *Aparência:* Trinta e três anos, cabelo castanho claro trançado, pele queimada de forma desigual,
+    colete de couro de cabra e um cinto com fivela de bronze de Ambare, comprada de um caravaneiro.
+  *Jeito:* Discute a superioridade do camelo com qualquer boiadeiro, de graça e com prazer.
+  *O que faz:* Coordena a passagem de carga de camelo para boi na fronteira do verde.
+  *Gancho:* Ela recebeu carga de camelo com marca de Sombra de Dois vinda do lado errado da rota.
+
+**Núcleo**
+
+- **Pátio da Troca** *(Armazém, Relevante)*: ✦ Onde a carga passa de camelo para boi, na fronteira
+  entre o deserto e o pasto. As duas culturas se encontram aqui e discutem animal desde sempre.
+  *Quem responde:* ✦ **Ludmila Fer, a Moça**, trocadora.
+
+#### Areia Fina · *Aldeia*
+
+**Região.** Campo de areia solta a sudoeste
+
+**População.** ~100
+
+**Origem.** ✦ Aldeia que extrai a areia fina usada em vidro e em ampulheta.
+
+**Economia.** Areia de vidro, ampulheta e a peneiração fina.
+
+**Cultura.** Gente que peneira o dia inteiro e mede tudo em tempo de ampulheta.
+
+**Arquitetura.** Casas baixas com peneiras enormes apoiadas nas fachadas, e montes de areia
+classificada cobertos de esteira para o vento não desfazer.
+
+**Relação com o reino.** Fornece areia a Salar e ampulheta ao continente.
+
+**Gente daqui.** ✦ **Ampulheteiro Yunus Nawa**, primo do mercador.
+
+**Gente**
+
+- **Yunus Nawa** *(Ampulheteiro)*
+  *Aparência:* Cinquenta e cinco anos, magro, óculos de armação de arame torto, dedos finos e
+    precisos, colete cheio de bolsos e uma ampulheta pequena pendurada no pescoço, sempre correndo.
+  *Jeito:* Vira a ampulheta do pescoço quando começa uma conversa e a encerra quando ela acaba.
+  *O que faz:* Faz ampulheta calibrada, vendida em todo o continente, inclusive à escola de
+    timoneiros de Thalassa.
+  *Gancho:* Ele foi encomendado a fazer uma ampulheta de doze horas, tamanho absurdo, sem explicação
+    de uso.
+
+**Arredores**
+
+- **Peneiras de Vidro** *(Recurso, Relevante)*: ✦ Onde a areia fina para vidro e ampulheta é
+  peneirada em três graduações. Salar compra o grosso; o fino fica para as ampulhetas.
+  *Distância:* Dez minutos, no campo de areia solta
+  *Quem responde:* ✦ **Yunus Nawa**, ampulheteiro.
+  *Gancho:* Encomendaram uma ampulheta de doze horas, tamanho absurdo, sem explicar o uso. ✦
+
+#### Marco Vinte e Seis · *Posto*
+
+**Região.** Último marco da Rota Sul, na fronteira
+
+**População.** ~40
+
+**Origem.** ✦ Posto do último marco, onde a rota entra em Salar.
+
+**Economia.** Registro de passagem, abrigo e o conserto de emergência.
+
+**Cultura.** Quarenta pessoas que veem a mesma paisagem há gerações e conhecem cada caravana pelo
+som.
+
+**Arquitetura.** Um posto de tijolo com torre baixa no último marco, com cisterna, curral e um livro
+de passagem guardado em nicho de pedra.
+
+**Relação com o reino.** É o ponto de entrega da rota ao reino do sal.
+
+**Gente daqui.** ✦ **Marqueiro Hafiz Ould**, o mestre de rumo da Escola.
+
+**Gente**
+
+- **Hafiz Ould** *(Mestre de rumo)*
+  *Aparência:* Sessenta anos, pele escura e enrugada como casca, olhos de córnea amarelada de sol,
+    turbante marrom, capa de lã fina e uma vareta de bússola de latão presa ao cinto.
+  *Jeito:* Reprova aluno que chega cedo demais ao poço, porque chegar cedo é ter tido sorte.
+  *O que faz:* Confere a numeração dos marcos uma vez por ano com os alunos, e é assim que eles se
+    formam.
+  *Gancho:* O marco dezessete está caído desde a última tempestade, e ninguém que passou depois
+    voltou para contar.
+
+**Núcleo**
+
+- **Marco Final** *(Marco, Relevante)*: ✦ O último dos vinte e seis marcos da Rota Sul, onde o
+  território de Waddis entrega a rota a Salar. A numeração é conferida uma vez por ano.
+  *Quem responde:* ✦ **Hafiz Ould**, mestre de rumo.
+
+#### Chá Escuro · *Aldeia*
+
+**Região.** Sul do pátio, junto aos torrefadores
+
+**População.** ~150
+
+**Origem.** ✦ Aldeia que torra e mistura o chá servido nas casas de chá do reino.
+
+**Economia.** Torrefação, mistura de ervas e o comércio de chá.
+
+**Cultura.** Cento e cinquenta pessoas que discutem proporção de mistura com seriedade religiosa.
+
+**Arquitetura.** Casas de barro em volta de um pátio de brasa permanente, com bules de metal em fila
+e esteiras estendidas à sombra de toldos baixos.
+
+**Relação com o reino.** Sem eles, não há as três rodadas.
+
+**Gente daqui.** ✦ **Torrefadora Samira Sadi**, prima da servidora de chá.
+
+**Gente**
+
+- **Samira Sadi** *(Torrefadora)*
+  *Aparência:* Quarenta e quatro anos, mãos escurecidas pelo chá, cabelo preso em turbante colorido,
+    dentes muito brancos e um avental que cheira tão forte que fica no cômodo depois que ela sai.
+  *Jeito:* Mistura por cheiro e nunca pesa, e não deixa ninguém ver a proporção.
+  *O que faz:* Torra e mistura o chá de todas as casas de chá do reino.
+  *Gancho:* Ela recebeu, de uma caravana, uma erva que não é do deserto e que altera quem bebe, e
+    guardou sem usar.
+
+**Núcleo**
+
+- **Torrefadores** *(Ofício, Comum)*: ✦ Tachos de ferro sobre brasa onde o chá do reino é torrado e
+  misturado por cheiro, sem pesagem e sem receita escrita.
+  *Quem responde:* ✦ **Samira Sadi**, torrefadora.
+  *Segredo:* ✦ Ela guarda uma erva vinda de fora que altera quem bebe, e nunca a usou.
+
+#### Curral Alto · *Aldeia*
+
+**Região.** Norte, currais de camelo de descanso
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia onde os camelos de caravana descansam entre travessias.
+
+**Economia.** Descanso de animal, tratamento e o pasto de mato ralo.
+
+**Cultura.** Gente que cuida de animal cansado e sabe ler exaustão melhor que veterinário.
+
+**Arquitetura.** Currais de espinheiro em terraço elevado para o animal enxergar longe, com casas de
+esteira dispostas por fora e nenhum muro fechado.
+
+**Relação com o reino.** Recupera os animais que a rota consome.
+
+**Gente daqui.** ✦ **Tratadora Bahia Nawa**, a criadora de Sombra de Dois.
+
+**Gente**
+
+- **Bahia Nawa** *(Criadora de camelos)*
+  *Aparência:* Quarenta e nove anos, magra e rija, cabelo grisalho preso sob capuz, mãos com calo de
+    rédea, e uma vara curta que ela nunca usa nos animais, só para apontar.
+  *Jeito:* Avalia caravaneiro pelo modo como o animal reage a ele, e recusa venda por isso.
+  *O que faz:* Escolhe qual animal vai para qual caravana e trata os que voltam quebrados.
+  *Gancho:* Ela recusou vender a um comprador que pagava muito bem, e o comprador voltou com animais
+    dela comprados de terceiros.
+
+**Arredores**
+
+- **Currais de Descanso** *(Recurso, Relevante)*: ✦ Currais de sombra onde os camelos se recuperam
+  entre travessias, com tratamento de casco e de dorso.
+  *Distância:* Vinte minutos ao norte
+  *Quem responde:* ✦ **Bahia Nawa**, criadora.
+
+#### Fenda de Vento · *Aldeia*
+
+**Região.** Corredor entre dois afloramentos
+
+**População.** ~80
+
+**Origem.** ✦ Aldeia num corredor onde o vento sopra constante e forte.
+
+**Economia.** Moagem a vento, ventilação de grão e a secagem rápida.
+
+**Cultura.** Oitenta pessoas que gritam por hábito e não percebem.
+
+**Arquitetura.** Casas encaixadas numa fenda de rocha que canaliza o vento, com portas em cotovelo e
+tecidos esticados nas bocas para filtrar a areia.
+
+**Relação com o reino.** É o único moinho de vento do deserto.
+
+**Gente daqui.** ✦ **Moleiro Nadir Sadi**, o sineiro da Torre do Eco.
+
+**Gente**
+
+- **Nadir Sadi** *(Sineiro e moleiro)*
+  *Aparência:* Trinta e sete anos, orelhas grandes e vermelhas de vento, cabelo desgrenhado
+    permanentemente, casaco preso com três cordas e uma corda de sino calejando as duas palmas.
+  *Jeito:* Dorme ao pé da corda do sino durante tempestade e não aceita rendição.
+  *O que faz:* Toca o sino que orienta caravana perdida e opera o moinho de vento.
+  *Gancho:* Ele tocou o sino a noite inteira numa tempestade e ninguém chegou, o que nunca tinha
+    acontecido.
+
+**Núcleo**
+
+- **Moinho de Vento** *(Obra, Comum)*: ✦ O único moinho de vento do deserto, num corredor onde o
+  vento nunca para. Mói grão trazido de Lantbruk e ventila semente.
+  *Quem responde:* ✦ **Nadir Sadi**, moleiro.
+
+#### Ermida da Água · *Santuário*
+
+**Região.** Junto ao Poço, lado norte
+
+**População.** ~35
+
+**Origem.** ✦ Ermida de Elrond e Wisz, dedicada ao acordo da água.
+
+**Economia.** Culto, testemunho de acordo de água e a guarda do costume do pátio.
+
+**Cultura.** Trinta e cinco irmãos que memorizam quem prometeu o quê sobre água.
+
+**Arquitetura.** Ermida de tijolo cru com uma cisterna sob o próprio piso, e um átrio de esteira
+onde a água é servida a quem chega, sem cobrança.
+
+**Relação com o reino.** É a autoridade moral sobre a distribuição do poço.
+
+**Gente daqui.** ✦ **Irmã-mor Zoraida Sadi**, prima do guardião do poço.
+
+**Gente**
+
+- **Zoraida Sadi** *(Irmã-mor)*
+  *Aparência:* Cinquenta e oito anos, alta e ereta, hábito branco de linho grosso, cabeça coberta,
+    olhos escuros muito diretos e um cântaro pequeno de barro que ela carrega vazio, por símbolo.
+  *Jeito:* Recita de cor os acordos de água feitos nos últimos quarenta anos.
+  *O que faz:* Testemunha e guarda os acordos sobre uso do poço e das cisternas da rota.
+  *Gancho:* Ela sabe que Marco Vinte mandou aviso de nível baixo e que o aviso não chegou ao
+    conselho, e está tentando entender quem parou o recado.
+
+**Núcleo**
+
+- **Altar do Cântaro** *(Templo, Relevante)*: ✦ Altar de Elrond e Wisz onde os acordos sobre água
+  são ditos e memorizados. A única imagem é um cântaro vazio, que ninguém enche por princípio.
+  *Quem responde:* ✦ **Zoraida Sadi**, irmã-mor.
+
 #### Estradas e rotas
 
 - **Rota Sul** *(Rota de caravana)*: ✦ Vinte e seis marcos de pedra numerados, com cisterna nos
@@ -5046,6 +19995,17 @@ mais saiu.
   *Liga:* Waddis a Sombra de Dois e à Estrada da Borda de Edimos
   *Perigo:* Moderado. Tempestade de areia fecha o trecho aberto por até dois dias, e a Torre do Eco
     existe por causa disso.
+- **Rota Oeste** *(Rota de caravana)*: ✦ Rota em decadência desde que o poço secou. Ainda é usada
+  por caravana pequena que prefere cinco dias de risco a nove dias pela rota sul, e a aldeia vive
+  dessa minoria.
+  *Liga:* Waddis a Poço Seco e à fronteira de Salar
+  *Perigo:* Alto. Sem poço no meio, a margem de erro é zero.
+- **Travessia Cantante** *(Rota de caravana)*: ✦ Atravessa o campo de dunas altas guiando-se pelo
+  som que elas fazem. Guia de outra vila não faz esse trajeto, e caravana que tenta sem guia de
+  Areia Cantante quase sempre volta.
+  *Liga:* Sombra de Dois a Areia Cantante e ao interior de dunas
+  *Perigo:* Alto sem guia, baixo com guia. É a rota com maior diferença entre as duas condições em
+    todo o continente.
 
 **Ganchos em aberto**
 
@@ -5083,6 +20043,18 @@ claridade.
 **Relação com o reino.** É a sede, e os Campos de Crosta começam na saída da cidade.
 
 **Gente daqui.** **Zoraida Belm**, anciã; **Nuno Belm**, mestre vidreiro.
+
+**Gente**
+
+- **Karim Belm** *(Fabricante de viseiras)*
+  *Aparência:* Trinta e oito anos, magro e de olhos permanentemente semicerrados, pele queimada
+    apenas na parte do rosto que a viseira não cobre, cabelo preto curto e dedos com cortes finos de
+    vidro em todas as pontas.
+  *Jeito:* Avalia a vista de quem chega antes de cumprimentar.
+  *O que faz:* Faz as viseiras de vidro escuro sem as quais ninguém trabalha na salina ao meio-dia,
+    e conhece o grau de vista de meia cidade.
+  *Gancho:* Ele fez uma viseira sob medida para alguém que não é de Salar e não quis dizer para
+    quem.
 
 **Núcleo**
 
@@ -5176,6 +20148,17 @@ mais de um andar.
 **Gente daqui.** ✦ **Cortadeira-mor Faisa Belm**, sobrinha da anciã, que corta lote desde os sete
 anos; ✦ **Carreiro Muni**, que faz a viagem do sal quatro vezes por semana.
 
+**Gente**
+
+- **Carreiro Muni** *(Carreiro do sal)*
+  *Aparência:* Quarenta e seis anos, magro e nodoso, pele escura queimada, cabelo preto grisalho
+    curto, camisa larga e um chapéu de aba enorme costurado com retalhos, além de uma bota só, no pé
+    esquerdo.
+  *Jeito:* Faz a mesma viagem quatro vezes por semana e sabe dizer a hora pelo brilho da crosta.
+  *O que faz:* Leva o sal dos lotes novos até a cidade e volta com água, e é o elo que mantém Crosta
+    Nova habitável.
+  *Gancho:* Ele viu, duas vezes, rastro de carroça larga onde nenhuma carroça de Salar passa.
+
 **Núcleo**
 
 - **Casa da Madrugada** *(Estabelecimento, Comum)*: ✦ Serve a única refeição quente do dia, às três
@@ -5218,6 +20201,17 @@ reverência que a aldeia acha exagerada.
 **Gente daqui.** ✦ **Guardiã do lençol Amina Nuh**, que controla a irrigação gota a gota e é a
 pessoa mais temida do reino.
 
+**Gente**
+
+- **Tamareiro Sufi** *(Tamareiro)*
+  *Aparência:* Sessenta e um anos, seco e curvado, pele quase preta de sol, barba branca rala, manto
+    claro puído e uma corda de subida em tamareira enrolada na cintura que ele ainda usa, contra o
+    conselho de todos.
+  *Jeito:* Sobe na tamareira sozinho e desce falando do que viu lá de cima.
+  *O que faz:* Cuida das tamareiras irrigadas pelo lençol raso, que são a única comida fresca de
+    Salar, e corta a lenha rala que abastece os fornos de vidro.
+  *Gancho:* Ele diz que enxergou, do alto de uma tamareira, água onde a planície é seca. ✦
+
 **Núcleo**
 
 - **Tamareiras de Pedra Branca** *(Recurso, Importante)*: ✦ Quarenta tamareiras irrigadas gota a
@@ -5237,6 +20231,684 @@ pessoa mais temida do reino.
   *Segredo:* ✦ O lençol corre no rumo de Waddis, e o Poço de Waddis também nunca secou em registro
     nenhum.
 
+#### Espelho · *Vila*
+
+**Região.** Extremo oeste da planície, onde a crosta é fina
+
+**População.** ~280
+
+**Origem.** ✦ Fundada onde a crosta é fina e uma lâmina de água cobre o sal na estação de chuva,
+criando um espelho perfeito por seis semanas.
+
+**Economia.** ✦ Sal fino de flor, colhido à mão da superfície da lâmina d'água, o mais caro do
+continente.
+
+**Cultura.** ✦ Vila que trabalha seis semanas por ano e passa as outras quarenta e seis esperando.
+Desenvolveu uma cultura de jogo, música e conversa que os outros consideram preguiça.
+
+**Arquitetura.** Casas de sal e barro sobre uma elevação, para não ficarem dentro do espelho na
+estação.
+
+**Relação com o reino.** ✦ Produz pouco e vale muito: o sal de flor de Espelho é vendido a peso em
+Lasthope e em Venturielli.
+
+**Gente daqui.** ✦ **Colhedeira de flor Rima Nuh**, prima da guardiã do lençol, que colhe com uma pá
+de madeira e as mãos.
+
+**Gente**
+
+- **Guia de Espelho Dalil** *(Guia da lâmina d'água)*
+  *Aparência:* Trinta e cinco anos, magro e de andar leve, pele escura, manto branco dos pés à
+    cabeça, viseira de vidro escuro sempre baixada e sandálias de sola larga para não afundar na
+    crosta.
+  *Jeito:* Anda na frente e manda pisar exatamente onde ele pisou, e ninguém discute.
+  *O que faz:* Conduz quem precisa atravessar a lâmina d'água sem quebrar a flor de sal que se forma
+    na superfície.
+  *Gancho:* Ele mudou o traçado da travessia este ano porque a lâmina subiu, e não avisou a cidade.
+
+**Núcleo**
+
+- **Salão da Espera** *(Entretenimento, Relevante)*: ✦ Onde a vila passa as quarenta e seis semanas
+  em que não há o que colher: jogo, música, conversa e uma escola informal onde os velhos ensinam o
+  que sabem. É a vila mais culta do deserto e a mais acusada de preguiça.
+  *Quem responde:* ✦ **Mestre de espera Yunus**, que organiza a agenda do salão e leva isso a sério
+    como ofício.
+  *Oferta:* Entrada franca; aulas, gratuitas; aposta miúda, tolerada.
+
+**Arredores**
+
+- **O Espelho** *(Local natural, Especial)*: ✦ Por seis semanas ao ano, uma lâmina de dois dedos de
+  água cobre a planície e reflete o céu com uma perfeição que desorienta. Andar sobre o espelho ao
+  amanhecer é a coisa mais bonita do continente, e a vila cobra por acompanhar visitante que queira
+  ver.
+  *Distância:* Começa nos degraus da vila
+  *Quem responde:* ✦ **Colhedeira de flor Rima Nuh**, prima da guardiã do lençol, que decide quando
+    o espelho está seguro para pisar.
+  *Oferta:* Acompanhamento ao espelho 2 po; travessia guiada na estação 5 po.
+- **Colheita de Flor** *(Extração, Importante)*: ✦ A flor de sal é a película que se forma na
+  superfície da água e precisa ser recolhida à mão, com pá de madeira, antes de afundar. Rende
+  pouquíssimo, dá o sal mais caro do continente e só existe seis semanas por ano.
+  *Distância:* Sobre o espelho, na hora certa
+  *Quem responde:* ✦ **Rima Nuh**, que colhe de madrugada com quinze mulheres e conta a produção em
+    quilos, não em sacos.
+  *Oferta:* Sal de flor 3 po o punhado; a safra inteira, vendida antecipadamente a Lasthope e a
+    Venturielli.
+
+#### Cravo · *Aldeia*
+
+**Região.** Norte, na borda pedregosa
+
+**População.** ~130
+
+**Origem.** ✦ Aldeia de mineiros de sal-gema: em vez de cortar a crosta, escavam o sal em
+profundidade, onde ele é cristalino.
+
+**Economia.** ✦ Sal-gema em bloco, usado como pedra de construção em Salar e vendido como ornamento
+fora dele.
+
+**Cultura.** ✦ Trabalham dentro da terra num reino onde todo mundo trabalha em cima dela, e por isso
+são considerados esquisitos pelos vizinhos.
+
+**Arquitetura.** Casas feitas de blocos de sal-gema translúcido, que brilham por dentro quando há
+lamparina acesa.
+
+**Relação com o reino.** ✦ Fornece o bloco com que a cidade constrói, o que faz de Salar a única
+cidade do mundo construída de sal.
+
+**Gente daqui.** ✦ **Mestre de galeria Faruk Belm**, primo do vidreiro, que corta bloco de sal como
+quem corta pedra.
+
+**Gente**
+
+- **Cortador Nabil Belm** *(Cortador de bloco)*
+  *Aparência:* Trinta e três anos, forte e branco de pó de sal, cabelo preto sob touca encharcada de
+    suor, óculos de proteção riscados na testa e uma serra de mão de dentes largos que ele afia todo
+    fim de turno.
+  *Jeito:* Bate no bloco antes de serrar e recusa qualquer um que soe oco.
+  *O que faz:* Sobrinho do mestre de galeria, corta o sal-gema em bloco que vira parede em Salar e
+    ornamento caro fora do reino.
+  *Gancho:* Ele serrou um bloco que soava oco por ordem direta, e não conta o que havia dentro.
+
+**Núcleo**
+
+- **Casas de Sal** *(Bairro, Relevante)*: ✦ A aldeia inteira é construída de blocos de sal-gema
+  translúcido. De noite, com lamparina acesa dentro, as casas brilham por inteiro, e o vale parece
+  cheio de lanternas quadradas. Chuva forte é catástrofe, e chove raramente.
+  *Quem responde:* ✦ **Faruk Belm**, que repõe bloco corroído todo ano e mantém um estoque de
+    emergência para depois de chuva.
+
+**Arredores**
+
+- **Galerias de Gema** *(Mina, Importante)*: ✦ Galerias escavadas no sal-gema, onde as paredes são
+  cristalinas e a lamparina se multiplica em mil reflexos. É o lugar mais bonito e mais
+  claustrofóbico de Salar, e o ar lá dentro é seco a ponto de rachar lábio em uma hora.
+  *Distância:* Dez minutos, entrando na borda pedregosa
+  *Quem responde:* ✦ **Mestre de galeria Faruk Belm**, primo do vidreiro, que corta bloco como quem
+    corta pedra e nunca perdeu um homem.
+  *Oferta:* Bloco de sal-gema 4 po; bloco translúcido de qualidade 12 po; peça ornamental 20 po.
+- **Poço de Ar Seco** *(Obra, Comum)*: ✦ Um duto vertical aberto para ventilar as galerias, que puxa
+  o ar mais seco do deserto para dentro do sal. É também onde a aldeia guarda o que não pode
+  umedecer: pergaminho, semente, pólvora comprada de Edimos.
+  *Distância:* Vinte minutos galeria adentro
+  *Quem responde:* ✦ **Guarda-seco Nadia Belm**, filha do mestre, que controla o que entra na
+    reserva.
+
+#### Bairro de Sal · *Distrito*
+
+**Região.** Centro da cidade, construído em bloco de sal
+
+**População.** ~1.200
+
+**Origem.** ✦ O núcleo original, erguido inteiro com bloco de sal-gema de Cravo.
+
+**Economia.** Administração, comércio de sal e o corte de bloco de construção.
+
+**Cultura.** Uma cidade feita de sal, que brilha por dentro à noite e derrete um pouco a cada chuva
+rara.
+
+**Arquitetura.** Casas construídas com blocos de sal-gema, translúcidas ao entardecer, com telhado
+plano e beirais largos contra a chuva rara.
+
+**Relação com o reino.** É o coração do reino e a razão de ele ser único no continente.
+
+**Gente daqui.** **Anciã Zoraida Belm**, que sabe onde está cada morto da necrópole.
+
+**Gente**
+
+- **Zoraida Belm** *(Anciã)*
+  *Aparência:* Setenta e quatro anos, pequena e ereta, pele branca de sal e sol, cabelo branco preso
+    em coque baixo, vestido claro de linho e um bastão de tamareira com incrustação de sal
+    cristalizado.
+  *Jeito:* Fala dos mortos no presente e dos vivos no futuro.
+  *O que faz:* Responde pela necrópole, sabe onde está cada corpo e conduz o rito de deitar no sal.
+  *Gancho:* Há três corpos no setor mais antigo que não constam em registro e cuja posição não é a
+    de Salar.
+
+**Núcleo**
+
+- **Casas Translúcidas** *(Bairro, Importante)*: ✦ Casas construídas em bloco de sal-gema, que
+  brilham por dentro à noite com a lamparina acesa. Chuva forte é catástrofe, e chove raramente.
+  *Quem responde:* **Zoraida Belm**, anciã.
+
+#### Crosta Velha · *Distrito*
+
+**Região.** Lotes antigos junto à cidade
+
+**População.** ~900
+
+**Origem.** ✦ Os primeiros lotes de corte, hoje de rendimento baixo e valor simbólico alto.
+
+**Economia.** Corte de sal em lote esgotado e o aluguel de direito de corte.
+
+**Cultura.** Famílias que preferem lote velho por herança a lote novo por rendimento.
+
+**Arquitetura.** Lotes antigos de corte já rebaixados, com casas erguidas nos degraus deixados pela
+extração e canaletas de escoamento entre elas.
+
+**Relação com o reino.** É onde a história do reino está gravada em corte de crosta.
+
+**Gente daqui.** ✦ **Cortador Ismail Belm**, o sacerdote do Templo Deitado.
+
+**Gente**
+
+- **Ismail Belm** *(Sacerdote e cortador)*
+  *Aparência:* Cinquenta e nove anos, magro, barba branca curta, túnica clara sempre com poeira de
+    sal na barra, sandálias de couro cru e olhos avermelhados de claridade.
+  *Jeito:* Reza deitado e diz que quem reza de pé está pedindo, não conversando.
+  *O que faz:* Celebra no Templo Deitado e corta o próprio lote de crosta velha.
+  *Gancho:* Ele prepara os corpos para a necrópole e sabe que os três antigos foram deitados por
+    alguém que não era daqui.
+
+**Arredores**
+
+- **Lotes Antigos** *(Extração, Relevante)*: ✦ Os primeiros lotes de corte, de rendimento baixo e
+  valor simbólico alto. Cada família mantém o seu por herança, mesmo rendendo menos que os novos.
+  *Distância:* Começam na saída da cidade
+  *Quem responde:* ✦ **Ismail Belm**, sacerdote e cortador.
+
+#### Sal Fino · *Vila*
+
+**Região.** Sudoeste da planície, lâmina rasa
+
+**População.** ~300
+
+**Origem.** ✦ Vila que colhe sal fino em lâmina de água, complementando Espelho.
+
+**Economia.** Sal fino, flor de sal e a embalagem para exportação.
+
+**Cultura.** Trabalham seis semanas e passam o resto do ano em manutenção e conversa.
+
+**Arquitetura.** Casas caiadas de branco na borda da lâmina rasa, com terreiros de secagem cobertos
+de esteira e galpões de embalagem de paredes duplas.
+
+**Relação com o reino.** Divide com Espelho o produto mais caro do reino.
+
+**Gente daqui.** ✦ **Colhedeira Faisa Nuh**, prima da guardiã do lençol.
+
+**Gente**
+
+- **Faisa Nuh** *(Colhedeira de flor)*
+  *Aparência:* Trinta e seis anos, mãos com pele fina de tanto contato com salmoura, cabelo preso em
+    pano branco, blusa larga e um cesto de vime raso amarrado na cintura.
+  *Jeito:* Colhe de madrugada e diz que sal colhido depois do sol nascer perde o gosto.
+  *O que faz:* Colhe a película de flor de sal antes que afunde, com quinze mulheres, em seis
+    semanas por ano.
+  *Gancho:* A safra deste ano veio com um cristal maior e mais escuro misturado, que ela separou e
+    não mostrou a ninguém.
+
+**Arredores**
+
+- **Lâmina Sudoeste** *(Extração, Relevante)*: ✦ Lâmina de água rasa onde a flor de sal se forma na
+  superfície e precisa ser recolhida antes de afundar. Rende pouco e vale muito.
+  *Distância:* Vinte minutos sobre a crosta
+  *Quem responde:* ✦ **Faisa Nuh**, colhedeira.
+  *Segredo:* ✦ Um cristal maior e mais escuro apareceu na safra deste ano, e ela o separou sem
+    mostrar a ninguém.
+
+#### Bloco · *Vila*
+
+**Região.** Norte, junto às galerias de gema
+
+**População.** ~350
+
+**Origem.** ✦ Vila que corta e transporta o bloco de sal-gema de construção.
+
+**Economia.** Corte de bloco, transporte e o assentamento de parede.
+
+**Cultura.** Pedreiros de sal, que constroem casa que brilha e derrete, e acham isso normal.
+
+**Arquitetura.** Ruas retas ladeadas de blocos de sal-gema empilhados à espera de transporte, e
+casas feitas dos blocos que não passaram na conferência.
+
+**Relação com o reino.** Constrói tudo que Salar constrói.
+
+**Gente daqui.** ✦ **Mestre de bloco Faruk Belm**, primo do vidreiro.
+
+**Gente**
+
+- **Faruk Belm** *(Mestre de galeria e de bloco)*
+  *Aparência:* Quarenta e oito anos, largo, sobrancelhas encrostadas de sal, lenço amarrado na
+    testa, colete de couro sem manga e uma serra de dentes largos que ele carrega no ombro.
+  *Jeito:* Corta bloco com serra de mão e recusa qualquer ferramenta de metal moderna.
+  *O que faz:* Corta o sal-gema translúcido com que a cidade é construída.
+  *Gancho:* Ele encontrou, dentro de um bloco cortado, uma bolha de ar com água líquida dentro, o
+    que não deveria existir.
+
+**Núcleo**
+
+- **Corte de Bloco** *(Ofício, Importante)*: ✦ Onde o sal-gema é serrado à mão em blocos de
+  construção. Serra de metal moderno lasca a peça; por isso só se usa serra de dentes largos e
+  paciência.
+  *Quem responde:* ✦ **Faruk Belm**, mestre de bloco.
+  *Segredo:* ✦ Um bloco cortado tinha, dentro, uma bolha com água líquida, o que não deveria existir
+    a essa profundidade.
+
+#### Areia Branca · *Aldeia*
+
+**Região.** Borda leste, junto à areia de vidro
+
+**População.** ~180
+
+**Origem.** ✦ Aldeia que extrai a areia usada nos fornos de vidro.
+
+**Economia.** Areia de vidro, lenha rala e o carvão de tamareira.
+
+**Cultura.** Cento e oitenta pessoas cobertas de pó branco, que riem de quem confunde com sal.
+
+**Arquitetura.** Casas baixas de pedra e barro na borda do areal, com montes de areia de vidro
+cobertos e pilhas de lenha rala guardadas a sete chaves.
+
+**Relação com o reino.** Alimenta os fornos que fazem o vidro do continente.
+
+**Gente daqui.** ✦ **Areeiro Karim Nuh**, primo da guardiã do lençol.
+
+**Gente**
+
+- **Karim Nuh** *(Areeiro)*
+  *Aparência:* Trinta e um anos, ombros queimados de sol, cabelo crespo curto embranquecido de pó,
+    camisa aberta e uma peneira de aro de madeira que ele leva às costas como mochila.
+  *Jeito:* Peneira cantando e para quando encontra grão de cor diferente.
+  *O que faz:* Extrai e peneira a areia que os fornos de vidro consomem.
+  *Gancho:* Ele separou um punhado de areia escura que apareceu no meio da branca e guardou num
+    pote.
+
+**Arredores**
+
+- **Peneiras Brancas** *(Recurso, Comum)*: ✦ Onde a areia de vidro é peneirada em três graduações. É
+  mais branca que a de Waddis e dá vidro mais claro.
+  *Distância:* Dez minutos, na borda leste
+  *Quem responde:* ✦ **Karim Nuh**, areeiro.
+  *Gancho:* Apareceu areia escura no meio da branca, e ele guardou um punhado num pote. ✦
+
+#### Forno Novo · *Vila*
+
+**Região.** Borda leste, junto aos fornos de vidro
+
+**População.** ~400
+
+**Origem.** ✦ Vila dos vidreiros, que cresceu quando as encomendas de lente aumentaram.
+
+**Economia.** Vidro plano, garrafa, pote e a lente polida.
+
+**Cultura.** Trabalham diante do fogo no lugar mais quente do continente e não reclamam por orgulho.
+
+**Arquitetura.** Fornos de vidro de tijolo refratário com chaminés altas, galpões de sopro de teto
+alto e casas afastadas por causa do calor.
+
+**Relação com o reino.** Produz o vidro que Aurora, Hikåån e Venturielli compram.
+
+**Gente daqui.** **Mestre vidreiro Nuno Belm**, que se recusa a fazer espelho.
+
+**Gente**
+
+- **Nuno Belm** *(Mestre vidreiro)*
+  *Aparência:* Cinquenta e três anos, rosto vermelho permanente de calor, sobrancelhas queimadas e
+    nunca inteiramente crescidas, avental de couro rígido e óculos escuros de vidro próprio.
+  *Jeito:* Recusa fazer espelho e muda de assunto quando perguntam.
+  *O que faz:* Sopra e molda o vidro do continente: pote, garrafa e lente de observatório.
+  *Gancho:* O motivo de não fazer espelho está ligado a algo que ele viu num, na juventude, e nunca
+    contou.
+
+**Núcleo**
+
+- **Fornos Grandes** *(Ofício, Importante)*: ✦ Quatro fornos alimentados com lenha rala de Pedra
+  Branca, que produzem pote para Hikåån, garrafa para Venturielli e lente para os observatórios de
+  Aurora e Lasthope.
+  *Quem responde:* **Nuno Belm**, mestre vidreiro.
+  *Segredo:* ✦ Ele não faz espelho por causa de algo que viu num, na juventude.
+
+#### Poço de Sombra · *Aldeia*
+
+**Região.** Junto ao bosque de tamareiras
+
+**População.** ~140
+
+**Origem.** ✦ Aldeia sob o único bosque do reino, ao lado da Sombra Grande.
+
+**Economia.** Tâmara, sombra alugada e a hospedagem de meio-dia.
+
+**Cultura.** Aldeia que aluga sombra por hora e considera isso comércio nobre.
+
+**Arquitetura.** Um bosque de tamareiras com casas de esteira sob as palmas, esteiras de aluguel
+estendidas no chão e um poço coberto no centro.
+
+**Relação com o reino.** É onde Salar descansa entre meio-dia e as quatro.
+
+**Gente daqui.** ✦ **Sombreiro Yunus Belm**, primo do mestre de bloco.
+
+**Gente**
+
+- **Yunus Belm** *(Sombreiro)*
+  *Aparência:* Quarenta anos, magro e sorridente, dentes espaçados, turbante claro frouxo, túnica de
+    algodão fino e uma tabuinha de madeira onde marca as horas de sombra vendidas.
+  *Jeito:* Vende sombra por hora e dá de graça a quem chega desmaiando.
+  *O que faz:* Administra o uso do bosque e as redes penduradas entre as tamareiras.
+  *Gancho:* Ele viu uma caravana atravessar ao meio-dia, o que ninguém faz, e ninguém dela parou
+    para descansar.
+
+**Núcleo**
+
+- **Redes de Sombra** *(Estabelecimento, Comum)*: ✦ Redes penduradas entre as tamareiras, alugadas
+  por hora entre meio-dia e as quatro. Quem chega desmaiando não paga.
+  *Quem responde:* ✦ **Yunus Belm**, sombreiro.
+
+#### Cravo Fundo · *Aldeia*
+
+**Região.** Galerias profundas de sal-gema
+
+**População.** ~150
+
+**Origem.** ✦ Extensão de Cravo, nas galerias mais fundas.
+
+**Economia.** Extração de gema translúcida e a guarda seca.
+
+**Cultura.** Vivem dentro de paredes que brilham à luz de lamparina e perdem a noção de hora.
+
+**Arquitetura.** Galerias de sal-gema translúcido escavadas fundo, com paredes que brilham à luz de
+lamparina, e casas na boca da galeria.
+
+**Relação com o reino.** Produz a gema de melhor qualidade do reino.
+
+**Gente daqui.** ✦ **Guarda-seco Nadia Belm**, filha do mestre de bloco.
+
+**Gente**
+
+- **Nadia Belm** *(Guarda-seco)*
+  *Aparência:* Vinte e oito anos, pele muito clara de trabalhar sob a terra, cabelo escuro trançado
+    com fita branca, casaco leve mesmo no calor e uma lamparina de vidro azul que ela mesma soprou.
+  *Jeito:* Mede a umidade com um punhado de sal exposto e anota o resultado todo dia.
+  *O que faz:* Controla o que entra na reserva seca: pergaminho, semente e pólvora comprada de
+    Edimos.
+  *Gancho:* A umidade da galeria subiu três vezes este ano, sem chuva, e ela não sabe de onde veio a
+    água.
+
+**Arredores**
+
+- **Galerias Brilhantes** *(Mina, Importante)*: ✦ Galerias de sal-gema onde as paredes são
+  cristalinas e a lamparina se multiplica em mil reflexos. O ar é tão seco que racha lábio em uma
+  hora.
+  *Distância:* Vinte minutos galeria adentro
+  *Quem responde:* ✦ **Nadia Belm**, guarda-seco.
+  *Gancho:* A umidade subiu três vezes este ano sem chuva. ✦
+
+#### Espelho Menor · *Aldeia*
+
+**Região.** Oeste, segunda lâmina de água
+
+**População.** ~120
+
+**Origem.** ✦ Segunda área de espelho, menor e mais rasa.
+
+**Economia.** Flor de sal de segunda, guia de travessia e a observação de céu refletido.
+
+**Cultura.** Cento e vinte pessoas que vivem de um fenômeno que dura seis semanas e falam dele o ano
+inteiro.
+
+**Arquitetura.** Poucas casas caiadas na borda da segunda lâmina, com passadiços de tábua sobre a
+crosta e postes de baliza pintados a cada trinta passos.
+
+**Relação com o reino.** Divide com Espelho a estação de lâmina.
+
+**Gente daqui.** ✦ **Guia de espelho Rima Nuh**, a colhedeira de flor.
+
+**Gente**
+
+- **Rima Nuh** *(Colhedeira e guia de espelho)*
+  *Aparência:* Quarenta e dois anos, alta, pele muito queimada com marca clara em volta dos olhos
+    das viseiras, cabelo preso sob pano branco, saia amarrada e pés descalços encardidos de sal.
+  *Jeito:* Decide quando o espelho está seguro para pisar e ninguém contesta.
+  *O que faz:* Colhe flor de sal e acompanha visitantes sobre a lâmina d'água ao amanhecer.
+  *Gancho:* Ela viu, no reflexo do espelho, algo no céu que não estava no céu quando levantou a
+    cabeça.
+
+**Arredores**
+
+- **Lâmina Menor** *(Local natural, Relevante)*: ✦ Segunda lâmina de água da planície, mais rasa e
+  mais curta. Reflete o céu com a mesma perfeição e desorienta do mesmo jeito.
+  *Distância:* Começa na saída da aldeia
+  *Quem responde:* ✦ **Rima Nuh**, guia de espelho.
+  *Segredo:* ✦ Ela viu no reflexo algo que não estava no céu quando levantou a cabeça.
+
+#### Cacimba do Norte · *Aldeia*
+
+**Região.** Norte da planície, junto a um afloramento
+
+**População.** ~90
+
+**Origem.** ✦ Aldeia sobre uma cacimba rasa que não é do lençol de Pedra Branca.
+
+**Economia.** Água salobra, criação de cabra e o abastecimento de caravana.
+
+**Cultura.** Noventa pessoas que bebem água ruim e vivem mais que a média do reino, o que ninguém
+explica.
+
+**Arquitetura.** Casas de pedra empilhada junto ao afloramento, com cacimbas cobertas de laje e
+currais de cabra cercados de pedra seca.
+
+**Relação com o reino.** É o único ponto de água do norte da planície.
+
+**Gente daqui.** ✦ **Cacimbeira Amina Nuh, a Moça**, sobrinha da guardiã do lençol.
+
+**Gente**
+
+- **Amina Nuh, a Moça** *(Cacimbeira)*
+  *Aparência:* Vinte e cinco anos, robusta, cabelo trançado em várias tranças finas, brincos de
+    contas de vidro escuro, blusa curta e uma corda de balde permanentemente calejando o ombro.
+  *Jeito:* Bebe da própria cacimba na frente de quem torce o nariz.
+  *O que faz:* Mantém a cacimba e abastece caravana que vem do norte.
+  *Gancho:* A água da cacimba dela e a do lençol de Pedra Branca têm o mesmo gosto, e as duas fontes
+    não deveriam se comunicar.
+
+**Núcleo**
+
+- **A Cacimba** *(Recurso, Relevante)*: ✦ Poço raso de água salobra, o único ponto de água do norte
+  da planície. Quem bebe dela vive mais que a média do reino, e ninguém explica.
+  *Quem responde:* ✦ **Amina Nuh, a Moça**, cacimbeira.
+  *Gancho:* A água tem o mesmo gosto da de Pedra Branca, e as duas fontes não deveriam se comunicar.
+    ✦
+
+#### Os Bem Guardados Novos · *Aldeia*
+
+**Região.** Setor recente da necrópole
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia dos que cuidam do setor novo da necrópole.
+
+**Economia.** Preparo de corpo, vigília e a manutenção do setor.
+
+**Cultura.** Cento e dez pessoas que conversam com os mortos como se conversa com vizinho.
+
+**Arquitetura.** Nichos de sepultura escavados no sal em galerias retas e numeradas, com uma casa de
+preparo de corpo na entrada e nada mais.
+
+**Relação com o reino.** Cuida dos mortos recentes, enquanto a anciã cuida dos antigos.
+
+**Gente daqui.** ✦ **Preparadora Sura Belm**, a cozinheira da Casa da Madrugada.
+
+**Gente**
+
+- **Sura Belm** *(Preparadora e cozinheira)*
+  *Aparência:* Cinquenta e um anos, mãos grandes e muito limpas, cabelo grisalho preso em rede,
+    avental duplo que ela troca entre uma função e outra, e um cheiro de sal e de cominho.
+  *Jeito:* Cozinha e prepara corpo com o mesmo cuidado e não vê contradição nisso.
+  *O que faz:* Prepara os mortos recentes para deitar no sal e cozinha a refeição de madrugada de
+    Crosta Nova.
+  *Gancho:* Ela nota que os corpos do setor novo demoram mais para secar do que demoravam há dez
+    anos.
+
+**Núcleo**
+
+- **Setor Novo** *(Necrópole, Relevante)*: ✦ A parte recente da necrópole, onde os mortos das
+  últimas três gerações estão deitados no sal, visitados e conversados pelas famílias.
+  *Quem responde:* ✦ **Sura Belm**, preparadora.
+  *Gancho:* Os corpos demoram mais para secar do que demoravam há dez anos. ✦
+
+#### Lote Corda · *Aldeia*
+
+**Região.** Centro da planície, entre lotes
+
+**População.** ~130
+
+**Origem.** ✦ Aldeia dos medidores de lote, que arbitram divisas com corda.
+
+**Economia.** Medição, arbitragem de divisa e a fabricação de corda de medir.
+
+**Cultura.** Cento e trinta pessoas cuja palavra decide propriedade num reino sem cerca.
+
+**Arquitetura.** Casas alinhadas ao longo das divisas dos lotes, com marcos de pedra branca nas
+esquinas e cordas de medição penduradas nas fachadas.
+
+**Relação com o reino.** Mantém a paz entre as famílias de corte.
+
+**Gente daqui.** ✦ **Medidora Faisa Belm**, a cortadeira-mor.
+
+**Gente**
+
+- **Faisa Belm** *(Cortadeira-mor e medidora)*
+  *Aparência:* Quarenta e cinco anos, corpo seco e forte, viseira de osso pendurada no pescoço,
+    camisa comprida branca e uma corda de medir enrolada no ombro como se fosse uma cobra.
+  *Jeito:* Mede duas vezes e anuncia o resultado em voz alta, para todos ouvirem.
+  *O que faz:* Mede e arbitra as divisas dos lotes de corte, com a mesma corda há cem anos.
+  *Gancho:* Uma família mediu o próprio lote e ele encolheu, e a corda é a mesma. Ela ainda não
+    achou explicação.
+
+**Núcleo**
+
+- **Corda dos Cem Anos** *(Instituição, Importante)*: ✦ A corda de medir com que todas as divisas de
+  lote são arbitradas, a mesma há cem anos, guardada enrolada num suporte de tamareira.
+  *Quem responde:* ✦ **Faisa Belm**, medidora.
+  *Gancho:* Um lote encolheu e a corda é a mesma. ✦
+
+#### Vidro Quebrado · *Aldeia*
+
+**Região.** Junto aos fornos, área de descarte
+
+**População.** ~100
+
+**Origem.** ✦ Aldeia que recolhe e refunde o vidro quebrado.
+
+**Economia.** Refundição de caco, vidro de segunda e a conta de vidro para adorno.
+
+**Cultura.** Vivem de caco e fazem as contas coloridas que meio continente usa como enfeite.
+
+**Arquitetura.** Montes de caco classificado por cor, fornos pequenos de refundição e casas cujas
+janelas são feitas de vidro de segunda, cada uma de uma cor.
+
+**Relação com o reino.** Fecha o ciclo do vidro do reino.
+
+**Gente daqui.** ✦ **Contadeira Nadia Nuh**, prima da cacimbeira.
+
+**Gente**
+
+- **Nadia Nuh** *(Fabricante de contas)*
+  *Aparência:* Trinta e três anos, dedos com pequenas cicatrizes de corte, cabelo curto preso com
+    contas de vidro, blusa colorida e um colar enorme de amostras que ela usa como catálogo.
+  *Jeito:* Usa o próprio estoque no pescoço e vende direto do colar.
+  *O que faz:* Refunde caco e faz as contas de vidro que aparecem em brinco e colar em todo o
+    continente.
+  *Gancho:* Ela recebeu caco de um vidro que não é dos fornos de Salar e não sabe de onde veio.
+
+**Núcleo**
+
+- **Forno de Caco** *(Ofício, Comum)*: ✦ Onde o vidro quebrado é refundido em vidro de segunda e nas
+  contas coloridas que aparecem em brinco e colar por todo o continente.
+  *Quem responde:* ✦ **Nadia Nuh**, contadeira.
+  *Segredo:* ✦ Chegou caco de um vidro que não saiu dos fornos de Salar.
+
+#### Sombra Longa · *Aldeia*
+
+**Região.** Sul, na sombra do afloramento de Pedra Branca
+
+**População.** ~120
+
+**Origem.** ✦ Aldeia na única faixa de sombra natural permanente da planície.
+
+**Economia.** Horta irrigada, muda de tamareira e o cultivo experimental.
+
+**Cultura.** Gente que planta o que ninguém acha que dá, na sombra de uma pedra.
+
+**Arquitetura.** Casas de barro na borda da planície, com toldos de pano estendidos entre elas que
+são reposicionados três vezes ao dia conforme o sol.
+
+**Relação com o reino.** É a experiência agrícola do reino do sal.
+
+**Gente daqui.** **Guardiã do lençol Amina Nuh**.
+
+**Gente**
+
+- **Amina Nuh** *(Guardiã do lençol)*
+  *Aparência:* Cinquenta e sete anos, baixa e firme, pele escura, cabelo grisalho coberto por lenço
+    verde, túnica simples e uma vara de medir nível de água que ela usa como cetro.
+  *Jeito:* Controla a irrigação gota a gota e é a pessoa mais temida do reino sem nunca ter
+    levantado a voz.
+  *O que faz:* Administra o lençol raso que sustenta as quarenta tamareiras e mede o nível toda
+    semana há cem anos de registro.
+  *Gancho:* O lençol corre no rumo de Waddis, e o Poço de Waddis também nunca secou em registro
+    nenhum.
+
+**Núcleo**
+
+- **Hortas de Sombra** *(Recurso, Relevante)*: ✦ Canteiros irrigados gota a gota na única faixa de
+  sombra permanente da planície, onde se testa o que pode crescer no reino do sal.
+  *Quem responde:* **Amina Nuh**, guardiã do lençol.
+
+#### Templo do Sal · *Santuário*
+
+**Região.** Junto aos Bem Guardados
+
+**População.** ~45
+
+**Origem.** ✦ Ermida de Örm dedicada aos que deitam no sal.
+
+**Economia.** Culto, vigília de sete dias e o registro dos deitados.
+
+**Cultura.** Quarenta e cinco irmãos que rezam deitados e velam por sete dias cada morto.
+
+**Arquitetura.** Templo de blocos de sal translúcido, sem imagem nenhuma, que se acende por dentro
+ao entardecer quando a luz atravessa as paredes.
+
+**Relação com o reino.** É a instituição que dá sentido à necrópole.
+
+**Gente daqui.** ✦ **Irmão-mor Ismail Belm**, o sacerdote do Templo Deitado.
+
+**Gente**
+
+- **Nadir Belm** *(Escrivão da necrópole)*
+  *Aparência:* Trinta e nove anos, alto e curvado, óculos de lente única, hábito claro com manchas
+    de sal, dedos manchados de tinta e um livro grande sempre apoiado no antebraço.
+  *Jeito:* Anota o nome e a posição exata de cada corpo e confere duas vezes.
+  *O que faz:* Registra quem está deitado onde, num livro que remonta a duzentos e trinta anos.
+  *Gancho:* Ele encontrou, no livro antigo, três entradas riscadas e reescritas por outra mão.
+
+**Núcleo**
+
+- **Livro dos Deitados** *(Arquivo, Especial)*: ✦ Registro de quem está deitado onde na necrópole,
+  com nome, data e posição exata, contínuo há duzentos e trinta anos.
+  *Quem responde:* ✦ **Nadir Belm**, escrivão.
+  *Segredo:* ✦ Três entradas antigas foram riscadas e reescritas por outra mão, e correspondem aos
+    três corpos sem registro.
+
 #### Estradas e rotas
 
 - **Trilha do Sal** *(Rota de carga)*: ✦ Quatro horas de planície branca sem sombra nenhuma,
@@ -5249,6 +20921,17 @@ pessoa mais temida do reino.
   a completar.
   *Liga:* Salar a Pedra Branca
   *Perigo:* Baixo, pelo simples motivo de que a regra do pote é cumprida por todo mundo há gerações.
+- **Travessia do Espelho** *(Rota sazonal)*: ✦ Na estação de chuva a travessia é feita sobre uma
+  lâmina de dois dedos de água que reflete o céu inteiro, e quem atravessa parece caminhar no ar.
+  Fora da estação é caminhada normal sobre crosta branca.
+  *Liga:* Salar a Espelho, atravessando a lâmina d'água
+  *Perigo:* Baixo, e desorientador: com o céu refletido, perde-se a noção de horizonte e já houve
+    quem andasse em círculo por horas.
+- **Estrada de Blocos** *(Estrada de carga)*: ✦ Por onde descem os blocos de sal-gema em carro de
+  boi. A estrada é branca, dura e feita dos próprios cacos de bloco quebrados no transporte, o que a
+  torna a única estrada de sal do mundo.
+  *Liga:* Cravo a Salar
+  *Perigo:* Baixo, e escorregadia depois de chuva rara.
 
 **Ganchos em aberto**
 
@@ -5294,6 +20977,17 @@ para o inverno.
 **Relação com o reino.** É a sede, e a Casa dos Guias registra toda expedição do norte.
 
 **Gente daqui.** **Sefa Ormund**, guia-mor; **Bertil Kran**, do Couro Grosso.
+
+**Gente**
+
+- **Bertil Kran** *(Dono do Couro Grosso)*
+  *Aparência:* Cinquenta anos, atarracado e de bochechas permanentemente vermelhas, barba loura
+    curta, casaco forrado de pele de carneiro que ele usa aberto no frio para provar alguma coisa e
+    uma fivela de latão enorme com a marca da casa.
+  *Jeito:* Veste o cliente inteiro antes de dizer o preço.
+  *O que faz:* Fornece o equipamento de frio de metade dos guias do reino, e o couro que ele usa vem
+    dos curtumes de Lantbruk. ✦
+  *Gancho:* Ele equipou sete expedições que nunca fecharam conta, e guarda a lista das sete.
 
 **Núcleo**
 
@@ -5382,6 +21076,17 @@ Ambare para em março.
 **Gente daqui.** ✦ **Chefe de passagem Mikkel Sol**, filho da estalajadeira, que também abastece os
 Abrigos de Trilha; ✦ **Cavadeira Torva**, que abre túnel de neve mais rápido que qualquer um.
 
+**Gente**
+
+- **Cavadeira Torva** *(Cavadora de túnel de neve)*
+  *Aparência:* Trinta e um anos, baixa e compacta, cabelo castanho curto sempre molhado sob o gorro,
+    casaco encharcado que ela troca três vezes por dia e duas pás de tamanhos diferentes, uma em
+    cada mão.
+  *Jeito:* Cava mais rápido que qualquer um e não aceita rendição no meio do túnel.
+  *O que faz:* Abre os túneis de neve que mantêm a passagem viável no inverno, trabalho que decide
+    se Chammonix fica isolada ou não.
+  *Gancho:* Ela abriu um túnel e encontrou uma passagem já aberta do outro lado.
+
 **Núcleo**
 
 - **Túneis de Neve** *(Obra, Importante)*: ✦ A vila inteira se liga por túneis escavados na neve
@@ -5429,6 +21134,24 @@ antes da alta trilha.
 **Gente daqui.** ✦ **Matriarca Aslaug Onze**, que adotou o número como sobrenome; ✦ **Cãozeiro
 Frey**, que cria os cães que farejam gente sob a neve.
 
+**Gente**
+
+- **Aslaug Onze** *(Matriarca do abrigo)*
+  *Aparência:* Cinquenta e oito anos, larga e de voz áspera, cabelo grisalho preso em duas tranças,
+    casaco de pele de carneiro puído, botas forradas e um caderno de hóspedes encardido preso à
+    parede por um cordão.
+  *Jeito:* Cobra adiantado por noite e devolve a diferença se a tempestade passar antes.
+  *O que faz:* Comanda o abrigo pago mais alto do reino, a criação dos cães de neve e a única forja
+    de altitude de Chammonix.
+  *Gancho:* Há um nome no caderno dela repetido em sete invernos e nunca na descida.
+- **Cãozeiro Frey** *(Criador de cães de neve)*
+  *Aparência:* Trinta e quatro anos, magro e de barba rala congelada, cabelo castanho sob gorro de
+    pele, casaco encerado coberto de pelo de cão e um apito de osso que ele usa em vez da voz.
+  *Jeito:* Chama cada cão por um assobio diferente e nunca pelo nome.
+  *O que faz:* Cria e treina os cães que fazem o resgate na neve, e é ele quem decide qual matilha
+    vai atrás de quem.
+  *Gancho:* Os cães se recusam a subir por um trecho que sempre subiram.
+
 **Núcleo**
 
 - **Canil de Frey** *(Estábulo, Especial)*: ✦ Onde se criam os cães que farejam gente sob a neve, a
@@ -5452,6 +21175,672 @@ Frey**, que cria os cães que farejam gente sob a neve.
   *Distância:* Quarenta minutos acima do abrigo
   *Quem responde:* ✦ **Cãozeiro Frey**, que treina ali toda manhã, faça o tempo que fizer.
 
+#### Vale Verde · *Vila*
+
+**Região.** Vale abrigado abaixo da cidade
+
+**População.** ~800
+
+**Origem.** ✦ Fundada no único vale do reino onde a neve derrete cedo e dá para plantar, o que em
+Chammonix é quase um milagre administrativo.
+
+**Economia.** ✦ Batata, centeio de montanha e a criação de vaca leiteira, além do queijo de
+altitude.
+
+**Cultura.** ✦ Os únicos agricultores de um reino de guias. São chamados de *os de baixo* e
+alimentam todo mundo que zomba deles.
+
+**Arquitetura.** Casas de madeira com celeiro no andar de cima, onde o feno também serve de
+isolamento térmico.
+
+**Relação com o reino.** ✦ Sem Vale Verde, a Casa dos Guias importaria toda a comida do eixo
+agrícola.
+
+**Gente daqui.** ✦ **Queijeira-mor Marta Kran**, prima do dono do Couro Grosso, que faz a roda de
+queijo que aguenta dois invernos.
+
+**Gente**
+
+- **Marta Kran** *(Queijeira-mor)*
+  *Aparência:* Cinquenta anos, roliça e de bochechas vermelhas, cabelo castanho preso sob touca
+    branca, avental de queijeira, mãos vermelhas de água fria e um furador de sonda pendurado no
+    pescoço por um cordão de couro.
+  *Jeito:* Prova o queijo com os olhos fechados e diz o mês e o pasto.
+  *O que faz:* Prima do dono do Couro Grosso, faz a roda de queijo de altitude que aguenta dois
+    invernos e alimenta os guias na travessia.
+  *Gancho:* Uma roda enterrada há dois anos numa cava de neve sumiu, e a cava continua fechada.
+
+**Núcleo**
+
+- **Queijaria de Altitude** *(Ofício, Importante)*: ✦ Onde se faz a roda de queijo que aguenta dois
+  invernos sem estragar, alimento básico de toda expedição do norte. A cura acontece em porão de
+  pedra, e cada roda leva a marca do ano e do pasto de onde veio o leite.
+  *Quem responde:* ✦ **Queijeira-mor Marta Kran**, prima do dono do Couro Grosso, que vira as rodas
+    à mão, uma a uma, a cada duas semanas.
+  *Oferta:* Roda de queijo 6 po; fatia para viagem 1 po; queijo de cura longa, dois anos, 15 po.
+
+**Arredores**
+
+- **Batatais do Vale** *(Recurso, Relevante)*: ✦ Plantações de batata e centeio de montanha nas
+  únicas terras aráveis do reino. Rendem duas colheitas curtas por ano e alimentam Chammonix
+  inteira, o que a vila lembra a todo guia que faz piada com *os de baixo*.
+  *Distância:* Vinte minutos, no fundo do vale
+  *Quem responde:* ✦ **Lavrador Nils Kran**, marido da queijeira, que planta variedades diferentes
+    em faixas para não perder tudo numa geada.
+- **Pastos de Verão** *(Recurso, Comum)*: ✦ Pastagens altas usadas nos três meses de verão, onde o
+  gado é levado para engordar e produzir o leite do queijo. A subida com a manada é uma festa da
+  vila, com sinos, canto e bebida.
+  *Distância:* Duas horas encosta acima
+  *Quem responde:* ✦ **Vaqueira Inge Kran**, filha da queijeira, que conduz a subida e escolhe a
+    data pelo estado do capim.
+
+#### Alto Refúgio · *Aldeia*
+
+**Região.** Acima da linha das árvores, no ombro da montanha
+
+**População.** ~60
+
+**Origem.** ✦ Nasceu como estação meteorológica dos guias, para prever avalanche, e virou aldeia
+quando as famílias subiram.
+
+**Economia.** ✦ Previsão de tempo e de avalanche, e a hospedagem de expedição de alta montanha.
+
+**Cultura.** ✦ Sessenta pessoas cuja profissão é olhar o céu e a neve e dizer se a estrada abre. A
+palavra deles vale mais que a de qualquer rei do norte.
+
+**Arquitetura.** Um casarão de pedra ancorado na rocha e duas torres de observação, todas com corda-
+guia entre elas.
+
+**Relação com o reino.** ✦ É quem decide, na prática, se a Passagem do Minério abre ou fecha.
+
+**Gente daqui.** ✦ **Observadora de neve Torva Sol**, irmã do chefe de passagem, que lê a camada de
+neve cavando um poço de teste.
+
+**Gente**
+
+- **Torva Sol** *(Observadora de neve)*
+  *Aparência:* Quarenta e um anos, magra e de rosto marcado de sol de altitude, cabelo louro escuro
+    preso sob capuz duplo, casaco encerado e um bastão de sondagem com marcas de camada pintadas em
+    vermelho.
+  *Jeito:* Anuncia a previsão em número de horas e não em dias, sempre.
+  *O que faz:* Prevê o tempo e a avalanche para as expedições de alta montanha, e hospeda quem
+    espera janela para subir.
+  *Gancho:* Ela previu janela para sete expedições que nunca fecharam conta, e guarda as sete
+    fichas.
+
+**Núcleo**
+
+- **Torres de Observação** *(Posto de guarda, Relevante)*: ✦ Duas torres ligadas por corda-guia, de
+  onde se observa o tempo e se sinaliza para baixo com bandeira de cor: branca, estrada aberta;
+  vermelha, fechada; preta, ninguém sobe nem desce. A bandeira preta foi içada seis vezes em
+  quarenta anos.
+  *Quem responde:* ✦ **Torva Sol**, que iça a bandeira e não aceita interferência de ninguém, nem da
+    guia-mor.
+  *Oferta:* Previsão diária, gratuita e obrigatória para quem vai subir.
+
+**Arredores**
+
+- **Poço de Neve** *(Instituição, Especial)*: ✦ Um poço cavado na neve até o chão, cujas camadas são
+  lidas como páginas: cada nevada deixa uma camada, e a combinação delas diz se a encosta vai
+  deslizar. A leitura desse poço decide se a Passagem do Minério abre.
+  *Distância:* Dez minutos do casarão, em terreno escolhido
+  *Quem responde:* ✦ **Observadora de neve Torva Sol**, irmã do chefe de passagem, que cava um poço
+    novo a cada nevada forte e nunca errou uma previsão de avalanche grande.
+  *Gancho:* Ela previu a avalanche de onze dias que parou Ambare, e a Casa dos Guias seguiu a
+    previsão contra pressão política. ✦
+- **Ombro da Montanha** *(Local perigoso, Importante)*: ✦ A encosta larga que descarrega sobre a
+  Passagem do Minério. É o objeto de estudo da aldeia inteira: a neve acumula ali de um jeito
+  específico, e prever esse acúmulo é a razão de Alto Refúgio existir.
+  *Distância:* Meia hora acima da aldeia
+  *Quem responde:* ✦ **Torva Sol**, que sobe sozinha até o ombro depois de cada nevada, o que a
+    aldeia considera imprudente e necessário.
+
+#### Praça de Neve · *Distrito*
+
+**Região.** Centro da cidade, em torno da Casa dos Guias
+
+**População.** ~1.400
+
+**Origem.** ✦ O núcleo da corporação, onde toda expedição do norte é registrada.
+
+**Economia.** Registro de expedição, contratação de guia e o comércio de alta montanha.
+
+**Cultura.** Bairro onde o prestígio se mede em subidas registradas, e não em dinheiro.
+
+**Arquitetura.** Casas de pedra com telhado muito inclinado e beiral longo, dispostas em torno de
+uma praça que é limpa de neve todos os dias do inverno.
+
+**Relação com o reino.** É o coração administrativo do reino.
+
+**Gente daqui.** **Guia-mor Sefa Ormund**, trinta e uma travessias de inverno.
+
+**Gente**
+
+- **Sefa Ormund** *(Guia-mor)*
+  *Aparência:* Cinquenta e dois anos, alta e seca, rosto queimado de reflexo de neve, cabelo louro-
+    acinzentado curto, casaco de couro forrado de Lantbruk e óculos de fenda de osso pendurados no
+    pescoço.
+  *Jeito:* Fecha a estrada contra pressão política sem alterar a voz.
+  *O que faz:* Comanda a Casa dos Guias e decide quem sobe, quando e com quem.
+  *Gancho:* Há sete expedições no livro que não foram anotadas como descidas nem como perdas, e ela
+    nunca fechou esses registros.
+
+**Núcleo**
+
+- **Livro das Subidas** *(Registro, Importante)*: ✦ O registro de toda expedição do norte: quem
+  subiu, quando, com quem e se desceu. É consultado por resgate, por família e por historiador.
+  *Quem responde:* **Sefa Ormund**, guia-mor.
+  *Segredo:* ✦ Sete expedições ficaram em aberto: não constam como descidas nem como perdas.
+
+#### Corda Fixa · *Vila*
+
+**Região.** Encosta norte, início das trilhas altas
+
+**População.** ~450
+
+**Origem.** ✦ Vila dos que instalam e trocam a corda fixa das trilhas.
+
+**Economia.** Corda fixa, grampo, piquete e o teste de ancoragem.
+
+**Cultura.** Quatrocentas e cinquenta pessoas cuja obrigação é que ninguém caia, e que trocam corda
+mesmo sem sinal de desgaste.
+
+**Arquitetura.** Casas de madeira sobre embasamento de pedra, ligadas entre si por cordas fixas
+cravadas nas paredes, que servem de guia na nevasca.
+
+**Relação com o reino.** Mantém as trilhas do reino inteiro seguras.
+
+**Gente daqui.** ✦ **Cordeira Mette Ormund**, irmã da guia-mor.
+
+**Gente**
+
+- **Mette Ormund** *(Instrutora e cordeira)*
+  *Aparência:* Quarenta e oito anos, baixa e muito forte, cabelo grisalho preso em trança curta,
+    luvas sem dedos, e uma cicatriz de corda atravessando o pescoço que ela não esconde.
+  *Jeito:* Reprova aluno que nunca mandou uma expedição desistir.
+  *O que faz:* Forma guias e instala a corda fixa das trilhas do norte.
+  *Gancho:* Ela encontrou, na terceira parede, um nó que nenhum guia de Chammonix sabe dar.
+
+**Núcleo**
+
+- **Depósito de Cordas** *(Armazém, Importante)*: ✦ Rolos catalogados por trecho de trilha e por ano
+  de instalação. Corda com mais de três anos é retirada e cortada na frente do dono, use-se ou não.
+  *Quem responde:* ✦ **Mette Ormund**, cordeira.
+  *Gancho:* Um nó que nenhum guia do reino sabe dar apareceu na corda da terceira parede. ✦
+
+#### Fundo de Vale · *Vila*
+
+**Região.** Abaixo de Vale Verde, no ponto mais abrigado
+
+**População.** ~600
+
+**Origem.** ✦ Vila agrícola de fundo de vale, onde a neve derrete primeiro.
+
+**Economia.** Centeio, batata, cerveja de montanha e o feno de inverno.
+
+**Cultura.** Os únicos agricultores de um reino de guias, chamados de gente de baixo com desprezo e
+alimentando todo mundo.
+
+**Arquitetura.** Casas de pedra e madeira no fundo abrigado do vale, com celeiros de feno maiores
+que as moradias e telhados carregados de neve o ano inteiro.
+
+**Relação com o reino.** Sustenta a alimentação do reino junto com Vale Verde.
+
+**Gente daqui.** ✦ **Lavrador Nils Kran**, marido da queijeira-mor.
+
+**Gente**
+
+- **Nils Kran** *(Lavrador)*
+  *Aparência:* Cinquenta anos, ombros largos, mãos rachadas de frio, barba ruiva encardida, gorro de
+    lã enfiado até a sobrancelha e botas remendadas três vezes.
+  *Jeito:* Planta variedades diferentes em faixas para não perder tudo numa geada, e explica isso a
+    quem não perguntou.
+  *O que faz:* Produz batata e centeio de montanha, com duas colheitas curtas por ano.
+  *Gancho:* A primeira geada veio doze dias mais cedo neste ano e ele perdeu uma faixa inteira.
+
+**Arredores**
+
+- **Faixas de Plantio** *(Recurso, Relevante)*: ✦ Lavouras plantadas em faixas de variedades
+  diferentes, para que uma geada não leve tudo. É a única técnica agrícola do reino e foi copiada de
+  Aurora.
+  *Distância:* Dez minutos, no fundo do vale
+  *Quem responde:* ✦ **Nils Kran**, lavrador.
+
+#### Boca de Mina · *Aldeia*
+
+**Região.** Encosta leste, junto às trilhas do minério
+
+**População.** ~280
+
+**Origem.** ✦ Aldeia que recebe o minério de Rysengard e o repassa para Ambare.
+
+**Economia.** Transbordo de minério, conserto de trenó e a hospedagem de condutor.
+
+**Cultura.** Aldeia que vive do que passa e nunca teve mina própria, o que gera piada eterna.
+
+**Arquitetura.** Uma boca escorada na encosta, com galpão de ferramenta encostado nela e casas de
+mineiro de pedra baixa dispostas em terraço.
+
+**Relação com o reino.** É o ponto de baldeação da Passagem do Minério.
+
+**Gente daqui.** ✦ **Transbordadora Torva Kran**, prima do dono do Couro Grosso.
+
+**Gente**
+
+- **Torva Kran** *(Transbordadora)*
+  *Aparência:* Trinta e sete anos, atarracada, cabelo castanho escondido sob gorro de pele, luvas
+    grossas amarradas ao pulso e um cachecol que ela usa cobrindo metade do rosto.
+  *Jeito:* Confere carga com as mãos, nunca com os olhos, porque a luz da neve engana.
+  *O que faz:* Recebe o minério que desce de Rysengard e o repassa às carroças de Ambare.
+  *Gancho:* Ela recebeu um lote com peso conferido em Rysengard e outro peso ao chegar aqui, e a
+    diferença é pequena e constante.
+
+**Núcleo**
+
+- **Pátio de Baldeação** *(Armazém, Relevante)*: ✦ Onde o minério que desce de Rysengard passa do
+  trenó para a carroça de Ambare, conferido no peso e na conta.
+  *Quem responde:* ✦ **Torva Kran**, transbordadora.
+  *Gancho:* O peso conferido na origem e o peso de chegada diferem por uma margem pequena e
+    constante. ✦
+
+#### Aba de Gelo · *Aldeia*
+
+**Região.** Base da geleira norte
+
+**População.** ~200
+
+**Origem.** ✦ Aldeia dos que cortam gelo da geleira para o continente.
+
+**Economia.** Corte de gelo, embalagem em serragem e o transporte isolado.
+
+**Cultura.** Vendem frio e riem disso, e são os únicos do reino que preferem o verão.
+
+**Arquitetura.** Casas construídas sob uma aba de rocha que segura a neve, com fachadas protegidas e
+um muro de contenção de avalanche acima delas.
+
+**Relação com o reino.** Abastece de gelo Hikåån, Lasthope e as termas de Elbrus.
+
+**Gente daqui.** ✦ **Cortador Bertil Kran, o Moço**, filho do dono do Couro Grosso.
+
+**Gente**
+
+- **Bertil Kran, o Moço** *(Cortador de gelo)*
+  *Aparência:* Vinte e nove anos, corpulento, barba curta com cristais de gelo em dia de trabalho,
+    casaco de couro sem forro por bravata e um serrote de gelo de dentes largos amarrado às costas.
+  *Jeito:* Trabalha de casaco aberto e diz que agasalho é para quem para de se mexer.
+  *O que faz:* Corta e embala o gelo que abastece meio continente.
+  *Gancho:* A frente da geleira recuou quinze passos em dois anos, e ele mediu porque ninguém
+    acreditou.
+
+**Arredores**
+
+- **Frente da Geleira** *(Local natural, Importante)*: ✦ A frente da geleira de onde se serra o gelo
+  em blocos. É o termômetro do norte, e a marca de recuo é riscada na pedra a cada ano.
+  *Distância:* Vinte minutos subindo
+  *Quem responde:* ✦ **Bertil Kran, o Moço**, cortador.
+  *Segredo:* ✦ Recuou quinze passos em dois anos, mais do que em qualquer década registrada.
+
+#### Vento Alto · *Posto*
+
+**Região.** Colo entre dois picos, na trilha para Aurora
+
+**População.** ~60
+
+**Origem.** ✦ Posto de passagem na trilha que liga o reino a Aurora.
+
+**Economia.** Abrigo, sinalização e o resgate no colo.
+
+**Cultura.** Sessenta pessoas num corredor de vento que sopra em dois sentidos por dia.
+
+**Arquitetura.** Um abrigo de pedra abobadado no colo, com mastro de sinal, corda fixa até a trilha
+e uma porta dupla contra o vento.
+
+**Relação com o reino.** É a ligação terrestre com o extremo norte.
+
+**Gente daqui.** ✦ **Abrigadeiro Mikkel Sol**, o chefe de passagem.
+
+**Gente**
+
+- **Mikkel Sol** *(Chefe de passagem)*
+  *Aparência:* Quarenta e três anos, alto e curvado contra o vento por hábito, barba escura com
+    gelo, capuz de pele de lobo e um alforje de pá pequena que ele carrega até dormindo.
+  *Jeito:* Decide quando a passagem abre e não aceita interferência, nem da guia-mor.
+  *O que faz:* Mantém aberto o colo que liga Chammonix a Aurora e à passagem do minério.
+  *Gancho:* O vento mudou de horário este ano, o que para ele é mais grave do que a neve ter
+    aumentado.
+
+**Núcleo**
+
+- **Abrigo do Colo** *(Abrigo, Relevante)*: ✦ Abrigo ancorado com cabo de aço em quatro pontos, no
+  corredor onde o vento sopra em dois sentidos por dia. Já salvou trinta e uma pessoas.
+  *Quem responde:* ✦ **Mikkel Sol**, chefe de passagem.
+
+#### Lã Grossa · *Vila*
+
+**Região.** Vale sul, junto aos currais de ovelha
+
+**População.** ~380
+
+**Origem.** ✦ Vila que fia e tece a lã grossa dos casacos de montanha.
+
+**Economia.** Lã, tecelagem e o forro de casaco de expedição.
+
+**Cultura.** Trabalham lã comprada de Lantbruk e fazem o tecido mais quente do continente.
+
+**Arquitetura.** Casas de madeira com teares na sala principal, currais de ovelha de muro seco e
+varais de lã tingida protegidos por telheiro.
+
+**Relação com o reino.** Veste os guias do reino.
+
+**Gente daqui.** ✦ **Tecelã Inge Sol**, a estalajadeira da Fumaça Alta.
+
+**Gente**
+
+- **Inge Sol** *(Tecelã e estalajadeira)*
+  *Aparência:* Cinquenta e cinco anos, rosto redondo e vermelho, cabelo branco preso com dois
+    grampos de osso, avental sobre três camadas de lã e olheiras permanentes.
+  *Jeito:* Acorda de três em três horas na temporada de subida para manter a chaminé acesa.
+  *O que faz:* Tece o forro dos casacos de expedição e mantém a estalagem que sinaliza a volta.
+  *Gancho:* Ela mantém acesa uma chaminé para quem está descendo, e no ano passado a fumaça guiou
+    alguém que não era do reino.
+
+**Núcleo**
+
+- **Teares de Lã** *(Ofício, Relevante)*: ✦ Onde se tece o forro que faz o casaco de expedição do
+  continente. Lã de Lantbruk, tecelagem de Chammonix e couro do Couro Grosso.
+  *Quem responde:* ✦ **Inge Sol**, tecelã.
+
+#### Rocha Solta · *Aldeia*
+
+**Região.** Encosta instável a oeste
+
+**População.** ~140
+
+**Origem.** ✦ Aldeia numa encosta que desliza, mantida por muros de contenção refeitos todo ano.
+
+**Economia.** Pedra de contenção, muro seco e o desentulho de trilha.
+
+**Cultura.** Cento e quarenta pessoas que reconstroem o próprio chão anualmente e não pensam em
+sair.
+
+**Arquitetura.** Casas de pedra encaixada sem argamassa na encosta instável, refeitas com
+frequência, e muros de contenção acima de cada uma.
+
+**Relação com o reino.** Mantém abertas as trilhas que a encosta insiste em fechar.
+
+**Gente daqui.** ✦ **Muralheiro Frey Sol**, primo do chefe de passagem.
+
+**Gente**
+
+- **Frey Sol** *(Muralheiro)*
+  *Aparência:* Trinta e quatro anos, mãos enormes e roxas de frio, cabelo preto cortado a faca,
+    colete de pele de cabra e uma alavanca de ferro que ele carrega como bengala.
+  *Jeito:* Sabe a hora de sair de baixo pelo som que a encosta faz.
+  *O que faz:* Constrói e refaz os muros de contenção que seguram a encosta sobre as trilhas.
+  *Gancho:* A encosta deslizou fora de época duas vezes este ano, sem chuva e sem degelo.
+
+**Arredores**
+
+- **Muros de Contenção** *(Obra, Relevante)*: ✦ Muros de pedra seca que seguram a encosta sobre as
+  trilhas, refeitos todo ano em mutirão. É a única obra do reino que nunca fica pronta.
+  *Distância:* Cinco minutos acima das casas
+  *Quem responde:* ✦ **Frey Sol**, muralheiro.
+  *Gancho:* A encosta deslizou fora de época duas vezes este ano, sem chuva e sem degelo. ✦
+
+#### Cabana Sete · *Aldeia*
+
+**Região.** Sétimo abrigo da trilha alta
+
+**População.** ~50
+
+**Origem.** ✦ Abrigo intermediário que virou aldeia, meio caminho até Cabana Onze.
+
+**Economia.** Abrigo pago, reposição de suprimento e o resgate leve.
+
+**Cultura.** Cinquenta pessoas que vivem para que os abrigos acima nunca fiquem vazios.
+
+**Arquitetura.** Um abrigo comprido de madeira sobre base de pedra, com depósito de suprimento
+trancado, canil anexo e um mastro de sinal no telhado.
+
+**Relação com o reino.** Sustenta a rede de onze abrigos.
+
+**Gente daqui.** ✦ **Abrigadeira Aslaug Onze, a Moça**, filha da matriarca de Cabana Onze.
+
+**Gente**
+
+- **Aslaug Onze, a Moça** *(Abrigadeira)*
+  *Aparência:* Trinta e um anos, magra e resistente, cabelo louro trançado com fio vermelho, rosto
+    marcado de frieira, casaco herdado grande demais e um caderno de registro de uso amarrado ao
+    cinto.
+  *Jeito:* Anota o que cada pessoa consumiu e cobra a reposição na descida, sem exceção.
+  *O que faz:* Abastece os abrigos acima e registra quem passou por eles.
+  *Gancho:* Um abrigo apareceu com suprimento consumido e o caderno sem registro de passagem.
+
+**Núcleo**
+
+- **Abrigo Sete** *(Abrigo, Relevante)*: ✦ Abrigo intermediário e ponto de reposição da rede de
+  onze. Usar é livre; deixar vazio custa o direito de subir.
+  *Quem responde:* ✦ **Aslaug Onze, a Moça**, abrigadeira.
+  *Segredo:* ✦ Um abrigo acima apareceu com suprimento consumido e sem registro de passagem no
+    caderno.
+
+#### Poço Fundo de Neve · *Aldeia*
+
+**Região.** Depressão onde a neve acumula mais
+
+**População.** ~90
+
+**Origem.** ✦ Aldeia numa depressão onde a neve chega a quatro metros e a vida acontece em túneis.
+
+**Economia.** Túnel de neve, armazenagem fria e o corte de bloco de neve.
+
+**Cultura.** Vivem sob a neve metade do ano e chamam a superfície de lá em cima.
+
+**Arquitetura.** Casas com entrada por túnel de neve durante metade do ano, e câmaras de armazenagem
+fria escavadas na própria neve compactada.
+
+**Relação com o reino.** É onde se aprende a técnica de túnel que Passo Fechado usa.
+
+**Gente daqui.** ✦ **Cavadeira Torva**, a que abre túnel mais rápido do reino.
+
+**Gente**
+
+- **Torva** *(Cavadeira)*
+  *Aparência:* Trinta e nove anos, baixa e larga, ombros enormes, cabelo raspado por praticidade,
+    roupa encharcada permanentemente e uma pá de lâmina larga que ela mandou fazer em Von Born.
+  *Jeito:* Abre túnel mais rápido que qualquer um e critica em voz alta o traçado dos outros.
+  *O que faz:* Escava e mantém os túneis de neve que ligam as casas no inverno.
+  *Gancho:* Ela encontrou, cavando, uma cavidade de gelo com ar preso que cheirava a fumaça.
+
+**Núcleo**
+
+- **Túneis Profundos** *(Obra, Relevante)*: ✦ Túneis escavados em quatro metros de neve, com respiro
+  a cada vinte passos, refeitos todo inverno. É a escola prática de escavação do reino.
+  *Quem responde:* ✦ **Torva**, cavadeira.
+  *Segredo:* ✦ Ela encontrou uma cavidade de gelo com ar preso que cheirava a fumaça.
+
+#### Sombra do Pico · *Aldeia*
+
+**Região.** Face norte, sem sol no inverno
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia numa face que não recebe sol por quatro meses.
+
+**Economia.** Conservação por congelamento, depósito e a criação de cão.
+
+**Cultura.** Cento e dez pessoas que passam quatro meses sem ver o sol e marcam o ano por isso.
+
+**Arquitetura.** Casas de pedra na face que não pega sol no inverno, com depósitos naturalmente
+congelados no subsolo e canis colados às moradias.
+
+**Relação com o reino.** É a despensa congelada do reino.
+
+**Gente daqui.** ✦ **Cãozeiro Frey**, de Cabana Onze, que cria e treina aqui no inverno.
+
+**Gente**
+
+- **Frey** *(Cãozeiro)*
+  *Aparência:* Quarenta e seis anos, magro, barba comprida com gelo nas pontas, olhos muito azuis,
+    casaco de pele de cão que ele mesmo curte e um apito de osso pendurado no peito.
+  *Jeito:* Dorme com os cães e conversa com eles a noite inteira em voz baixa.
+  *O que faz:* Cria e treina a linhagem de cães que fareja gente sob a neve, única no continente.
+  *Gancho:* Um cão dele latiu para uma encosta vazia por três noites seguidas, e ele cavou e não
+    achou nada.
+
+**Núcleo**
+
+- **Canil de Inverno** *(Estábulo, Importante)*: ✦ Onde os cães de busca são criados e treinados nos
+  quatro meses sem sol, condição que a linhagem exige para desenvolver o faro.
+  *Quem responde:* ✦ **Frey**, cãozeiro.
+  *Gancho:* Um cão latiu para uma encosta vazia por três noites seguidas. ✦
+
+#### Pedra do Guia · *Marco habitado*
+
+**Região.** Cruzamento das trilhas altas
+
+**População.** ~40
+
+**Origem.** ✦ Assentamento em torno da pedra que marca o cruzamento das trilhas do reino.
+
+**Economia.** Orientação, registro de passagem e o abrigo mínimo.
+
+**Cultura.** Quarenta pessoas cuja função é estar ali quando alguém aparece perdido.
+
+**Arquitetura.** Um marco de pedra alto no cruzamento das trilhas, com abrigo mínimo de laje
+encostado nele e um livro de passagem em nicho fechado.
+
+**Relação com o reino.** É o entroncamento das trilhas de altitude.
+
+**Gente daqui.** ✦ **Orientadora Ranka Ormund**, prima da guia-mor.
+
+**Gente**
+
+- **Ranka Ormund** *(Orientadora)*
+  *Aparência:* Vinte e sete anos, alta, sardas visíveis apesar do frio, cabelo ruivo preso sob capuz
+    duplo, luvas de couro e uma bússola de latão de Prumo pendurada por corrente.
+  *Jeito:* Pergunta o destino antes do nome, sempre.
+  *O que faz:* Registra quem passa pelo cruzamento e orienta quem se perdeu.
+  *Gancho:* Três pessoas passaram por ela neste inverno com destino que não existe em mapa nenhum do
+    reino.
+
+**Núcleo**
+
+- **A Pedra do Guia** *(Marco, Relevante)*: ✦ Bloco de granito no cruzamento das trilhas altas, com
+  sulcos que indicam os quatro rumos e um livro de passagem abrigado numa fenda.
+  *Quem responde:* ✦ **Ranka Ormund**, orientadora.
+  *Segredo:* ✦ Três pessoas passaram este inverno com destino que não existe em mapa nenhum do
+    reino.
+
+#### Cinza Branca · *Aldeia*
+
+**Região.** Encosta sudeste, junto às carvoarias
+
+**População.** ~130
+
+**Origem.** ✦ Aldeia que faz carvão da mata baixa para aquecimento.
+
+**Economia.** Carvão de aquecimento, lenha e a distribuição de combustível.
+
+**Cultura.** Gente que queima madeira num reino de pedra e gelo, e é essencial no inverno.
+
+**Arquitetura.** Carvoarias na encosta sudeste com fornos cobertos de neve suja, e casas de madeira
+com depósito de lenha ocupando o térreo inteiro.
+
+**Relação com o reino.** Sem o carvão daqui, o reino congela.
+
+**Gente daqui.** ✦ **Carvoeira Sigrid Kran**, prima da queijeira-mor.
+
+**Gente**
+
+- **Sigrid Kran** *(Carvoeira)*
+  *Aparência:* Quarenta e dois anos, coberta de fuligem que contrasta com a neve, cabelo escondido
+    sob touca preta, casaco curto e um gancho de fogo que ela usa para tudo.
+  *Jeito:* Racionaliza o carvão no inverno e recusa venda a quem já comprou a cota.
+  *O que faz:* Produz e distribui o carvão de aquecimento do reino inteiro.
+  *Gancho:* Alguém comprou cota de carvão para vinte pessoas e mora sozinho, e ela vendeu antes de
+    perceber.
+
+**Arredores**
+
+- **Carvoarias da Mata Baixa** *(Recurso, Comum)*: ✦ Coivaras pequenas na mata baixa, que produzem o
+  carvão de aquecimento racionado por cota no inverno.
+  *Distância:* Meia hora encosta abaixo
+  *Quem responde:* ✦ **Sigrid Kran**, carvoeira.
+
+#### Fim de Corda · *Aldeia*
+
+**Região.** Ponto mais alto habitado da trilha
+
+**População.** ~35
+
+**Origem.** ✦ Última ocupação antes da alta montanha, onde a corda fixa termina.
+
+**Economia.** Abrigo final, resgate e a guarda do registro de subida.
+
+**Cultura.** Trinta e cinco pessoas no ponto onde a civilização acaba e a parede começa.
+
+**Arquitetura.** Duas construções de pedra no ponto mais alto habitado, com corda fixa terminando na
+porta e um registro de subida guardado em caixa de ferro.
+
+**Relação com o reino.** É o último lugar onde alguém pode desistir com segurança.
+
+**Gente daqui.** ✦ **Guarda-registro Ulf Ormund**, primo da guia-mor.
+
+**Gente**
+
+- **Ulf Ormund** *(Guarda-registro)*
+  *Aparência:* Cinquenta e um anos, rosto queimado de vento e sol de neve, cabelo branco curto,
+    casaco de pele com capuz de lobo e um livro de registro embrulhado em couro impermeável.
+  *Jeito:* Pergunta duas vezes se a pessoa quer mesmo continuar, e anota a resposta.
+  *O que faz:* Registra a última passagem antes da alta montanha e recebe quem desiste.
+  *Gancho:* Sete registros de subida no livro dele não têm registro de descida correspondente.
+
+**Núcleo**
+
+- **Fim da Corda Fixa** *(Marco, Importante)*: ✦ O ponto onde a corda fixa acaba e a alta montanha
+  começa. É o último lugar onde se pode desistir sem vergonha, e o registro é feito ali.
+  *Quem responde:* ✦ **Ulf Ormund**, guarda-registro.
+  *Segredo:* ✦ Sete registros de subida não têm descida correspondente, e são os mesmos sete do
+    Livro das Subidas.
+
+#### Ermida da Trilha · *Santuário*
+
+**Região.** Nicho de rocha acima da cidade
+
+**População.** ~40
+
+**Origem.** ✦ Ermida de Serenity e Örm, para quem sobe e para quem não desce.
+
+**Economia.** Culto, bênção de expedição e a guarda do memorial.
+
+**Cultura.** Quarenta irmãos que abençoam na subida e velam na descida.
+
+**Arquitetura.** Um nicho de rocha fechado por parede de pedra, com altar voltado para a trilha e
+placas de memorial cobrindo a face interna inteira.
+
+**Relação com o reino.** É onde se reza antes de subir e onde se chora depois.
+
+**Gente daqui.** ✦ **Irmã-mor Sefa Ormund**, que preside também a Casa dos Guias.
+
+**Gente**
+
+- **Ingrid Sol** *(Sacerdotisa)*
+  *Aparência:* Sessenta anos, pequena e curvada, hábito cinza sobre lã grossa, cabelo branco solto
+    sob capuz, mãos com dedos tortos de frio e um sino pequeno de bronze que ela toca uma vez por
+    nome.
+  *Jeito:* Toca o sino uma vez para cada nome do memorial, todo primeiro dia de inverno.
+  *O que faz:* Abençoa as expedições e vela quem não volta, na ermida acima da cidade.
+  *Gancho:* Ela toca o sino sete vezes a mais do que há nomes no memorial, e diz que é pelos que
+    ficaram em aberto no livro.
+
+**Núcleo**
+
+- **Sino dos Nomes** *(Templo, Relevante)*: ✦ Ermida de Serenity e Örm onde se abençoa a subida e se
+  vela a descida. No primeiro dia de inverno, o sino toca uma vez por nome do memorial.
+  *Quem responde:* ✦ **Ingrid Sol**, sacerdotisa.
+  *Gancho:* Ela toca sete vezes a mais do que há nomes, pelos que ficaram em aberto no livro. ✦
+
 #### Estradas e rotas
 
 - **Passagem do Minério** *(Estrada de montanha)*: ✦ O motivo de Chammonix existir: a estrada por
@@ -5466,6 +21855,16 @@ Frey**, que cria os cães que farejam gente sob a neve.
   *Liga:* Chammonix à alta montanha, passando por Cabana Onze
   *Perigo:* Alto acima do abrigo sete. Quem passa do onze registra a intenção na Casa dos Guias ou
     não é resgatado.
+- **Descida do Vale** *(Estrada de montanha)*: ✦ Uma hora e meia de descida, e é a única estrada do
+  reino que fica livre de neve em quase todo o inverno, por causa do abrigo do vale. É por ela que a
+  comida sobe todo dia.
+  *Liga:* Chammonix a Vale Verde
+  *Perigo:* Baixo, o que em Chammonix é digno de nota.
+- **Subida do Refúgio** *(Trilha de altitude)*: ✦ Quatro horas acima da linha das árvores, com
+  corda-guia fixa nos últimos oitocentos metros porque em nevasca não se enxerga a mão. Sobe-se para
+  saber se dá para descer.
+  *Liga:* Chammonix e Passo Fechado a Alto Refúgio
+  *Perigo:* Alto. A corda-guia é substituída duas vezes por ano e ainda assim já arrebentou.
 
 **Ganchos em aberto**
 
@@ -5505,6 +21904,27 @@ tudo.
 **Relação com o reino.** É a sede, e o Terraço das Luzes é o coração dela.
 
 **Gente daqui.** **Vigdis Lund**, astrônoma-mor; **Halvar Lund**, mestre-ótico.
+
+**Gente**
+
+- **Torvald Lund** *(Mestre do calendário)*
+  *Aparência:* Sessenta e sete anos, alto e curvado, cabelo branco ralo penteado para trás, casaco
+    duplo de lã escura com as mangas manchadas de tinta, luvas cortadas nos dedos e uma régua de
+    efemérides de latão que ele mantém sobre a mesa como quem mantém uma bengala ao alcance.
+  *Jeito:* Corrige a data que a pessoa citou antes de responder qualquer coisa.
+  *O que faz:* Calcula e publica o calendário que os vinte e seis reinos usam para marcar feira,
+    safra e tributo, o produto mais silenciosamente indispensável de Aurora.
+  *Gancho:* O calendário do ano que vem não fecha com as observações, e ele já o mandou copiar assim
+    mesmo.
+- **Nanna Aal** *(Mestra de instrumentos)*
+  *Aparência:* Quarenta e três anos, magra e de mãos muito firmes, cabelo louro-acinzentado preso
+    sob touca de lã, avental de oficina claro sobre casaco forrado e um estojo de chaves de ajuste
+    que ela nunca empresta a ninguém.
+  *Jeito:* Ajusta o instrumento antes de ouvir qual é a reclamação.
+  *O que faz:* Monta, calibra e conserta os instrumentos do observatório, e é ela quem decide qual
+    astrônomo usa qual luneta em qual noite.
+  *Gancho:* Uma luneta voltou desajustada de um jeito que só acontece se alguém a tiver apontado
+    para o horizonte.
 
 **Núcleo**
 
@@ -5596,6 +22016,17 @@ inverno.
 **Gente daqui.** ✦ **Estufeira Brita Fell**, irmã da astróloga da Mesa dos Presságios, que cuida das
 doze estufas; ✦ **Rendeiro Aksel**, que conduz a manada de renas.
 
+**Gente**
+
+- **Rendeiro Aksel** *(Condutor de renas)*
+  *Aparência:* Cinquenta e três anos, atarracado e de rosto largo e vermelho, barba loura grisalha
+    cheia de gelo, capote de pele de rena com o pelo para fora e um chifre de aviso pendurado no
+    peito.
+  *Jeito:* Conta a manada pelo som dos cascos, sem olhar.
+  *O que faz:* Conduz a manada de renas que abastece Aurora de carne e couro, e conhece o caminho
+    que a manada faz há gerações.
+  *Gancho:* A manada mudou o percurso este ano e ele não conseguiu trazê-la de volta ao antigo.
+
 **Núcleo**
 
 - **As Doze Estufas** *(Recurso, Importante)*: ✦ Doze estufas de pedra com teto de vidro de
@@ -5637,6 +22068,18 @@ dados mais valiosos do Colégio de Lasthope.
 **Gente daqui.** ✦ **Observadora-chefe Tyra Lund**, filha da astrônoma-mor, que se ofereceu para o
 posto e não quer voltar.
 
+**Gente**
+
+- **Sivert Aal, o Vigia** *(Registrador do céu extremo)*
+  *Aparência:* Trinta e três anos, magro e pálido, cabelo louro claro preso atrás, casaco duplo de
+    lã e pele, luvas cortadas nos dedos para escrever e um caderno de céu preso ao peito por dentro
+    do casaco, para não congelar.
+  *Jeito:* Escreve com a mão esquerda para manter a direita quente, e a letra sai ilegível.
+  *O que faz:* Registra o céu no ponto mais ao norte habitado do continente, onde a noite dura meses
+    e o registro vale mais que em qualquer observatório.
+  *Gancho:* Ele registrou uma luz que voltou três noites seguidas na mesma posição, e a posição não
+    é de estrela nenhuma. ✦
+
 **Núcleo**
 
 - **Cúpula do Norte** *(Observatório, Especial)*: ✦ A cúpula do posto extremo, de onde se vê o
@@ -5656,6 +22099,712 @@ posto e não quer voltar.
   *Quem responde:* ✦ **Pescador Sten Aal**, primo do estalajadeiro de Aurora, que abre os furos
     antes do turno da manhã e considera isso a parte social do dia.
 
+#### Lente · *Vila*
+
+**Região.** Encosta sul do platô, junto ao veio de areia fina
+
+**População.** ~400
+
+**Origem.** ✦ Fundada onde havia areia de qualidade para vidro, quando ficou caro demais importar
+tudo de Salar.
+
+**Economia.** ✦ Vidro plano, vidraça dupla e o polimento grosso das lentes que Halvar termina na
+cidade.
+
+**Cultura.** ✦ Vila de artesãos que trabalham de dia, o que em Aurora é excentricidade, e que
+discutem óptica em mesa de jantar.
+
+**Arquitetura.** Oficinas de teto alto com clarabóia, e casas com a vidraça dupla mais bem feita do
+continente.
+
+**Relação com o reino.** ✦ Faz o trabalho pesado que o observatório precisa e não tem tempo de
+fazer.
+
+**Gente daqui.** ✦ **Vidreira Sigrid Lund**, prima da astrônoma-mor, que aprendeu o ofício em Salar
+e voltou.
+
+**Gente**
+
+- **Vidraceiro Aksel Fell** *(Vidraceiro)*
+  *Aparência:* Quarenta e quatro anos, atarracado e de mãos cheias de cortes cicatrizados, cabelo
+    louro escuro curto, avental de couro com bolso frontal de massa de vidraceiro e uma placa de
+    vidro plano que ele carrega debaixo do braço como quem carrega um livro.
+  *Jeito:* Bate no vidro com a unha e diz a espessura, e acerta.
+  *O que faz:* Instala a vidraça dupla que mantém as casas de Aurora habitáveis no inverno longo e
+    vidra as cúpulas do observatório.
+  *Gancho:* Ele instalou vidraça numa casa que ninguém habita, e foi pago adiantado.
+
+**Núcleo**
+
+- **Fornos de Vidro Plano** *(Ofício, Importante)*: ✦ Onde se faz a vidraça dupla que permite morar
+  no extremo norte e o vidro plano das estufas de Meia-Noite. É um vidro grosso, levemente
+  esverdeado, que aguenta diferença de quarenta graus entre as faces.
+  *Quem responde:* ✦ **Vidreira Sigrid Lund**, prima da astrônoma-mor, que aprendeu em Salar e
+    trouxe a técnica adaptada ao frio.
+  *Oferta:* Vidraça dupla por metro 15 po; vidro de estufa 20 po; reposição de urgência, prioridade
+    absoluta no inverno.
+- **Bancadas de Polimento** *(Oficina, Relevante)*: ✦ Onde as lentes recebem o desbaste e o
+  polimento grosso antes de subir para o acabamento fino de Halvar. Um disco de lente passa quatro
+  semanas aqui e duas na cidade, e a vila acha que o crédito é mal distribuído.
+  *Quem responde:* ✦ **Polidor Aksel Lund**, filho da vidreira, que roda a bancada oito horas por
+    dia e ouve mal por causa do zumbido.
+  *Oferta:* Desbaste de disco 8 po; polimento grosso 12 po.
+
+**Arredores**
+
+- **Veio de Areia Fina** *(Recurso, Comum)*: ✦ A areia de grão fino e pouco ferro que permite vidro
+  claro. É o único depósito do norte, e a descoberta dele foi o que tornou possível a vila e, por
+  consequência, as estufas e o observatório.
+  *Distância:* Quinze minutos, encosta abaixo
+  *Quem responde:* ✦ **Sigrid Lund**, que extrai pouco e peneira muito, e que já recusou vender
+    areia bruta para fora do reino.
+
+#### Renas Altas · *Aldeia*
+
+**Região.** Tundra a leste, seguindo a manada
+
+**População.** ~90, itinerantes
+
+**Origem.** ✦ Não tem lugar fixo: é a aldeia que acompanha a manada de renas na migração sazonal,
+montando e desmontando quatro vezes por ano.
+
+**Economia.** ✦ Rena: carne, leite, couro e chifre, além do transporte por trenó puxado.
+
+**Cultura.** ✦ A única comunidade nômade de Aedros. Marcam o tempo por posição de manada, não por
+calendário, e consideram parede uma extravagância.
+
+**Arquitetura.** Tendas cônicas de couro de rena sobre estrutura de madeira, montadas em duas horas.
+
+**Relação com o reino.** ✦ Fornecem a Meia-Noite a carne e o couro do norte, e são recebidos com
+festa quando chegam.
+
+**Gente daqui.** ✦ **Rendeiro Aksel**, que conduz a manada e conhece a rota de cor sem nunca a ter
+desenhado.
+
+**Gente**
+
+- **Brita Aal** *(Chefe da manada alta)*
+  *Aparência:* Quarenta e sete anos, robusta e de rosto queimado de vento gelado, cabelo louro
+    grisalho em duas tranças, capote de pele de rena com o pelo para dentro e uma faca de couro
+    presa na coxa por tira de tendão.
+  *Jeito:* Chama a manada pelo número de chifres e não pelo tamanho.
+  *O que faz:* Comanda a manada alta que dá carne, leite, couro e chifre a Aurora, e conduz o trenó
+    puxado que atravessa o planalto no escuro.
+  *Gancho:* A manada dela e a do Rendeiro Aksel se cruzaram numa rota que nenhuma das duas devia
+    fazer.
+
+**Núcleo**
+
+- **Acampamento da Estação** *(Acampamento, Importante)*: ✦ Doze tendas cônicas de couro de rena
+  montadas em duas horas e desmontadas em uma, quatro vezes por ano. É a única comunidade nômade de
+  Aedros, e o acampamento inteiro cabe em nove trenós.
+  *Quem responde:* ✦ **Rendeiro Aksel**, que decide quando mudar olhando o líquen, não o calendário.
+  *Oferta:* Hospedagem, cortesia obrigatória a quem chega; couro de rena 5 po; chifre trabalhado 3
+    po.
+- **Trenós de Chifre** *(Ofício, Comum)*: ✦ Trenós leves de madeira e chifre, feitos para serem
+  puxados por rena e desmontados em fardo. São o veículo mais eficiente do extremo norte e Aurora
+  compra alguns todo ano para o Trenó do Registro.
+  *Quem responde:* ✦ **Trenoeira Sanna**, mulher de Aksel, que constrói dois por estação e não faz
+    sob encomenda.
+
+**Arredores**
+
+- **Pastagens de Líquen** *(Recurso, Relevante)*: ✦ Manchas de líquen sob a neve, que a rena
+  encontra cavando com o casco e que determinam para onde a aldeia inteira se move. A rota da
+  migração é, na verdade, um mapa de líquen decorado ao longo de gerações.
+  *Distância:* Onde a manada estiver
+  *Quem responde:* ✦ **Aksel**, que aprendeu o mapa com o pai e ensina ao sobrinho, e nunca escreveu
+    uma linha dele.
+
+#### Terraço Baixo · *Distrito*
+
+**Região.** Platô, abaixo do observatório principal
+
+**População.** ~1.100
+
+**Origem.** ✦ Bairro dos astrônomos de turno e dos aprendizes.
+
+**Economia.** Observação, cálculo e a cópia de registro de céu.
+
+**Cultura.** Bairro que dorme das oito da manhã às quatro da tarde e considera isso o horário
+normal.
+
+**Arquitetura.** Casas de pedra com terraços de observação no telhado, escadas externas para não
+abrir a casa ao frio e cúpulas pequenas de madeira giratória.
+
+**Relação com o reino.** É onde mora quem trabalha nas Torres.
+
+**Gente daqui.** **Astrônoma-mor Vigdis Lund**.
+
+**Gente**
+
+- **Vigdis Lund** *(Astrônoma-mor)*
+  *Aparência:* Sessenta e um anos, magra, pele muito pálida, olheiras permanentes, cabelo branco
+    cortado curto, casaco de lã preto até os pés e óculos de duas lentes que ela levanta para olhar
+    pessoas.
+  *Jeito:* Fala olhando um ponto acima do ombro do interlocutor, por hábito de observação.
+  *O que faz:* Dirige o observatório e mantém o registro contínuo de céu de quase quinhentos anos.
+  *Gancho:* O registro marca uma alteração inexplicada em 1746, e ela não publicou nem para o
+    Colégio de Lasthope.
+
+**Núcleo**
+
+- **Terraço Secundário** *(Observatório, Importante)*: ✦ Terraço de observação de rotina, onde os
+  aprendizes trabalham e os dados de baixa prioridade são coletados. Funciona todas as noites limpas
+  do ano.
+  *Quem responde:* **Vigdis Lund**, astrônoma-mor.
+
+#### Luneta · *Vila*
+
+**Região.** Encosta sul, junto às oficinas de ótica
+
+**População.** ~450
+
+**Origem.** ✦ Vila dos que montam luneta e instrumento de observação.
+
+**Economia.** Montagem de luneta, tubo de latão e o alinhamento de lente.
+
+**Cultura.** Artesãos que discutem curvatura de lente em mesa de jantar e brigam por décimos.
+
+**Arquitetura.** Oficinas de ótica com janelões voltados ao norte, salas de polimento isoladas da
+vibração e casas com adega de armazenar vidro bruto.
+
+**Relação com o reino.** Monta o que Lente pole e Halvar acaba.
+
+**Gente daqui.** **Mestre-ótico Halvar Lund**, irmão da astrônoma-mor.
+
+**Gente**
+
+- **Halvar Lund** *(Mestre-ótico)*
+  *Aparência:* Cinquenta e oito anos, meio surdo, cabelo grisalho desgrenhado, avental cheio de
+    bolsos com lentes soltas e um pano de camurça permanentemente na mão.
+  *Jeito:* Não ouve metade do que dizem e responde com precisão à outra metade.
+  *O que faz:* Faz o acabamento fino das lentes e monta as lunetas do continente.
+  *Gancho:* Ele foi encomendado a montar uma luneta de alcance muito maior que qualquer uma já
+    feita, e não sabe para quem.
+
+**Núcleo**
+
+- **Oficina de Tubos** *(Oficina, Relevante)*: ✦ Onde se montam os tubos de latão e se alinham as
+  lentes. Um alinhamento errado por um décimo de grau inutiliza uma luneta inteira.
+  *Quem responde:* **Halvar Lund**, mestre-ótico.
+  *Gancho:* Encomendaram uma luneta de alcance maior que qualquer uma já feita, e ele não sabe para
+    quem. ✦
+
+#### Noite Longa · *Vila*
+
+**Região.** Vale a leste, abrigado
+
+**População.** ~550
+
+**Origem.** ✦ Vila de estufas e de gente que escolheu horário diurno.
+
+**Economia.** Estufa, vegetal fresco e o abastecimento da cidade.
+
+**Cultura.** Vivem de dia num reino que vive de noite, e as duas metades se chamam por apelidos.
+
+**Arquitetura.** Estufas de pedra abobadadas com fornalhas embutidas nas paredes, e casas encostadas
+nas estufas para dividir o calor.
+
+**Relação com o reino.** Alimenta o observatório junto com Meia-Noite.
+
+**Gente daqui.** ✦ **Estufeira Brita Fell**, das doze estufas.
+
+**Gente**
+
+- **Brita Fell** *(Estufeira)*
+  *Aparência:* Quarenta e quatro anos, mãos com terra sob as unhas, cabelo castanho preso com fita,
+    avental sobre casaco grosso e queimaduras de fornalha nos dois antebraços.
+  *Jeito:* Dorme em turnos de quatro horas por causa das fornalhas e trata isso como normal.
+  *O que faz:* Controla a temperatura das doze estufas que dão o único vegetal fresco do norte.
+  *Gancho:* Uma vidraça trincou por dentro, sem impacto externo, e ela não sabe explicar.
+
+**Núcleo**
+
+- **Estufas do Leste** *(Recurso, Importante)*: ✦ Estufas de pedra com teto de vidro de Salar,
+  aquecidas dia e noite, que dão folha, raiz e fruta no meio do inverno mais duro do continente.
+  *Quem responde:* ✦ **Brita Fell**, estufeira.
+  *Gancho:* Uma vidraça trincou por dentro, sem impacto externo. ✦
+
+#### Céu Claro · *Aldeia*
+
+**Região.** Platô alto, ponto de melhor visada
+
+**População.** ~90
+
+**Origem.** ✦ Aldeia junto ao segundo terraço de observação, usado quando o principal está nublado.
+
+**Economia.** Observação secundária, registro e a hospedagem de astrônomo visitante.
+
+**Cultura.** Noventa pessoas que torcem por céu limpo com uma intensidade quase religiosa.
+
+**Arquitetura.** Um cemitério em terraços com placas de posição estelar em cada sepultura, e uma
+casa de coveiro com telescópio pequeno no telhado.
+
+**Relação com o reino.** É o terraço reserva do reino.
+
+**Gente daqui.** ✦ **Observador Eskil Brand**, o coveiro-astrônomo.
+
+**Gente**
+
+- **Eskil Brand** *(Coveiro-astrônomo)*
+  *Aparência:* Cinquenta anos, alto e magro, mãos calejadas de pá e de pena, casaco preto surrado,
+    gorro de lã e um caderno de posições estelares preso ao cinto por corrente.
+  *Jeito:* Sabe de cor a posição das estrelas no dia da morte de cada enterrado.
+  *O que faz:* Exerce os dois ofícios, que em Aurora são o mesmo, e observa do terraço reserva.
+  *Gancho:* Ele registrou uma posição estelar impossível na noite de uma morte, e refez o cálculo
+    dezoito vezes.
+
+**Núcleo**
+
+- **Terraço Reserva** *(Observatório, Relevante)*: ✦ Terraço usado quando o principal está nublado,
+  no ponto de melhor visada do platô. É mais alto, mais frio e mais exato.
+  *Quem responde:* ✦ **Eskil Brand**, coveiro-astrônomo.
+  *Segredo:* ✦ Ele registrou uma posição estelar impossível na noite de uma morte, e refez o cálculo
+    dezoito vezes.
+
+#### Rena Baixa · *Aldeia*
+
+**Região.** Tundra a sudeste
+
+**População.** ~140
+
+**Origem.** ✦ Aldeia dos que abatem e processam a rena que a manada nômade fornece.
+
+**Economia.** Abate, couro de rena e o chifre trabalhado.
+
+**Cultura.** Gente sedentária que negocia com nômades e aprendeu a esperar por eles.
+
+**Arquitetura.** Casas de turfa e madeira com galpões de trenó anexos, e currais de rena cercados de
+estacas fincadas no permafrost.
+
+**Relação com o reino.** É onde Renas Altas negocia com o reino.
+
+**Gente daqui.** ✦ **Curtidora Sanna**, mulher de Aksel, que fica quando a manada anda.
+
+**Gente**
+
+- **Sanna** *(Trenoeira e curtidora)*
+  *Aparência:* Quarenta e um anos, corpo compacto, rosto largo e queimado de vento, tranças escuras
+    com contas de chifre, casaco de couro de rena bordado e uma faca curva na bota.
+  *Jeito:* Constrói dois trenós por estação e não faz sob encomenda, por princípio.
+  *O que faz:* Curte couro de rena e constrói o trenó leve que o Trenó do Registro usa.
+  *Gancho:* Ela construiu um terceiro trenó este ano, quebrando a própria regra, e não diz para
+    quem.
+
+**Núcleo**
+
+- **Curtume de Rena** *(Ofício, Comum)*: ✦ Onde o couro de rena é curtido com casca e fumaça,
+  técnica dos nômades adaptada por gente sedentária.
+  *Quem responde:* ✦ **Sanna**, curtidora.
+
+#### Halo · *Aldeia*
+
+**Região.** Platô oeste, campo aberto
+
+**População.** ~120
+
+**Origem.** ✦ Aldeia junto ao ponto onde os halos de gelo aparecem com mais frequência.
+
+**Economia.** Registro de fenômeno óptico, guia de observação e a criação de cabra.
+
+**Cultura.** Cento e vinte pessoas que catalogam luz no céu e discutem se é presságio ou física.
+
+**Arquitetura.** Casas de pedra dispostas em círculo com uma clareira de observação no meio, mantida
+limpa de neve e de qualquer construção.
+
+**Relação com o reino.** Fornece ao observatório os registros de fenômeno atmosférico.
+
+**Gente daqui.** ✦ **Registradora Runa Fell**, a astróloga da Mesa dos Presságios.
+
+**Gente**
+
+- **Runa Fell** *(Astróloga)*
+  *Aparência:* Trinta e nove anos, cabelo ruivo escuro solto, xale bordado com constelações, dedos
+    cheios de anéis de latão e um caderno de capa vermelha que ela consulta e nunca mostra.
+  *Jeito:* Foi expulsa do observatório por publicar antes da hora e continua acertando mais do que
+    deveria.
+  *O que faz:* Registra halos e fenômenos ópticos e lê o céu para quem paga.
+  *Gancho:* Ela previu a alteração de 1746 três meses antes, publicou, foi ridicularizada, e o
+    registro oficial confirmou depois.
+
+**Arredores**
+
+- **Campo dos Halos** *(Local natural, Relevante)*: ✦ Campo aberto onde os halos de gelo aparecem
+  com mais frequência, catalogados há oitenta anos num registro paralelo ao oficial.
+  *Distância:* Quinze minutos a oeste
+  *Quem responde:* ✦ **Runa Fell**, astróloga.
+  *Gancho:* Ela previu a alteração de 1746 três meses antes e foi ridicularizada. ✦
+
+#### Vidro Frio · *Aldeia*
+
+**Região.** Junto às oficinas de vidraça
+
+**População.** ~200
+
+**Origem.** ✦ Aldeia que instala e conserta a vidraça dupla do reino.
+
+**Economia.** Instalação de vidraça, vedação e o conserto de urgência.
+
+**Cultura.** Duzentas pessoas que sabem que uma vidraça trincada no inverno mata uma família.
+
+**Arquitetura.** Fornos de vidro pequenos que funcionam também como aquecimento das casas, com
+galpões de vidraça dupla empilhada em pé.
+
+**Relação com o reino.** Mantém habitável o extremo norte.
+
+**Gente daqui.** ✦ **Vidraceira Sigrid Lund**, prima da astrônoma-mor.
+
+**Gente**
+
+- **Sigrid Lund** *(Vidreira e vidraceira)*
+  *Aparência:* Quarenta e sete anos, ombros fortes, cabelo preso em coque com um lápis atravessado,
+    luvas de couro grosso e cicatrizes finas de corte de vidro nos dedos.
+  *Jeito:* Atende chamado de vidraça trincada a qualquer hora e cobra depois.
+  *O que faz:* Produz e instala a vidraça dupla que permite morar no extremo norte.
+  *Gancho:* Três vidraças trincaram por dentro em locais diferentes neste inverno, sem impacto
+    externo.
+
+**Núcleo**
+
+- **Oficina de Vidraça** *(Ofício, Importante)*: ✦ Onde se corta, veda e instala a vidraça dupla que
+  permite morar no extremo norte. Uma trinca no inverno é emergência absoluta.
+  *Quem responde:* ✦ **Sigrid Lund**, vidraceira.
+  *Segredo:* ✦ Três vidraças trincaram por dentro em locais diferentes neste inverno.
+
+#### Meia-Luz · *Aldeia*
+
+**Região.** Vale a norte, entre dois picos
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia num vale que só recebe luz direta duas horas por dia.
+
+**Economia.** Cultivo de fungo, defumação e o armazenamento frio.
+
+**Cultura.** Cento e dez pessoas que medem o dia pelas duas horas de luz e organizam tudo em torno
+delas.
+
+**Arquitetura.** Defumadouros de tábua com fendas reguláveis e casas baixas de turfa, todas com uma
+janela só, virada para o sul.
+
+**Relação com o reino.** Guarda a comida da cidade no inverno.
+
+**Gente daqui.** ✦ **Defumador Aksel Fell**, primo da estufeira.
+
+**Gente**
+
+- **Aksel Fell** *(Defumador)*
+  *Aparência:* Trinta e seis anos, rosto marcado por queimadura de fumaça, barba curta, gorro de lã
+    sempre torto e um avental que ele nunca lava porque diz que o cheiro faz parte do produto.
+  *Jeito:* Trabalha nas duas horas de luz e dorme no resto, por escolha.
+  *O que faz:* Defuma carne de rena e cultiva fungo comestível em galeria fria.
+  *Gancho:* O fungo dele cresceu mais rápido este inverno, e ele desconfia que a rocha esteja mais
+    quente.
+
+**Arredores**
+
+- **Galerias de Fungo** *(Recurso, Comum)*: ✦ Galerias frias onde se cultiva fungo comestível, única
+  fonte de vegetal do reino fora das estufas.
+  *Distância:* Dez minutos, na parede do vale
+  *Quem responde:* ✦ **Aksel Fell**, defumador.
+  *Gancho:* O fungo cresceu mais rápido este inverno, e ele desconfia que a rocha esteja mais
+    quente. ✦
+
+#### Estrela Fixa · *Posto*
+
+**Região.** Pico isolado a nordeste
+
+**População.** ~40
+
+**Origem.** ✦ Posto de observação secundário para o quadrante norte.
+
+**Economia.** Observação, medição de posição e o registro de anomalia.
+
+**Cultura.** Quarenta pessoas que passam a vida medindo a mesma estrela e discutindo décimos.
+
+**Arquitetura.** Uma torre de observação de pedra no pico isolado, com cúpula giratória de madeira e
+um abrigo de dois cômodos meio enterrado na base.
+
+**Relação com o reino.** Confere as medições do observatório principal.
+
+**Gente daqui.** ✦ **Medidora Tyra Lund**, a observadora-chefe de Vigília Norte.
+
+**Gente**
+
+- **Tyra Lund** *(Observadora-chefe)*
+  *Aparência:* Trinta e três anos, muito pálida, olhos claros irritados de frio, cabelo louro quase
+    branco preso sob capuz de pele, casaco duplo e luvas com a ponta dos dedos cortada para
+    escrever.
+  *Jeito:* Recusou duas convocações de volta e não explicou a nenhuma.
+  *O que faz:* Observa do ponto mais setentrional habitado e envia o registro a cada quinze dias.
+  *Gancho:* Ela registrou a alteração de 1746 e mandou o resultado à mãe, não ao Colégio.
+
+**Núcleo**
+
+- **Posto de Medição** *(Observatório, Relevante)*: ✦ Posto que mede a posição da mesma estrela há
+  oitenta anos, para conferir as medições do observatório principal.
+  *Quem responde:* ✦ **Tyra Lund**, observadora-chefe.
+
+#### Neve Azul · *Aldeia*
+
+**Região.** Encosta sombreada a oeste
+
+**População.** ~100
+
+**Origem.** ✦ Aldeia numa encosta onde a neve compactada fica azul.
+
+**Economia.** Corte de gelo azul, água potável de degelo e o transporte.
+
+**Cultura.** Cem pessoas que vendem água de degelo como se fosse produto fino, e é.
+
+**Arquitetura.** Casas de pedra na encosta sombreada, com poços de corte de gelo azul escavados em
+degraus e galpões de serragem para isolamento.
+
+**Relação com o reino.** Fornece água potável ao reino no inverno.
+
+**Gente daqui.** ✦ **Cortadora Inge Brand**, prima do coveiro-astrônomo.
+
+**Gente**
+
+- **Inge Brand** *(Cortadora de gelo azul)*
+  *Aparência:* Trinta e cinco anos, robusta, rosto vermelho de frio, cabelo preto trançado em coroa,
+    casaco curto de pele e um picador de gelo de cabo longo que ela apoia no ombro.
+  *Jeito:* Prova o gelo antes de vender, sempre, e cospe se não gostar.
+  *O que faz:* Corta o gelo azul compactado, que derrete em água mais pura que a de qualquer poço.
+  *Gancho:* Uma camada do gelo azul saiu com um sabor metálico este ano e ela recusou vender o lote
+    inteiro.
+
+**Arredores**
+
+- **Frente Azul** *(Recurso, Relevante)*: ✦ Camada de neve compactada de tom azul, cortada em
+  blocos, que derrete em água mais pura que a de qualquer poço do norte.
+  *Distância:* Vinte minutos encosta acima
+  *Quem responde:* ✦ **Inge Brand**, cortadora.
+  *Segredo:* ✦ Uma camada saiu com sabor metálico este ano e ela recusou vender o lote.
+
+#### Papel do Norte · *Aldeia*
+
+**Região.** Junto ao observatório, ala de escrita
+
+**População.** ~130
+
+**Origem.** ✦ Aldeia dos copistas que transcrevem os registros de céu.
+
+**Economia.** Cópia de registro, encadernação e a tinta que não congela.
+
+**Cultura.** Cento e trinta pessoas que copiam número a noite inteira e conferem de manhã.
+
+**Arquitetura.** Salas de cópia de janelas grandes e paredes duplas, com fornalhas mantidas acesas
+dia e noite para que a tinta não congele.
+
+**Relação com o reino.** Faz as cópias que Lasthope recebe.
+
+**Gente daqui.** ✦ **Copista Tyra Brand**, prima do coveiro-astrônomo.
+
+**Gente**
+
+- **Tyra Brand** *(Copista)*
+  *Aparência:* Vinte e oito anos, magra, dedos manchados de tinta e enrolados em tiras de lã para
+    não congelar, cabelo castanho preso com um cordão e óculos que embaçam quando ela fala.
+  *Jeito:* Copia em silêncio e confere em voz alta, sempre com outra pessoa.
+  *O que faz:* Transcreve os registros de céu e prepara as cópias enviadas ao Colégio de Lasthope.
+  *Gancho:* Ela copiou o registro de 1746 e guardou uma segunda cópia sem autorização, por achar que
+    sumiria.
+
+**Núcleo**
+
+- **Sala de Cópia** *(Oficina, Relevante)*: ✦ Onde os registros de céu são transcritos com tinta que
+  não congela, sempre em dupla: um copia, outro confere em voz alta.
+  *Quem responde:* ✦ **Tyra Brand**, copista.
+  *Segredo:* ✦ Ela guardou uma segunda cópia não autorizada do registro de 1746.
+
+#### Fogo Baixo · *Aldeia*
+
+**Região.** Sul do platô, junto às carvoarias
+
+**População.** ~150
+
+**Origem.** ✦ Aldeia que produz e distribui o combustível do reino.
+
+**Economia.** Turfa, carvão e o óleo de Hikåån redistribuído.
+
+**Cultura.** Vivem de manter todo mundo aquecido e ninguém pensa neles até faltar.
+
+**Arquitetura.** Casas de turfa com fornalhas centrais e depósitos de carvão e de óleo separados por
+muro de pedra, por medo de fogo.
+
+**Relação com o reino.** Sem eles, o observatório apaga.
+
+**Gente daqui.** ✦ **Turfeiro Sten Aal**, primo do estalajadeiro.
+
+**Gente**
+
+- **Sten Aal** *(Turfeiro e pescador de gelo)*
+  *Aparência:* Quarenta e três anos, mãos escuras de turfa, barba encardida, casaco de lã com
+    remendos de couro e uma pá de corte de turfa que ele carrega atravessada nas costas.
+  *Jeito:* Abre os furos de pesca antes do turno da manhã e considera isso a parte social do dia.
+  *O que faz:* Corta turfa, distribui combustível e abre os buracos de pesca de Vigília Norte.
+  *Gancho:* A turfeira descongelou parcialmente em pleno inverno, o que ele nunca viu.
+
+**Arredores**
+
+- **Turfeiras** *(Recurso, Comum)*: ✦ Campos de turfa cortada em blocos e secada ao vento, principal
+  combustível do reino junto com o óleo de Hikåån.
+  *Distância:* Meia hora ao sul
+  *Quem responde:* ✦ **Sten Aal**, turfeiro.
+  *Gancho:* A turfeira descongelou parcialmente em pleno inverno. ✦
+
+#### Sombra do Registro · *Aldeia*
+
+**Região.** Subsolo do observatório
+
+**População.** ~80
+
+**Origem.** ✦ Assentamento em torno do arquivo subterrâneo de rolos de registro.
+
+**Economia.** Guarda de arquivo, controle de umidade e a datação de fenômeno.
+
+**Cultura.** Oitenta pessoas que vivem entre quinhentos anos de céu escrito e falam baixo.
+
+**Arquitetura.** Câmaras no subsolo do observatório, com paredes duplas, controle de umidade por
+leito de carvão e estantes de ferro em vez de madeira.
+
+**Relação com o reino.** Guarda a memória do reino.
+
+**Gente daqui.** ✦ **Arquivista Tyra Lund**, filha da astrônoma-mor, quando está na cidade.
+
+**Gente**
+
+- **Halvar Brand** *(Guarda de arquivo)*
+  *Aparência:* Sessenta e sete anos, corpulento, cabelo branco ralo, óculos de lente única, capote
+    de lã sobre camadas e chinelos de feltro que ele usa para não riscar o piso do arquivo.
+  *Jeito:* Localiza qualquer noite dos últimos quinhentos anos em menos de uma hora e cronometra a
+    si mesmo.
+  *O que faz:* Guarda os rolos do registro de céu e controla a umidade do arquivo.
+  *Gancho:* Alguém pediu e pagou adiantado a datação de um fenômeno de trezentos anos atrás, e nunca
+    voltou para buscar.
+
+**Núcleo**
+
+- **Arquivo de Rolos** *(Arquivo, Especial)*: ✦ Quase quinhentos anos de céu escrito, noite por
+  noite, em rolos numerados, guardados em subsolo com umidade controlada.
+  *Quem responde:* ✦ **Halvar Brand**, guarda de arquivo.
+  *Segredo:* ✦ Alguém pagou adiantado pela datação de um fenômeno de trezentos anos atrás e nunca
+    voltou para buscar o resultado.
+
+#### Ponta Norte · *Posto*
+
+**Região.** Fim da trilha para Vigília Norte
+
+**População.** ~50
+
+**Origem.** ✦ Posto intermediário do trenó de registro, único abrigo do trajeto.
+
+**Economia.** Abrigo, muda de rena e o socorro de trenó.
+
+**Cultura.** Cinquenta pessoas cuja função é existir no meio de dois dias de gelo.
+
+**Arquitetura.** Um abrigo de pedra e turfa no fim da trilha, com curral de rena de muda, galpão de
+trenó e um mastro de sinal alto.
+
+**Relação com o reino.** Torna possível a linha do Trenó do Registro.
+
+**Gente daqui.** ✦ **Abrigadeiro Sivert Aal**, o estalajadeiro da Casa de Vigília.
+
+**Gente**
+
+- **Sivert Aal** *(Abrigadeiro)*
+  *Aparência:* Cinquenta e nove anos, pele branca de nunca ver sol, cabelo branco comprido preso,
+    casaco pesado de pele de rena e uma lamparina de leitura que ele carrega acesa mesmo de dia.
+  *Jeito:* Não vê o sol desde a juventude por escolha própria e não considera isso estranho.
+  *O que faz:* Mantém o abrigo intermediário do trenó de registro e serve ceia a qualquer hora.
+  *Gancho:* Um trenó parou no abrigo dele e seguiu para o norte fora do calendário de quinze dias.
+
+**Núcleo**
+
+- **Abrigo do Meio** *(Abrigo, Relevante)*: ✦ Único abrigo dos dois dias de gelo entre Aurora e
+  Vigília Norte, com muda de rena e ceia a qualquer hora.
+  *Quem responde:* ✦ **Sivert Aal**, abrigadeiro.
+  *Gancho:* Um trenó parou aqui e seguiu para o norte fora do calendário de quinze dias. ✦
+
+#### Luz Morta · *Aldeia*
+
+**Região.** Encosta a nordeste, junto às sepulturas antigas
+
+**População.** ~70
+
+**Origem.** ✦ Aldeia junto às trinta e uma covas do primeiro inverno.
+
+**Economia.** Manutenção do cemitério antigo, talha de posição estelar e o luto profissional.
+
+**Cultura.** Setenta pessoas que cuidam de mortos de quinhentos anos e sabem o nome de todos.
+
+**Arquitetura.** Sepulturas antigas de laje com posições estelares talhadas, cobertas de neve metade
+do ano, e uma casa de zeladora na entrada do campo.
+
+**Relação com o reino.** Guarda a origem da colônia.
+
+**Gente daqui.** ✦ **Zeladora Ingrid Brand**, irmã do coveiro-astrônomo.
+
+**Gente**
+
+- **Ingrid Brand** *(Zeladora do cemitério antigo)*
+  *Aparência:* Cinquenta e três anos, baixa, rosto redondo e sério, cabelo grisalho sob touca preta,
+    casaco escuro e uma escova de crina que ela usa para limpar as inscrições.
+  *Jeito:* Limpa as trinta e uma inscrições uma por dia, em rodízio, e recomeça.
+  *O que faz:* Cuida das covas do primeiro inverno, cada uma com a posição das estrelas na noite da
+    morte.
+  *Gancho:* Duas das trinta e uma inscrições registram a mesma posição estelar, e as mortes foram em
+    meses diferentes.
+
+**Núcleo**
+
+- **As Trinta e Uma** *(Cemitério, Especial)*: ✦ As covas do primeiro inverno da colônia, cavadas na
+  pedra porque o chão estava congelado, cada uma com a posição das estrelas na noite da morte
+  gravada.
+  *Quem responde:* ✦ **Ingrid Brand**, zeladora.
+  *Segredo:* ✦ Duas inscrições registram a mesma posição estelar, e as mortes foram em meses
+    diferentes.
+
+#### Ermida do Céu · *Santuário*
+
+**Região.** Cume acima do observatório
+
+**População.** ~35
+
+**Origem.** ✦ Ermida de Serenity e Örm, para a noite e para os mortos, que em Aurora é a mesma
+devoção.
+
+**Economia.** Culto, vigília e a bênção de observação.
+
+**Cultura.** Trinta e cinco irmãos que rezam de olhos abertos, olhando para cima.
+
+**Arquitetura.** Uma ermida de pedra no cume com o teto aberto ao centro, fechado por vidro duplo,
+para que a vigília seja feita olhando para cima.
+
+**Relação com o reino.** É onde astronomia e luto se encontram formalmente.
+
+**Gente daqui.** ✦ **Irmã-mor Vigdis Fell**, prima da estufeira.
+
+**Gente**
+
+- **Vigdis Fell** *(Irmã-mor)*
+  *Aparência:* Sessenta e dois anos, alta e curvada, hábito azul-escuro sobre lã, cabeça coberta por
+    capuz forrado, olhos claros e um cristal de gelo talhado que ela usa no lugar de símbolo.
+  *Jeito:* Reza de olhos abertos, olhando para cima, e ensina os noviços a fazer o mesmo.
+  *O que faz:* Preside a ermida onde se abençoa a observação e se velam os astrônomos mortos.
+  *Gancho:* Ela guarda um registro de céu do primeiro inverno, anterior ao arquivo oficial, e nunca
+    o entregou ao observatório.
+
+**Núcleo**
+
+- **Altar de Gelo** *(Templo, Relevante)*: ✦ Ermida de Serenity e Örm no cume, onde se reza de olhos
+  abertos olhando para cima. O símbolo é um cristal de gelo talhado, refeito todo inverno.
+  *Quem responde:* ✦ **Vigdis Fell**, irmã-mor.
+  *Segredo:* ✦ Ela guarda um registro de céu do primeiro inverno, anterior ao arquivo oficial, e
+    nunca o entregou.
+
 #### Estradas e rotas
 
 - **Descida das Estufas** *(Estrada de montanha)*: ✦ Duas horas de descida com muro de contenção
@@ -5669,6 +22818,16 @@ posto e não quer voltar.
   *Liga:* Aurora a Vigília Norte
   *Perigo:* Alto no inverno profundo. Já houve trenó que chegou com trinta dias de atraso, e o
     registro chegou intacto.
+- **Estrada do Vidro** *(Estrada secundária)*: ✦ Duas horas de descida bem cuidada, porque vidro
+  plano quebra com solavanco. É a única estrada do norte com leito nivelado a rolo, e os carroceiros
+  vão devagar por obrigação contratual.
+  *Liga:* Aurora a Lente
+  *Perigo:* Baixo, e o prejuízo é sempre de carga quebrada.
+- **Rota da Manada** *(Rota nômade)*: ✦ Não é uma estrada: é o traçado que a manada faz há gerações,
+  com quatro acampamentos sazonais. Quem quiser encontrar Renas Altas precisa saber em que mês está
+  e conhecer a rota, e o rendeiro nunca a desenhou.
+  *Liga:* Meia-Noite e Aurora à tundra leste, conforme a estação
+  *Perigo:* Alto para quem não sabe onde a manada está: a tundra é igual em todas as direções.
 
 **Ganchos em aberto**
 
@@ -5708,6 +22867,26 @@ virada para fora.
 
 **Gente daqui.** **Yrsa Baltt**, comandante; **Molm Vek**, sargento-recrutador; **Halden Rooke**,
 escrivão de vigília.
+
+**Gente**
+
+- **Ove Rooke** *(Mestre de sinais)*
+  *Aparência:* Quarenta e cinco anos, magro e de olhos cansados, cabelo castanho grisalho rente,
+    casaco cinza sem insígnia, luvas cortadas nos dedos e um jogo de bandeiras e lanternas coloridas
+    guardado numa caixa que ele carrega para a muralha todo entardecer.
+  *Jeito:* Repete o sinal recebido em voz alta antes de anotá-lo, sempre duas vezes.
+  *O que faz:* Primo do escrivão de vigília, opera a rede de sinais que liga Argus aos três postos
+    e, por eles, ao continente inteiro.
+  *Gancho:* Um posto respondeu a um sinal que ele não enviou.
+- **Hedda Trost** *(Cirurgiã da guarnição)*
+  *Aparência:* Cinquenta e um anos, robusta e de mãos grandes e limpas, cabelo grisalho cortado
+    rente, avental de couro claro sobre roupa militar cinza e um estojo de instrumentos que ela
+    ferve pessoalmente antes e depois de cada uso.
+  *Jeito:* Pergunta a idade do recruta antes do ferimento, e anota as duas coisas.
+  *O que faz:* Prima da armeira, atende a guarnição inteira e conhece, pelas cicatrizes, de que
+    reino cada soldado de Argus veio, mesmo quando ele não diz.
+  *Gancho:* Ela tratou três ferimentos feitos por uma arma que não existe no arsenal de reino
+    nenhum.
 
 **Núcleo**
 
@@ -5800,6 +22979,15 @@ como se fossem uma.
 **Gente daqui.** ✦ **Estalajadeira Tova Baltt**, prima da comandante; ✦ **Cervejeiro Odd Rooke**,
 irmão do escrivão, que faz a única cerveja do extremo norte.
 
+**Gente**
+
+- **Tova Baltt** *(Estalajadeira)*
+  *Aparência:* Cinquenta e cinco anos, roliça, rosto largo e afável, cabelo grisalho preso com um
+    pano florido, avental limpo e um molho de chaves na cintura que ela chacoalha ao andar.
+  *Jeito:* Mantém uma garrafa reservada há onze anos para o próximo que chegar do norte.
+  *O que faz:* Hospeda e alimenta a Vila de Fora e recebe quem termina turno.
+  *Gancho:* A garrafa continua fechada, e ela renova o lacre todo ano.
+
 **Núcleo**
 
 - **Cervejaria do Extremo** *(Ofício, Relevante)*: ✦ A única cervejaria do extremo norte, que
@@ -5845,6 +23033,16 @@ estrada.
 **Gente daqui.** ✦ **Cabo Ilva Trost**, filha da armeira, que comanda seis soldados e escreve poesia
 ruim.
 
+**Gente**
+
+- **Ilva Trost** *(Cabo)*
+  *Aparência:* Vinte e seis anos, magra, sardas, cabelo preto curto e desalinhado, casaco de
+    patrulha grande demais e um caderno de poesia escondido dentro do livro de registro.
+  *Jeito:* Escreve poesia ruim sobre cavalo e sobre neve, e nega quando perguntada.
+  *O que faz:* Comanda seis soldados e doze cavalos no meio da estrada do norte.
+  *Gancho:* Ela viu passar, à noite, um comboio que não constava em nenhuma remessa e não parou no
+    posto.
+
 **Núcleo**
 
 - **Cavalariça do Posto** *(Estábulo, Comum)*: ✦ Muda de cavalo no meio da estrada do norte, com
@@ -5868,6 +23066,661 @@ ruim.
   *Quem responde:* ✦ **Cabo Ilva Trost**, que confere a pedra na ronda mensal e nunca precisou
     acrescentar nome.
 
+#### Posto Um · *Aldeia*
+
+**Região.** Segundo dia da estrada, contando do sul
+
+**População.** ~70
+
+**Origem.** ✦ O primeiro dos três postos da estrada do norte, e o mais próximo do mundo habitado.
+
+**Economia.** ✦ Guarnição de estrada, muda de cavalo e a última feira antes do vazio.
+
+**Cultura.** ✦ Aldeia de fronteira psicológica: é aqui que quem vai para Argus percebe no que se
+meteu, e é aqui que quem volta comemora.
+
+**Arquitetura.** Torre, cavalariça, armazém e uma taverna desproporcionalmente grande.
+
+**Relação com o reino.** ✦ É a porta de entrada do reino e o ponto onde as remessas dos eixos são
+conferidas.
+
+**Gente daqui.** ✦ **Sargento Rana Rooke**, prima do escrivão, que confere remessa e cobra atraso
+por escrito.
+
+**Gente**
+
+- **Rana Rooke** *(Sargento)*
+  *Aparência:* Quarenta e um anos, compacta, cabelo castanho preso sob boina, cicatriz de queimadura
+    no dorso da mão direita, casaco de patrulha e um apito de bronze no peito.
+  *Jeito:* Conta as fitas amarradas no Bosque Último uma vez por mês, o que dá o número exato de
+    gente no norte.
+  *O que faz:* Confere as remessas dos reinos e organiza o que sobra em feira.
+  *Gancho:* Há dezessete fitas antigas que nunca foram desamarradas, e ela sabe de cor de quem são.
+
+**Núcleo**
+
+- **Última Feira** *(Mercado, Relevante)*: ✦ A última feira antes do vazio, montada duas vezes por
+  mês quando as remessas dos eixos chegam. Vende-se tudo que não vai existir mais para o norte:
+  fruta, doce, tecido colorido, bebida boa.
+  *Quem responde:* ✦ **Sargento Rana Rooke**, prima do escrivão, que confere a remessa e organiza o
+    que sobra em feira.
+  *Oferta:* Preços de capital, num lugar onde ninguém pechincha porque não há segunda opção.
+- **Taverna Grande Demais** *(Taverna, Comum)*: ✦ Uma taverna com capacidade para duzentas pessoas
+  numa aldeia de setenta. Foi construída assim de propósito: é aqui que os turnos de três meses se
+  despedem na ida e comemoram na volta, e nas duas ocasiões cabe todo mundo.
+  *Quem responde:* ✦ **Taverneira Vilda Vek**, prima do sargento-recrutador, que serve de graça a
+    quem está voltando do turno.
+  *Oferta:* Caneca 2 pp; refeição 4 pp; a primeira rodada de quem volta, por conta da casa.
+
+**Arredores**
+
+- **Bosque Último** *(Floresta, Relevante)*: ✦ A última mancha de árvores da estrada do norte.
+  Depois dela não há mais nada de pé por cinco dias. Quem vai para Argus para aqui, olha para trás e
+  segue, e há um costume de amarrar uma fita num galho na ida e desamarrá-la na volta.
+  *Distância:* Vinte minutos ao norte
+  *Quem responde:* ✦ **Rana Rooke**, que conta as fitas amarradas uma vez por mês, o que dá o número
+    exato de gente no norte.
+  *Segredo:* ✦ Há dezessete fitas antigas que nunca foram desamarradas, e ela sabe de cor de quem
+    são.
+
+#### Posto Três · *Aldeia*
+
+**Região.** Sexto dia da estrada, a um dia da fortaleza
+
+**População.** ~45
+
+**Origem.** ✦ O último posto antes de Argus, e o mais isolado dos três.
+
+**Economia.** ✦ Guarnição, sinalização e o abrigo de quem não alcançou o portão antes do escuro.
+
+**Cultura.** ✦ Quarenta e cinco pessoas na parte mais solitária da estrada, que desenvolveram um
+sistema de sinais com fogo para conversar com a fortaleza à noite.
+
+**Arquitetura.** Torre única com fogueira permanente no topo e três casas em volta.
+
+**Relação com o reino.** ✦ É o elo final: se Posto Três cair em silêncio, Argus sabe em uma noite.
+
+**Gente daqui.** ✦ **Cabo Fogo**, apelido de um homem cujo nome ninguém usa, que mantém a fogueira
+de sinal acesa há dezenove anos.
+
+**Gente**
+
+- **Cabo Fogo** *(Sinaleiro)*
+  *Aparência:* Idade indeterminada, entre quarenta e sessenta; rosto marcado de fumaça, sobrancelhas
+    queimadas e nunca inteiramente crescidas, casaco preto de fuligem e as mãos cobertas de pequenas
+    queimaduras antigas.
+  *Jeito:* Mantém a fogueira acesa há dezenove anos sem falhar uma noite e não aceita rendição.
+  *O que faz:* Envia os sinais de fogo que conectam o posto final à fortaleza.
+  *Gancho:* A décima segunda mensagem, que significa *não venham*, nunca foi enviada, e o código
+    existe porque alguém achou que existiria motivo.
+
+**Núcleo**
+
+- **Fogueira de Sinal** *(Posto de guarda, Importante)*: ✦ Uma fogueira permanente no topo da torre,
+  visível de Argus em noite limpa. O sistema de sinais tem doze mensagens combinadas, feitas
+  cobrindo e descobrindo o fogo, e a décima segunda significa *não venham*.
+  *Quem responde:* ✦ **Cabo Fogo**, apelido de um homem cujo nome ninguém usa, que mantém o fogo
+    aceso há dezenove anos sem falhar uma noite.
+  *Gancho:* A décima segunda mensagem nunca foi enviada. O código existe porque alguém, há muito
+    tempo, achou que existiria motivo. ✦
+- **Torre Solitária** *(Fortificação, Comum)*: ✦ Uma torre e três casas, e mais nada em um dia de
+  caminhada em qualquer direção. As paredes internas estão cobertas de nomes e datas riscados por
+  gerações de guarnição, e ninguém apaga.
+  *Quem responde:* ✦ **Cabo Fogo**, que acrescenta o nome de cada um que passa, com a data, na
+    parede da escada.
+
+**Arredores**
+
+- **Campo sem Nada** *(Local natural, Comum)*: ✦ Descampado gelado sem árvore, sem pedra grande e
+  sem acidente de terreno até onde a vista alcança. Não é perigoso, é vazio, e o efeito disso sobre
+  quem passa meses ali é a razão de o turno da guarnição ser de três meses e não de seis.
+  *Distância:* Em todas as direções, indefinidamente
+  *Quem responde:* ✦ **Cabo Fogo**, que anda por ele todo dia, sempre no mesmo trajeto, e voltou de
+    todos eles.
+
+#### Pátio de Armas · *Distrito*
+
+**Região.** Interior da fortaleza, nível térreo
+
+**População.** ~400
+
+**Origem.** ✦ O pátio central da fortaleza, onde os turnos formam e treinam.
+
+**Economia.** Instrução, formatura e a distribuição de posto.
+
+**Cultura.** Onde os contratados de três meses aprendem a formar, marchar e montar guarda.
+
+**Arquitetura.** Um pátio retangular de pedra cercado de arcadas cobertas, com armeiros embutidos
+nas paredes e nenhuma decoração de reino nenhum.
+
+**Relação com o reino.** É o coração operacional da fortaleza.
+
+**Gente daqui.** **Comandante Yrsa Baltt**, que herdou o posto e a pergunta.
+
+**Gente**
+
+- **Yrsa Baltt** *(Comandante)*
+  *Aparência:* Cinquenta e três anos, alta e rígida, cabelo grisalho cortado curto, uma cicatriz
+    vertical na bochecha esquerda, casaco militar sem insígnia de reino e botas que ela mesma
+    engraxa toda noite.
+  *Jeito:* Entra no sorteio de turno da Torre Norte como qualquer soldado, e faz questão.
+  *O que faz:* Comanda a fortaleza e proíbe expedição de reconhecimento além da muralha desde que
+    assumiu.
+  *Gancho:* Ela proibiu o reconhecimento no primeiro mês de comando, e nunca explicou o que a fez
+    tomar essa decisão.
+
+**Núcleo**
+
+- **Pátio de Instrução** *(Local de treino, Relevante)*: ✦ Onde os turnos de três meses aprendem a
+  formar, marchar e montar guarda. Serve de campo de festa duas vezes por ano e já sediou casamento.
+  *Quem responde:* **Yrsa Baltt**, comandante.
+
+#### Muralha Oeste · *Distrito*
+
+**Região.** Trecho oeste da muralha e casario interno
+
+**População.** ~350
+
+**Origem.** ✦ Trecho de muralha com alojamento embutido na própria estrutura.
+
+**Economia.** Guarda, manutenção de parapeito e a vigia do flanco.
+
+**Cultura.** Soldados que moram dentro da parede que guardam.
+
+**Arquitetura.** Casario interno colado à face oeste da muralha, com moradias de guarnição em dois
+níveis e escadas de acesso ao parapeito a cada trinta passos.
+
+**Relação com o reino.** Cobre o flanco que a Torre Norte não alcança.
+
+**Gente daqui.** ✦ **Sargento Kass Baltt**, o intendente, prima da comandante.
+
+**Gente**
+
+- **Kass Baltt** *(Intendente)*
+  *Aparência:* Quarenta e sete anos, atarracada, cabelo castanho preso em coque baixo, óculos de
+    leitura pendurados no pescoço, casaco de intendência com bolsos costurados e um lápis atrás da
+    orelha.
+  *Jeito:* Manda cobrança por escrito e não perdoa atraso, nem de reino.
+  *O que faz:* Administra o Depósito do Eixo e cobra as remessas atrasadas dos reinos.
+  *Gancho:* Um dos reinos do eixo está três remessas atrasado e a fortaleza tem provisão para dois
+    meses.
+
+**Núcleo**
+
+- **Alojamentos de Parede** *(Bairro, Comum)*: ✦ Alojamentos embutidos na espessura da muralha,
+  frios no inverno e frescos no verão, onde mora a guarda do flanco.
+  *Quem responde:* ✦ **Kass Baltt**, intendente.
+
+#### Torre Leste · *Posto*
+
+**Região.** Extremidade leste da muralha
+
+**População.** ~90
+
+**Origem.** ✦ Torre de guarda do flanco leste, guarnecida em turnos de doze horas.
+
+**Economia.** Vigia, sinal e o registro de turno.
+
+**Cultura.** Noventa pessoas que cumprem a Ronda do Muro quatro vezes por turno, sempre no mesmo
+sentido.
+
+**Arquitetura.** Uma torre quadrada de pedra na ponta da muralha, com plataforma de sinal, sala de
+turno aquecida e um livro de registro acorrentado.
+
+**Relação com o reino.** Fecha o cerco de observação da fortaleza.
+
+**Gente daqui.** ✦ **Cabo Halden Rooke, o Moço**, sobrinho do escrivão.
+
+**Gente**
+
+- **Halden Rooke, o Moço** *(Cabo de vigia)*
+  *Aparência:* Vinte e três anos, magro e de olhar inquieto, cabelo ruivo cortado rente, casaco
+    largo herdado do tio e um caderno de registro que ele carrega sem ser obrigado.
+  *Jeito:* Anota o que vê mesmo quando não vê nada, e escreve *nada* com capricho.
+  *O que faz:* Comanda o turno da torre leste e mantém o registro de vigília do flanco.
+  *Gancho:* Ele escreveu uma entrada que não diz *nada* neste inverno, e o tio ainda não a copiou
+    para o arquivo separado.
+
+**Núcleo**
+
+- **Torre do Flanco** *(Posto de guarda, Relevante)*: ✦ Torre de vigia do flanco leste, com registro
+  próprio de turno e ligação por bandeira com a Torre Norte.
+  *Quem responde:* ✦ **Halden Rooke, o Moço**, cabo.
+  *Segredo:* ✦ Há uma entrada deste inverno que não diz *nada*, e ainda não foi copiada para o
+    arquivo separado.
+
+#### Depósito Grande · *Distrito*
+
+**Região.** Pátio de trás, colado à muralha
+
+**População.** ~200
+
+**Origem.** ✦ Bairro em torno do armazém que recebe as remessas dos reinos.
+
+**Economia.** Armazenagem, distribuição de ração e o controle de estoque.
+
+**Cultura.** Duzentas pessoas que sabem exatamente quantos dias de comida restam, sempre.
+
+**Arquitetura.** Galpões abobadados de pedra no pátio de trás, com portas de ferro, e uma cervejaria
+de guarnição ocupando o galpão do fundo.
+
+**Relação com o reino.** Argus come do que os outros reinos mandam, e é aqui que isso chega.
+
+**Gente daqui.** ✦ **Almoxarife Odd Rooke**, o cervejeiro, irmão do escrivão.
+
+**Gente**
+
+- **Odd Rooke** *(Cervejeiro e almoxarife)*
+  *Aparência:* Cinquenta anos, barrigudo, rosto vermelho, barba ruiva grisalha manchada de espuma,
+    avental de couro sobre casaco de lã e um caneco de estanho preso ao cinto por um gancho.
+  *Jeito:* Discute com o irmão sobre as quarenta e uma entradas e nunca chegam a lugar nenhum.
+  *O que faz:* Administra o depósito e faz a única cerveja do extremo norte.
+  *Gancho:* Ele calcula que a provisão dura dois meses e não comunicou isso à comandante em termos
+    claros.
+
+#### Estrada Baixa · *Aldeia*
+
+**Região.** Primeiro dia da estrada, ainda com vegetação
+
+**População.** ~120
+
+**Origem.** ✦ Aldeia no trecho onde ainda há árvore, antes do descampado.
+
+**Economia.** Lenha, carvão e o abastecimento dos comboios que sobem.
+
+**Cultura.** Cento e vinte pessoas que são as últimas a viver entre árvores no rumo norte.
+
+**Arquitetura.** Casas de madeira sobre base de pedra ao longo da estrada, com pilhas de lenha
+maiores que elas e uma taverna de esquina na curva.
+
+**Relação com o reino.** Fornece a lenha que aquece a fortaleza.
+
+**Gente daqui.** ✦ **Lenhadora Vilda Vek**, prima do sargento-recrutador.
+
+**Gente**
+
+- **Vilda Vek** *(Lenhadora e taverneira)*
+  *Aparência:* Quarenta e cinco anos, ombros largos, cabelo louro escuro trançado, machado curto no
+    cinto, avental de taverna sobre roupa de mato e um riso que se ouve de longe.
+  *Jeito:* Serve de graça a quem está voltando do turno, sempre.
+  *O que faz:* Corta a lenha do reino e toca a taverna grande demais de Posto Um.
+  *Gancho:* Ela nota que a mata está subindo: árvore nova cresceu duas léguas mais ao norte do que
+    crescia há dez anos.
+
+**Arredores**
+
+- **Mata do Rumo Norte** *(Floresta, Relevante)*: ✦ A última mata de porte da estrada, de onde sai a
+  lenha da fortaleza.
+  *Distância:* Quinze minutos da aldeia
+  *Quem responde:* ✦ **Vilda Vek**, lenhadora.
+  *Gancho:* Árvore nova cresceu duas léguas mais ao norte do que crescia há dez anos. ✦
+
+#### Ferro Frio · *Aldeia*
+
+**Região.** Sob a rampa da muralha
+
+**População.** ~110
+
+**Origem.** ✦ Aldeia dos armeiros que consertam o aço que o inverno estraga.
+
+**Economia.** Conserto de arma, têmpera adaptada ao frio e a forja de reposição.
+
+**Cultura.** Gente que aprendeu a temperar de um jeito que Von Born chama de herético e copia em
+silêncio.
+
+**Arquitetura.** Forjas de pedra com chaminés curtas, pátio de têmpera a céu aberto e um paiol de
+arma pronta com porta dupla de ferro.
+
+**Relação com o reino.** Mantém a guarnição armada.
+
+**Gente daqui.** **Armeira Dagny Trost**, que já recusou emprego de três casas Von Born.
+
+**Gente**
+
+- **Dagny Trost** *(Armeira)*
+  *Aparência:* Quarenta e nove anos, baixa e muito forte, cabelo preto com mecha branca preso em nó,
+    avental de couro queimado, mãos com cicatriz de fagulha e óculos de proteção de vidro de Salar.
+  *Jeito:* Recusa emprego melhor e não explica, o que já foi confundido com orgulho e é outra coisa.
+  *O que faz:* Conserta e tempera o aço da guarnição, que fica quebradiço no frio extremo.
+  *Gancho:* Ela recusou três ofertas de Von Born e a quarta veio de alguém que não é de Von Born.
+
+**Núcleo**
+
+- **Forja do Frio** *(Ferraria, Relevante)*: ✦ Onde o aço da guarnição é temperado num método
+  adaptado ao frio extremo, que Von Born chama de herético e copia em silêncio.
+  *Quem responde:* **Dagny Trost**, armeira.
+  *Segredo:* ✦ A quarta oferta de emprego que ela recusou não veio de Von Born.
+
+#### Lavanderia · *Aldeia*
+
+**Região.** Junto ao córrego de degelo, abaixo da vila
+
+**População.** ~150
+
+**Origem.** ✦ Aldeia formada em torno dos tanques de lavagem da guarnição.
+
+**Economia.** Lavanderia, sabão e o conserto de uniforme.
+
+**Cultura.** Cento e cinquenta pessoas que sabem quem está de castigo pela quantidade de uniforme
+sujo.
+
+**Arquitetura.** Tanques de pedra em degraus alimentados por degelo, com telheiros de secagem e
+casas de lavadeira construídas em volta dos tanques.
+
+**Relação com o reino.** Lava a roupa de mil e quatrocentas pessoas.
+
+**Gente daqui.** **Lavadeira-mor Sunna Vek**, prima do sargento-recrutador.
+
+**Gente**
+
+- **Sunna Vek** *(Lavadeira-mor)*
+  *Aparência:* Quarenta e três anos, braços vermelhos até o cotovelo de água quente, cabelo preso
+    sob touca encharcada, saia arregaçada e tamancos de madeira que ecoam no piso de pedra.
+  *Jeito:* Organiza as duzentas lavadeiras por bairro de origem da roupa, e sabe tudo por isso.
+  *O que faz:* Lava e conserta o uniforme da guarnição inteira.
+  *Gancho:* Chegaram três uniformes com sangue e sem registro de incidente, e ela lavou os três sem
+    perguntar.
+
+**Núcleo**
+
+- **Tanques de Lavagem** *(Estabelecimento, Comum)*: ✦ Nove tanques cobertos e duzentas lavadeiras,
+  que lavam o uniforme de mil e quatrocentas pessoas com sabão feito na própria aldeia.
+  *Quem responde:* **Sunna Vek**, lavadeira-mor.
+  *Segredo:* ✦ Chegaram três uniformes com sangue e sem registro de incidente.
+
+#### Cavalariça Alta · *Aldeia*
+
+**Região.** Junto ao portão, lado interno
+
+**População.** ~130
+
+**Origem.** ✦ Aldeia dos cavalariços da fortaleza e da estrada.
+
+**Economia.** Criação, ferradura e o transporte de mensagem.
+
+**Cultura.** Gente que cuida do único meio de comunicação rápida do norte.
+
+**Arquitetura.** Cavalariças compridas de pedra com feno no sótão, picadeiro coberto ao lado e
+alojamento de recruta em cima das baias.
+
+**Relação com o reino.** Sem os cavalos daqui, a notícia leva o dobro do tempo.
+
+**Gente daqui.** ✦ **Cavalariço Molm Vek**, o sargento-recrutador.
+
+**Gente**
+
+- **Molm Vek** *(Sargento-recrutador)*
+  *Aparência:* Cinquenta e um anos, corpulento, careca com uma coroa de cabelo grisalho, bigode
+    espesso, casaco de recrutamento surrado e uma bengala de junco que ele usa para apontar, não
+    para andar.
+  *Jeito:* Aceita quase todo mundo e avisa por quê antes de aceitar.
+  *O que faz:* Recruta os turnos de três meses, instrui e oficia os casamentos por falta de quem
+    mais o faça.
+  *Gancho:* O número de voluntários caiu pela metade nas últimas duas temporadas e ele não sabe
+    explicar.
+
+**Núcleo**
+
+- **Baias do Portão** *(Estábulo, Relevante)*: ✦ Onde ficam os cavalos de mensagem, criados de
+  Cavalo Solto, em Lantbruk, e treinados para o frio extremo.
+  *Quem responde:* ✦ **Molm Vek**, sargento-recrutador.
+  *Gancho:* O número de voluntários caiu pela metade em duas temporadas. ✦
+
+#### Bosque Último · *Aldeia*
+
+**Região.** Última mancha de árvores da estrada
+
+**População.** ~80
+
+**Origem.** ✦ Aldeia na última mancha de mata do rumo norte.
+
+**Economia.** Lenha, resina e a guarda do costume das fitas.
+
+**Cultura.** Oitenta pessoas que veem todo mundo amarrar fita na ida e contar as que sobraram na
+volta.
+
+**Arquitetura.** Casas de madeira na borda do bosque, com fitas amarradas nas árvores de divisa e
+nenhuma construção dentro da mata.
+
+**Relação com o reino.** É o marco psicológico do reino.
+
+**Gente daqui.** ✦ **Guarda-fitas Rana Rooke**, o sargento de Posto Um.
+
+**Gente**
+
+- **Berta Vek** *(Guarda-fitas)*
+  *Aparência:* Trinta e oito anos, alta e ossuda, cabelo louro esbranquiçado preso sob capuz, luvas
+    de lã com os dedos gastos e um cesto de fitas de cores diferentes que ela carrega no braço.
+  *Jeito:* Entrega a fita e diz o nome da pessoa em voz alta ao amarrar.
+  *O que faz:* Guarda o costume das fitas e conta as amarradas uma vez por mês.
+  *Gancho:* Dezessete fitas antigas nunca foram desamarradas, e uma delas é de alguém que ela viu
+    voltar.
+
+**Núcleo**
+
+- **Árvore das Fitas** *(Marco, Especial)*: ✦ A árvore onde quem vai para o norte amarra uma fita, e
+  onde a desamarra na volta. As fitas amarradas dão o número exato de gente no norte.
+  *Quem responde:* ✦ **Berta Vek**, guarda-fitas.
+  *Segredo:* ✦ Dezessete fitas antigas nunca foram desamarradas, e uma delas é de alguém que foi
+    visto voltando.
+
+#### Cova Norte · *Aldeia*
+
+**Região.** Encosta atrás da fortaleza
+
+**População.** ~50
+
+**Origem.** ✦ Aldeia junto ao cemitério da guarnição.
+
+**Economia.** Sepultamento, lápide e o registro de morte em serviço.
+
+**Cultura.** Cinquenta pessoas que enterram soldados de dezoito reinos e mandam aviso a todos eles.
+
+**Arquitetura.** Um campo de sepulturas alinhadas com placas iguais, e uma casa de escrivão-coveiro
+na entrada, com livro de registro em nicho de pedra.
+
+**Relação com o reino.** Cuida dos que morrem em serviço no fim do mundo.
+
+**Gente daqui.** ✦ **Coveiro Halden Rooke**, o escrivão de vigília.
+
+**Gente**
+
+- **Halden Rooke** *(Escrivão de vigília e coveiro)*
+  *Aparência:* Cinquenta e sete anos, magro, óculos de aro fino, cabelo ruivo desbotado, capote
+    preto com tinteiro preso ao cinto e dedos manchados de tinta e de terra.
+  *Jeito:* Copia à mão as quarenta e uma entradas anômalas e guarda as cópias em separado, por ordem
+    antiga.
+  *O que faz:* Registra a vigília e sepulta os mortos em serviço, mandando aviso ao reino de origem.
+  *Gancho:* Duas das quarenta e uma entradas descrevem a mesma coisa, com cento e doze anos de
+    diferença, e a próxima cairia por volta de agora.
+
+**Núcleo**
+
+- **Cemitério da Guarnição** *(Cemitério, Relevante)*: ✦ Onde são sepultados os que morrem em
+  serviço, com aviso mandado ao reino de origem. São cento e noventa sepulturas em trezentos anos.
+  *Quem responde:* ✦ **Halden Rooke**, escrivão e coveiro.
+
+#### Muro Norte · *Distrito*
+
+**Região.** Trecho da muralha voltado ao descampado
+
+**População.** ~300
+
+**Origem.** ✦ O trecho que dá nome ao reino, guarnecido vinte e quatro horas.
+
+**Economia.** Vigia permanente, registro e a manutenção do parapeito.
+
+**Cultura.** Dois vigias por turno que não podem se falar, para que cada relato seja independente.
+
+**Arquitetura.** Trecho de muralha com casario interno mais estreito, moradias de vigia sobre o
+próprio parapeito e escadas em caracol embutidas na pedra.
+
+**Relação com o reino.** É a razão de a fortaleza existir.
+
+**Gente daqui.** ✦ **Turno rotativo sorteado**, sem exceção de posto.
+
+**Gente**
+
+- **Sigrid Baltt** *(Vigia da Torre Norte)*
+  *Aparência:* Trinta e dois anos, alta, cabelo castanho trançado sob capacete forrado, olhos
+    cinzentos, casaco duplo de patrulha e um cachecol que cobre a boca, o que ajuda no silêncio
+    obrigatório.
+  *Jeito:* Cumpre o turno sem falar com o parceiro, como manda a regra, e escreve o relato sozinha.
+  *O que faz:* Serve na Torre Norte, no turno sorteado que ninguém pede e todos cumprem.
+  *Gancho:* O relato dela e o do parceiro coincidiram numa noite deste inverno, e coincidir é
+    exatamente o que a regra existe para evitar.
+
+#### Ermida da Vigília · *Santuário*
+
+**Região.** Capela interna da fortaleza
+
+**População.** ~30
+
+**Origem.** ✦ Capela dedicada a Lecas e a Örm, para a ordem e para os que ficam.
+
+**Economia.** Culto, juramento de turno e a guarda do memorial.
+
+**Cultura.** Trinta irmãos que tomam o juramento de cada contratado e velam os que morrem.
+
+**Arquitetura.** Capela interna de pedra nua, com bancos corridos, um memorial de placas ocupando a
+parede do fundo e nenhum símbolo de reino nenhum.
+
+**Relação com o reino.** Dá sentido moral a um serviço que ninguém sabe explicar.
+
+**Gente daqui.** ✦ **Irmã-mor Yrsa Baltt**, a comandante, que acumula os dois postos.
+
+**Gente**
+
+- **Tova Rooke** *(Sacerdotisa)*
+  *Aparência:* Sessenta e quatro anos, pequena e encurvada, hábito cinza sobre lã, cabelo branco
+    curto, mãos com artrite e um livro de juramentos que ela apoia no peito ao caminhar.
+  *Jeito:* Toma o juramento de cada contratado pelo nome completo, e decora todos.
+  *O que faz:* Recebe o juramento dos turnos e vela os mortos da guarnição.
+  *Gancho:* Ela guarda os juramentos de todos que serviram em quarenta anos, e há nomes repetidos
+    que não deveriam se repetir.
+
+**Núcleo**
+
+- **Capela do Juramento** *(Templo, Relevante)*: ✦ Capela de Lecas e Örm onde cada contratado jura
+  pelo nome completo antes de assumir turno, e onde os mortos da guarnição são velados.
+  *Quem responde:* ✦ **Tova Rooke**, sacerdotisa.
+  *Segredo:* ✦ O livro de juramentos de quarenta anos tem nomes repetidos que não deveriam se
+    repetir.
+
+#### Rocha Cega · *Aldeia*
+
+**Região.** Afloramento a oeste da fortaleza
+
+**População.** ~80
+
+**Origem.** ✦ Aldeia junto à pedreira que forneceu a pedra da muralha.
+
+**Economia.** Cantaria de reposição, brita e o conserto de parapeito.
+
+**Cultura.** Oitenta pessoas que cortam a pedra que repõe a muralha que elas mesmas ajudaram a
+erguer.
+
+**Arquitetura.** Um afloramento com frente de cantaria aberta, galpões de brita e casas de canteiro
+construídas com a pedra rejeitada.
+
+**Relação com o reino.** Mantém a muralha de pé.
+
+**Gente daqui.** ✦ **Mestra canteira Bera Trost**, prima da armeira.
+
+**Gente**
+
+- **Bera Trost** *(Mestra canteira)*
+  *Aparência:* Quarenta e quatro anos, larga de ombros, pó de pedra permanente nas sobrancelhas,
+    cabelo preto trançado sob boina de lã, luvas rasgadas nas pontas e um cinzel que ela guarda no
+    cinto como se fosse arma.
+  *Jeito:* Bate na pedra e escuta antes de cortar, hábito que ela diz ter aprendido com um anão.
+  *O que faz:* Corta a pedra que repõe os trechos gastos da muralha, todo verão.
+  *Gancho:* Ela achou, na pedreira, um bloco já cortado por mão humana numa camada que nunca foi
+    trabalhada.
+
+**Arredores**
+
+- **Pedreira da Muralha** *(Pedreira, Relevante)*: ✦ De onde saiu a pedra da muralha e de onde sai a
+  reposição. As frentes antigas mostram três séculos de técnica de corte empilhadas.
+  *Distância:* Dez minutos da aldeia
+  *Quem responde:* ✦ **Bera Trost**, mestra canteira.
+  *Segredo:* ✦ Um bloco já cortado por mão humana apareceu numa camada nunca trabalhada.
+
+#### Neve Suja · *Aldeia*
+
+**Região.** Depressão ao sul da fortaleza
+
+**População.** ~60
+
+**Origem.** ✦ Aldeia no ponto onde a neve derretida da fortaleza escorre e se acumula.
+
+**Economia.** Água de degelo, criação de porco e o descarte da guarnição.
+
+**Cultura.** Sessenta pessoas que vivem do que a fortaleza joga fora e não acham isso humilhante.
+
+**Arquitetura.** Casas baixas de pedra na depressão para onde escorre o degelo da fortaleza, com
+chiqueiros e valas de descarte a jusante.
+
+**Relação com o reino.** Fecha o ciclo de resíduo de mil e quatrocentas pessoas.
+
+**Gente daqui.** ✦ **Aguadeira Sunna Rooke**, prima do escrivão.
+
+**Gente**
+
+- **Sunna Rooke** *(Aguadeira)*
+  *Aparência:* Trinta e sete anos, magra e rápida, cabelo louro sujo preso num nó, casaco de lã
+    encardido, botas até o joelho e um balde de couro que ela carrega no ombro.
+  *Jeito:* Filtra a água de degelo três vezes e prova antes de entregar.
+  *O que faz:* Recolhe e filtra a água de degelo que a fortaleza usa fora do inverno.
+  *Gancho:* A água escorreu turva por três semanas neste inverno e ninguém acima soube explicar.
+
+**Núcleo**
+
+- **Poças de Degelo** *(Recurso, Comum)*: ✦ Onde a neve derretida da fortaleza se acumula e é
+  filtrada para uso. É o único abastecimento fora do inverno.
+  *Quem responde:* ✦ **Sunna Rooke**, aguadeira.
+  *Gancho:* A água escorreu turva por três semanas neste inverno. ✦
+
+#### Vigia Velha · *Ruína habitada*
+
+**Região.** Torre antiga a leste, anterior à fortaleza
+
+**População.** ~40
+
+**Origem.** ✦ Torre de vigia anterior à fortaleza, ocupada por famílias que preferem morar fora dos
+muros.
+
+**Economia.** Vigia informal, criação de cabra e o conserto de arreio.
+
+**Cultura.** Quarenta pessoas morando numa torre que já estava lá quando a fortaleza foi erguida.
+
+**Arquitetura.** Uma torre anterior à fortaleza, meio arruinada, com casas de pedra encaixadas na
+base e currais de cabra dentro do antigo pátio.
+
+**Relação com o reino.** Ninguém sabe quem construiu a torre, e a fortaleza foi erguida a partir
+dela.
+
+**Gente daqui.** ✦ **Anciã Tova Vek**, prima do sargento-recrutador.
+
+**Gente**
+
+- **Tova Vek** *(Anciã)*
+  *Aparência:* Setenta e um anos, encurvada, rosto enrugado e endurecido de vento, cabelo branco sob
+    touca dupla, casaco de pele remendado e uma bengala de osso de rena.
+  *Jeito:* Diz que a torre é mais velha que Argus e que os documentos estão errados.
+  *O que faz:* Lidera as quarenta pessoas que vivem na torre antiga, fora dos muros.
+  *Gancho:* A pedra da base da torre é encaixada sem argamassa, e não corresponde à técnica de
+    nenhuma construção do continente.
+
+**Núcleo**
+
+- **A Torre Anterior** *(Ruína, Especial)*: ✦ Uma torre de vigia que já estava de pé quando a
+  fortaleza foi erguida, e a partir da qual a muralha foi traçada. Nenhum documento de fundação a
+  menciona.
+  *Quem responde:* ✦ **Tova Vek**, anciã.
+  *Segredo:* ✦ A base é de pedra encaixada sem argamassa, na mesma técnica das paredes de Osso
+    Branco, da estrutura submersa de Thalassa e da pedra cortada do sexto nível de Edimos.
+
 #### Estradas e rotas
 
 - **Estrada do Norte** *(Estrada militar)*: ✦ A estrada que a fortaleza existe para guardar. Sete
@@ -5881,6 +23734,16 @@ ruim.
   continente, e há degraus gastos em côncavo por causa dele.
   *Liga:* A Torre Norte às demais torres, ao longo da muralha
   *Perigo:* Nenhum registrado em trezentos anos, e é justamente isso que ninguém consegue explicar.
+- **Trecho Sul da Estrada** *(Estrada militar)*: ✦ Os dois primeiros dias da estrada do norte, ainda
+  com vegetação e alguma vida. É o trecho mais movimentado, e onde as remessas dos reinos são
+  conferidas antes de seguir para o vazio.
+  *Liga:* Os reinos do eixo a Posto Um
+  *Perigo:* Baixo.
+- **Trecho Norte da Estrada** *(Estrada militar)*: ✦ Os últimos três dias, sem árvore, sem água
+  corrente e sem nada além dos postos. É onde as caravanas sumiam, duas gerações atrás, e onde
+  ninguém viaja sozinho por escolha.
+  *Liga:* Posto Dois a Posto Três e a Argus
+  *Perigo:* Moderado, e sobretudo psicológico: quem faz esse trecho pela primeira vez chega calado.
 
 **Ganchos em aberto**
 
@@ -5930,6 +23793,18 @@ Feira.
 **Gente daqui.** **Amaro Quintz**, reitor; **Pia Adem**, mestra de sessão; **Khrogan**, quando está
 na cidade.
 
+**Gente**
+
+- **Khrogan** *(Taverneiro, quando está na cidade)*
+  *Aparência:* ✦ Bárbaro de tronco enorme e barba emaranhada, cabelo preso com tiras de couro,
+    cicatrizes antigas nos braços que ele não explica e um avental de taverna visivelmente pequeno
+    demais para ele.
+  *Jeito:* Fica atrás do balcão como quem fica em posto de vigia.
+  *O que faz:* Um dos seis protagonistas da Saga das Duplicatas; depois da batalha ficou desolado
+    com o caos que provocou e administra hoje a própria taverna em Lasthope.
+  *Gancho:* ✦ O que ele bebia atrás do balcão veio das rotas de alquimia, e quem o serviu não era da
+    casa.
+
 **Núcleo**
 
 - **Templo de Desty** *(Templo, Importante)*: O templo da deusa do destino na capital. ✦ Quem chegou
@@ -5956,8 +23831,8 @@ na cidade.
   *Quem responde:* **Khrogan**, quando está na cidade.
   *Oferta:* Cerveja 2 pp; carne na brasa 6 pp; cama nos fundos 5 pp; a mesa do canto, sempre vaga,
     sem explicação.
-- **Grande Templo de Wisz** *(Templo)*: O maior de Aedros. Conselheiros, generais e juízes de todo o
-  continente vêm consultá-lo antes de decidir. ✦
+- **Grande Templo de Wisz** *(Templo, Especial)*: O maior de Aedros. Conselheiros, generais e juízes
+  de todo o continente vêm consultá-lo antes de decidir. ✦
   *Quem responde:* ✦ **Sumo estrategista Belisa Corvo**, que atende conselheiros, generais e juízes
     por hora marcada e cobra por consulta, não por resposta.
 - **Cruzamento das Seis Estradas** *(Marco, Importante)*: ✦ A cidade nasceu aqui porque as estradas
@@ -6075,6 +23950,18 @@ termina aqui.
 **Gente daqui.** ✦ **Mestra de oficina Vera Bram**, prima do mestre de feira, que conserta eixo de
 carroça melhor que ninguém no continente.
 
+**Gente**
+
+- **Vera Bram** *(Mestra de oficina)*
+  *Aparência:* Quarenta e cinco anos, mãos permanentemente pretas de graxa, cabelo castanho preso
+    com um arame, macacão de couro e um óculos de solda pendurado no pescoço.
+  *Jeito:* Conserta eixo de carroça melhor que ninguém no continente e cobra o preço justo, o que
+    irrita concorrente.
+  *O que faz:* Administra o pátio de descarga e as oficinas que consertam o que quebra nas seis
+    estradas.
+  *Gancho:* Ela recebeu para consertar carroças de bitola larga que não são de nenhum reino que ela
+    conheça.
+
 **Núcleo**
 
 - **Pátio de Descarga** *(Armazém, Importante)*: ✦ Onde a carga pesada é tirada das carroças de
@@ -6119,6 +24006,17 @@ dias.
 
 **Gente daqui.** ✦ **Poceira-mor Dulce Solt**, prima do cavalariço, que preside a assembleia da
 água.
+
+**Gente**
+
+- **Dulce Solt** *(Poceira-mor)*
+  *Aparência:* Cinquenta e três anos, robusta, braços fortes de manivela, cabelo grisalho preso sob
+    lenço azul, avental molhado e uma vara de medir nível com marcas gastas.
+  *Jeito:* Mede o nível dos seis poços toda manhã antes do sol e anota sempre com a mesma caneta.
+  *O que faz:* Preside a assembleia da água, a única instituição que a capital nunca conseguiu
+    absorver.
+  *Gancho:* O poço número quatro baixou meio metro em dois anos e a assembleia decidiu não comunicar
+    até entender por quê.
 
 **Núcleo**
 
@@ -6167,6 +24065,17 @@ desprezo com juros.
 **Gente daqui.** ✦ **Anciã Mira Passo**, que sabe de cor os nomes das famílias que não couberam no
 acampamento em 1000 EC.
 
+**Gente**
+
+- **Mira Passo** *(Anciã)*
+  *Aparência:* Setenta e nove anos, pequena e enrugada, xale de lã de seis linhas nos ombros, cabelo
+    branco trançado em coroa, bengala de madeira lisa e olhos escuros muito vivos.
+  *Jeito:* Diz em voz alta os nomes das famílias que não couberam no acampamento, uma vez por ano,
+    para as crianças.
+  *O que faz:* Lidera a aldeia e guarda a memória oral da fundação de Lasthope.
+  *Gancho:* A lista dela tem quatro nomes a mais do que a versão que a capital conta na Casa do Ano
+    Sem Colheita.
+
 **Núcleo**
 
 - **Tear dos Órfãos** *(Ofício, Relevante)*: ✦ Tecem um cobertor de lã grossa com um padrão de seis
@@ -6192,6 +24101,630 @@ acampamento em 1000 EC.
   *Quem responde:* ✦ **Mira Passo**, que leva as crianças da aldeia uma vez por ano e diz os nomes
     em voz alta.
 
+#### Alto dos Emissários · *Vila*
+
+**Região.** Colina a leste, com vista para o Cruzamento
+
+**População.** ~900
+
+**Origem.** ✦ Cresceu onde as delegações dos reinos se hospedam quando vêm à Casa das Sete Mesas, e
+virou um bairro diplomático fora dos muros.
+
+**Economia.** ✦ Hospedagem de delegação, tradução, cópia de documento e a discrição bem paga.
+
+**Cultura.** ✦ Vila onde se fala baixo e se ouve muito. Cada casa hospeda tradicionalmente as
+delegações de um eixo, e as casas não se visitam.
+
+**Arquitetura.** Casarões separados por muro e jardim, cada um com a pedra e o telhado do reino que
+hospeda.
+
+**Relação com o reino.** ✦ É onde a política do continente acontece de verdade, antes de chegar à
+Casa das Sete Mesas.
+
+**Gente daqui.** ✦ **Anfitriã-mor Sena Adem**, prima da mestra de sessão, que sabe quem está na
+cidade antes de a cidade saber.
+
+**Gente**
+
+- **Sena Adem** *(Anfitriã-mor)*
+  *Aparência:* Quarenta e oito anos, elegante sem ostentação, cabelo preto preso em coque baixo,
+    vestido cinza-escuro de tecido bom, brincos discretos e um livro de hóspedes encadernado em
+    couro verde.
+  *Jeito:* Sabe quem está na cidade antes de a cidade saber, e nunca comenta.
+  *O que faz:* Recebe as delegações dos seis eixos e distribui as casas.
+  *Gancho:* Uma delegação chegou sem reino declarado e ela hospedou na casa vazia, sem registrar no
+    livro.
+
+**Núcleo**
+
+- **Casas de Delegação** *(Bairro, Importante)*: ✦ Seis casarões, um por eixo, cada um construído
+  com a pedra e o telhado do reino que hospeda, para que as delegações se sintam em casa. As casas
+  não se visitam, e o jardim entre elas é neutro por acordo tácito.
+  *Quem responde:* ✦ **Anfitriã-mor Sena Adem**, prima da mestra de sessão, que sabe quem está na
+    cidade antes de a cidade saber.
+  *Oferta:* Hospedagem de delegação, paga pelo reino de origem; hospedagem particular 5 po a diária,
+    mediante indicação.
+- **Sala das Traduções** *(Instituição, Relevante)*: ✦ Onde se traduz e se copia o que vai à Casa
+  das Sete Mesas. Trabalha-se em duplas de reinos rivais, de propósito: cada tradução é conferida
+  por alguém do lado contrário, e é por isso que ninguém contesta o texto final.
+  *Quem responde:* ✦ **Tradutora-mor Yalda Nem**, a mesma do Bairro das Sete Línguas, que sobe três
+    vezes por semana.
+  *Oferta:* Tradução conferida 5 po a página; cópia lacrada 2 po.
+
+**Arredores**
+
+- **Jardim Neutro** *(Local natural, Especial)*: ✦ Um jardim entre os seis casarões onde, por acordo
+  que ninguém assinou, qualquer emissário pode encontrar qualquer outro sem que isso conte como
+  reunião oficial. Metade dos acordos do continente foi combinada aqui antes de ser dita na Casa das
+  Sete Mesas.
+  *Distância:* No centro do conjunto de casarões
+  *Quem responde:* ✦ **Jardineiro Bento Adem**, marido da anfitriã, que poda, rega e é a pessoa mais
+    bem informada de Aedros sem nunca ter contado nada.
+  *Segredo:* ✦ Ele mantém um caderno de quem sentou com quem, por data. Não é chantagem: é memória,
+    e ele diz que um dia será história.
+
+#### Fim de Estrada · *Aldeia*
+
+**Região.** Sexta saída, a menos usada das seis
+
+**População.** ~300
+
+**Origem.** ✦ Formou-se na estrada que leva ao eixo do deserto, a menos movimentada das seis, e por
+isso a mais barata e a mais cheia de gente sem dinheiro.
+
+**Economia.** ✦ Hospedagem barata, carregadores por diária e o comércio de segunda mão da capital.
+
+**Cultura.** ✦ Aldeia de recém-chegados sem recurso, com uma solidariedade prática e um mercado de
+tudo usado.
+
+**Arquitetura.** Construções improvisadas com material de demolição da capital, o que dá a cada casa
+uma aparência de colcha de retalhos.
+
+**Relação com o reino.** ✦ A capital finge que não existe e contrata daqui metade da mão de obra
+pesada dela.
+
+**Gente daqui.** ✦ **Corretora de diárias Neusa Passo**, sobrinha da anciã do Passo dos Órfãos, que
+arranja trabalho para trezentas pessoas e cobra por isso.
+
+**Gente**
+
+- **Neusa Passo** *(Corretora de diárias)*
+  *Aparência:* Trinta e nove anos, magra e rápida, cabelo escuro preso com elástico, casaco
+    masculino grande demais, botas gastas e um caderno amarrado ao pulso por um cordão.
+  *Jeito:* Briga por pagamento atrasado como se fosse dela, e ganha na maioria das vezes.
+  *O que faz:* Arranja trabalho para trezentas pessoas por dia e cobra comissão do contratante, não
+    do trabalhador.
+  *Gancho:* Um contratante paga o dobro e exige que os trabalhadores não digam onde trabalharam.
+
+**Núcleo**
+
+- **Mercado de Segunda Mão** *(Mercado, Relevante)*: ✦ Tudo que a capital descarta é vendido aqui:
+  roupa, ferramenta, panela, botas com meia vida. É o mercado mais movimentado de Lasthope em número
+  de pessoas e o menor em dinheiro, e é onde um aventureiro sem recurso se equipa.
+  *Quem responde:* ✦ **Corretora de diárias Neusa Passo**, sobrinha da anciã do Passo dos Órfãos,
+    que também administra o mercado.
+  *Oferta:* Equipamento comum usado, um terço do preço; conserto barato; fiado, para quem ela
+    conhecer.
+- **Pátio das Diárias** *(Instituição, Importante)*: ✦ Onde a mão de obra pesada da capital é
+  contratada por dia, a partir das quatro da manhã. Trezentas pessoas em pé, um capataz gritando
+  função e Neusa anotando quem foi para onde, o que é a única garantia de que alguém vai ser pago.
+  *Quem responde:* ✦ **Neusa Passo**, que cobra uma comissão pequena e briga por pagamento atrasado
+    como se fosse dela.
+  *Oferta:* Diária de carregador 8 pp; de obra 1 po; comissão de 5%, cobrada do contratante.
+- **Casario de Retalhos** *(Bairro, Comum)*: ✦ Casas construídas com material de demolição da
+  capital, cada uma um mosaico de pedra clara, tijolo, madeira e telha de origens diferentes. É feio
+  de perto, impressionante de longe e mais confortável do que a capital admite.
+  *Quem responde:* ✦ **Pedreiro Val Passo**, irmão da corretora, que levanta casa nova em uma semana
+    com o que chegar.
+
+#### Praça do Cruzamento · *Distrito*
+
+**Região.** Centro exato da cidade
+
+**População.** ~4.000
+
+**Origem.** ✦ O quarteirão em torno da pedra do metro zero, onde a cidade começou.
+
+**Economia.** Administração, hospedagem cara e o comércio de luxo.
+
+**Cultura.** Bairro onde tudo é medido a partir de uma pedra, inclusive o preço do aluguel.
+
+**Arquitetura.** Uma praça retangular no cruzamento exato das estradas, cercada de edifícios de
+pedra clara com arcadas cobertas em todos os quatro lados.
+
+**Relação com o reino.** É o centro de Aedros, literalmente.
+
+**Gente daqui.** ✦ **Guardião da pedra Nuno Adem**, irmão da mestra de sessão.
+
+**Gente**
+
+- **Nuno Adem** *(Guardião da pedra)*
+  *Aparência:* Cinquenta e um anos, meticuloso, casaco cinza sem enfeite, luvas brancas que ele usa
+    só para tocar a pedra, cabelo grisalho repartido ao meio e uma trena de linho no bolso.
+  *Jeito:* Limpa a pedra do metro zero toda manhã e confere as marcas de distância uma vez por ano.
+  *O que faz:* Zela pelo marco a partir do qual todas as distâncias do continente são contadas.
+  *Gancho:* A marca de uma das seis estradas está dois dedos fora da conta, e ele não sabe se o erro
+    é da marca ou da estrada.
+
+**Núcleo**
+
+- **Pedra do Metro Zero** *(Marco, Importante)*: ✦ A pedra a partir da qual todas as distâncias de
+  Aedros são contadas, com seis marcas de rumo gravadas e conferidas uma vez por ano.
+  *Quem responde:* ✦ **Nuno Adem**, guardião da pedra.
+  *Gancho:* A marca de uma das seis estradas está dois dedos fora da conta. ✦
+
+#### Torres Altas · *Distrito*
+
+**Região.** Ponto mais alto do planalto
+
+**População.** ~1.800
+
+**Origem.** ✦ Bairro do Colégio e das cinco torres de astrólogo.
+
+**Economia.** Astrologia, formação e a venda de efemérides.
+
+**Cultura.** Bairro que trabalha de noite e cobra caro por olhar o céu.
+
+**Arquitetura.** Torres de observação de pedra escalonadas no ponto mais alto do planalto, ligadas
+por passarelas cobertas e cercadas de salas de aula.
+
+**Relação com o reino.** É a instituição intelectual do continente.
+
+**Gente daqui.** **Reitor Amaro Quintz**.
+
+**Gente**
+
+- **Amaro Quintz** *(Reitor do Colégio)*
+  *Aparência:* Sessenta e sete anos, alto e curvado, barba branca aparada, túnica azul-escura com as
+    seis estradas bordadas na barra e um par de óculos que ele empurra para a testa ao pensar.
+  *Jeito:* Corresponde-se semanalmente com a astrônoma-mor de Aurora e guarda as cartas por assunto.
+  *O que faz:* Dirige o Colégio dos Astrólogos e mantém as cinco torres.
+  *Gancho:* Aurora registrou a alteração de 1746 e não publicou; o Colégio registrou o mesmo e
+    também não publicou.
+
+**Núcleo**
+
+- **As Cinco Torres** *(Observatório, Importante)*: ✦ Cinco torres de alturas diferentes, a mais
+  baixa sendo a mais antiga. A mais nova tem lente polida em Salar e montada em Aurora.
+  *Quem responde:* **Amaro Quintz**, reitor.
+  *Segredo:* ✦ O Colégio registrou a alteração de 1746 e não publicou, assim como Aurora.
+
+#### Feira Norte · *Distrito*
+
+**Região.** Praça norte da Grande Feira
+
+**População.** ~2.200
+
+**Origem.** ✦ Uma das quatro praças da Grande Feira, dedicada ao eixo do minério e do norte.
+
+**Economia.** Barra, ferramenta, couro, gelo e o comércio do frio.
+
+**Cultura.** Praça onde se compra barra de Ambare e queijo de Chammonix na mesma tarde.
+
+**Arquitetura.** Uma praça de bancas fixas de pedra com toldos, galpões de metal e couro nas bordas
+e depósitos frios enterrados sob o próprio calçamento.
+
+**Relação com o reino.** É a porta de entrada dos produtos do norte.
+
+**Gente daqui.** ✦ **Mestre de praça Otho Bram**, da Grande Feira.
+
+**Gente**
+
+- **Otho Bram** *(Mestre de feira)*
+  *Aparência:* Quarenta e nove anos, corpulento, casaco de veludo puído, anel de sinete no polegar,
+    cabelo escuro penteado para trás e uma prancheta de madeira que ele carrega como escudo.
+  *Jeito:* Troca a distribuição das praças toda estação para que ninguém se acostume com o melhor
+    ponto.
+  *O que faz:* Administra as quatro praças da Grande Feira e a rotação de pontos.
+  *Gancho:* Um comerciante paga o dobro há três estações para ficar no mesmo ponto, e ele aceitou
+    até agora.
+
+**Núcleo**
+
+- **Praça do Minério** *(Mercado, Relevante)*: ✦ Onde se compra barra de Ambare, ferramenta de Von
+  Born, couro de Lantbruk e gelo de Chammonix, tudo na mesma tarde.
+  *Quem responde:* ✦ **Otho Bram**, mestre de feira.
+  *Gancho:* Um comerciante paga o dobro há três estações para não sair do mesmo ponto. ✦
+
+#### Feira Sul · *Distrito*
+
+**Região.** Praça sul da Grande Feira
+
+**População.** ~2.000
+
+**Origem.** ✦ Praça dedicada ao eixo agrícola e ao deserto.
+
+**Economia.** Grão, vinho, sal, tâmara e o vidro de Salar.
+
+**Cultura.** Praça mais barulhenta e mais cheirosa das quatro, onde se prova antes de comprar.
+
+**Arquitetura.** Praça gêmea da norte, com bancas de alimento cobertas por telheiro contínuo, adegas
+sob o piso e um mercado de vidro na ala leste.
+
+**Relação com o reino.** Recebe o que se planta e o que se seca.
+
+**Gente daqui.** ✦ **Feirante-mor Mira Bram**, prima do mestre de praça.
+
+**Gente**
+
+- **Mira Bram** *(Feirante-mor)*
+  *Aparência:* Trinta e oito anos, cabelo castanho crespo solto, brincos grandes de vidro de Salar,
+    avental com bolso frontal cheio de amostras e as mãos sempre cheirando a especiaria.
+  *Jeito:* Obriga o vendedor a provar o próprio produto na frente dela antes de liberar a banca.
+  *O que faz:* Fiscaliza a qualidade do que entra na praça sul.
+  *Gancho:* Ela recusou um lote de sal de flor que estava bom demais para o preço pedido.
+
+**Núcleo**
+
+- **Praça do Grão** *(Mercado, Relevante)*: ✦ A praça do eixo agrícola e do deserto: grão de Ager,
+  vinho de Venturielli, sal de Salar, tâmara de Waddis e vidro de Salar.
+  *Quem responde:* ✦ **Mira Bram**, feirante-mor.
+  *Segredo:* ✦ Ela recusou um lote de flor de sal bom demais para o preço pedido.
+
+#### Sete Línguas · *Distrito*
+
+**Região.** Anel externo, entre duas estradas
+
+**População.** ~1.500
+
+**Origem.** ✦ Bairro de quem veio de todo lado e ficou.
+
+**Economia.** Cozinha estrangeira, tradução e a hospedagem barata.
+
+**Cultura.** Sete ruas, cada uma puxando para a cozinha e o feriado de um eixo diferente.
+
+**Arquitetura.** Quarteirões densos de construções misturando estilo de sete reinos diferentes, cada
+quadra com a cozinha e o telhado do seu lugar de origem.
+
+**Relação com o reino.** É o lugar mais bem servido de comida da capital.
+
+**Gente daqui.** **Intérprete Yalda Nem**, que fala as sete.
+
+**Gente**
+
+- **Yalda Nem** *(Intérprete)*
+  *Aparência:* Quarenta e dois anos, pele morena, cabelo preto preso com dois lápis, xale de tecido
+    de Fiandeira, colar de contas de vidro de Salar e um caderno com sete abas coloridas.
+  *Jeito:* Traduz mantendo o tom da voz do falante, inclusive quando é grosseiro.
+  *O que faz:* Traduz para a Casa das Sete Mesas e para o Alto dos Emissários, sempre em dupla com
+    um rival do outro reino.
+  *Gancho:* Ela traduziu, três vezes, a mesma frase estranha dita por delegações diferentes, e
+    ninguém percebeu que era a mesma.
+
+**Núcleo**
+
+- **Ruas das Sete Cozinhas** *(Bairro, Relevante)*: ✦ Sete ruas, cada uma com a cozinha, a
+  arquitetura e o feriado de um eixo. É o lugar mais barato e mais bem servido de comida da capital.
+  *Quem responde:* **Yalda Nem**, intérprete.
+
+#### Casa das Mesas · *Distrito*
+
+**Região.** Ao lado do Cruzamento
+
+**População.** ~900
+
+**Origem.** ✦ Bairro em torno do chão neutro onde os reinos se falam.
+
+**Economia.** Secretaria, cópia, tradução e a hospedagem de sessão.
+
+**Cultura.** Bairro onde ninguém senta na cabeceira, por regra.
+
+**Arquitetura.** Um edifício comprido de salas iguais com mesas fixas, corredores de circulação por
+fora e hospedaria de sessão ligada por passagem coberta.
+
+**Relação com o reino.** É onde o continente se resolve sem que ninguém governe.
+
+**Gente daqui.** **Mestra de sessão Pia Adem**.
+
+**Gente**
+
+- **Pia Adem** *(Mestra de sessão)*
+  *Aparência:* Cinquenta e seis anos, baixa, cabelo grisalho cortado curto, óculos redondos, casaco
+    preto de corte simples e um martelo de madeira pequeno que ela usa uma vez por sessão, no
+    máximo.
+  *Jeito:* Tem uma atribuição só: garantir que ninguém sente na cabeceira.
+  *O que faz:* Preside a Casa das Sete Mesas, que não decide nada e é onde tudo se resolve.
+  *Gancho:* Metade dos acordos é combinada antes, no Jardim Neutro, e ela sabe disso e considera
+    saudável.
+
+#### Pedra Zero · *Aldeia*
+
+**Região.** Primeira légua da estrada portuária
+
+**População.** ~200
+
+**Origem.** ✦ Aldeia junto ao primeiro marco de légua da estrada do eixo portuário.
+
+**Economia.** Manutenção de marco, aferição de distância e a hospedagem de cartógrafo.
+
+**Cultura.** Duzentas pessoas que sabem, de cor, a distância da capital a qualquer lugar do
+continente.
+
+**Arquitetura.** Um marco de pedra na primeira légua, com casa de aferição ao lado e hospedaria de
+estrada de pátio quadrado.
+
+**Relação com o reino.** Mantém as marcas a partir das quais tudo é medido.
+
+**Gente daqui.** ✦ **Marqueiro Iren Solt**, o cavalariço-mor.
+
+**Gente**
+
+- **Iren Solt** *(Cavalariço-mor e marqueiro)*
+  *Aparência:* Cinquenta anos, pernas arqueadas de montaria, cabelo louro grisalho curto, casaco de
+    couro com as seis estradas gravadas na gola e um chicote que ele nunca usou em animal.
+  *Jeito:* Mantém os seis estábulos com preço idêntico e demite quem tratar melhor uma estrada.
+  *O que faz:* Administra os estábulos das seis saídas e confere os marcos de légua.
+  *Gancho:* A marca de uma estrada está dois dedos fora, e ele e o guardião da pedra discordam sobre
+    qual das duas está errada.
+
+**Arredores**
+
+- **Marcos de Légua** *(Marco, Relevante)*: ✦ Marcos de pedra a cada légua nas seis estradas,
+  aferidos com a corrente de bronze de Zigwa e conferidos anualmente.
+  *Distância:* Ao longo das seis estradas
+  *Quem responde:* ✦ **Iren Solt**, marqueiro.
+
+#### Anel Novo · *Vila*
+
+**Região.** Anel externo, entre as estradas do minério e agrícola
+
+**População.** ~800
+
+**Origem.** ✦ Vila que cresceu no anel para escoar carga sem cruzar o centro.
+
+**Economia.** Transporte de contorno, armazenagem e o comércio de circuito.
+
+**Cultura.** Vila que enriqueceu por acidente e irrita a Grande Feira.
+
+**Arquitetura.** Construções recentes de tijolo e telha em quarteirões regulares, planejadas de uma
+vez, o que destoa de tudo mais na cidade.
+
+**Relação com o reino.** Move dinheiro suficiente para ser uma feira paralela.
+
+**Gente daqui.** ✦ **Transportadora Isaura Solt**, a lavadeira-mor, que também toca frete.
+
+**Gente**
+
+- **Isaura Solt** *(Lavadeira-mor e transportadora)*
+  *Aparência:* Quarenta e sete anos, alta, mãos ásperas de sabão, cabelo castanho preso com pente de
+    osso, saia de trabalho e um livro de fretes que ela mantém melhor do que qualquer guarda-livros.
+  *Jeito:* Organiza as duzentas lavadeiras por bairro de origem da roupa e os fretes por hora de
+    saída.
+  *O que faz:* Faz o transporte de contorno pelo Anel Externo, sem cruzar o centro da capital.
+  *Gancho:* Um frete regular sai do Anel Novo para o sul toda lua nova e ela nunca viu o remetente.
+
+**Núcleo**
+
+- **Circuito do Anel** *(Armazém, Relevante)*: ✦ Armazéns e pátios do Anel Externo, que movem carga
+  entre os três pontos do anel sem passar pelo centro. Uma feira paralela, na prática.
+  *Quem responde:* ✦ **Isaura Solt**, transportadora.
+  *Segredo:* ✦ Um frete regular sai daqui para o sul toda lua nova e ninguém viu o remetente.
+
+#### Cinza do Planalto · *Aldeia*
+
+**Região.** Planalto seco, a oeste
+
+**População.** ~150
+
+**Origem.** ✦ Aldeia de quem acampa fora dos muros quando o portão fecha.
+
+**Economia.** Acampamento pago, água de estábulo e o comércio noturno.
+
+**Cultura.** Cento e cinquenta pessoas que vivem de quem chegou tarde, e por isso trabalham de
+noite.
+
+**Arquitetura.** Carvoarias no planalto com fornos cobertos e casas de pedra baixa, sempre com
+depósito de combustível maior que a moradia.
+
+**Relação com o reino.** É a válvula de escape do horário da capital.
+
+**Gente daqui.** ✦ **Acampadeira Neusa Bram**, prima do mestre de feira.
+
+**Gente**
+
+- **Neusa Bram** *(Acampadeira)*
+  *Aparência:* Trinta e cinco anos, cabelo ruivo curto e crespo, casaco de lona com capuz, lampião
+    de mão sempre aceso e uma bolsa de moedas presa por dentro da roupa.
+  *Jeito:* Cobra pelo lugar e dá água de graça, por ordem antiga dos estábulos.
+  *O que faz:* Administra o acampamento de quem chega depois de o portão fechar.
+  *Gancho:* Um grupo acampa toda lua nova, paga adiantado e some antes do amanhecer sem entrar na
+    cidade.
+
+**Núcleo**
+
+- **Acampamento de Fora** *(Acampamento, Comum)*: ✦ Onde acampa quem chega depois de o portão
+  fechar. Cobra-se o lugar e dá-se água de graça, por ordem antiga dos estábulos.
+  *Quem responde:* ✦ **Neusa Bram**, acampadeira.
+  *Gancho:* Um grupo acampa toda lua nova, paga adiantado e some antes do amanhecer sem entrar na
+    cidade. ✦
+
+#### Horta Alta · *Aldeia*
+
+**Região.** Anel externo, junto às hortas irrigadas
+
+**População.** ~400
+
+**Origem.** ✦ Aldeia dos horticultores que abastecem a capital de verde.
+
+**Economia.** Horta, tempero e a muda para as hortas de outros reinos.
+
+**Cultura.** Gente que planta em terra ruim com água boa e se orgulha disso.
+
+**Arquitetura.** Terraços de horta murados contra o vento do planalto, com casas de pedra na base de
+cada terraço e cisternas de chuva em série.
+
+**Relação com o reino.** É a única agricultura de Lasthope.
+
+**Gente daqui.** ✦ **Horteleira Dulce Bram**, prima da poceira-mor.
+
+**Gente**
+
+- **Dulce Bram** *(Horteleira)*
+  *Aparência:* Quarenta e um anos, pele bronzeada, cabelo preso sob chapéu de palha, mãos com terra
+    sob as unhas, avental com bolso de sementes e um sorriso de dentes tortos.
+  *Jeito:* Dá muda de graça a quem promete plantar e cobra caro de quem vai revender.
+  *O que faz:* Cultiva o verde que a capital come e distribui muda para hortas de outros reinos.
+  *Gancho:* Ela nota que as sementes de Ager estão germinando menos, dois anos seguidos.
+
+**Arredores**
+
+- **Canteiros do Anel** *(Recurso, Comum)*: ✦ Canteiros irrigados pelos Seis Poços, que produzem
+  folha, raiz e tempero para a capital e muda para meio continente.
+  *Distância:* Dez minutos, cercando a aldeia
+  *Quem responde:* ✦ **Dulce Bram**, horteleira.
+  *Gancho:* As sementes de Ager estão germinando menos, dois anos seguidos. ✦
+
+#### Torre Sexta · *Posto*
+
+**Região.** Fundação inacabada, a leste do Colégio
+
+**População.** ~60
+
+**Origem.** ✦ Assentamento em torno da fundação de uma sexta torre nunca construída.
+
+**Economia.** Guarda da obra, cantaria e a observação improvisada.
+
+**Cultura.** Sessenta pessoas que cuidam de uma obra parada há quarenta anos e apostam quando vai
+recomeçar.
+
+**Arquitetura.** Uma torre de observação isolada com cúpula fixa, alojamento de dois cômodos na base
+e um caminho de laje ligando-a às Torres Altas.
+
+**Relação com o reino.** É a ambição inacabada do Colégio.
+
+**Gente daqui.** ✦ **Mestre de obra Sálvio Bram**, o banqueiro, que financia a obra parada.
+
+**Gente**
+
+- **Sálvio Bram** *(Banqueiro e financiador)*
+  *Aparência:* Cinquenta e oito anos, careca, óculos de aro dourado, casaco escuro de corte caro,
+    anel de sinete e uma pasta de couro que ele nunca larga.
+  *Jeito:* Copiou o modelo do banco da praça de Surass e não esconde que copiou.
+  *O que faz:* Administra a Casa de Depósito e financia, sem pressa, a sexta torre.
+  *Gancho:* Ele para e retoma a obra conforme o humor do Colégio, e este ano mandou parar de novo,
+    uma semana depois de Aurora não publicar.
+
+**Núcleo**
+
+- **Fundação da Sexta** *(Local abandonado, Relevante)*: ✦ A fundação de pedra de uma sexta torre
+  nunca erguida, parada há quarenta anos. Os blocos estão numerados e empilhados, prontos, desde
+  então.
+  *Quem responde:* ✦ **Sálvio Bram**, financiador.
+  *Segredo:* ✦ Ele mandou parar a obra de novo este ano, uma semana depois de Aurora decidir não
+    publicar.
+
+#### Ermida das Seis · *Santuário*
+
+**Região.** Junto ao Cruzamento, lado oeste
+
+**População.** ~50
+
+**Origem.** ✦ Ermida de Lecas, padroeira simbólica do lugar neutro.
+
+**Economia.** Culto, arbitragem informal e a guarda dos acordos das Sete Mesas.
+
+**Cultura.** Cinquenta irmãos que arbitram disputa sem poder nenhum e são obedecidos.
+
+**Arquitetura.** Ermida de pedra de planta hexagonal, com uma face voltada para cada uma das seis
+estradas que chegam à cidade.
+
+**Relação com o reino.** É a autoridade moral do chão neutro do continente.
+
+**Gente daqui.** ✦ **Irmã-mor Vela Ord**, do Templo de Desty, que serve nas duas casas.
+
+**Gente**
+
+- **Vela Ord** *(Sacerdotisa)*
+  *Aparência:* Cinquenta e nove anos, alta e magra, hábito branco com faixa cinza, cabelo grisalho
+    raspado nas laterais, mãos ossudas e uma pequena balança de bronze que ela equilibra enquanto
+    ouve.
+  *Jeito:* Responde a toda pergunta difícil com outra pergunta.
+  *O que faz:* Preside o Templo de Desty e a ermida de Lecas, e arbitra disputas entre delegações.
+  *Gancho:* Ela recebeu, em confissão, o teor de um acordo que ainda não foi levado à Casa das
+    Mesas.
+
+**Núcleo**
+
+- **Altar da Balança** *(Templo, Relevante)*: ✦ Ermida de Lecas ao lado do Cruzamento, onde se
+  arbitra disputa entre delegações sem poder nenhum e com obediência total.
+  *Quem responde:* ✦ **Vela Ord**, sacerdotisa.
+  *Segredo:* ✦ Ela recebeu em confissão o teor de um acordo que ainda não foi levado à Casa das
+    Mesas.
+
+#### Pedra do Meio · *Aldeia*
+
+**Região.** Primeira légua da estrada do norte
+
+**População.** ~180
+
+**Origem.** ✦ Aldeia junto ao primeiro marco da estrada que sobe para o eixo do minério.
+
+**Economia.** Muda de parelha, ferraria de estrada e o abastecimento de comboio.
+
+**Cultura.** Cento e oitenta pessoas que veem passar tudo que entra e sai da capital pelo norte.
+
+**Arquitetura.** Uma pedra de fundação exposta no centro da aldeia, com casas dispostas em torno
+dela e uma hospedaria de esquina em cada quadrante.
+
+**Relação com o reino.** É a primeira parada da estrada do minério.
+
+**Gente daqui.** ✦ **Ferrador Ovo Bram**, o fundidor de Braço de Ferro.
+
+**Gente**
+
+- **Ovo Bram** *(Fundidor e ferrador)*
+  *Aparência:* Cinquenta anos, largo, máscara de couro pendurada no pescoço, sobrancelhas queimadas,
+    camisa de linho grosso furada de fagulha e mãos com queimadura antiga na palma direita.
+  *Jeito:* Fala pouco e trabalha de máscara mesmo quando não precisa.
+  *O que faz:* Refunde ferragem e ferra as parelhas dos comboios do norte.
+  *Gancho:* Ele refundiu sucata que trazia marca de Ambare com liga que não é de Ambare.
+
+**Núcleo**
+
+- **Primeiro Marco do Norte** *(Marco, Comum)*: ✦ O primeiro marco de légua da estrada do minério,
+  aferido com a corrente de Zigwa, e o ponto onde os comboios trocam parelha antes da subida.
+  *Quem responde:* ✦ **Ovo Bram**, ferrador.
+  *Gancho:* Sucata com marca de Ambare e liga que não é de Ambare foi refundida aqui. ✦
+
+#### Campo das Caravanas · *Aldeia*
+
+**Região.** Encosta sul, junto ao acampamento histórico
+
+**População.** ~140
+
+**Origem.** ✦ Aldeia junto ao terreno onde acamparam os que não couberam no acampamento original.
+
+**Economia.** Pastoreio, romaria e a guarda do campo histórico.
+
+**Cultura.** Cento e quarenta pessoas que cuidam de um terreno onde ninguém escava, por acordo.
+
+**Arquitetura.** Um campo aberto de terra batida com currais, poços e alpendres de aluguel, sem
+construção permanente além dos galpões de água.
+
+**Relação com o reino.** Guarda a origem malcontada da capital.
+
+**Gente daqui.** ✦ **Zeladora Amara Passo**, a tecelã, filha da anciã.
+
+**Gente**
+
+- **Amara Passo** *(Tecelã e zeladora)*
+  *Aparência:* Quarenta e seis anos, mãos ágeis e ásperas de lã, cabelo castanho preso com fivela de
+    osso, xale de seis linhas que ela mesma teceu e olhos escuros que não desviam.
+  *Jeito:* Recusou em público mudar o tear para a capital, e conta isso quando perguntam.
+  *O que faz:* Tece o cobertor de seis linhas e cuida do campo onde os que chegaram tarde acamparam.
+  *Gancho:* Há restos de fogueira sob a terra e, segundo a aldeia, ossos, e ninguém escava por
+    acordo antigo.
+
+**Arredores**
+
+- **Campo dos que Chegaram Tarde** *(Local histórico, Especial)*: ✦ Onde acamparam os que não
+  couberam no acampamento do Ano Sem Colheita. Há restos de fogueira sob a terra e, segundo a
+  aldeia, ossos. Ninguém escava.
+  *Distância:* Uma hora a pé, na encosta sul
+  *Quem responde:* ✦ **Amara Passo**, zeladora.
+  *Segredo:* ✦ A lista de nomes que a anciã recita tem quatro famílias a mais do que a versão
+    oficial da capital.
+
 #### Estradas e rotas
 
 - **As Seis Estradas** *(Rede de estradas)*: Seis estradas partindo do Cruzamento, uma por eixo, com
@@ -6205,6 +24738,16 @@ acampamento em 1000 EC.
   suficiente para irritar a Grande Feira.
   *Liga:* Braço de Ferro, Seis Poços e Passo dos Órfãos entre si, sem passar pelo Cruzamento
   *Perigo:* Baixo, e movimentado a ponto de ser mais seguro de noite que muitas ruas da capital.
+- **Subida dos Emissários** *(Estrada secundária)*: ✦ Vinte minutos de subida calçada e arborizada,
+  feita larga o bastante para carruagem de delegação. É a estrada mais bem cuidada do continente e a
+  que menos gente usa.
+  *Liga:* Lasthope ao Alto dos Emissários
+  *Perigo:* Nenhum, e é patrulhada com uma ostentação que a capital considera necessária.
+- **Sexta Saída** *(Estrada principal)*: ✦ A menos movimentada das seis estradas, porque o deserto
+  absorve menos comércio. Justamente por isso é a mais barata de percorrer e a que concentra quem
+  viaja sem dinheiro.
+  *Liga:* Lasthope a Fim de Estrada e, adiante, a Waddis e ao eixo do deserto
+  *Perigo:* Baixo perto da capital, e cresce conforme o verde acaba.
 
 **Ganchos em aberto**
 
@@ -6260,3 +24803,352 @@ Rysengard, Salar, Surass, Thalassa, Venturielli, Von Born, Waddis, Växtz, Zigwa
 
 Qualquer topônimo fora desta lista é **cidade, vila ou marco** dentro de um destes reinos, ou lugar
 fora do território dos reinos, ver [Cidades e vilas](#cidades-e-vilas-dos-reinos).
+
+## Ligações entre reinos
+
+As rotas que atravessam fronteira. Cada ponta indica o reino e a localidade exata onde a rota
+toca o território. No portal, elas ficam na aba **Saídas** de cada reino, e clicar na ponta do
+outro reino leva direto até lá.
+
+### Descida do Bruto
+
+*Estrada de carga* · **Viagem:** 3 dias
+
+**Rysengard** (Rysengard) ⟷ **Ambare** (Minério Parado)
+
+A artéria do eixo do minério. Trenó no inverno, carroça no verão, e é ela que mantém as Sete Bocas
+acesas.
+
+**O que circula:** Minério bruto desce; ferramenta pronta sobe.
+
+**Perigo:** Avalanche em dois trechos marcados com estaca vermelha.
+
+### Passagem do Minério
+
+*Estrada de montanha* · **Viagem:** 2 dias, seis meses por ano
+
+**Rysengard** (Rysengard) ⟷ **Chammonix** (Passo Fechado)
+
+Mantida aberta a pá pela vila de Passo Fechado. Quando fecha, Ambare para em março.
+
+**O que circula:** Metal de Rysengard rumo ao sul; comida e couro rumo ao norte.
+
+**Perigo:** Alto. O pedágio de inverno é caro porque manter isso aberto custa vidas.
+
+### Estrada das Barras
+
+*Estrada e via fluvial* · **Viagem:** 1 dia até o rio, 3 até o interior
+
+**Ambare** (Vau do Lingote) ⟷ **Pótamis** (Meia Escada)
+
+Calçada de escória preta até o Vau do Lingote, onde a carga vira barcaça e desce para a Escada de
+Águas.
+
+**O que circula:** Barra selada de Ambare; volta com sal e vinho.
+
+**Perigo:** Baixo. O que se rouba aqui é pesado demais para levar longe.
+
+### Caminho de Ushgar
+
+*Estrada rural* · **Viagem:** 2 dias
+
+**Ambare** (Ambare) ⟷ **Haubergeron** (Vau de Pedra)
+
+Os compradores de Ambare descem de véu no rosto e não perguntam de onde vem o minério. A travessia
+obrigatória é o Vau de Pedra, onde ninguém entra armado.
+
+**O que circula:** Minério orc barato desce; grão e ferramenta sobem.
+
+**Perigo:** Baixo no vale, alto se subir aos Poços.
+
+### Estrada das Encomendas
+
+*Estrada vigiada* · **Viagem:** 2 dias até a fronteira
+
+**Von Born** (Pouso das Cargas) ⟷ **Ambare** (Ambare)
+
+A carga sai do Depósito Neutro e é retirada em horários alternados, para que compradores rivais
+nunca se cruzem. Von Born compra barra de Ambare pela mesma estrada.
+
+**O que circula:** Armas e armaduras, para qualquer lado de qualquer guerra.
+
+**Perigo:** Baixo por acordo: assaltar carga de Von Born é ficar sem fornecedor para sempre.
+
+### Estrada do Grão
+
+*Estrada principal* · **Viagem:** 2 dias
+
+**Ager** (Vau das Carroças) ⟷ **Gawic** (Ponte Ruiva)
+
+A estrada mais movimentada do eixo agrícola na colheita e quase vazia no resto do ano. Termina nos
+armazéns de Gawic, que escoam o que Ager planta.
+
+**O que circula:** Trigo e cevada de Ager; volta com crédito e ferramenta.
+
+**Perigo:** Baixo. O risco é engarrafamento: já houve fila de dois dias na ponte do Vau.
+
+### Estrada da Divisa
+
+*Estrada rural* · **Viagem:** 1 dia
+
+**Ager** (Palha Alta) ⟷ **Lantbruk** (Boi Deitado)
+
+Acompanha a divisa entre os dois reinos, com marcos caiados de branco de um lado e de ocre do outro,
+sem que jamais tenha havido acordo sobre a cor certa.
+
+**O que circula:** Palha e grão de Ager; rês magra de Lantbruk.
+
+**Perigo:** Baixo, e as brigas aqui são sobre pasto.
+
+### Trilha do Gado
+
+*Rota de tropeiro* · **Viagem:** 9 dias com tropa
+
+**Lantbruk** (Chifre Torto) ⟷ **Gawic** (Gawic)
+
+Faixa larga de capim pisado com bebedouros a cada meio dia de boi. Termina em Chifre Torto e segue
+para as feiras de Gawic.
+
+**O que circula:** Gado vivo, couro e carne salgada.
+
+**Perigo:** Baixo. Perigoso é atravessar a tropa, não segui-la.
+
+### Descida das Pipas
+
+*Estrada de encosta* · **Viagem:** 2 dias até a costa
+
+**Venturielli** (Barreira) ⟷ **Surass** (Surass)
+
+Toda pipa passa pelo posto de Barreira antes de sair do reino, e o selo do conferente vale mais que
+o nome da casa produtora.
+
+**O que circula:** Vinho comum, vinho fino e o Vinho de Mago.
+
+**Perigo:** Moderado: freio de pipa carregada falha uma vez por ano.
+
+### Estrada da Chave
+
+*Estrada principal* · **Viagem:** 1 dia e a espera da alfândega
+
+**Gawic** (Chave do Sul) ⟷ **Växtz** (Cruz do Milho)
+
+Termina na alfândega de Chave do Sul, onde a fila dobra a esquina em época de safra e onde o
+despachante resolve em três horas o que leva três dias.
+
+**O que circula:** Tudo que entra no eixo agrícola pelo sul.
+
+**Perigo:** Baixo, e o prejuízo é sempre de tempo e de taxa.
+
+### Estrada dos Selos
+
+*Estrada principal* · **Viagem:** 1 dia
+
+**Zigwa** (Tara) ⟷ **Gawic** (Gawic)
+
+Curta, bem cuidada e com marcos aferidos que servem de referência oficial de légua no continente
+inteiro. Toda carga é conferida na balança de Tara.
+
+**O que circula:** Pesos aferidos, papel, tinta e escribas.
+
+**Perigo:** Nenhum digno de nota; a estrada é vigiada por conferentes, não por guardas.
+
+### Estrada Real de Surass
+
+*Estrada principal* · **Viagem:** 2 dias, com o Campo de Ninguém no meio
+
+**Surass** (Pedra Franca) ⟷ **Eilimoor** (Alta Colina)
+
+A única estrada de Aedros em que dois reinos mantêm guarda sem nunca terem declarado nada um ao
+outro. Atravessa o Campo de Ninguém, onde ninguém planta desde 1652.
+
+**O que circula:** Queijo, linho e o silêncio de 1652.
+
+**Perigo:** Baixo e tenso: os guardas dos dois lados se veem de longe uma vez por ano e não se
+cumprimentam.
+
+### Rota Costeira do Norte
+
+*Rota marítima* · **Viagem:** 1 dia de cabotagem
+
+**Surass** (Marfim) ⟷ **Agnath** (Agnath)
+
+À vista da costa o tempo todo. É a primeira rota que qualquer marinheiro de Surass aprende, e liga o
+porto lotado da capital aos estaleiros do sul.
+
+**O que circula:** Peixe, madeira de casco e carga que não cabe na capital.
+
+**Perigo:** Baixo, mas o paredão de Marfim tem corrente traiçoeira.
+
+### Rota dos Peregrinos do Mar
+
+*Rota marítima* · **Viagem:** 3 a 6 dias
+
+**Thalassa** (Thalassa) ⟷ **Hikåån** (Hikåån) ⟷ **Kahayopan** (Kahayopan)
+
+Liga os portos do eixo ao Templo da Maré, o maior do continente. Vem gente de Hikåån, de Agnath e de
+Kahayopan só para ver a água entrar no átrio.
+
+**O que circula:** Peregrinos, sal, conserva e cartas de rota.
+
+**Perigo:** Moderado: a boca da baía de Thalassa só é segura em duas janelas de maré por dia.
+
+### Rota do Sal
+
+*Rota de caravana e mar* · **Viagem:** 12 dias
+
+**Salar** (Salar) ⟷ **Hikåån** (Hikåån)
+
+Atravessa meio continente para que o peixe de Hikåån não apodreça antes de chegar ao mercado. Sem
+ela, as Casas de Salga fecham em dois meses.
+
+**O que circula:** Sal de Salar; volta com peixe salgado e ferramenta.
+
+**Perigo:** Alto no trecho de deserto, baixo no trecho de mar.
+
+### Rota Sul do Deserto
+
+*Rota de caravana* · **Viagem:** 9 dias
+
+**Waddis** (Marco Vinte) ⟷ **Salar** (Salar)
+
+Vinte e seis marcos de pedra numerados, com cisterna nos marcos dez e vinte. Viaja-se de noite no
+verão, e o marco dezessete está caído desde a última tempestade.
+
+**O que circula:** Sal, tâmara, vidro e água racionada.
+
+**Perigo:** Alto. Perder um marco significa estar fora da rota, e estar fora da rota é o que mata.
+
+### Estrada da Borda
+
+*Estrada de deserto* · **Viagem:** 3 dias
+
+**Edimos** (Borda Alta) ⟷ **Waddis** (Waddis)
+
+Dois poços no caminho e nenhuma alternativa. É por ela que entra tudo que Edimos come, porque dentro
+da cratera não se planta nada.
+
+**O que circula:** Comida, água e tudo que a cratera não produz.
+
+**Perigo:** Alto no verão. Perder um dos dois poços é fatal, e já foi.
+
+### Sexta Estrada
+
+*Estrada principal* · **Viagem:** 7 dias até a borda do deserto
+
+**Lasthope** (Fim de Estrada) ⟷ **Waddis** (Waddis)
+
+A menos movimentada das seis estradas que partem do Cruzamento, e por isso a mais barata de
+percorrer. Termina no calor.
+
+**O que circula:** Pouco comércio e muita gente sem dinheiro.
+
+**Perigo:** Baixo perto da capital, e cresce conforme o verde acaba.
+
+### Estrada do Norte
+
+*Estrada militar* · **Viagem:** 7 dias, com três postos
+
+**Argus** (Posto Um) ⟷ **Chammonix** (Chammonix)
+
+A estrada que a fortaleza existe para guardar. É ao longo dela que as caravanas sumiam, duas
+gerações atrás, e é por ela que Argus come.
+
+**O que circula:** Remessa dos reinos do eixo: comida, arma e turnos de três meses.
+
+**Perigo:** Baixo hoje, e ninguém sabe dizer se é porque a fortaleza funciona ou porque o que fazia
+caravana sumir parou por conta própria.
+
+### Trenó do Registro
+
+*Linha regular* · **Viagem:** 2 dias
+
+**Aurora** (Aurora) ⟷ **Chammonix** (Alto Refúgio)
+
+Sai de Aurora a cada quinze dias rumo ao posto mais setentrional habitado. É a fonte dos dados mais
+valiosos que o Colégio de Lasthope recebe.
+
+**O que circula:** Suprimento na ida, registro de céu na volta.
+
+**Perigo:** Alto no inverno profundo: já houve trenó com trinta dias de atraso, e o registro chegou
+intacto.
+
+### Estrada dos Cristais
+
+*Estrada de montanha* · **Viagem:** 4 dias
+
+**Montehara** (Doherimm) ⟷ **Ambare** (Ambare)
+
+Liga a Mesa dos Cristais aos compradores do norte. Nada sai da montanha sem o veto anão de Doherimm,
+e foi por esta estrada que um fragmento de Vermelho chegou ao peito de Edward Talbot.
+
+**O que circula:** Lasca e fragmento de cristal; sobe ferramenta e barra.
+
+**Perigo:** Moderado, e o risco real é comercial: cristal mal declarado é confiscado na Mesa.
+
+### Rio de Dentro
+
+*Via fluvial* · **Viagem:** 5 dias até as corredeiras
+
+**Kahayopan** (Boca de Rio) ⟷ **Montehara** (Kailash)
+
+A única porta de Kahayopan para o interior do continente, navegável por canoa escavada até onde a
+corredeira obriga a carregar o barco por terra.
+
+**O que circula:** Madeira, resina e gente que não quer usar estrada.
+
+**Perigo:** Moderado: corredeira no quarto dia e mata fechada onde a canoa passa raspando.
+
+### Estrada dos Frascos
+
+*Estrada secundária* · **Viagem:** 4 dias
+
+**Persoutéz** (Fim de Rota) ⟷ **Växtz** (Ervanário)
+
+Mal conservada e pouco vigiada, e ninguém tem pressa em melhorá-la. Termina numa aldeia de horta e
+dois galpões grandes demais.
+
+**O que circula:** Preparados de alquimia que ninguém declara.
+
+**Perigo:** Baixo, e não por acaso: quem usa essa estrada tem interesse em que nada aconteça nela.
+
+### Caminho do Brejo Longo
+
+*Trilha e estrada* · **Viagem:** 6 dias
+
+**Växtz** (Ervanário) ⟷ **Kahayopan** (Ilha da Quarentena)
+
+Sai do brejo de Ervanário nas costas de alguém, porque não passa carroça, e chega aos boticários dos
+portos. É a razão de erva de Växtz custar o que custa.
+
+**O que circula:** Erva medicinal, tintura e encomenda de boticário.
+
+**Perigo:** Moderado: sair do passadiço no brejo é perder a bota, e às vezes mais que a bota.
+
+### Estrada da Madeira Feérica
+
+*Estrada de carga* · **Viagem:** 1 dia
+
+**Surass** (Val do Cedro) ⟷ **Agnath** (Alqueive)
+
+Liga o vale de corte às docas da capital, com um posto do Parlamento no meio criado depois da
+guerra. Toda carga é registrada por talhão, e o Talhão Sete continua interditado sem que nenhum
+documento explique por quê.
+
+**O que circula:** Madeira cuja origem ninguém declarava antes de 1652.
+
+**Perigo:** Baixo. O posto atrasa mais do que qualquer bandido atrasaria.
+
+### As Seis Estradas
+
+*Rede de estradas* · **Viagem:** de 4 a 12 dias, conforme o eixo
+
+**Lasthope** (Lasthope) ⟷ **Gawic** (Gawic) ⟷ **Zigwa** (Zigwa) ⟷ **Thalassa** (Thalassa) ⟷ **Montehara** (Erebor) ⟷ **Ambare** (Ambare)
+
+Seis estradas partindo do Cruzamento das Seis Estradas, uma por eixo, com estábulos idênticos em
+cada saída para que ninguém tenha vantagem por chegar de um lado. As distâncias de Aedros se contam
+a partir da pedra do metro zero.
+
+**O que circula:** Tudo, e é esse o ponto.
+
+**Perigo:** Baixo nas seis primeiras léguas, que são patrulhadas. Depois disso, o perigo é o do
+reino de destino.
