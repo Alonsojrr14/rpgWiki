@@ -182,7 +182,8 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 57 | Helinoor | **Paladina**, criada em **Rysengard**. ✦ A ordem para a qual recruta é de **Solaris**, por causa do vínculo dela com a Chastiefol, e não de Örm. |
 | 58 | Marceline depois da Saga | O Multiverso virou **mito**, o culto se dividiu e ela está **desaparecida**. |
 | 59 | Por que Merlin apagou a guerra | Para esconder **o objetivo** dela. |
-| 60 | Os experimentos de Haubergeron | Obra de **Edward**, com gente **sequestrada**: partes de animais, monstros e outras raças juntadas para fazer os **seres perfeitos**, por alquimia misturada com magia e ciência. Saíam quase sempre criaturas feias. Dispersaram-se por Aedros depois de 1739 EC. ⚠️ Não foi dito se **Varok Dranosh** participava nem se o povo de **Janna** veio de lá. |
+| 60 | Os experimentos de Haubergeron | Obra de **Edward**, com gente **sequestrada**: partes de animais, monstros e outras raças juntadas para fazer os **seres perfeitos**, por alquimia misturada com magia e ciência. Saíam quase sempre criaturas feias. Cerca de **40% da população** de Aedros estava concentrada em Haubergeron, alvo direto deles. Emigraram e se dispersaram depois de 1739 EC. ⚠️ Não foi dito se **Varok Dranosh** participava nem se o povo de **Janna** veio de lá. |
+| 61 | O mundo de baixo | O subterrâneo de Aedros é **um formigueiro** e um **espelho do mundo superior**: cidades, lagos, florestas e caminhos que ligam os reinos. Quem o povoou foram os **experimentos de Edward** e os descendentes, que nasciam estranhos: acharam que não seriam aceitos em cima. Desceram em **duas ondas**: depois de **1652 EC** (as pequenas vilas) e depois de **1739 EC** (a leva grande, que as tornou cidades). Ver [Apêndice: O Mundo de Baixo](apendice-mundo-de-baixo.md). ✦ As populações do apêndice contam só a superfície. |
 
 ---
 

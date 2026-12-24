@@ -13,6 +13,9 @@ marcado com ✦.
 Esta é a mesma informação que a **página de Locais** do portal mostra em cards: os dois são gerados
 do mesmo lugar, então não divergem.
 
+Por baixo, Aedros inteiro é como um **formigueiro**, um espelho do mundo de cima, com cidades, lagos,
+florestas e caminhos que ligam os reinos. ✦ As populações dadas aqui contam só a superfície.
+
 Todos os reinos deste apêndice estão marcados no **mapa do continente**
 (`assets/images/map.jpg`, ampliável na página inicial do portal).
 
@@ -2908,9 +2911,10 @@ acontecer a ela.
 
 **Ganchos em aberto**
 
-- Foi aqui que **Edward Talbot** fez seus experimentos, com gente sequestrada. Depois da
-  queda dele, em 1739 EC, as criaturas se espalharam por Aedros. ✦ Ninguém sabe quantas
-  são nem onde estão.
+- Foi aqui que **Edward Talbot** fez seus experimentos, com gente sequestrada. Cerca de 40% da
+  população de Aedros estaria concentrada no reino, alvo direto dele. Depois da queda dele, em 1739
+  EC, os experimentos emigraram, e muitos foram viver no subterrâneo do continente, por achar que
+  não seriam aceitos em cima.
 - A linhagem de Varok não tem herdeiro declarado, e três capitães já contam os próprios dias. ✦
 - Um comprador de Ambare quer minério mais barato e não quer saber de onde vem. ✦
 

@@ -82,7 +82,8 @@ const timelineSections = [
             ["Causa", "A causa real foi o segredo de Khaleesi e a traição do melhor amigo do rei. A versão que o continente conta é outra: a madeira que Surass exportava sem que ninguém soubesse a origem."],
             ["1650 EC", "Começo da Guerra: O príncipe Edward sequestra Khaleesi. Inicia-se uma guerra de grandes proporções. Diversos guerreiros começam suas jornadas e missões, marcando o início de uma era sombria."],
             ["1650 EC", "Os onze que atenderam ao chamado: Zoe Hurt, Adalind \"Evans\", Aurora Astrid, Norki Teiko, Olivia, Timonthe Norha, Melinda, Ishtar, Hendrick, Alasther e Merlin."],
-            ["1652 EC", "Final da Guerra: A guerra culmina em uma batalha final devastadora. Nela, morrem: Arthur, a rainha, Adalind Evans, Melinda e Ishtar. O mago Merlin se sacrifica para apagar a memória de todos, exceto dos guerreiros sobreviventes. O Parlamento é criado, representando uma tentativa de reconstrução e organização política após o caos."]
+            ["1652 EC", "Final da Guerra: A guerra culmina em uma batalha final devastadora. Nela, morrem: Arthur, a rainha, Adalind Evans, Melinda e Ishtar. O mago Merlin se sacrifica para apagar a memória de todos, exceto dos guerreiros sobreviventes. O Parlamento é criado, representando uma tentativa de reconstrução e organização política após o caos."],
+            ["Depois de 1652 EC", "Os sobreviventes da horda de Edward descem para o subterrâneo de Aedros e fundam as primeiras vilas do mundo de baixo."]
         ]
     },
     {
@@ -125,7 +126,7 @@ const timelineSections = [
             ["1736 a 1739 EC", "Rituais e sonhos proféticos conectam Marceline: Ezio e outros ao plano de fundo da guerra."],
             ["1736 a 1739 EC", "Revelações sobre faeria, profecias das raças, e ameaças ao equilíbrio mágico."],
             ["1736 a 1739 EC", "Batalha final contra Edward e ascensão de Marceline como deusa do multiverso."],
-            ["1739 EC", "Os experimentos de Haubergeron, gente sequestrada que Edward juntou com partes de animais, monstros e outras raças, dispersam-se por Aedros."],
+            ["1739 EC", "Os experimentos de Haubergeron, gente sequestrada que Edward juntou com partes de animais, monstros e outras raças, dispersam-se por Aedros. Muitos descem ao subterrâneo, e as vilas de baixo viram cidades."],
         ]
     },
     {

@@ -41,6 +41,7 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 - **Multiverso**: Existiu até o encerramento da **Saga das Duplicatas**; os protagonistas reescreveram o destino no **Ponto de Fuga** e, no estado final, **não existe mais Multiverso**. O portal e a lore ainda fazem referência ao que houve no passado. **Elrond** é o novo deus (mensageiro, verdade, contratos) na realidade única pós-Multiverso.
 - **Continente**: **Aedros**: mapa disponível no portal (mapa do continente).
 - **Reinos citados**: Surass (porto que se torna potência), Montehara (montanha e cristais), Växtz, Edimos, Haubergeron (reino orc). **Cidades e vilas dentro deles**: Doherimm e o reino anão em Montehara, as sete vilas da cadeia (Erebor entre elas), Koryng em Surass, Fowr e Fyzer em Växtz, Hollowfield em Ager, além de outros vilarejos e dungeons. **Fora dos reinos**: Moon Island, Garganta do Diabo, plano feérico, Ponto de Fuga.
+- **O subterrâneo**: por baixo, Aedros inteiro é como um **formigueiro**, um espelho do mundo de cima, com cidades, lagos, florestas e caminhos que ligam os reinos. É onde vivem os experimentos de Edward e os descendentes deles (seção 13.8). ✦ As populações listadas por reino contam só a superfície.
 - **Grungs** ✦: homens-sapo. Existem indivíduos avulsos, vistos de raro em raro por quem viaja ou atende viajante, e **nenhuma população conhecida** em nenhum dos 26 reinos. De onde vêm, ninguém sabe.
 
 ---
@@ -125,7 +126,7 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 - **1650 EC**: O príncipe **Edward**, ✦ segundo filho do rei de **Eilimoor** e aprendiz de Merlin, sequestra **Khaleesi**. É por isso que Eilimoor entra na guerra do lado dele: o reino fecha atrás do próprio príncipe. Começa uma guerra de grandes proporções; diversos guerreiros iniciam jornadas e missões; início de uma era sombria.
 - **1652 EC**: Batalha final devastadora. Morrem: **Arthur**, a rainha, **Adalind Evans**, **Melinda** e **Ishtar**. O mago **Merlin** se sacrifica (feitiço *Wish*) para **apagar a memória de todos**, exceto dos guerreiros sobreviventes. ✦ O que ele queria esconder era **o objetivo da guerra**, e para isso escondeu a guerra inteira. O **Parlamento** é criado para reconstrução e organização política após o caos.
 
-- **Os experimentos de Haubergeron**: Edward sequestrava gente e juntava aos corpos partes de animais, monstros e outras raças, para criar os **seres perfeitos**, com alquimia misturada a magia e ciência. Saíam quase sempre criaturas feias. Depois de 1739 EC, dispersaram-se por Aedros.
+- **Os experimentos de Haubergeron**: Edward sequestrava gente e juntava aos corpos partes de animais, monstros e outras raças, para criar os **seres perfeitos**, com alquimia misturada a magia e ciência. Saíam quase sempre criaturas feias. Estima-se que cerca de **40% da população de Aedros** estava concentrada em Haubergeron, alvo direto deles. Depois de 1739 EC, os experimentos emigraram de lá e se dispersaram pelo continente.
 
 ### 6.1 A Batalha Final (resumo)
 
@@ -334,6 +335,13 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 - ✦ **O culto de Marceline se dividiu.** Se não há Multiverso, ou se nunca houve, para que existiria uma deusa dele? A força dela é questionada, e ela está **desaparecida**.
 - ✦ **Koryng vive de portas abertas.** Depois do sumiço das crianças a vila se trancou e quase acabou; por veredito do Parlamento de Surass teve de mudar, e escolheu o contrário de se trancar.
 - ✦ **A Ordem da Flor de Lis convoca de outro jeito.** Em 1736 as moedas chegaram pela coruja de Z. Agora a moeda e a carta aparecem entre as coisas de cada um, sem entregador.
+
+### 13.8 O mundo de baixo
+
+- **Por que desceram**: quando os experimentos emigraram de Haubergeron, muitos acharam que não seriam aceitos pela população. Os descendentes também nasciam estranhos. Foram viver no subterrâneo.
+- **Duas ondas**: a primeira desceu depois de **1652 EC**, com a horda de Edward derrotada, e fundou pequenas vilas. A segunda, em massa, veio depois de **1739 EC**. Com os anos, as vilas viraram cidades, verdadeiros **espelhos do mundo superior**.
+- **O que existe lá**: tudo o que existe em cima. Cidades, lagos, florestas, e caminhos subterrâneos que ligam os reinos do continente.
+- ✦ **As nove cidades**: Primeira Descida, Avesso, Maré Cega, Seara Escura, Contrapeso, Raiz Funda, Malho Surdo, Fumaça Mansa e Céu de Dentro. Ver [Apêndice: O Mundo de Baixo](livros/apendice-mundo-de-baixo.md).
 
 ---
 

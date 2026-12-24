@@ -323,7 +323,15 @@ verdade: é neles que ele manda confiar.
 A Era da Redenção termina com a **ascensão de Marceline como Deusa do Multiverso**.
 
 Fica uma herança sem dono. Os **experimentos de Haubergeron**, a gente sequestrada que Edward costurou
-com partes de animais, monstros e outras raças (Livro IV, cap. 12), se dispersam por Aedros.
+com partes de animais, monstros e outras raças (Livro IV, cap. 12), emigram de lá e se dispersam por
+Aedros.
+
+Muitos acharam que não seriam aceitos pela população, e os descendentes também nasciam estranhos. Então
+desceram, como os sobreviventes da horda de 1652 tinham feito antes deles. As pequenas vilas daquela
+primeira onda foram virando, com os anos, um verdadeiro
+**espelho do mundo superior**: cidades, lagos, florestas, e caminhos que ligam por baixo os reinos do
+continente. Aedros, visto por dentro, é um formigueiro. Ver o
+[Apêndice: O Mundo de Baixo](apendice-mundo-de-baixo.md).
 
 ---
 

@@ -228,7 +228,7 @@ const REINOS = [
         { nome: 'Casa dos Sem Clã', tipo: 'Estalagem', nivel: 'Relevante', em: 'Braço Torto', zona: 'Núcleo', desc: '✦ Um barracão comprido onde qualquer banido tem direito a um lugar por três noites, sem explicar nada. É a única instituição de caridade do reino.', dono: '**Velho Sem Clã**, orc idoso, banido há quarenta anos, que acolhe os que chegam.' }
     ],
     ganchos: [
-        'Foi aqui que **Edward Talbot** fez seus experimentos, com gente sequestrada. Depois da queda dele, em 1739 EC, as criaturas se espalharam por Aedros. ✦ Ninguém sabe quantas são nem onde estão.',
+        'Foi aqui que **Edward Talbot** fez seus experimentos, com gente sequestrada. Cerca de 40% da população de Aedros estaria concentrada no reino, alvo direto dele. Depois da queda dele, em 1739 EC, os experimentos emigraram, e muitos foram viver no subterrâneo do continente, por achar que não seriam aceitos em cima.',
         'A linhagem de Varok não tem herdeiro declarado, e três capitães já contam os próprios dias. ✦',
         'Um comprador de Ambare quer minério mais barato e não quer saber de onde vem. ✦'
     ]

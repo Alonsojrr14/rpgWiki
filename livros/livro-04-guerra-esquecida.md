@@ -186,8 +186,12 @@ que salvou a filha dele.
 Usava gente sequestrada, e juntava aos corpos partes de animais, de monstros e de outras raças. O
 método era alquimia misturada com magia e ciência, e o resultado raramente era o que ele queria: na
 maior parte das vezes saíam criaturas feias, longe de qualquer perfeição. Saiu das mãos dele também a
-horda de híbridos que lutou na colina. Depois da última batalha contra ele, em 1739 EC, os
-experimentos se dispersaram por Aedros (Livro VI, cap. 20).
+horda de híbridos que lutou na colina.
+
+Estima-se que cerca de **40% da população do continente** estava concentrada em Haubergeron, alvo
+direto dos experimentos. Os que sobraram da horda, em 1652 EC, desceram para o subterrâneo e fundaram
+as primeiras vilas. A leva grande veio depois da última batalha contra Edward, em 1739 EC (Livro VI,
+cap. 20). Ver o [Apêndice: O Mundo de Baixo](apendice-mundo-de-baixo.md).
 
 Os **três amores** que ele sabia que iriam morrer são **Desty**, **Arthur** e **Khaleesi**: a mulher
 que amava, o melhor amigo e a filha desse amigo. Releia a guerra com isso na mão: ele sequestrou uma e
