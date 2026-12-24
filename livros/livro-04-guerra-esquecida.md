@@ -24,6 +24,10 @@ segredo apenas entre os de mais confiança do reino.
 
 O melhor amigo do rei o trai, e o segredo vaza.
 
+O melhor amigo do rei era **Edward**. O homem que sequestra Khaleesi no capítulo seguinte é o mesmo
+que Arthur chamava de amigo e que jurou protegê-la no dia em que ela nasceu. Ele só admite isso muito
+depois, diante da própria filha (ver [Livro VI, cap. 20](livro-06-era-da-redencao.md)).
+
 É essa a **causa real** da guerra. A versão que circula pelo continente, que tudo começou pela
 madeira que Surass exportava, cuja origem ninguém conhecia, é o disfarce, e funcionou tão bem que
 sobreviveu ao próprio conflito. Até hoje é o que se aprende nas bibliotecas de Surass.
@@ -125,6 +129,9 @@ antes do fim. **Merlin** o enforca e o mata com uma única palavra: *"Adeus."*
 Merlin conjura ***Wish*** e se sacrifica para **apagar a memória de todos**: exceto a dos guerreiros
 sobreviventes e a das pessoas cruciais para Khaleesi. Entrega seu grimório a **Olivia** e morre.
 
+✦ O apagamento era meio, não fim. O que Merlin queria esconder era **o objetivo da guerra**, e o único
+jeito de esconder o motivo foi esconder a guerra inteira.
+
 Fica o saldo: **Arthur, a rainha, Adalind Evans, Melinda, Ishtar e Merlin** mortos. **Norki** com as
 pernas paralisadas pela ferida necrótica. **Khaleesi**, doze anos, herdeira de um reino falido.
 E um continente inteiro que acorda no dia seguinte sem saber que houve uma guerra.
@@ -175,7 +182,16 @@ de **Olivia**, e é o mesmo fragmento que, fora do tempo, Edward coloca no peito
 recém-nascida, onde ele passa a se chamar **Coração de Bessemer**. A pedra que o destruiu é a pedra
 que salvou a filha dele.
 
-⚠️ O que continua sem resposta é **quem são os três amores** que ele sabia que iriam morrer.
+**Os experimentos de Haubergeron.** Foi em Haubergeron que Edward tentou fazer os **seres perfeitos**.
+Usava gente sequestrada, e juntava aos corpos partes de animais, de monstros e de outras raças. O
+método era alquimia misturada com magia e ciência, e o resultado raramente era o que ele queria: na
+maior parte das vezes saíam criaturas feias, longe de qualquer perfeição. Saiu das mãos dele também a
+horda de híbridos que lutou na colina. Depois da última batalha contra ele, em 1739 EC, os
+experimentos se dispersaram por Aedros (Livro VI, cap. 20).
+
+Os **três amores** que ele sabia que iriam morrer são **Desty**, **Arthur** e **Khaleesi**: a mulher
+que amava, o melhor amigo e a filha desse amigo. Releia a guerra com isso na mão: ele sequestrou uma e
+matou outro. Ver o [Interlúdio, cap. 1](interludio-gemeas-do-ponto-de-fuga.md).
 
 ## Capítulo 13: O que foi feito dos que sobraram ✦
 
@@ -200,6 +216,8 @@ Edward abriu uma loja de armas na capital portuária e foi viver do ofício.
 ## Fios soltos
 
 - **✦ resolvido**: **quem é Edward.** Ver o capítulo 12, escrito para responder isto.
+- **Resolvido, confirmado pelo mestre**: o **melhor amigo que traiu o rei** é **Edward** (cap. 2), e os
+  **três amores** dele são **Desty, Arthur e Khaleesi** (cap. 12). A fonte é a Sessão final, pt 2.
 - **✦ resolvido**: **Talbot é o sobrenome de Edward.** O nome completo do antagonista é **Edward
   Talbot**, e ele também opera sob **Talewdbardot**, anagrama do próprio nome. Os experimentos que
   formaram a horda eram obra dele, não de um aliado.

@@ -1,7 +1,7 @@
 # Interlúdio: As Gêmeas do Ponto de Fuga
 
 **Período:** fora do tempo · **Capítulos:** 4
-**Fontes:** `LORE.md` §5.1, `arquivos de sessoes/Sessão final pt 1.docx`
+**Fontes:** `LORE.md` §5.1, `arquivos de sessoes/Sessão final pt 1.docx` e `Sessão Final pt 2.docx`
 
 > **Onde ler:** entre os Livros V e VI. Cronologicamente este interlúdio não tem lugar, acontece
 > no Ponto de Fuga, onde não existe tempo nem espaço, mas só faz sentido depois que o leitor
@@ -22,10 +22,15 @@ Edward sabia que **seus três amores iriam morrer**.
 Foi isso que o pôs a caminho: buscou poder para impedir a morte deles. Encontrou o poder. E o poder
 o enlouqueceu, o homem que aparece na colina de 1652 já não é o homem que começou a procurar.
 
-**⚠️ lacuna**: quem são os três amores nunca é dito, nem no material do portal nem no do vault, e o
-mestre também não lembra de ter fechado isso em mesa. Fica em aberto de verdade. A pergunta que
-interessa continua sendo se **Desty** é um deles: se for, ele foi buscar poder para salvar a mulher
-que teria as filhas dele, e falhou antes de começar.
+Os três são **Desty**, a mulher que teria as filhas dele, **Arthur Heith**, o melhor amigo, e
+**Khaleesi**, a filha de Arthur, que ele jurou proteger de tudo quando nasceu. É ele mesmo quem diz,
+na Sessão final:
+
+> *"O amor de Desty e Arthur me fazia ser forte. E a Kha, nossa, quando ela nasceu, jurei protegê-la
+> de tudo, e eu mesmo causei tanta dor na sua vida, na vida de toda a sua família."*
+
+É a tragédia dele numa linha: o poder que buscou para salvar os três foi o que o fez trair e matar
+Arthur, sequestrar Khaleesi e perder Desty.
 
 ## Capítulo 2: O parto fora do tempo
 
@@ -94,6 +99,8 @@ mundo. Ver [Livro VII, cap. 9](livro-07-saga-das-duplicatas.md).
 
 ## Fios soltos
 
+- **Resolvido, confirmado pelo mestre**: os **três amores** de Edward são **Desty, Arthur e Khaleesi**
+  (cap. 1).
 - **✦ resolvido**: **quando Edward e Desty se encontram**, na cronologia dos mortais. Duas vezes, e
   são pessoas diferentes nas duas.
   - A **primeira** é datável e está no Livro IV, cap. 12: Edward ainda é um estudioso viajando com

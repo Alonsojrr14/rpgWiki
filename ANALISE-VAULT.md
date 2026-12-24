@@ -166,7 +166,7 @@ escrita, nem minha nem de ninguém, até o mestre querer:
 - Quem é a **mulher de cabelos roxos** que aparece na morte de Dalila?
 - ~~Quem é **"Z"** das cartas de Koryng?~~ **Respondido: é Zoe Hurt.**
 - Qual a relação entre **Talewdbardot** e **Örm**, já que ele nomeia os infernos dela?
-- Quem são os **três amores** de Edward.
+- ~~Quem são os **três amores** de Edward.~~ **Respondido: Desty, Arthur e Khaleesi.**
 
 **Respondido:** o que aconteceu com Edward entre a biblioteca e a colina está no Livro IV, cap. 12:
 ✦ segundo filho do rei de Eilimoor, aprendiz de Merlin, e um fragmento do Cristal Vermelho comprado

@@ -41,6 +41,7 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 - **Multiverso**: Existiu até o encerramento da **Saga das Duplicatas**; os protagonistas reescreveram o destino no **Ponto de Fuga** e, no estado final, **não existe mais Multiverso**. O portal e a lore ainda fazem referência ao que houve no passado. **Elrond** é o novo deus (mensageiro, verdade, contratos) na realidade única pós-Multiverso.
 - **Continente**: **Aedros**: mapa disponível no portal (mapa do continente).
 - **Reinos citados**: Surass (porto que se torna potência), Montehara (montanha e cristais), Växtz, Edimos, Haubergeron (reino orc). **Cidades e vilas dentro deles**: Doherimm e o reino anão em Montehara, as sete vilas da cadeia (Erebor entre elas), Koryng em Surass, Fowr e Fyzer em Växtz, Hollowfield em Ager, além de outros vilarejos e dungeons. **Fora dos reinos**: Moon Island, Garganta do Diabo, plano feérico, Ponto de Fuga.
+- **Grungs** ✦: homens-sapo. Existem indivíduos avulsos, vistos de raro em raro por quem viaja ou atende viajante, e **nenhuma população conhecida** em nenhum dos 26 reinos. De onde vêm, ninguém sabe.
 
 ---
 
@@ -120,9 +121,11 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 
 ## 6. A Guerra Esquecida (1650 a 1652 EC)
 
-- **Causa**: a **causa real** foi o segredo de **Khaleesi** (filha do rei com a rainha das fadas) e a traição do melhor amigo do rei, uma das poucas pessoas que sabiam. A **versão pública**, que o continente repete até hoje, é a madeira que Surass exportava sem que ninguém soubesse a origem.
+- **Causa**: a **causa real** foi o segredo de **Khaleesi** (filha do rei com a rainha das fadas) e a traição do melhor amigo do rei, uma das poucas pessoas que sabiam. A **versão pública**, que o continente repete até hoje, é a madeira que Surass exportava sem que ninguém soubesse a origem. ✦ Em Koryng conta-se ainda uma **terceira versão**: que os orcs de **Haubergeron** começaram a guerra junto com o Parlamento, para conseguir alguma coisa que ninguém sabe o que era. O nome é anacrônico: o Parlamento é de 1652, e quem existia antes em Surass era o corpo político que virou ele.
 - **1650 EC**: O príncipe **Edward**, ✦ segundo filho do rei de **Eilimoor** e aprendiz de Merlin, sequestra **Khaleesi**. É por isso que Eilimoor entra na guerra do lado dele: o reino fecha atrás do próprio príncipe. Começa uma guerra de grandes proporções; diversos guerreiros iniciam jornadas e missões; início de uma era sombria.
-- **1652 EC**: Batalha final devastadora. Morrem: **Arthur**, a rainha, **Adalind Evans**, **Melinda** e **Ishtar**. O mago **Merlin** se sacrifica (feitiço *Wish*) para **apagar a memória de todos**, exceto dos guerreiros sobreviventes. O **Parlamento** é criado para reconstrução e organização política após o caos.
+- **1652 EC**: Batalha final devastadora. Morrem: **Arthur**, a rainha, **Adalind Evans**, **Melinda** e **Ishtar**. O mago **Merlin** se sacrifica (feitiço *Wish*) para **apagar a memória de todos**, exceto dos guerreiros sobreviventes. ✦ O que ele queria esconder era **o objetivo da guerra**, e para isso escondeu a guerra inteira. O **Parlamento** é criado para reconstrução e organização política após o caos.
+
+- **Os experimentos de Haubergeron**: Edward sequestrava gente e juntava aos corpos partes de animais, monstros e outras raças, para criar os **seres perfeitos**, com alquimia misturada a magia e ciência. Saíam quase sempre criaturas feias. Depois de 1739 EC, dispersaram-se por Aedros.
 
 ### 6.1 A Batalha Final (resumo)
 
@@ -157,8 +160,8 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 
 - **Ambare**: fundição: recebe minério bruto, devolve peça pronta.
 - **Von Born**: cidade das famílias de ferreiros; arma os dois lados de qualquer guerra.
-- **Haubergeron**: reino orc (~900 EC), rei **Varok Dranosh**; sucessão pela força.
-- **Rysengard**: extração pura, no alto e no frio; a mais devota de Örm.
+- **Haubergeron**: reino orc (~900 EC), rei **Varok Dranosh** na Era da Redenção; sucessão pela força. ✦ Hoje é praticamente um **reino fantasma**, e os acampamentos orcs não existem mais.
+- **Rysengard**: extração pura, no alto e no frio; a mais devota de Örm. ✦ É onde **Helinoor** cresceu e virou paladina, e sede da ordem de paladinos de **Solaris** para a qual ela recruta.
 
 **Eixo da agricultura** (Tyriër, Solaris, Serenity, Wisz)
 
@@ -190,7 +193,7 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 **Eixo do norte** (Serenity, Elrond, Örm, Bessemer)
 
 - **Chammonix**: reino de neve; base para as minas do norte.
-- **Aurora**: astrônomos e luto; batizada pelo fenômeno do céu.
+- **Aurora**: reino **e** cidade, de muitos draconatos (dragões bípedes e humanoides) e também de outras raças; governada pelas irmãs **Dromoka** e **Elira**, dragoas brancas que assumem forma humana e reinam juntas. Astrônomos e luto; batizada pelo fenômeno do céu. É de Aurora que vem **Lathliss**, draconato e filho de Dromoka.
 - **Argus**: reino-fortaleza no extremo norte.
 
 **A capital** (Laxus, Solaris, Desty, Wisz)
@@ -245,14 +248,14 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 
 ## 12. Era da Redenção (1736 a 1739 EC)
 
-**Protagonistas**: Lorian, **Marceline** (na época personagem de jogador; hoje NPC e Deusa do Multiverso), Ezio, Helinoor, Lathliss, Garruck.
+**Protagonistas**: Lorian, **Marceline** (na época personagem de jogador; hoje NPC e Deusa do Multiverso), Ezio, Helinoor, **Lathliss** (draconato de Aurora, filho da rainha **Dromoka** e sobrinho da rainha **Elira**), Garruck.
 
 As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a 11, Sessão 20, Sessão final (pt 1 e pt 2) e *Quest da criança* (todos em .docx).
 
 - Investigação da Guerra Esquecida, cristais, viajantes e duplicatas.
 - Escolta com **Norki**, que revela ligação com Edward e ativa criações antigas (gorila mecânico, hipogrifos).
 - Revelações sobre a **lança de Solaris (Chastiefol)** e vínculo com Helinoor; profecia decifrada com pistas sobre as **shinjus**.
-- Mina em **Koryng** (vila do reino de Surass, onde fica uma das entradas da sede da Ordem da Flor de Lis): orcs escravizando crianças; cartas enigmáticas de **"Z"**, que é **Zoe Hurt**, a psiônica dos onze da Guerra Esquecida.
+- Mina em **Koryng** (vila do reino de Surass, onde fica uma das entradas da sede da Ordem da Flor de Lis): orcs do grupo de **Varok Dranosh** escravizando crianças, das quais sete voltaram; cartas enigmáticas de **"Z"**, que é **Zoe Hurt**, a psiônica dos onze da Guerra Esquecida.
 - **Adalind Evans II** revela ser neta da guerreira **Ada**.
 - **Zoe** reaparece e auxilia com chave mágica e instruções enigmáticas. É ela quem assina **"Z"**: as cartas de Koryng e a carta que se apaga cinco segundos depois de lida são dela. ✦ A carta que se apaga é psiônica, não mágica: Zoe não escreve o papel, planta a mensagem na cabeça de quem lê, e o papel some porque nunca teve nada escrito.
 - Dungeon das moedas com coruja mágica; artefatos raros.
@@ -323,6 +326,14 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 - **Emma** anda agora com os **amigos de Emily**.
 - **Marceline** **ainda está viva**.
 - **Não existe mais Multiverso**: o que havia de multiverso deixou de existir; a realidade é outra.
+
+### 13.7 Uma geração depois
+
+- **Os experimentos de Edward estão soltos.** As criaturas feitas em Haubergeron se dispersaram por Aedros depois da última batalha contra ele.
+- ✦ **O Multiverso virou mito.** Parte das pessoas acredita que existiu, parte não.
+- ✦ **O culto de Marceline se dividiu.** Se não há Multiverso, ou se nunca houve, para que existiria uma deusa dele? A força dela é questionada, e ela está **desaparecida**.
+- ✦ **Koryng vive de portas abertas.** Depois do sumiço das crianças a vila se trancou e quase acabou; por veredito do Parlamento de Surass teve de mudar, e escolheu o contrário de se trancar.
+- ✦ **A Ordem da Flor de Lis convoca de outro jeito.** Em 1736 as moedas chegaram pela coruja de Z. Agora a moeda e a carta aparecem entre as coisas de cada um, sem entregador.
 
 ---
 

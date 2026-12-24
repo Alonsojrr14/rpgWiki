@@ -71,7 +71,7 @@ const timelineSections = [
             ["~1000 EC", "O Ano Sem Colheita dura catorze meses. As caravanas de sobreviventes param no cruzamento das estradas do centro do continente e dão ao acampamento o nome do que ele era: Lasthope, a última esperança."],
             ["~1100 EC", "Carlisle Al-Ghul funda a Liga das Sombras, a irmandade de ladrões que séculos depois treinaria Adalind Evans."],
             ["~1200 EC", "A maldição cai sobre os Viajantes; amaldiçoados, espalham-se pelo continente e entram na clandestinidade."],
-            ["~1250 a 1350 EC", "Fundam-se os reinos do norte: Chammonix, dos guias que mantinham as trilhas do minério abertas no inverno; Argus, fortaleza erguida depois de caravanas inteiras sumirem no extremo norte; e Aurora, colônia de astrônomos que enterrou tanta gente no primeiro inverno que astronomia e luto viraram o mesmo ofício."],
+            ["~1250 a 1350 EC", "Fundam-se os reinos do norte: Chammonix, dos guias que mantinham as trilhas do minério abertas no inverno; Argus, fortaleza erguida depois de caravanas inteiras sumirem no extremo norte; e Aurora, reino e cidade de muitos draconatos (dragões bípedes e humanoides) no platô, onde a colônia de astrônomos mandada por Lasthope enterrou tanta gente no primeiro inverno que astronomia e luto viraram o mesmo ofício. Quem reina em Aurora são as irmãs Dromoka e Elira, dragoas brancas que assumem forma humana."],
             ["~1400 EC", "Estabelecem-se os primeiros pactos com as cortes feéricas, sob o deus dos contratos, então chamado Verus, hoje Elrond."],
             ["1500 a 1650 EC", "A casa Heith consolida Surass como potência comercial. Arthur Heith se apaixona pela rainha das fadas; nasce Khaleesi. O segredo é confiado a poucos, um deles é o melhor amigo do rei."]
         ]
@@ -101,7 +101,7 @@ const timelineSections = [
     {
         title: '✨ Era da Redenção (1736 a 1739 EC)',
         events: [
-            ["1736 EC", "A Nova Geração Desperta: Lorian, Marceline, Ezio, Helinoor, Lathliss, Garruck. Investigam a Guerra Esquecida, cristais, viajantes e duplicatas."],
+            ["1736 EC", "A Nova Geração Desperta: Lorian, Marceline, Ezio, Helinoor, Lathliss (draconato de Aurora, filho da rainha Dromoka), Garruck. Investigam a Guerra Esquecida, cristais, viajantes e duplicatas."],
             ["1736 a 1739 EC", "Escolta com Norki, que revela mais sobre sua ligação com Edward e ativa suas antigas criações como o gorila mecânico e os hipogrifos."],
             ["1736 a 1737 EC", "Revelações sobre a lança de Solaris (Chastiefol) e seu vínculo com Helinoor. A profecia decifrada contém pistas sobre as shinjus. Encontro com Norki e missões em Surass."],
             ["1737 a 1738 EC", "Exploração da mina em Koryng. Enfrentam orcs escravizando crianças. Descobrem cartas enigmáticas de 'Z'. Conhecem Adalind Evans II, que revela ser neta da lendária guerreira Ada."],
@@ -125,6 +125,7 @@ const timelineSections = [
             ["1736 a 1739 EC", "Rituais e sonhos proféticos conectam Marceline: Ezio e outros ao plano de fundo da guerra."],
             ["1736 a 1739 EC", "Revelações sobre faeria, profecias das raças, e ameaças ao equilíbrio mágico."],
             ["1736 a 1739 EC", "Batalha final contra Edward e ascensão de Marceline como deusa do multiverso."],
+            ["1739 EC", "Os experimentos de Haubergeron, gente sequestrada que Edward juntou com partes de animais, monstros e outras raças, dispersam-se por Aedros."],
         ]
     },
     {

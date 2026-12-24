@@ -1958,7 +1958,9 @@ ferramentas novas deixadas em fila no chão, esperando a vez.
 
 ### Haubergeron
 
-Reino orc nascido por volta de 900 EC. Sucessão de uma linha só: quem toma, tem.
+Reino orc nascido por volta de 900 EC. Sucessão de uma linha só: quem toma, tem. ✦ Hoje é
+praticamente um reino fantasma: os acampamentos orcs não existem mais, e o que se descreve aqui é o
+reino como era na Era da Redenção.
 
 **Governo.** Rei **Varok Dranosh** na Era da Redenção. A regra de sucessão é a força, e por desenho o reino é uma
 máquina de produzir tiranos. **Holgar Korgul** fazia oposição declarada.
@@ -2906,6 +2908,9 @@ acontecer a ela.
 
 **Ganchos em aberto**
 
+- Foi aqui que **Edward Talbot** fez seus experimentos, com gente sequestrada. Depois da
+  queda dele, em 1739 EC, as criaturas se espalharam por Aedros. ✦ Ninguém sabe quantas
+  são nem onde estão.
 - A linhagem de Varok não tem herdeiro declarado, e três capitães já contam os próprios dias. ✦
 - Um comprador de Ambare quer minério mais barato e não quer saber de onde vem. ✦
 
@@ -2921,6 +2926,8 @@ como ferramenta.
 
 **Gente e costume.** ✦ Cavar é entrar no território de Örm. Cada galeria nova é aberta com rito de passagem, e ninguém
 desce sem dizer em voz alta o nome de um morto.
+✦ É daqui que saiu a paladina **Helinoor**, e daqui parte a ordem de paladinos dela, devota de
+**Solaris** no reino mais devoto de Örm. Ela corre o mundo recrutando.
 
 **Território**
 
@@ -11800,8 +11807,12 @@ alto, mais antigo o dinheiro.
 
 **Economia.** Minério, hoje sob vigilância do Parlamento.
 
-**Cultura.** Marcada pela ocupação orc e pelo sumiço das crianças: ninguém dorme sozinho num quarto,
-nem pagando a mais.
+**Cultura.** Nenhuma porta tem tranca, cadeado ou mecanismo, e isso tem motivo. ✦ Depois do sumiço
+das crianças a vila se trancou, o forasteiro deixou de parar e a economia quebrou. O Parlamento de
+Surass deu a escolha: ou a vila era extinta e os moradores iam para a capital, ou mudava o modo de
+viver. Koryng fez o contrário de se trancar, porque a tranca que barra o perigo barra também o que
+os de fora trazem. Da ocupação orc ficou a outra regra: ninguém dorme sozinho num quarto, nem
+pagando a mais.
 
 **Arquitetura.** Uma rua só, encaixada entre o sopé da montanha e o carreiro da mina, casas de
 madeira dos dois lados e a casa de pouso no meio. A vila inteira cabe na face sul do monte.
@@ -11828,26 +11839,30 @@ de **Zoe Hurt**, e onde fica uma das entradas para a sede da Ordem da Flor de Li
   *Aparência:* Trinta e oito anos, baixa e de braços fortes, cabelo castanho preso num nó no alto
     com um lápis de conta, avental de taverna sobre vestido de trabalho, e uma cesta de vime
     pendurada atrás do balcão que ela nunca usa e nunca tira dali.
+    As mãos são bem cuidadas demais para quem toca taverna. ✦
   *Jeito:* Dá fruta de graça a toda criança que entra, e faz isso desde o dia das sete que voltaram.
-  *O que faz:* Filha de Ferrina, era moça quando entregou a cesta de frutas ao grupo que trouxe as
-    crianças de volta da mina, e o apelido pegou e virou o nome da casa.
+  *O que faz:* Filha de Ferrina e ✦ uma das sete crianças que voltaram da mina. Deu uma cesta de
+    frutas ao grupo que as resgatou e prometeu que dali em diante nenhuma criança precisaria
+    trabalhar para comer. ✦ O grupo voltou depois para devolver a cesta, que é a que está pendurada
+    atrás do balcão, e o apelido virou o nome da casa.
   *Gancho:* Ela nunca conseguiu lembrar o nome antigo da própria taverna, e isso a incomoda mais do
-    que ela admite.
+    que ela admite. ✦ Sabe por onde se sobe a montanha, e essa informação tem preço.
 
 **Núcleo**
 
 - **Mina de Koryng** *(Mina, Importante)*: Onde a party encontrou orcs escravizando crianças e as
-  cartas de **"Z"**. ✦ A extração continua, agora sob vigilância do Parlamento, e as duas frentes
-  param ao pôr do sol, porque ninguém em Koryng trabalha no escuro desde o que aconteceu com as
-  crianças.
+  cartas de **"Z"**. ✦ Os orcs eram do grupo do antigo imperador **Varok Dranosh**, de Haubergeron.
+  ✦ A extração continua, agora sob vigilância do Parlamento, e as duas frentes param ao pôr do sol,
+  porque ninguém em Koryng trabalha no escuro desde o que aconteceu com as crianças.
   *Onde fica:* Encosta atrás da vila
   *Quem responde:* ✦ **Feitor de mina Duarte Sil**, nomeado pelo Parlamento depois da retomada, que
     conta os mineiros na entrada e na saída, um por um.
   *Gancho:* **Z é Zoe Hurt**, a psiônica dos onze da Guerra Esquecida. As cartas continuam
     guardadas, e ninguém em Koryng sabe que foram escritas por alguém que lutou em 1652.
-- **Casa de Pouso dos Mineiros** *(Estalagem, Comum)*: ✦ Dormitório coletivo, refeitório e balcão,
-  tudo num prédio de madeira. Depois do que aconteceu com as crianças, a casa mantém uma regra
-  estranha e absoluta: ninguém dorme sozinho num quarto, nem pagando a mais.
+- **Casa de Pouso dos Mineiros** *(Estalagem, Comum)*:
+  ✦ Quartos compartilhados e individuais, refeitório e balcão, tudo num prédio de madeira. Depois
+  do que aconteceu com as crianças, a casa mantém uma regra estranha e absoluta, que vale para os
+  dois tipos de quarto: no mínimo duas pessoas em cada um, nem pagando a mais.
   *Onde fica:* Única rua da vila
   *Quem responde:* ✦ **Ferrina Bosc**, que sobreviveu à ocupação orc e ficou.
   *Oferta:* Cama 3 pp; refeição 2 pp; banho quente 1 pp.
@@ -11860,12 +11875,13 @@ de **Zoe Hurt**, e onde fica uma das entradas para a sede da Ordem da Flor de Li
     retomada e não deixa ninguém copiá-las.
   *Gancho:* Zoe continua ativa e continua anônima. Quem procurar a coruja **Aysha** encontra Zoe;
     quem procurar Zoe não encontra nada. ✦
-- **Taverna da Vila** *(Taverna, Relevante)*: ✦ Chama-se **A Cesta**, apelido que pegou depois que a
-  moça da taverna entregou uma cesta de frutas ao grupo que trouxe as crianças de volta da mina. O
-  nome antigo caiu em desuso e ninguém mais lembra dele.
+- **Taverna da Vila** *(Taverna, Relevante)*:
+  ✦ Chama-se **A Cesta**, apelido que pegou depois que **Wilma** deu uma cesta de frutas ao grupo
+  que trouxe as crianças de volta da mina. ✦ O grupo voltou para devolvê-la, e é ela que está no
+  prego alto atrás do balcão. Salão único, sete mesas. O nome antigo caiu em desuso e ninguém mais
+  lembra dele.
   *Onde fica:* Meio da rua única, em frente à casa de pouso
-  *Quem responde:* ✦ **Wilma Bosc**, filha de Ferrina, a moça que entregou a cesta e hoje toca a
-    casa.
+  *Quem responde:* ✦ **Wilma Bosc**, filha de Ferrina, que entregou a cesta e hoje toca a casa.
   *Oferta:* Cerveja de raiz 2 pp; ensopado 3 pp; fruta da estação, sempre de graça para criança.
   *Reputação:* Desde a retomada da mina, a casa não cobra de quem trabalha nas frentes no primeiro
     dia de volta.
@@ -12233,8 +12249,8 @@ e vielas estreitas demais para carroça.
   *Quem responde:* **Bill**, o dono, que dá nome à casa, e **Malbrus**, que atende o balcão.
   *Oferta:* Cerveja 2 pp; peixe frito 3 pp; cama nos fundos 4 pp.
   *Reputação:* Casa de marinheiro e de estivador, barulhenta e sem cerimônia.
-  *Gancho:* **Carlisle** frequenta a casa e bebe constantemente. ⚠️ O material de mesa registra o
-    nome sem explicar como, já que Carlisle Al-Ghul fundou a Liga das Sombras por volta de 1100 EC.
+  *Gancho:* **Carlisle** frequenta a casa e bebe constantemente. É o pai de Lis e o
+    assassino do porto (Livro VI, cap. 18), sem relação com Carlisle Al-Ghul, da Liga das Sombras.
 
 #### Talha · *Vila*
 
@@ -12513,8 +12529,9 @@ empilhadas em toda esquina.
 
 - **Duarte Sil** *(Feitor de mina)*
   *Aparência:* Trinta e oito anos, careca precoce, sobrancelha grossa, casaco de couro do Parlamento
-    com o brasão descosido de propósito, para não parecer autoridade.
-  *Jeito:* Conta os mineiros na entrada e na saída, um por um, em voz alta.
+    com o brasão desgastado de propósito, para não parecer autoridade.
+  *Jeito:* Conta os mineiros na entrada e na saída, um por um, em voz alta, e anota em pergaminho.
+    ✦ Conta por hábito até quando só ouve alguém passar.
   *O que faz:* Administra as duas frentes de Koryng em nome do Parlamento.
   *Gancho:* As duas contagens bateram todos os dias em seis anos, exceto em três, e ele guardou
     essas três datas.
@@ -21899,15 +21916,23 @@ placas de memorial cobrindo a face interna inteira.
 
 ### Aurora
 
-Astrônomos e luto, sob o fenômeno que dá nome ao reino.
+Reino de muitos draconatos, de astrônomos e de luto, sob o fenômeno que dá nome ao reino. **Aurora é
+as duas coisas: o reino e a cidade principal dele**, e os dois nomes são o mesmo nome.
 
-**Governo.** ✦ Colégio de observadores do céu, que também administra os enterros, no norte, as duas coisas andam
-juntas.
+**Governo.** Duas rainhas, **Dromoka** e **Elira**, irmãs e **dragoas brancas**, que reinam juntas
+sobre Aurora. As duas **assumem forma humana** e é nela que despacham, recebem e andam pela cidade.
+**Dromoka** é mãe de **Lathliss**, draconato nascido no reino. ✦ Abaixo do trono partilhado, o Colégio de
+observadores do céu cuida da observação e dos enterros, no norte, as duas coisas andam juntas.
 
 **Economia.** Observação do céu, cartas de navegação vendidas a Thalassa e o ofício funerário de toda a região
 gelada.
 
-**Gente e costume.** É em Aurora que se enterram os mortos que o gelo devolve. Séculos depois, o **ritual dos balões** de
+**Gente e costume.** ✦ Reino de muitos **draconatos**, dragões bípedes e humanoides: é o povo
+draconato que dá a Aurora o grosso da população e a identidade cultural dela, e é dele que vêm o
+costume, a língua de casa e a lealdade às duas rainhas. Não é o único povo daqui: ✦ o reino tem
+outras raças, e a mais visível é a linhagem de quem subiu com o observatório, mandada de Lasthope e
+nunca mais descida. É em Aurora que se enterram
+os mortos que o gelo devolve. Séculos depois, o **ritual dos balões** de
 Marceline, que formou auroras no céu, foi lido pelos habitantes como um sinal endereçado ao reino.
 
 **Território**
@@ -21918,21 +21943,46 @@ Marceline, que formou auroras no céu, foi lido pelos habitantes como um sinal e
 
 **População.** ~2.800
 
-**Origem.** Colônia de astrônomos mandada por Lasthope, que enterrou meia gente no primeiro inverno.
+**Origem.** ✦ Cidade draconata do platô, onde os astrônomos mandados por Lasthope ergueram o
+observatório e enterraram meia gente no primeiro inverno.
 
 **Economia.** Observação, lentes e registro de céu.
 
-**Cultura.** Astronomia e luto são a mesma profissão. A cidade vive de noite.
+**Cultura.** Astronomia e luto são a mesma profissão. A cidade vive de noite. ✦ A maioria de quem
+mora aqui é draconata, e é o costume draconato que dá o tom da rua, da casa e da mesa, mas a cidade
+é mista: quem chegou com o observatório ficou, e as duas gentes se misturaram no mesmo turno de
+noite.
 
 **Arquitetura.** Prédios baixos e compactos com telhado plano para observação, e vidraça dupla em
 tudo.
 
-**Relação com o reino.** É a sede, e o Terraço das Luzes é o coração dela.
+**Relação com o reino.** É a sede: ✦ a corte partilhada das rainhas **Dromoka** e **Elira** fica
+aqui, e o Terraço das Luzes é o coração da cidade.
 
-**Gente daqui.** **Vigdis Lund**, astrônoma-mor; **Halvar Lund**, mestre-ótico.
+**Gente daqui.** As rainhas **Dromoka** e **Elira**, irmãs e dragoas brancas; **Vigdis Lund**,
+astrônoma-mor; **Halvar Lund**, mestre-ótico.
 
 **Gente**
 
+- **Dromoka** *(Rainha de Aurora)*
+  *Aparência:* Dragoa branca. Na forma humana em que recebe e despacha: pele muito clara, cabelo
+    branco prateado curto e liso com a franja cobrindo parte do rosto, olhos azul-claros quase sempre
+    escondidos por uma venda preta, vestido preto e branco de trabalho minucioso, com gola alta,
+    mangas longas, punhos rendados e saia curta assimétrica, meias pretas longas, luvas pretas e
+    botas pretas de cano alto com salto. Silhueta refinada e simétrica, de precisão quase mecânica.
+  *Jeito:* Mede o gesto como quem mede um cálculo, e responde sem tirar a venda.
+  *O que faz:* Reina sobre Aurora junto com a irmã **Elira**. É mãe de **Lathliss**, draconato, que
+    nasceu no reino e depois saiu dele para a estrada (Livro VI).
+  ⚠️ O material de mesa fixa o trono partilhado, a linhagem e a aparência das duas; o resto da corte
+    nunca foi registrado, e não vai ser inventado aqui.
+- **Elira** *(Rainha de Aurora)*
+  *Aparência:* Dragoa branca, irmã de Dromoka. Na forma humana: pele muito clara, cabelo branco
+    prateado até os ombros, comprido e desgrenhado, olhos azul-claros à mostra, faixa preta na
+    cabeça, corpete preto que deixa ombros e braços de fora, meias e calças pretas rasgadas e botas.
+    Roupa preta simples e gasta, de quem passou tempo demais em combate.
+  *Jeito:* Mais selvagem e direta que a irmã, e não faz questão de esconder isso na corte.
+  *O que faz:* Reina sobre Aurora junto com a irmã **Dromoka**, e é por essa irmandade que ela é tia
+    de **Lathliss**. Aparece atacando no Ragnarok de 1739 (Livro VI, cap. 20).
 - **Torvald Lund** *(Mestre do calendário)*
   *Aparência:* Sessenta e sete anos, alto e curvado, cabelo branco ralo penteado para trás, casaco
     duplo de lã escura com as mangas manchadas de tinta, luvas cortadas nos dedos e uma régua de
@@ -23881,8 +23931,8 @@ na cidade.
   *Oferta:* Entrada franca; refeição do aniversário, uma vez por ano, cortesia e obrigação.
 - **Colégio dos Astrólogos** *(Instituição, Importante)*: ✦ Quem viu o céu tirar catorze meses de
   comida não confia mais no céu sem olhar para ele todas as noites, e o Colégio é a instituição que
-  nasceu desse susto. Forma astrólogos, mantém as Torres e enviou, séculos atrás, a colônia que
-  virou o reino de **Aurora**.
+  nasceu desse susto. Forma astrólogos, mantém as Torres e enviou, séculos atrás, a colônia de
+  observadores que ergueu o observatório de **Aurora**, no platô das rainhas-dragão.
   *Onde fica:* Base das Torres do Céu
   *Quem responde:* ✦ **Reitor Amaro Quintz**, que corresponde-se semanalmente com a astrônoma-mor de
     Aurora.

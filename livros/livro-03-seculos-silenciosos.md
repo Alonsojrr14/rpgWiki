@@ -166,6 +166,12 @@ permanente; a colônia que subiu para observá-lo enterrou tanta gente no primei
 virou parte do ofício. Astronomia e luto são a mesma profissão em Aurora, e ninguém lá acha isso
 estranho.
 
+✦ Quem estava no platô, e continua, é o povo **draconato**, dragões bípedes e humanoides: Aurora é
+reino e cidade de muitos draconatos, e a colônia de Lasthope foi só a primeira das outras gentes a
+subir e ficar. Quem reina são duas irmãs, **Dromoka** e **Elira**, dragoas brancas que assumem forma
+humana e dividem o trono. É de lá que vem **Lathliss**, draconato e filho de Dromoka, um dos
+protagonistas da Era da Redenção (Livro VI).
+
 O norte inteiro é devoto de **Serenity** e de **Örm** por razões práticas: são seis meses de noite e
 um cemitério a cada trilha.
 
@@ -207,6 +213,10 @@ sabendo dele.
   **Lasthope** (~1000 EC, cap. 8) e os reinos do norte, **Chammonix**, **Argus** e **Aurora**
   (~1250 a 1350 EC, cap. 11). O que cada um é hoje continua no
   [Apêndice: Os Reinos de Aedros](apendice-reinos.md).
+- **✦ resolvido**: **Aurora é reino e cidade ao mesmo tempo**, composta por muitos **draconatos** e
+  também por outras raças, e quem reina são as irmãs **Dromoka** e **Elira**, dragoas brancas que
+  assumem forma humana. **Lathliss** é **draconato**, filho de Dromoka, e nasceu em Aurora, o que faz
+  de Elira tia dele.
 - **✦ resolvido**: o calendário **EC** foi adotado por volta de **750 EC**, dentro destes séculos
   silenciosos, e por motivo de contrato, não de fé (cap. 6). Conta a partir de Montehara porque foi o
   único evento que todo o continente viu ao mesmo tempo, e por isso já nasceu com setecentos e

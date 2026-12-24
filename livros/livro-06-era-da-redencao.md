@@ -1,7 +1,8 @@
 # Livro VI: A Era da Redenção
 
 **Período:** 1736 a 1739 EC · **Capítulos:** 20
-**Protagonistas:** Lorian, Marceline, **Ezio** (rei de Gawic), Helinoor, Lathliss, Garruck
+**Protagonistas:** Lorian, Marceline, **Ezio** (rei de Gawic), Helinoor, **Lathliss** (draconato de
+Aurora, filho da rainha **Dromoka**), Garruck
 **Fontes:** `arquivos de sessoes/`, Sessões 1 a 11, Sessão 20, Sessão final pt 1 e pt 2, e a
 [Quest da criança](../arquivos%20de%20sessoes/Quest%20da%20criança.docx), aventura avulsa desta campanha
 que acontece **perto de Surass, por volta da Sessão 2**, entre a cabine de Hendrick e a chegada à
@@ -33,6 +34,11 @@ dela e dos descendentes, e a traição do melhor amigo do rei que explodiu a Gue
 
 É o capítulo em que os protagonistas descobrem em que história entraram, e o leitor descobre que os
 Livros IV e VI são o mesmo assunto separado por 84 anos.
+
+Na mesma viagem o grupo desce ao fundo do mar para recuperar o baú com a profecia. Quem o recebe é o
+**povo do mar**, liderado por **Murcus**, com quem **Norki** já tinha aliança: basta dizer o nome dele
+e a senha *Ammia Tonaaz*. Na volta, Murcus entrega uma pedra talhada em aquan, que Norki lê e sorri, e
+um **saquinho**.
 
 ## Capítulo 3: Surass, Ez e a carta que some · [*Sessão 3*](../arquivos%20de%20sessoes/Sessão%203.docx)
 
@@ -149,6 +155,9 @@ derrotaria, e que a morte dele foi a liberdade que ele havia prometido a ela.
 E diz a frase que reabre a lore inteira: *"Nós não somos verdadeiros licantropos, somos
 experimentos."* Não sabem de quem, só sabem que **Holkar os comprou**.
 
+⚠️ **Edward** fazia experimentos com gente sequestrada em Haubergeron (Livro IV, cap. 12). Se o povo de
+Janna saiu de lá, ninguém disse ainda.
+
 Depois disso, **Olivia** aparece com notícias: Marco está a salvo, em missão para Gawic.
 
 ## Capítulo 10: O Festival da Colheita · [*Sessão 7*](../arquivos%20de%20sessoes/Sessão%207.docx) e [*8*](../arquivos%20de%20sessoes/Sessão%208.docx)
@@ -221,7 +230,7 @@ Surass. Nas paredes, uma inscrição:
 ## Capítulo 18: O assassino de Surass · [*Sessão 20*](../arquivos%20de%20sessoes/Sessão%2020.docx)
 
 De volta ao porto de Surass, a cidade está agitada por um assassinato. Na taverna **Casa do Bill**,
-todos conhecem **Carlisle**, que bebe sem parar desde a morte da filha **Lis** e agora jura caçar os
+todos conhecem **Carlisle**, que bebe sem parar desde a suposta morte da filha **Lis** e jura caçar os
 assassinos para honrá-la.
 
 O corpo traz uma **runa triangular** que transmuta partes do corpo e mata quem é marcado; a magia não
@@ -231,6 +240,18 @@ sumiu, todos acharam que só tinha se mudado.
 A casa de Carlisle tem uma passagem secreta sob a escada e uma porta com quatro cantos: um som a
 tocar, um traço a completar sem tirar o dedo da areia, e uma sequência a decifrar
 `1, 11, 21, 1211, 111221…`
+
+Atrás da porta, tochas, instrumentos e artefatos de brilho verde. Uma criança está deitada, e ao lado
+dela um homem costura o que parece ser uma orelha. **O assassino é Carlisle, e Lis está viva.**
+
+Lis é surda. A mãe morreu sem que a filha a ouvisse cantar, nem ouvisse o pai tocar, e quando uma
+criatura ofereceu um trato, Carlisle não pensou duas vezes: **vidas em troca de som**. Cada vítima dá à
+menina um pouco de audição, e só por um curto período. O luto na taverna e a caçada aos assassinos
+eram o disfarce.
+
+Se ele quiser desfazer o trato, a criatura vem cobrar.
+
+⚠️ O registro não diz que criatura é essa, nem o que foi feito de Carlisle e de Lis depois.
 
 > **Lacuna definitiva (L-11)**: as Sessões 12 a 19 se perderam, e o registro não existe mais. Este
 > capítulo vem da Sessão 20, e a sua posição exata na campanha não pôde ser confirmada.
@@ -272,7 +293,37 @@ exatamente naquele instante. A vida deles até ali foi apenas uma das inúmeras 
 
 Agora é a última chance.
 
+### "Eu sinto muito por tudo que eu vou fazer, filha"
+
+**Lorian** abre um portal feito de auroras boreais, e do outro lado ouve-se um bebê chorando. É o
+laboratório de **Edward**, antes de tudo.
+
+Ele vai na direção de **Marceline** com uma faca na mão. Se alguém tenta impedir, uma barreira fecha
+os dois lá dentro. Ao chegar perto, ele diz que não quer machucá-la, solta a faca e a abraça:
+
+> *"Eu sinto muito por tudo que eu vou fazer, eu sinto muito."*
+
+A barreira se desfaz, e ele chora nos braços da filha. Conta que **Desty** o avisou: os dois se
+separariam, teriam duas filhas, e ele se corromperia. Ele jurou que não. Então viu o que aconteceu
+com as meninas ao nascer e não aceitou: criou os corações das duas e **escreveu no livro sem saber das
+consequências**.
+
+> *"Eu não pude aceitar a minha dor e criei a dor de milhões de seres."*
+
+Fala também dos outros que amou. De Khaleesi, que jurou proteger e a quem causou tanta dor. E do
+melhor amigo: *"Arthur, me desculpe, foi aí que eu errei."*
+
+Edward sabe que terá de apagar a própria memória desse encontro, e que por isso vai fazer tudo o que
+acabou de lamentar. Antes, diz que fica feliz de ver quem Marceline se tornou e os amigos que ela
+fez, e que, por mais impossível que seja, espera vê-la de novo. Só **Desty** e **Lorian** sabem a
+verdade: é neles que ele manda confiar.
+
+É desse abraço que o grupo sai para a última batalha contra ele.
+
 A Era da Redenção termina com a **ascensão de Marceline como Deusa do Multiverso**.
+
+Fica uma herança sem dono. Os **experimentos de Haubergeron**, a gente sequestrada que Edward costurou
+com partes de animais, monstros e outras raças (Livro IV, cap. 12), se dispersam por Aedros.
 
 ---
 
@@ -284,14 +335,17 @@ A Era da Redenção termina com a **ascensão de Marceline como Deusa do Multive
 - **✦ resolvido (L-13)**: a lista completa das **shinjus** foi fornecida e está no
   [Apêndice: Compêndio das Shinjus](apendice-shinjus.md) (58 no total). Vistas em cena até
   aqui: Hydra, urso, rinoceronte (Holkar).
-- **Nomes do desfecho:** **Elira** é tia de Lathliss. **Amber** é uma das filhas de Lorian.
+- **Nomes do desfecho:** **Elira** é rainha de Aurora, dragoa branca, irmã da rainha **Dromoka** e,
+  por isso, tia de **Lathliss**, que é **draconato**, filho de Dromoka, e nasceu em Aurora. As duas
+  reinam juntas e as duas assumem forma humana. **Amber** é uma das filhas de Lorian.
   **Grimmor, Porunga, Necro, Aslam e Vexen** são personagens de outra mesa, convocados pela crise
   multiversal, não pertencem à cronologia de Aedros.
-- **✦ resolvido**: **Murcus é um NPC**, não um lugar nem uma organização. O saquinho que leva o nome
-  dela é dela. ⚠️ O que ela fez para o saquinho parar nas mãos do grupo continua sem registro.
+- **Resolvido, confirmado pelo mestre**: **Murcus é a líder do povo do mar**. Foi ela quem entregou o
+  saquinho ao grupo, na Sessão 2 (cap. 2). ⚠️ O que havia dentro dele continua sem registro.
+- **Resolvido, confirmado pelo mestre**: o **assassino de Surass** é **Carlisle** (cap. 18).
 - **✦ resolvido**: **Lathliss e Lorian ficaram viajando.** Nenhum dos dois se fixou em reino, corte
-  ou cargo ao fim da campanha; os dois seguiram em estrada, e é assim que Lorian está disponível
-  para reaparecer na Saga das Duplicatas.
+  ou cargo ao fim da campanha, nem mesmo Lathliss na corte da mãe, em **Aurora**; os dois seguiram
+  em estrada, e é assim que Lorian está disponível para reaparecer na Saga das Duplicatas.
 - **✦ resolvido**: **Lorian e Lorian Prime são a mesma pessoa**, e ao mesmo tempo não são um só.
   Ao saltar no **Ponto de Fuga**, Lorian passou a existir em cópias: **vários Lorians**, em tempos
   diferentes e em linhas do tempo diferentes do multiverso. *Prime* é o que a Saga das Duplicatas

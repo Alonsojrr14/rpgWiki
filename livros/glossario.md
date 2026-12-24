@@ -137,7 +137,7 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 12 | Josh Rosfield | **Mago e companheiro de viagem** do grupo; história completa no PDF do acervo. |
 | 13 | Guerreiros sem ficha (Melinda, Ishtar, Hendrick, Alasther) | **Não têm ficha, mas têm informação.** O que a narrativa da batalha diz sobre cada um é canônico e basta, ver Livro IV, cap. 4. |
 | 14 | Personagens de outra mesa (Grimmor, Porunga, Necro, Aslam, Vexen) | **Não pertencem à cronologia de Aedros.** Aparecem como convocados pela crise multiversal e não entram nos livros. |
-| 15 | Elira, Amber | **Elira** é tia de Lathliss. **Amber** é uma das filhas de Lorian. |
+| 15 | Elira, Amber | **Elira** é rainha de Aurora, irmã da rainha **Dromoka** e, por isso, tia de **Lathliss**, draconato e filho de Dromoka. **Amber** é uma das filhas de Lorian. |
 | 16 | Organização dos reinos | Cada reino tem **verbete próprio**, mesmo quando divide o eixo econômico com outros, ver [Apêndice: Os Reinos de Aedros](apendice-reinos.md). |
 | 17 | Reinos no mapa | **Todos** os reinos do apêndice estão marcados no mapa (`assets/images/map.jpg`). |
 | 18 | Sessões 12 a 19 | **Perdidas, e ficam sem dados.** A lacuna entre Edimos e o submundo é definitiva, não pendência. |
@@ -170,6 +170,19 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 45 | Desty sabia da maldição? | **Sabia, e não podia desfazer.** ✦ A maldição é um dos fios que sustentam a existência dela: sem James ser levado, Dalila não vive a vida que a leva a morrer, refazer o caminho e ascender, e sem a ascensão não há Desty nem quem reúna o panteão. Desfazê-la custaria a criação inteira. Em vez disso, ela preparou o **único ponto do pano** em que pai e filha podiam se encontrar, que é a cena do Livro VII, cap. 9. |
 | 46 | Quem é **"Z"** | **Zoe Hurt.** As cartas de Koryng e a carta que se apaga cinco segundos depois de lida, que manda o grupo a Montehara procurar Sauron, são dela. ✦ A carta se apaga porque é psiônica: ela planta a mensagem em quem lê, e o papel nunca teve nada escrito. Continua anônima por escolha: num mundo que Merlin fez esquecer a guerra, quem lembra não pode se apresentar. |
 | 47 | Mistérios que ficam em aberto **de propósito** | Quem matou **Arthur II e Diana**; quem é o **pai de Arthur II e de Mia**; onde **Khaleesi** esteve nos anos sumidos; se **Sebastian** ainda está em Moon Island. São perguntas de mesa, não pendências de escrita: **não invente resposta para nenhuma delas**. |
+| 48 | Aurora | **É reino e cidade ao mesmo tempo**, e os dois usam o mesmo nome. O reino é composto por **muitos draconatos**, que são a população principal e a identidade cultural dele, **mas não só**: há outras raças em Aurora. Quem reina são **duas rainhas irmãs, dragoas brancas que assumem forma humana**, **Dromoka** e **Elira**, juntas. **Dromoka é mãe de Lathliss**, que nasceu em Aurora e é **draconato**; **Elira**, por ser irmã de Dromoka, é tia dele. O Colégio de observadores do céu continua existindo, mas **abaixo do trono**: ele cuida da observação e dos enterros, não do governo. As aparências das duas rainhas nas formas humanas estão fixadas no [apêndice](apendice-reinos.md). |
+| 49 | Raças | Aedros usa as **raças de D&D**, sem alteração. **Draconato** é dragão bípede e humanoide, e é o povo principal de **Aurora**. Onde o material de mesa não disse a raça de um NPC, ela continua em aberto e não deve ser inventada. |
+| 50 | Os três amores de Edward | **Desty, Arthur Heith e Khaleesi.** Dito por ele na Sessão final, pt 2. Ver *Interlúdio*, cap. 1. |
+| 51 | O melhor amigo que traiu o rei | **Edward.** Ver Livro IV, cap. 2. |
+| 52 | Quem é **Murcus** | **Líder do povo do mar**, aliada de Norki. Entregou o saquinho ao grupo na Sessão 2. Ver Livro VI, cap. 2. |
+| 53 | O assassino de Surass | **Carlisle**, pai de Lis. Matava por um trato com uma criatura, para que a filha surda pudesse ouvir por um curto período. **Lis está viva.** Ver Livro VI, cap. 18. |
+| 54 | Haubergeron hoje | **Reino fantasma.** Os acampamentos orcs não existem mais. O verbete do apêndice descreve o reino como era na Era da Redenção. |
+| 55 | Os orcs, o Parlamento e a guerra | ✦ É a versão que se conta em **Koryng**, não a causa real. O **Parlamento** continua sendo de 1652; antes dele havia em Surass um corpo político que virou o Parlamento, e o povo usa o nome atual para os dois. |
+| 56 | Grungs | Existem **indivíduos avulsos**, e **nenhuma população conhecida** nos 26 reinos. A origem fica em aberto. |
+| 57 | Helinoor | **Paladina**, criada em **Rysengard**. ✦ A ordem para a qual recruta é de **Solaris**, por causa do vínculo dela com a Chastiefol, e não de Örm. |
+| 58 | Marceline depois da Saga | O Multiverso virou **mito**, o culto se dividiu e ela está **desaparecida**. |
+| 59 | Por que Merlin apagou a guerra | Para esconder **o objetivo** dela. |
+| 60 | Os experimentos de Haubergeron | Obra de **Edward**, com gente **sequestrada**: partes de animais, monstros e outras raças juntadas para fazer os **seres perfeitos**, por alquimia misturada com magia e ciência. Saíam quase sempre criaturas feias. Dispersaram-se por Aedros depois de 1739 EC. ⚠️ Não foi dito se **Varok Dranosh** participava nem se o povo de **Janna** veio de lá. |
 
 ---
 
@@ -215,7 +228,7 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 
 | Nome | |
 |------|---|
-| **Edward Talbot** | Príncipe, mago e alquimista; aprendiz de Merlin, pai de criação de Norki, pai das gêmeas com Dalila/Desty. Opera sob o anagrama **Talewdbardot**. Antes de tudo isso foi um **jovem estudioso** que conhecia Dalila quando ela ainda era mortal, em Haubergeron. Antagonista das duas guerras. |
+| **Edward Talbot** | Príncipe, mago e alquimista; aprendiz de Merlin, pai de criação de Norki, pai das gêmeas com Dalila/Desty. Opera sob o anagrama **Talewdbardot**. Antes de tudo isso foi um **jovem estudioso** que conhecia Dalila quando ela ainda era mortal, em Haubergeron. Era o **melhor amigo de Arthur Heith**, e foi quem o traiu. Antagonista das duas guerras. |
 | **Merlin** | Mago mestre; mestre de Edward e de Alasther. Sacrifica-se com *Wish* para apagar a memória do mundo. |
 | **Khaleesi** | Filha de Arthur Heith com a princesa das fadas; motivo da Guerra Esquecida; mãe de **Arthur II** e de **Mia**, com pai desconhecido. Avó de Desty, bisavó das gêmeas. |
 | **Ezequiel (Ez)** | Rei de Surass durante a Era da Redenção; filho de Arthur II e Diana. |
@@ -234,10 +247,13 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | **James** | Bardo da Saga das Duplicatas; tocava para Ezio de vez em quando, e foi assim que conheceu **Mia**. Pai de **Dalila/Desty**, o que ele só descobre pela boca da própria filha, porque a **maldição de Ezio** apagou dele a relação e a existência da criança, e o mantém sendo teleportado de lugar em lugar. A maldição em si só vem à tona depois, e ninguém a conhecia, nem quem a lançou. |
 | **Örm** | Deusa do submundo, do fogo e dos mortos; **Mia** antes da ascensão. Mãe de Desty, avó das gêmeas. |
 | **Desty** | Deusa do destino, do tempo e das profecias; **Dalila** antes da ascensão. A primeira a surgir do Nada, e ainda assim filha de Mia e James. |
-| **Elira** | Tia de Lathliss. |
+| **Dromoka** | Rainha de Aurora, dragoa branca que assume forma humana, e reina junto com a irmã **Elira**. Mãe de **Lathliss**. Na forma humana: cabelo branco prateado curto, venda preta sobre os olhos azul-claros, vestido preto e branco elaborado. |
+| **Elira** | Rainha de Aurora, dragoa branca que assume forma humana, irmã de **Dromoka** e co-regente com ela. Tia de **Lathliss**. Na forma humana: cabelo branco prateado desgrenhado até os ombros, faixa preta na cabeça, preto simples e gasto de combate. |
+| **Lathliss** | **Draconato**, um dos protagonistas da Era da Redenção. **Nasceu em Aurora**, filho da rainha **Dromoka** e sobrinho da rainha **Elira**. Ao fim da campanha não ficou com corte nem cargo: seguiu viajando com Lorian. |
 | **Amber** | Uma das filhas de Lorian. |
 | **Grimmor, Porunga, Necro, Aslam, Vexen** | Personagens de **outra mesa**, convocados pela crise multiversal. Não pertencem à cronologia de Aedros. |
-| **Varok Dranosh** | Rei orc de Haubergeron. |
+| **Varok Dranosh** | Rei orc de Haubergeron na Era da Redenção. Foram orcs do grupo dele que levaram as crianças de Koryng. |
+| **Helinoor** | Paladina criada em Rysengard, uma das protagonistas da Era da Redenção, ligada à lança **Chastiefol**, de Solaris. |
 | **Garruck** | Rei do reino anão escondido em Montehara. |
 | **Thadeus Foster** | Rei de Växtz. |
 | **Talbot** | **É o sobrenome de Edward.** O nome completo do antagonista é **Edward Talbot**, e os experimentos que formaram a horda de 1652 eram obra dele mesmo, não de um terceiro. |
@@ -247,5 +263,6 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | **Aurora Astrid** | Guerreira rúnica dos onze; arrancou o cristal do peito de Edward. Depois da guerra virou **dona de armas em Surass**. |
 | **Rudy** | **Sexto protagonista** da Saga das Duplicatas. |
 | **Ushgar** | ✦ Aldeia agrícola do vale baixo de **Haubergeron**, onde fica a biblioteca de quarenta livros em que **Edward Talbot**, ainda estudioso de caravana, conversava com a órfã **Dalila Moira**. O nome é meu; o material só dizia "uma aldeia de Haubergeron". |
-| **Murcus** | NPC da Era da Redenção; o saquinho que o grupo carrega na Sessão 3 é dela. ⚠️ O resto não tem registro. |
+| **Murcus** | Líder do **povo do mar**, aliada de Norki. Entregou ao grupo a pedra talhada e o saquinho na Sessão 2. |
+| **Carlisle** (de Surass) | Pai de **Lis** e autor dos assassinatos do porto, por um trato que dava audição à filha. Não confundir com **Carlisle Al-Ghul**, fundador da Liga das Sombras. |
 | **A.A. Wolff** | Autor in-universe da biografia de Zoe Hurt. É personagem do mundo. ⚠️ Quem ele é, em aberto. |
