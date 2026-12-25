@@ -66,10 +66,14 @@ mestre (`campanha-nova-geracao/`) está fora do Git.
 
 ## Em aberto, à espera do mestre
 
-- **O que foi inventado no mapa.** As fronteiras, as divisas das vilas, serras e rios fora da imagem original,
-  17 das 26 cidades de baixo e as 50 vilas de baixo. Também os nomes do relevo dos dois níveis, o lugar exato
-  de cada entrada, as distâncias em jornadas, as fichas das 50 vilas de baixo (com quem procurar) e as descrições
-  do relevo da superfície, em `livros/apendice-relevo.md`.
+- **O que foi inventado no mapa.** As fronteiras, as divisas das vilas, serras e rios fora da imagem original, 17 das
+  26 cidades de baixo e as 50 vilas de baixo. Também os nomes do relevo dos dois níveis, o lugar exato de cada
+  entrada, a escala do mapa (5,2 km por unidade), os jeitos de viajar e a velocidade de cada um, as fichas das 50
+  vilas de baixo (com quem procurar) e as descrições do relevo da superfície, em `livros/apendice-relevo.md`.
+- **Os tempos escritos.** As 26 rotas entre reinos, as estradas internas e a distância de cada vila até a capital seguem
+  agora o cálculo do mapa. Onde a história não cabia mais na distância, ela foi ajustada: o sal vai a Hikåån para salgar o
+  peixe no dia da pesca, o minério e o grão seguem de barco, Selo Verde manda raiz e queijo em vez de comida fresca. Os
+  três postos de Argus e a Estrada Baixa ficaram em fila, ao sul da fortaleza, e o Monte Koryng encostou na vila.
 - **Rota Costeira do Norte.** Passa por Marfim, ao norte de Surass, mas leva a Agnath, que fica ao sul.
 - **Bessemer ao nascer.** Morta, na Sessão final pt 1; doente, nos livros.
 - **Preços de Surass.** Cinco bebidas têm um preço na lista e outro na descrição, e a espada de absorção

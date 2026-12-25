@@ -141,9 +141,9 @@ entra de barco pequeno, deitado, com a maré vazando. Lá dentro há um sino par
 
 **Vilas.**
 
-- **Serragem** *(sob Prancha, ~150)*: Faz cola e estopa para os barcos do Rio Mudo. Fica tão perto
-  de Nove Quilhas que se ouve um martelo da outra. O pó que cai da serraria de cima junta em montes
-  mornos, e as crianças dormem neles.
+- **Serragem** *(sob Prancha, ~150)*: Faz cola e estopa para os barcos do Rio Mudo. A estopa viaja
+  em fardo até Nove Quilhas. O pó que cai da serraria de cima junta em montes mornos, e as crianças
+  dormem neles.
   *Vive de:* Cola de casca, estopa de raiz e pó prensado, que queima devagar.
   *Costume:* Ninguém acende chama dentro da vila, porque o pó no ar pega fogo. A luz é só de musgo,
     em pote.
@@ -185,8 +185,8 @@ por ela que se reconhece, em Ambare, quem veio de baixo.
 **Vilas.**
 
 - **Cinza Fria** *(sob Cinza Alta, ~300)*: Separa da cinza o metal que as fundições perdem. A cinza
-  desce por uma chaminé velha e cai num pátio onde se trabalha de pano no rosto. Apesar do nome,
-  fica a poucos passos da Fornalha Funda e é quente o ano inteiro.
+  desce por uma chaminé velha e cai num pátio onde se trabalha de pano no rosto. Apesar do nome, há
+  brasa por baixo da rocha, e é quente o ano inteiro.
   *Vive de:* Metal em grão, vendido a Malho Surdo, e cinza para sabão.
   *Costume:* Metal com inscrição não se derrete antes de alguém ler em voz alta o que está escrito.
   *Quem procurar:* **Jandira Narina**, peneira há trinta anos e respira por um lado só. Reconhece de
@@ -598,7 +598,7 @@ passa por ali à noite, de casco enrolado em pano. O queijeiro ganha leite e nã
 - **Chifre Inteiro** *(sob Chifre Torto, ~300)*: Amansa os bois brancos que puxam carga. O curral é
   uma espiral: o animal entra bravo pela borda e, quando chega ao meio, já aceita a canga. Leva
   quarenta dias.
-  *Vive de:* Boi amansado, alugado por jornada, e couro.
+  *Vive de:* Boi amansado, alugado por dia, e couro.
   *Costume:* Não se bate em boi. Quem bate perde o nome na vila e passa a ser chamado pelo do
     animal.
   *Quem procurar:* **Malvina Cangote**, domadora. Encosta a testa na do boi, e ele para.
@@ -638,9 +638,9 @@ mais movimentada de Aedros, e a mais cara. Em dia de feira há fila, e o preço 
 
 **Vilas.**
 
-- **Sétimo Poço** *(sob Seis Poços, ~600)*: É o poço que os de cima nunca contaram. Dá a água mais
-  limpa de Avesso, e a fila começa antes de a cidade acordar. Quem está na fila gira a roda para
-  quem está na frente.
+- **Sétimo Poço** *(sob Seis Poços, ~600)*: É o poço que os de cima nunca contaram. Dele sai a água
+  mais limpa de Avesso, que desce até a cidade por um canal. Na vila, a fila começa antes de todo
+  mundo acordar. Quem está na fila gira a roda para quem está na frente.
   *Vive de:* Água, lavanderia e horta de musgo.
   *Costume:* A partilha da água se decide em assembleia, de mão erguida, e Avesso não tem voto.
   *Quem procurar:* **Quitéria Nó-dos-Dedos**, que conta as mãos na assembleia. Já negou água à
@@ -694,7 +694,7 @@ depressa. Passa-se agachado, de pano molhado no rosto, contando até quarenta.
   Daqui até Mar Guardado não há água, e a vila existe para conferir se quem passa sabe disso.
   *Vive de:* Odre, ração e guia pela Muralha do Sal.
   *Costume:* Escreve-se o nome na pedra ao sair e risca-se ao voltar. Há nomes sem risco.
-  *Quem procurar:* **Joaquim Sola**, guia. Fez o trecho mais de cem vezes e ainda conta os passos em
+  *Quem procurar:* **Joaquim Sola**, guia. Fez o trecho mais de vinte vezes e ainda conta os passos em
     voz alta.
 - **Vento Parado** *(sob Vento Cortado, ~100)*: Guarda queijo, livro e doente, porque ali o ar não
   muda. A fumaça da vela sobe reta até o teto, e papel largado no ar cai sempre no mesmo lugar.
@@ -739,12 +739,12 @@ durante uma luta, quando o barulho da plateia cobre o da dobradiça.
   *Costume:* A derrota se conta uma vez, sentado, e depois vira piada.
   *Quem procurar:* **Custódio Costela**, enfaixador. Perdeu trinta e uma provas e treina quem ganhou
     dele.
-- **Areia Velha** *(sob Poeira, ~350)*: Peneira a areia do Anel depois de cada prova. Sai dela
-  dente, botão, moeda que ninguém usa. A areia volta mais fina, e os lutadores dizem que lembra de
-  quem caiu.
+- **Areia Velha** *(sob Poeira, ~350)*: Peneira a areia do Anel, que chega em carro de boi no fim de
+  cada temporada. Sai dela dente, botão, moeda que ninguém usa. A areia volta mais fina, e os
+  lutadores dizem que lembra de quem caiu.
   *Vive de:* Areia, tijolo e reboco.
   *Costume:* O que se acha na peneira fica exposto por sete dias antes de ter dono.
-  *Quem procurar:* **Nestor Poro**, peneirador. Conhece cada lutador pelo peso da pegada.
+  *Quem procurar:* **Nestor Poro**, peneirador. Conhece cada lutador pelo que ele deixa na areia.
 
 **Gente.**
 
@@ -1187,14 +1187,14 @@ antes de a tinta secar.
 ## Os caminhos ✦
 
 - **A Espinha**: o caminho principal, de Fumaça Mansa, no norte, até Maré Cega, no leste, passando
-  por Avesso. Nove dias a pé, com pouso a cada jornada.
+  por Avesso. São quatro meses e meio a pé, com um pouso por dia de marcha.
 - **O Rio Mudo**: rio subterrâneo que liga Seara Escura a Contrapeso e a Maré Cega. É por ele que a
   comida anda.
 - **A Volta do Ferro**: de Primeira Descida a Malho Surdo. Estreita, quente e a mais antiga de
   todas.
 - **O Fio de Resina**: de Avesso a Raiz Funda, marcado por gotas de resina que brilham.
-- **A Escada do Céu**: subida de dois dias de Fumaça Mansa a Céu de Dentro. Só cabe uma pessoa por
-  vez.
+- **A Escada do Céu**: vinte dias de subida, de Fumaça Mansa a Céu de Dentro. Só cabe uma pessoa por
+  degrau.
 - **O Parapeito Longo**: de Céu de Dentro a Vigia Funda, beirando o vão. Anda-se em silêncio.
 - **A Galeria Escorada**: de Arena Muda a Escora, e dali a Teto de Mar e Avesso. Foi aberta pelos
   mineiros e é a mais segura do oeste.
@@ -1203,7 +1203,7 @@ antes de a tinta secar.
 - **A Brasa**: ligação curta entre Lâmina Cega e Primeira Descida, sempre morna.
 - **O Leito Seco**: de Leito Velho a Fundo Falso e Oitava Vila. Em ano de cheia, vai-se de barco.
 - **O Rumo da Água**: de Avesso a Oitava Vila, Mar Guardado, Olho d'Água e Luz Contada. É a
-  travessia do sul, com água racionada a partir da terceira jornada.
+  travessia do sul, com água racionada de Oitava Vila em diante.
 - **A Trilha dos Feridos**: de Meia Lembrança a Maré Cega. Foi por ela que a primeira onda desceu.
 - **O Corredor dos Cascos**: de Nove Quilhas a Raiz Funda, largo o bastante para arrastar um barco.
 
@@ -1364,24 +1364,34 @@ O chão de baixo repete o de cima **virado do avesso**. Quem conhece um mapa se 
 
 ### Quanto se anda
 
-Uma jornada é o que um grupo faz entre um pouso e outro. A Espinha é reta e calçada, e rende mais do
-que as outras. Pelo Rio Mudo conta-se de barco, descendo; subindo, leva o dobro.
+A escala é a mesma do mapa de cima, e a conta é sempre **a pé**. Um dia é o que um grupo anda entre um
+sono e outro: oito horas, de lamparina na mão. Pelo Rio Mudo vai-se de barco, descendo, a 72 km por dia;
+subindo, leva o dobro.
 
-| Caminho | Trechos | Total |
-| --- | --- | --- |
-| **A Espinha** | Fumaça Mansa a Avesso, 4,5; Avesso a Maré Cega, 4,5 | 9 jornadas |
-| **O Rio Mudo** | Seara Escura a Contrapeso, 4,5; Contrapeso a Maré Cega, 2 | 6 jornadas e meia |
-| **A Volta do Ferro** | Primeira Descida a Malho Surdo, 14,5 | 14 jornadas e meia |
-| **O Fio de Resina** | Avesso a Raiz Funda, 4 | 4 jornadas |
-| **A Escada do Céu** | Fumaça Mansa a Céu de Dentro, 2 | 2 jornadas |
-| **O Parapeito Longo** | Céu de Dentro a Vigia Funda, 1,5 | 1 jornada e meia |
-| **A Galeria Escorada** | Arena Muda a Escora, 2,5; Escora a Teto de Mar, 1,5; Teto de Mar a Avesso, 4 | 8 jornadas |
-| **A Ronda da Taça** | Escora a Conta Própria, 3,5; Conta Própria a Taça Virada, 2,5; Taça Virada a Costela Grande, 2; Costela Grande a Curral de Dentro, 2; Curral de Dentro a Seara Escura, 2,5 | 12 jornadas e meia |
-| **A Brasa** | Lâmina Cega a Primeira Descida, 2 | 2 jornadas |
-| **O Leito Seco** | Leito Velho a Fundo Falso, 3; Fundo Falso a Oitava Vila, 2,5 | 5 jornadas e meia |
-| **O Rumo da Água** | Avesso a Oitava Vila, 3; Oitava Vila a Mar Guardado, 3; Mar Guardado a Olho d'Água, 1; Olho d'Água a Luz Contada, 1,5 | 8 jornadas e meia |
-| **A Trilha dos Feridos** | Meia Lembrança a Maré Cega, 2,5 | 2 jornadas e meia |
-| **O Corredor dos Cascos** | Nove Quilhas a Raiz Funda, 3 | 3 jornadas |
+| Como se vai | Por hora | Por dia | O que se diz |
+| --- | --- | --- | --- |
+| **A pé** | 3,5 km | 28 km | é a medida das outras |
+| **Carro de boi** | 2,5 km | 20 km | leva carga, puxado por boi branco |
+| **Boi de sela** | 5 km | 35 km | cavalo não desce, porque tem medo do escuro |
+| **Voando** | 25 km | 100 km | só quem nasceu com asa, onde o teto é alto; bisão não cabe na descida |
+
+A Escada do Céu, o Parapeito Longo e a Volta do Ferro são estreitos: por eles só se passa a pé.
+
+| Caminho | Trechos | Total | Quanto leva |
+| --- | --- | --- | --- |
+| **A Espinha** | Fumaça Mansa a Avesso, 2.090 km; Avesso a Maré Cega, 1.890 km | 3.980 km | 4 meses e meio a pé |
+| **O Rio Mudo** | Seara Escura a Contrapeso, 1.920 km; Contrapeso a Maré Cega, 835 km | 2.750 km | 38 dias de barco |
+| **A Volta do Ferro** | Primeira Descida a Malho Surdo, 4.530 km | 4.530 km | 5 meses e meio a pé |
+| **O Fio de Resina** | Avesso a Raiz Funda, 1.250 km | 1.250 km | 45 dias a pé |
+| **A Escada do Céu** | Fumaça Mansa a Céu de Dentro, 560 km | 560 km | 20 dias a pé |
+| **O Parapeito Longo** | Céu de Dentro a Vigia Funda, 470 km | 470 km | 17 dias a pé |
+| **A Galeria Escorada** | Arena Muda a Escora, 780 km; Escora a Teto de Mar, 525 km; Teto de Mar a Avesso, 1.210 km | 2.510 km | 90 dias a pé |
+| **A Ronda da Taça** | Escora a Conta Própria, 1.160 km; Conta Própria a Taça Virada, 825 km; Taça Virada a Costela Grande, 675 km; Costela Grande a Curral de Dentro, 655 km; Curral de Dentro a Seara Escura, 740 km | 4.060 km | 5 meses a pé |
+| **A Brasa** | Lâmina Cega a Primeira Descida, 665 km | 665 km | 24 dias a pé |
+| **O Leito Seco** | Leito Velho a Fundo Falso, 890 km; Fundo Falso a Oitava Vila, 805 km | 1.690 km | 60 dias a pé |
+| **O Rumo da Água** | Avesso a Oitava Vila, 875 km; Oitava Vila a Mar Guardado, 900 km; Mar Guardado a Olho d'Água, 365 km; Olho d'Água a Luz Contada, 505 km | 2.640 km | 3 meses a pé |
+| **A Trilha dos Feridos** | Meia Lembrança a Maré Cega, 840 km | 840 km | 30 dias a pé |
+| **O Corredor dos Cascos** | Nove Quilhas a Raiz Funda, 890 km | 890 km | 32 dias a pé |
 
 ---
 

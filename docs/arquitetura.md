@@ -81,7 +81,7 @@ Sinal novo que as letras do site não tenham precisa entrar ali, senão cada apa
 
 | Arquivo | O que tem |
 |---------|-----------|
-| `dados/mapa.js` | Contorno do continente, lugares fora dos reinos e, de cada túnel, os reinos (`reinos`), as jornadas por trecho (`jornadas`) e o relevo que atravessa (`passa`) |
+| `dados/mapa.js` | Contorno do continente, lugares fora dos reinos e, de cada túnel, os reinos (`reinos`), se é de água (`agua`) ou estreito (`estreito`) e o relevo que atravessa (`passa`) |
 | `dados/relevo.js` | Nome e ponto de cada mar, serra, rio e mata, com o que ele vira embaixo, e as 26 entradas (`ENTRADAS`) |
 | `dados/territorios.js` | Fronteira de cada reino, ponto e divisa de cada localidade |
 | `dados/tuneis.js` | Traçado dos túneis |
@@ -97,11 +97,13 @@ Quando uma localidade muda de nome, entra ou sai de `locais.js`, refaça na past
 python territorios.py
 python fronteiras.py
 python pintar.py 4
+python chao.py 1
 python subsolo.py 4
 python recortes.py
 ```
 
-A posição de cada localidade sai do texto de `regiao`. Serras, rios e lagos estão nas listas do começo de
+Localidade nova ganha posição pelo texto de `regiao`; a que já está em `dados/territorios.js` fica onde está, e se move
+editando o ponto ali e rodando `territorios.py` de novo. Serras, rios e lagos estão nas listas do começo de
 `pintar.py`. As fronteiras, as divisas e o que não estava no mapa original foram inventados.
 
 As cidades de baixo são lidas de `livros/apendice-mundo-de-baixo.md`: título `### Nome · sob Reino`, os campos em
@@ -116,7 +118,14 @@ fica no mesmo apêndice, em "O relevo ao contrário", e o do lado de cima, em `l
 Tudo o que abre no mapa precisa de descrição: `verificar.mjs` acusa nome sem texto, texto curto demais, texto sem
 nome e túnel sem distância.
 
-As distâncias dos painéis usam 45 unidades por dia a pé na superfície e 60 por jornada embaixo (`DIA`, em `pagina-mapa.js`).
+Os tempos de viagem saem de `dados/viagem.js`: a escala (`kmPorUnidade: 5.2`, que dá 8,7 milhões de km² de terra), a velocidade
+e as horas por dia de cada jeito de ir, o quanto cada chão rende e o quanto a estrada faz de curva. `js/viagem.js` procura o
+caminho mais rápido por terra sobre `dados/chao.js`, uma grade de 256 por 192 com o tipo de chão que o mapa pinta, e só
+atravessa água quando compensa. Os caminhos de baixo medem o próprio traçado, em `dados/tuneis.js`. As tabelas dos dois
+apêndices repetem esses números, e um teste acusa se diferirem.
+
+Estradas, rotas entre reinos e o campo `regiao` também dizem o tempo por escrito, sempre com o jeito de ir ("onze dias de
+carroça", "um dia de barco"). `testes/tempos.test.mjs` recalcula cada um e acusa o que não bater com o mapa.
 
 Linha do tempo, livros em que aparece, menções nos reinos e "Leia também" são calculados pelo gerador a
 partir do nome e dos aliases.

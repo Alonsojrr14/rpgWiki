@@ -143,6 +143,12 @@ svg:not(.perto) .m-marca:not(:hover, :focus-visible, .ativo) .m-sub { display: n
 .painel-perto, .painel-trechos { list-style: none; margin: 0 0 .4rem; padding: 0; }
 .painel-perto button, .painel-trechos button { font-weight: 700; }
 .painel-perto small, .painel-trechos small { font-weight: 400; }
+.viagem { display: grid; grid-template-columns: repeat(3, 1fr); gap: .35rem; margin: .5rem 0; }
+.mundo[data-nivel='subterraneo'] .viagem { grid-template-columns: repeat(2, 1fr); }
+.painel .viagem button { display: flex; align-items: center; justify-content: center; gap: .35rem; min-height: 2.75rem; padding: 0 .3rem; font-size: 1rem; line-height: 1.1; color: var(--tinta); background: #0b1319; border: 1px solid var(--moldura); border-radius: 7px; }
+.painel .viagem button:hover { color: var(--ouro-claro); border-color: var(--ouro); text-decoration: none; }
+.painel .viagem button[aria-pressed='true'] { color: #221503; font-weight: 700; background: linear-gradient(#ffd684, #d99a35); border-color: #ffd684; }
+.painel .viagem-nota { margin: 0 0 .4rem; color: var(--tinta-2); font-size: 1rem; }
 .painel-rotas .painel-perto { padding-left: 1rem; }
 .painel-trechos li { position: relative; padding: 0 0 .2rem 1.4rem; }
 .painel-trechos li::before { content: ''; position: absolute; left: .1rem; top: .62rem; width: .6rem; height: .6rem; background: var(--ouro); transform: rotate(45deg); }

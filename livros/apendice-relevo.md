@@ -9,6 +9,36 @@ tem um par no subterrâneo, descrito em
 
 ---
 
+## Como se viaja ✦
+
+Aedros tem perto de **8,7 milhões de quilômetros quadrados** de terra, um pouco mais do que o Brasil, e
+uns 4.800 km de ponta a ponta. A conta de viagem é sempre **a pé**, e o mapa a refaz quando se troca o
+jeito de ir.
+
+| Como se vai | Por hora | Por dia | O que se diz |
+| --- | --- | --- | --- |
+| **A pé** | 4 km | 32 km | oito horas de estrada, com mochila |
+| **Carroça** | 3 km | 24 km | carregada, é mais lenta que andar |
+| **Carruagem** | 7 km | 56 km | troca os cavalos no caminho, e só vai por estrada |
+| **Cavalo** | 9 km | 63 km | o mesmo animal o caminho todo, com descanso à noite |
+| **Barco** | 8 km | 160 km | navega também de noite; longe da água, anda-se |
+| **Voando** | 50 km | 350 km | em linha reta, de bisão voador, hipogrifo ou pégaso |
+
+O chão também conta. Quem anda rende menos fora da planície:
+
+| Chão | Rende |
+| --- | --- |
+| **Planície e lavoura** | tudo |
+| **Mata** | 85% |
+| **Areia** | 70% |
+| **Neve** | 60% |
+| **Serra** | metade |
+
+O caminho calculado é o mais rápido por terra, com as curvas da estrada, e só atravessa água quando
+compensa. Aí a travessia é de barco, seja qual for o jeito de andar em terra.
+
+---
+
 ## Mares, lagos e canais ✦
 
 - **Mar do Meio** *(entre Thalassa, Montehara e Lasthope)*: O mar de dentro, com terra por quase
@@ -22,8 +52,8 @@ tem um par no subterrâneo, descrito em
   no resto há bloco de gelo à deriva. Barco de madeira só entra no verão. A Passagem do Minério dá a
   volta por terra, porque sai mais barato do que perder a carga.
 - **Estreito do Sal** *(entre Montehara e Salar)*: A água mais salgada do continente: boia-se sem
-  esforço, e a roupa seca dura como tábua. Com vento, atravessa-se em um dia. Sem vento, o perigo é
-  a sede.
+  esforço, e a roupa seca dura como tábua. Com vento, atravessa-se em um dia e meio. Sem vento, o
+  perigo é a sede.
 - **Braço das Quilhas** *(entre Haubergeron e Thalassa)*: Canal largo e raso, com bancos de areia
   que mudam de lugar a cada inverno. O fundo está cheio de quilha velha, e daí vem o nome. Os
   pilotos de Thalassa cobram para guiar e cobram de novo para dizer onde estão os destroços.
@@ -66,7 +96,7 @@ tem um par no subterrâneo, descrito em
 - **Rio Morto** *(na divisa de Eilimoor com Gawic)*: Já foi a via comercial de Eilimoor e hoje corre
   raso, com três cais de pedra abandonados e ainda de pé. Dá para andar um dia inteiro pela margem
   sem cruzar com ninguém.
-- **Canal Mestre** *(em Ager)*: Canal de irrigação de três léguas, feito em mutirão ao longo de
+- **Canal Mestre** *(em Ager)*: Canal de irrigação de setenta léguas, feito em mutirão ao longo de
   sessenta anos. Pelo caminho de manutenção, ao lado, anda-se tudo em duas horas. Sujar a água dá
   multa pesada na assembleia.
 - **Rio da Colheita** *(entre Gawic e Växtz)*: Faz a divisa dos dois reinos e muda um pouco de leito

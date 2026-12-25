@@ -38,18 +38,18 @@ Aedros.MAPA = {
     },
     lugares: { 'conceito/moon-island': [18, 30] },
     caminhosDeBaixo: [
-        { nome: 'A Espinha', reinos: ['chammonix', 'lasthope', 'surass'], jornadas: [4.5, 4.5], passa: ['Lago dos Onze', 'Muralha Branca', 'Muralha do Meio', 'Crista da Colheita'] },
-        { nome: 'O Rio Mudo', reinos: ['ager', 'gawic', 'surass'], jornadas: [4.5, 2], passa: ['Crista do Canal', 'Paredão da Maré Fria', 'Crista Morta', 'Crista da Colheita', 'Lago dos Sinos'], agua: true },
-        { nome: 'A Volta do Ferro', reinos: ['haubergeron', 'ambare'], jornadas: [14.5], passa: ['Muralha das Quilhas', 'Vão das Bocas', 'Monte Bravo', 'Crista de Tara', 'Monte sem Sol', 'Crista do Canal', 'Paredão da Escória'] },
-        { nome: 'O Fio de Resina', reinos: ['lasthope', 'vaxtz'], jornadas: [4], passa: ['Muralha do Meio', 'O Grande Vão', 'Mata Pálida'] },
-        { nome: 'A Escada do Céu', reinos: ['chammonix', 'aurora'], jornadas: [2], passa: ['Lago dos Onze', 'Muralha Branca'] },
-        { nome: 'O Parapeito Longo', reinos: ['aurora', 'argus'], jornadas: [1.5], passa: ['Vão sem Medida'] },
-        { nome: 'A Galeria Escorada', reinos: ['persoutez', 'rysengard', 'thalassa', 'lasthope'], jornadas: [2.5, 1.5, 4], passa: ['Vão das Bocas', 'Vão do Rol', 'Muralha do Meio'] },
-        { nome: 'A Ronda da Taça', reinos: ['rysengard', 'zigwa', 'venturielli', 'hikaan', 'lantbruk', 'ager'], jornadas: [3.5, 2.5, 2, 2, 2.5], passa: ['Vão das Bocas', 'Monte Bravo', 'Musgo de Tara', 'Vão da Vinha', 'Paredão das Pipas', 'Raízes da Boiada', 'Vão do Assobio', 'Campo Aceso'] },
-        { nome: 'A Brasa', reinos: ['von-born', 'haubergeron'], jornadas: [2], passa: ['Vala da Brasa', 'Paredão do Malho', 'Vala de Korgulvar'] },
-        { nome: 'O Leito Seco', reinos: ['potamis', 'kahayopan', 'montehara'], jornadas: [3, 2.5], passa: ['Paredão dos Remos', 'Raízes do Mangue', 'Morro do Contrabando', 'O Grande Vão'] },
-        { nome: 'O Rumo da Água', reinos: ['lasthope', 'montehara', 'salar', 'waddis', 'edimos'], jornadas: [3, 3, 1, 1.5], passa: ['Muralha do Meio', 'O Grande Vão', 'Muralha do Sal', 'Praia de Dentro', 'Lago do Balde', 'O Facho'] },
-        { nome: 'A Trilha dos Feridos', reinos: ['eilimoor', 'surass'], jornadas: [2.5], passa: ['Raízes de Malhada', 'Vão de Koryng'] },
-        { nome: 'O Corredor dos Cascos', reinos: ['agnath', 'vaxtz'], jornadas: [3], passa: ['Raízes de Mastro', 'Vão dos Mastros', 'Mata Pálida'] }
+        { nome: 'A Espinha', reinos: ['chammonix', 'lasthope', 'surass'], passa: ['Lago dos Onze', 'Muralha Branca', 'Muralha do Meio', 'Crista da Colheita'] },
+        { nome: 'O Rio Mudo', reinos: ['ager', 'gawic', 'surass'], passa: ['Crista do Canal', 'Paredão da Maré Fria', 'Crista Morta', 'Crista da Colheita', 'Lago dos Sinos'], agua: true },
+        { nome: 'A Volta do Ferro', reinos: ['haubergeron', 'ambare'], passa: ['Muralha das Quilhas', 'Vão das Bocas', 'Monte Bravo', 'Crista de Tara', 'Monte sem Sol', 'Crista do Canal', 'Paredão da Escória'], estreito: true },
+        { nome: 'O Fio de Resina', reinos: ['lasthope', 'vaxtz'], passa: ['Muralha do Meio', 'O Grande Vão', 'Mata Pálida'] },
+        { nome: 'A Escada do Céu', reinos: ['chammonix', 'aurora'], passa: ['Lago dos Onze', 'Muralha Branca'], estreito: true },
+        { nome: 'O Parapeito Longo', reinos: ['aurora', 'argus'], passa: ['Vão sem Medida'], estreito: true },
+        { nome: 'A Galeria Escorada', reinos: ['persoutez', 'rysengard', 'thalassa', 'lasthope'], passa: ['Vão das Bocas', 'Vão do Rol', 'Muralha do Meio'] },
+        { nome: 'A Ronda da Taça', reinos: ['rysengard', 'zigwa', 'venturielli', 'hikaan', 'lantbruk', 'ager'], passa: ['Vão das Bocas', 'Monte Bravo', 'Musgo de Tara', 'Vão da Vinha', 'Paredão das Pipas', 'Raízes da Boiada', 'Vão do Assobio', 'Campo Aceso'] },
+        { nome: 'A Brasa', reinos: ['von-born', 'haubergeron'], passa: ['Vala da Brasa', 'Paredão do Malho', 'Vala de Korgulvar'] },
+        { nome: 'O Leito Seco', reinos: ['potamis', 'kahayopan', 'montehara'], passa: ['Paredão dos Remos', 'Raízes do Mangue', 'Morro do Contrabando', 'O Grande Vão'] },
+        { nome: 'O Rumo da Água', reinos: ['lasthope', 'montehara', 'salar', 'waddis', 'edimos'], passa: ['Muralha do Meio', 'O Grande Vão', 'Muralha do Sal', 'Praia de Dentro', 'Lago do Balde', 'O Facho'] },
+        { nome: 'A Trilha dos Feridos', reinos: ['eilimoor', 'surass'], passa: ['Raízes de Malhada', 'Vão de Koryng'] },
+        { nome: 'O Corredor dos Cascos', reinos: ['agnath', 'vaxtz'], passa: ['Raízes de Mastro', 'Vão dos Mastros', 'Mata Pálida'] }
     ]
 };

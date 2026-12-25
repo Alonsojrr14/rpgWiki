@@ -10,7 +10,7 @@ export const existe = arquivo => existsSync(path.join(RAIZ, arquivo));
 export function carregar() {
     const contexto = vm.createContext({ console });
     const rodar = (arquivo, sufixo = '') => vm.runInContext(ler(arquivo) + sufixo, contexto, { filename: arquivo });
-    for (const f of ['js/nucleo.js', 'js/markdown.js', 'js/territorio.js', 'js/procura.js']) rodar(f);
+    for (const f of ['js/nucleo.js', 'js/markdown.js', 'js/territorio.js', 'js/procura.js', 'js/viagem.js']) rodar(f);
     for (const f of readdirSync(path.join(RAIZ, 'dados')).filter(n => n.endsWith('.js')).sort()) rodar(`dados/${f}`);
     rodar('locais.js', '\n;Aedros.REINOS = REINOS; Aedros.LIGACOES = LIGACOES;');
     return contexto.Aedros;

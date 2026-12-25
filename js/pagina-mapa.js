@@ -39,18 +39,16 @@
     const cidadeSob = slug => S.cidades.find(c => c.reino === slug);
     const embaixoDe = (tipo, chave) => ({ baixo: true, caminho: true, relevo: Boolean(marcos.get(chave)?.embaixo) })[tipo] || false;
 
-    const DIA = { superficie: 45, subterraneo: 60 };
-    const numero = n => String(n).replace('.', ',');
-    const jornadas = n => n < .5 ? 'menos de meia jornada' : n === .5 ? 'meia jornada' : n === 1.5 ? 'uma jornada e meia' : `${Math.floor(n)} ${n < 2 ? 'jornada' : 'jornadas'}${n % 1 ? ' e meia' : ''}`;
-    const longe = (a, b, onde) => Math.round(Math.hypot(a[0] - b[0], a[1] - b[1]) / DIA[onde] * 2) / 2;
-    const total = c => c.jornadas.reduce((a, b) => a + b, 0);
+    const kms = new Map(S.caminhos.map(c => [c.chave, A.trechosDoCaminho(c.nome)]));
+    const total = c => kms.get(c.chave).reduce((a, b) => a + b, 0);
+    const aPe = c => A.contarViagem(A.viagemPeloCaminho(c, total(c), 'pe'));
     function entre(c, de, ate) {
         const [a, b] = [c.reinos.indexOf(de), c.reinos.indexOf(ate)].sort((x, y) => x - y);
-        return c.jornadas.slice(a, b).reduce((x, y) => x + y, 0);
+        return kms.get(c.chave).slice(a, b).reduce((x, y) => x + y, 0);
     }
     function meioDoCaminho(c) {
         const trechos = A.TUNEIS[c.nome].split('M').slice(1).map(t => t.split('L').map(p => p.split(' ').map(Number)));
-        const maior = trechos[c.jornadas.indexOf(Math.max(...c.jornadas))];
+        const maior = trechos[kms.get(c.chave).indexOf(Math.max(...kms.get(c.chave)))];
         return maior[Math.floor(maior.length / 2)];
     }
 
@@ -86,7 +84,7 @@
                 ${Object.entries(T.reinos).map(([s, r]) => `<path class="m-reino" data-reino="${s}" d="${r.borda}"/>`).join('')}
             </g>
             <g class="m-estradas"></g>
-            <g class="m-tuneis">${S.caminhos.map((c, i) => `<path class="m-tunel${c.agua ? ' de-agua' : ''}" data-tunel="${i}" data-dica="${A.esc(`${c.nome}: ${jornadas(total(c))}`)}" d="${A.TUNEIS[c.nome]}"/>`).join('')}</g>
+            <g class="m-tuneis">${S.caminhos.map((c, i) => `<path class="m-tunel${c.agua ? ' de-agua' : ''}" data-tunel="${i}" data-dica="${A.esc(`${c.nome}: ${aPe(c)}`)}" d="${A.TUNEIS[c.nome]}"/>`).join('')}</g>
             <g class="m-rotas" hidden>${D.rotas.map((r, i) => {
                 const pontos = r.pontas.map(p => ponto(p[0]));
                 const d = r.pontas.length > 3 ? pontos.slice(1).map(p => curva([pontos[0], p], .08)).join('') : curva(pontos);
@@ -100,7 +98,7 @@
             </g>
             <g class="m-nivel" data-de="subterraneo">
                 ${nomesDoRelevo(true)}${bocas()}
-                ${S.caminhos.map(c => letreiro({ chave: c.chave, href: A.url(c.chave), nome: c.nome, sub: jornadas(total(c)), xy: meioDoCaminho(c), classe: `caminho${c.agua ? ' de-agua' : ''}`, rotulo: `${c.nome}, ${jornadas(total(c))}` })).join('')}
+                ${S.caminhos.map(c => letreiro({ chave: c.chave, href: A.url(c.chave), nome: c.nome, sub: A.distancia(total(c)), xy: meioDoCaminho(c), classe: `caminho${c.agua ? ' de-agua' : ''}`, rotulo: `${c.nome}, ${aPe(c)}` })).join('')}
                 ${[...porCidade.values()].filter(c => c.capital.chave !== c.chave).map(c => marca({ chave: c.chave, href: `mapa.html?nivel=subterraneo&cidade=${c.chave.split('/')[1]}`, desenho: 'toca', nome: c.nome, xy: c.xy, classe: 'vila', rotulo: `${c.nome}, vila sob ${c.sob}`, y: 19 })).join('')}
                 ${S.cidades.map(c => marca({ chave: c.chave, href: `mapa.html?nivel=subterraneo&cidade=${c.chave.split('/')[1]}`, desenho: 'baixo', nome: c.nome, sub: `sob ${c.sob}`, xy: ponto(c.reino), classe: 'capital', rotulo: `${c.nome}, cidade sob ${c.sob}`, y: 22 })).join('')}
             </g>
@@ -476,13 +474,29 @@
     const capa = (slug, embaixo, titulo, sub) => `<header class="painel-capa" style="background-image:url(${A.vista(slug, embaixo)})">${A.emblema({ i: `reino/${slug}` }, 'pequena')}<div><h2>${A.esc(titulo)}</h2><p>${A.esc(sub)}</p></div></header>`;
     const limpo = txt => A.ligarNomes(A.linhaMd(txt || ''));
 
-    const ate = n => n < .5 ? 'ao lado' : `a ${numero(n)} ${n < 2 ? (nivel === 'superficie' ? 'dia' : 'jornada') : (nivel === 'superficie' ? 'dias' : 'jornadas')}`;
+    let meio = 'pe';
+    const meiosDeCa = () => A.VIAGEM[nivel];
+    const comoIr = () => (meiosDeCa().find(m => m.id === meio) || meiosDeCa()[0]).id;
+    const tempos = (xy, pontos, embaixo) => (embaixo ? A.viagensDeBaixo(xy, pontos, comoIr()) : A.viagensDeCima(A.chao(), xy, pontos, comoIr())).map(A.contarViagem);
+    const tempo = texto => `<small class="tempo">${A.esc(texto)}</small>`;
+    const trajeto = (c, km) => tempo(A.contarViagem(A.viagemPeloCaminho(c, km, comoIr())));
+    const viagem = () => `<div class="viagem" role="group" aria-label="Como se viaja">${meiosDeCa().map(m => `<button type="button" data-meio="${m.id}" aria-pressed="${m.id === comoIr()}">${A.simbolo(m.simbolo)}${m.nome}</button>`).join('')}</div>
+        <p class="viagem-nota" aria-live="polite">${meiosDeCa().find(m => m.id === comoIr()).nota}</p>`;
     const vizinhos = (xy, embaixo, quantos) => (embaixo ? [...porCidade.values()].map(c => [c.chave, c.nome, c.xy])
         : Object.entries(T.reinos).flatMap(([s, r]) => Object.entries(r.locais).map(([id, l], k) => k ? [`local/${s}/${id}`, nomes.get(`local/${s}/${id}`), l] : [`reino/${s}`, reinoDe.get(s).n, l])))
-        .map(([chave, nome, p]) => [chave, nome, Math.hypot(p[0] - xy[0], p[1] - xy[1]), longe(p, xy, embaixo ? 'subterraneo' : 'superficie')]).filter(([chave]) => chave !== aberto.chave).sort((a, b) => a[2] - b[2]).slice(0, quantos);
-    const listaPerto = (titulo, itens) => itens.length ? `<h3>${titulo}</h3><ul class="painel-perto">${itens.map(([chave, nome, , dias]) => `<li>${botao(chave, nome, ate(dias))}</li>`).join('')}</ul>` : '';
-    const relevoPerto = (xy, embaixo) => listaPerto('Relevo por perto', S.marcos.filter(m => Boolean(m.embaixo) === embaixo)
-        .map(m => [m.chave, m.nome, Math.hypot(m.xy[0] - xy[0], m.xy[1] - xy[1]), longe(m.xy, xy, embaixo ? 'subterraneo' : 'superficie')]).filter(m => m[2] < 95).sort((a, b) => a[2] - b[2]).slice(0, 5));
+        .map(([chave, nome, p]) => [chave, nome, Math.hypot(p[0] - xy[0], p[1] - xy[1]), p]).filter(([chave]) => chave !== aberto.chave).sort((a, b) => a[2] - b[2]).slice(0, quantos);
+    const beira = (m, xy) => {
+        const d = Math.hypot(m.xy[0] - xy[0], m.xy[1] - xy[1]);
+        const resta = Math.max(0, 1 - (m.grande ? 26 : 13) / (d || 1));
+        return [xy[0] + (m.xy[0] - xy[0]) * resta, xy[1] + (m.xy[1] - xy[1]) * resta];
+    };
+    function listaPerto(titulo, xy, embaixo, itens) {
+        if (!itens.length) return '';
+        const quanto = tempos(xy, itens.map(i => i[3]), embaixo);
+        return `<h3>${titulo}</h3><ul class="painel-perto">${itens.map(([chave, nome], i) => `<li>${botao(chave, nome)} ${tempo(quanto[i])}</li>`).join('')}</ul>`;
+    }
+    const relevoPerto = (xy, embaixo) => listaPerto('Relevo por perto', xy, embaixo, S.marcos.filter(m => Boolean(m.embaixo) === embaixo)
+        .map(m => [m.chave, m.nome, Math.hypot(m.xy[0] - xy[0], m.xy[1] - xy[1]), beira(m, xy)]).filter(m => m[2] < 95).sort((a, b) => a[2] - b[2]).slice(0, 5));
     const amostra = (nome, titulo, texto) => `<li><img src="assets/mapa/legenda/${nome}.webp" alt="" width="72" height="48" loading="lazy"><span><b>${titulo}</b> ${texto}</span></li>`;
     const sinal = (desenho, texto) => `<li>${A.desenho(desenho)}<span>${texto}</span></li>`;
     const LEGENDA = {
@@ -509,7 +523,7 @@
             return `<h2>${titulo}</h2>
                 <p>${nivel === 'superficie' ? 'Escolha um reino, ou aproxime para ver as vilas e as divisas de cada uma.' : 'O chão de baixo repete o de cima virado do avesso: água vira rocha, serra vira vão, mata vira raiz. Toque em qualquer nome para saber o que é, o que há em cima e o que fica perto.'}</p>
                 <details class="painel-dobra"${nivel === 'superficie' ? '' : ' open'}><summary>Legenda</summary>${LEGENDA[nivel]()}</details>
-                ${nivel === 'superficie' ? '' : `<h3>Caminhos</h3><ul class="painel-perto">${S.caminhos.map(c => `<li>${botao(c.chave, c.nome, jornadas(total(c)))}</li>`).join('')}</ul>`}
+                ${nivel === 'superficie' ? '' : `<h3>Caminhos</h3>${viagem()}<ul class="painel-perto">${S.caminhos.map(c => `<li>${botao(c.chave, c.nome)} ${trajeto(c, total(c))}</li>`).join('')}</ul>`}
                 <h3>Relevo</h3>${indiceDoRelevo(nivel !== 'superficie')}
                 ${eixos.map(e => [e, vis.filter(v => D.reinos[slugDe(v)].eixo === e)]).filter(([, l]) => l.length).map(([e, l]) => `<h3>${A.EIXOS[e]}</h3><ul class="painel-lista">${l.map(item).join('')}</ul>`).join('') || '<p>Nenhum reino combina com esses filtros.</p>'}
                 ${vis.length === reinos.length && nivel === 'superficie' ? `<h3>Fora dos reinos</h3><ul class="painel-lista">${lugares.map(v => `<li>${botao(v.i, v.n)}</li>`).join('')}</ul>` : ''}`;
@@ -521,11 +535,14 @@
             const cidade = S.cidades.find(c => c.reino === slug);
             const rotas = D.rotas.filter(r => r.pontas.some(p => p[0] === slug));
             const locais = Object.entries(d.locais);
+            const destinos = [...new Set(rotas.flatMap(r => r.pontas.map(p => p[0])))].filter(s => s !== slug);
+            const quanto = new Map(tempos(ponto(slug), destinos.map(s => ponto(s)), false).map((t, i) => [destinos[i], t]));
             return `${volta('Todos os reinos')}${capa(slug, false, v.n, v.s)}
                 <p>${A.esc(v.r)}</p>
                 <div class="acoes"><a class="botao forte" href="${A.url(chave)}">Abrir o reino</a><button class="botao" type="button" data-ir="${cidade.chave}">Descer até ${A.esc(cidade.nome)}</button></div>
                 ${dados([['Deuses', A.ligarNomes(d.deuses.join(', '))]])}
-                ${rotas.length ? `<h3>Rotas para fora</h3><ul class="painel-rotas">${rotas.map(r => `<li><span>${A.esc(r.nome)}</span> ${r.pontas.filter(p => p[0] !== slug).map(p => botao(`reino/${p[0]}`, p[1])).join(' ')}</li>`).join('')}</ul>` : ''}
+                <h3>Quanto tempo leva</h3>${viagem()}
+                ${rotas.length ? `<h3>Rotas para fora</h3><ul class="painel-rotas">${rotas.map(r => `<li><span>${A.esc(r.nome)}</span><ul class="painel-perto">${r.pontas.filter(p => p[0] !== slug).map(p => `<li>${botao(`reino/${p[0]}`, p[1])} ${tempo(quanto.get(p[0]))}</li>`).join('')}</ul></li>`).join('')}</ul>` : ''}
                 ${relevoPerto(ponto(slug), false)}
                 <h3>Por onde se desce</h3><p>${botao(`entrada/${slug}`, `Entrada de ${cidade.nome}`)}</p>
                 <h3>${A.plural(locais.length, 'localidade', 'localidades')}</h3>
@@ -544,7 +561,7 @@
                 <div class="acoes"><a class="botao forte" href="${A.url(chave)}">Abrir ${A.esc(nomes.get(chave))}</a>${embaixo ? `<button class="botao" type="button" data-ir="${embaixo.chave}">Descer até ${A.esc(embaixo.nome)}</button>` : ''}</div>
                 ${dados([['Onde fica', limpo(regiao)], ['População', limpo(populacao)], ['Economia', limpo(economia)], ['Costume', limpo(cultura)]])}
                 ${lista('Lugares', dentro('lugar'))}${lista('Gente', dentro('gente'))}
-                ${listaPerto('Por perto', vizinhos(xy, false, 5))}${relevoPerto(xy, false)}`;
+                <h3>Quanto tempo leva</h3>${viagem()}${listaPerto('Por perto', xy, false, vizinhos(xy, false, 5))}${relevoPerto(xy, false)}`;
         },
         lugar(chave) {
             const v = A.porChave().get(chave);
@@ -559,15 +576,15 @@
             if (c.local) {
                 return `${volta(A.esc(cap.nome), cap.chave)}${capa(c.reino, true, c.nome, `Vila sob ${c.sob}`)}<p>${limpo(c.texto)}</p>
                     <div class="acoes"><button class="botao forte" type="button" data-ir="local/${c.reino}/${c.local}">Subir até ${A.esc(c.sob)}</button><a class="botao" href="${livro}">Ler no livro</a></div>
-                    ${dados([['População', limpo(c.populacao)], ['Cidade', botao(cap.chave, cap.nome, ate(longe(c.xy, ponto(c.reino), 'subterraneo')))], ['Vive de', limpo(c.vive)], ['Costume', limpo(c.costume)], ['Quem procurar', limpo(c.procurar)]])}
-                    ${listaPerto('Por perto', vizinhos(c.xy, true, 5))}${relevoPerto(c.xy, true)}`;
+                    ${dados([['População', limpo(c.populacao)], ['Vive de', limpo(c.vive)], ['Costume', limpo(c.costume)], ['Quem procurar', limpo(c.procurar)]])}
+                    <h3>Quanto tempo leva</h3>${viagem()}${listaPerto('Até a cidade', c.xy, true, [[cap.chave, cap.nome, 0, ponto(c.reino)]])}${listaPerto('Por perto', c.xy, true, vizinhos(c.xy, true, 6).filter(([k]) => k !== cap.chave))}${relevoPerto(c.xy, true)}`;
             }
             const g = c.gente;
             const tuneis = S.caminhos.filter(t => t.reinos.includes(c.reino));
             return `${volta('Todas as cidades')}${capa(c.reino, true, c.nome, `Cidade sob ${c.sob}`)}
                 <p>${limpo(c.origem)}</p>
                 <div class="acoes"><button class="botao forte" type="button" data-ir="${v.i}">Subir até ${A.esc(v.n)}</button><a class="botao" href="${livro}">Ler no livro</a></div>
-                ${tuneis.length ? `<h3>Para onde se vai</h3><ul class="painel-rotas">${tuneis.map(t => `<li>${botao(t.chave, t.nome)}<ul class="painel-perto">${t.reinos.filter(r => r !== c.reino).map(r => { const o = cidadeSob(r); return `<li>${botao(o.chave, o.nome, jornadas(entre(t, c.reino, r)))}</li>`; }).join('')}</ul></li>`).join('')}</ul>` : ''}
+                ${tuneis.length ? `<h3>Para onde se vai</h3>${viagem()}<ul class="painel-rotas">${tuneis.map(t => `<li>${botao(t.chave, t.nome)}<ul class="painel-perto">${t.reinos.filter(r => r !== c.reino).map(r => { const o = cidadeSob(r); return `<li>${botao(o.chave, o.nome)} ${trajeto(t, entre(t, c.reino, r))}</li>`; }).join('')}</ul></li>`).join('')}</ul>` : ''}
                 ${relevoPerto(c.xy, true)}
                 ${dados([['População', limpo(c.populacao)], ['Economia', limpo(c.economia)], ['Costume', limpo(c.costume)], ['Lugar', limpo(c.lugar)], ['Entrada', `${limpo(c.entrada)} ${botao(`entrada/${c.reino}`, 'Ver no mapa')}`]])}
                 ${g ? `<h3>${A.esc(g.nome)}</h3><p class="painel-sub">${limpo(g.papel)}</p><p>${limpo(g.sobre)}</p>` : ''}
@@ -580,15 +597,16 @@
             return `${volta(m.embaixo ? 'Todas as cidades' : 'Todos os reinos')}<h2>${A.esc(m.nome)}</h2><p class="painel-sub">${A.esc(`${m.especie} ${m.onde}`)}</p>
                 <p>${limpo(m.texto)}</p>
                 ${par ? `<div class="acoes"><button class="botao forte" type="button" data-ir="${par.chave}">${m.embaixo ? 'Subir' : 'Descer'} até ${A.esc(par.nome)}</button></div>` : ''}
-                ${passam.length ? `<h3>Caminhos que passam aqui</h3><ul class="painel-perto">${passam.map(c => `<li>${botao(c.chave, c.nome, jornadas(total(c)))}</li>`).join('')}</ul>` : ''}
-                ${listaPerto(m.embaixo ? 'Cidades e vilas por perto' : 'Localidades por perto', vizinhos(m.xy, Boolean(m.embaixo), 6))}`;
+                <h3>Quanto tempo leva</h3>${viagem()}
+                ${passam.length ? `<h3>Caminhos que passam aqui</h3><ul class="painel-perto">${passam.map(c => `<li>${botao(c.chave, c.nome)} ${trajeto(c, total(c))}</li>`).join('')}</ul>` : ''}
+                ${listaPerto(m.embaixo ? 'Cidades e vilas por perto' : 'Localidades por perto', m.xy, Boolean(m.embaixo), vizinhos(m.xy, Boolean(m.embaixo), 6).map(([k, nome, d, p]) => [k, nome, d, [p[0] + m.xy[0] - beira(m, p)[0], p[1] + m.xy[1] - beira(m, p)[1]]]))}`;
         },
         caminho(chave) {
             const c = caminhos.get(chave);
             const parada = r => { const o = cidadeSob(r); return botao(o.chave, o.nome, `sob ${o.sob}`); };
-            return `${volta('Todas as cidades')}<h2>${A.esc(c.nome)}</h2><p class="painel-sub">${jornadas(total(c))}${c.agua ? ', de barco, descendo' : ' a pé'}</p>
+            return `${volta('Todas as cidades')}<h2>${A.esc(c.nome)}</h2><p class="painel-sub">${trajeto(c, total(c))}${c.agua ? ', descendo o rio' : ''}</p>
                 <p>${limpo(c.texto)}</p>
-                <h3>Trechos</h3><ol class="painel-trechos">${c.reinos.map((r, i) => `<li>${parada(r)}${i < c.jornadas.length ? `<span>${jornadas(c.jornadas[i])}</span>` : ''}</li>`).join('')}</ol>
+                <h3>Trechos</h3>${c.agua ? '' : viagem()}<ol class="painel-trechos">${c.reinos.map((r, i) => `<li>${parada(r)}${i < c.reinos.length - 1 ? `<span>${trajeto(c, kms.get(c.chave)[i])}</span>` : ''}</li>`).join('')}</ol>
                 <h3>O que se atravessa</h3><ol class="painel-perto">${c.passa.map(n => marcoDe(n)).map(m => `<li>${botao(m.chave, m.nome, m.especie.toLowerCase())}</li>`).join('')}</ol>`;
         },
         entrada(chave) {
@@ -597,7 +615,7 @@
             return `${volta(embaixo ? A.esc(c.nome) : A.esc(c.sob), embaixo ? c.chave : `reino/${c.reino}`)}${capa(c.reino, embaixo, `Entrada de ${c.nome}`, `Em ${c.sob}`)}
                 <p>${limpo(c.entrada)}</p>
                 <div class="acoes"><button class="botao${embaixo ? '' : ' forte'}" type="button" data-ir="${c.chave}">${embaixo ? 'Ir' : 'Descer'} até ${A.esc(c.nome)}</button><button class="botao${embaixo ? ' forte' : ''}" type="button" data-ir="reino/${c.reino}">${embaixo ? 'Subir' : 'Ir'} até ${A.esc(c.sob)}</button></div>
-                ${listaPerto('Por perto', vizinhos(c.boca, embaixo, 6))}`;
+                <h3>Quanto tempo leva</h3>${viagem()}${listaPerto('Por perto', c.boca, embaixo, vizinhos(c.boca, embaixo, 6))}`;
         }
     };
     function pintarPainel() {
@@ -606,7 +624,17 @@
         const nome = painel.querySelector('h2').textContent;
         document.title = aberto.tipo === 'geral' ? TITULO : `${nome} no mapa | Aedros`;
     }
+    function trocarMeio(id) {
+        meio = id;
+        const novo = document.createElement('div');
+        novo.innerHTML = PAINEIS[aberto.tipo](aberto.chave);
+        const de = novo.querySelectorAll('.tempo, .viagem-nota');
+        painel.querySelectorAll('.tempo, .viagem-nota').forEach((e, i) => { e.textContent = de[i].textContent; });
+        painel.querySelectorAll('[data-meio]').forEach(b => b.setAttribute('aria-pressed', b.dataset.meio === id));
+    }
     painel.addEventListener('click', e => {
+        const m = e.target.closest('[data-meio]');
+        if (m) return trocarMeio(m.dataset.meio);
         const b = e.target.closest('[data-ir]');
         if (!b) return;
         if (b.dataset.ir) abrir(b.dataset.ir); else mostrar({ tipo: 'geral' });

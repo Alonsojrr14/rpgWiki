@@ -164,7 +164,7 @@ da chama.
 
 #### Fumo Alto · *Vila*
 
-**Região.** Matas do sul, dois dias de carroça da cidade
+**Região.** Matas do sul, a treze dias de carroça da cidade
 
 **População.** ~450
 
@@ -236,7 +236,7 @@ Brasa**, carvoeiro cego que reconhece o ponto do carvão pelo cheiro.
 
 #### Vau do Lingote · *Vila*
 
-**Região.** Margem do rio, meio dia a jusante
+**Região.** Margem do rio, a cinco dias e meio a pé da cidade, a jusante
 
 **População.** ~600
 
@@ -309,7 +309,7 @@ Grall**, o feitor do pátio, tem um sobrinho aqui que ele finge não ter.
 
 #### Fornalha Nova · *Vila*
 
-**Região.** Encosta norte, uma hora acima da cidade
+**Região.** Encosta norte, acima da cidade, a seis dias e meio a pé
 
 **População.** ~700
 
@@ -989,17 +989,17 @@ centro, uma chama de reserva atrás de grade e o vento entrando pelos vãos aber
 #### Estradas e rotas
 
 - **Estrada das Barras** *(Estrada principal)*: ✦ Calçada de escória compactada, dura como pedra e
-  preta como carvão, o que a torna reconhecível de longe e escaldante no verão. Carroça carregada
-  faz o percurso em meio dia, e há um posto de descanso na metade.
+  preta como carvão, o que a torna reconhecível de longe e escaldante no verão. O trecho até o Vau
+  do Lingote leva sete dias e meio de carroça, com um posto de descanso na metade.
   *Liga:* Ambare ao Vau do Lingote e, adiante, à Escada de Águas de Pótamis
   *Perigo:* Baixo. O que se rouba aqui é pesado demais para levar longe.
-- **Trilha do Fumo** *(Trilha de carga)*: ✦ Dois dias de carroça, subindo. Marcada por montes de
+- **Trilha do Fumo** *(Trilha de carga)*: ✦ Treze dias de carroça, subindo. Marcada por montes de
   cinza a cada légua, que os carvoeiros usam como marco e os viajantes usam como abrigo de chuva.
   *Liga:* Ambare a Fumo Alto, atravessando as matas do sul
   *Perigo:* Moderado no verão: a trilha corta áreas de coivara, e fogo de mata não avisa.
-- **Atalho das Duas Casas** *(Trilha)*: ✦ Uma hora de subida por trilha que o Conselho se recusa a
-  calçar, de propósito. As carroças de Fornalha Nova descem por um caminho mais longo justamente
-  para não usar a estrada da cidade e não dever nada a ninguém.
+- **Atalho das Duas Casas** *(Trilha)*: ✦ Seis dias e meio a pé, subindo por trilha que o Conselho
+  se recusa a calçar, de propósito. As carroças de Fornalha Nova descem por um caminho mais longo
+  justamente para não usar a estrada da cidade e não dever nada a ninguém.
   *Liga:* Ambare a Fornalha Nova
   *Perigo:* Baixo, e a única coisa que se arrisca aqui é uma discussão política.
 
@@ -1144,7 +1144,7 @@ lhe rendeu a fama de não ter lado nenhum.
 
 #### Água Fria · *Vila*
 
-**Região.** Nascente do planalto, quatro horas a norte
+**Região.** Nascente do planalto, a oito dias e meio a pé ao norte
 
 **População.** ~250
 
@@ -1943,14 +1943,14 @@ ferramentas novas deixadas em fila no chão, esperando a vez.
   em cada ponta, e a Mesa de Entregas controla o horário de cada um.
   *Liga:* Von Born ao Depósito Neutro e daí às fronteiras leste e oeste
   *Perigo:* Baixo por acordo: assaltar carga de Von Born é ficar sem fornecedor para sempre.
-- **Caminho da Nascente** *(Trilha)*: ✦ Quatro horas subindo, com a lâmina embrulhada em pano e
-  palha. Existe uma superstição forte: não se desembrulha a peça no caminho, porque ver a lâmina
-  antes do tanque dá azar na têmpera.
+- **Caminho da Nascente** *(Trilha)*: ✦ Oito dias e meio a pé, subindo, com a lâmina embrulhada em
+  pano e palha. Existe uma superstição forte: não se desembrulha a peça no caminho, porque ver a
+  lâmina antes do tanque dá azar na têmpera.
   *Liga:* Von Born a Água Fria
   *Perigo:* Baixo, mas o inverno fecha o trecho alto por semanas.
-- **Estrada do Carvão de Pedra** *(Estrada de carga)*: ✦ Meio dia de carroça, com o piso preto de pó
-  de carvão derramado ao longo de gerações. Reconhece-se de longe e suja tudo que passa, e é a razão
-  de os carroceiros de Malho serem identificáveis a olho nu em qualquer lugar do reino.
+- **Estrada do Carvão de Pedra** *(Estrada de carga)*: ✦ Doze dias de carroça e de barco, com o piso
+  preto de pó de carvão derramado ao longo de gerações. Reconhece-se de longe e suja tudo que passa,
+  e é a razão de os carroceiros de Malho serem identificáveis a olho nu em qualquer lugar do reino.
   *Liga:* Von Born a Malho
   *Perigo:* Baixo, exceto pelo pó, que causa a tosse crônica que a vila inteira tem.
 
@@ -2087,7 +2087,7 @@ Bebedouro.
 
 #### Ushgar · *Vila*
 
-**Região.** Vale baixo agrícola, dois dias da capital
+**Região.** Vale baixo agrícola, a doze dias a pé e de barco da capital
 
 **População.** ~700
 
@@ -2127,7 +2127,7 @@ chamada **Dalila Moira**.
   uma família que não sabe por que os antepassados começaram. É onde **Edward Talbot**, ainda
   estudioso de caravana, conversava com uma órfã chamada **Dalila Moira**. Nenhum dos dois sabia o
   que ia sair dali, e o continente inteiro saiu dali.
-  *Onde fica:* Aldeia agrícola do vale baixo, a dois dias da capital
+  *Onde fica:* Aldeia agrícola do vale baixo, a doze dias a pé e de barco da capital
   *Quem responde:* ✦ Uma família de agricultores que revezam a guarda dos livros.
   *Reputação:* Ninguém em Haubergeron liga para o lugar. Fora de Haubergeron, quem sabe da história
     trataria a sala como relicário.
@@ -2135,7 +2135,8 @@ chamada **Dalila Moira**.
     documentos de Eilimoor de 1650.
 - **Feira de Ushgar** *(Mercado, Relevante)*: ✦ A única feira mista do reino: orc, meio-orc e humano
   de fazenda no mesmo pátio, discutindo preço de cevada. É onde os compradores de Ambare param antes
-  de subir, e onde se ouve tudo o que acontece na capital com dois dias de atraso e nenhuma censura.
+  de subir, e onde se ouve tudo o que acontece na capital com duas semanas de atraso e nenhuma
+  censura.
   *Quem responde:* ✦ **Anciã Morna Belk**, que abre a feira e cobra a taxa de banca.
   *Oferta:* Cevada, raiz, carneiro, lã e cerveja de fazenda; mantimento para viagem 1 po.
 
@@ -2276,7 +2277,7 @@ Korgul**, sobrinha de Holgar, que forja e não fala de política.
 
 #### Vau de Pedra · *Aldeia*
 
-**Região.** Travessia do rio no vale baixo, meio dia de Ushgar
+**Região.** Travessia do rio no vale baixo, a três dias a pé de Ushgar
 
 **População.** ~140
 
@@ -2892,20 +2893,20 @@ acontecer a ela.
   forasteiro nela é sempre parado.
   *Liga:* Haubergeron a Grivnak e às bocas de minério
   *Perigo:* Alto para estranhos. Os guardas de poço não perguntam duas vezes.
-- **Caminho de Ushgar** *(Estrada rural)*: ✦ Dois dias de carroça por terreno aberto, com três
-  marcos de pedra que os agricultores mantêm caiados. É por aqui que a comida sobe e as caravanas de
-  Ambare descem para comprar minério.
+- **Caminho de Ushgar** *(Estrada rural)*: ✦ Quinze dias de carroça e de barco até Ushgar, por
+  terreno aberto, com três marcos de pedra que os agricultores mantêm caiados. É por aqui que a
+  comida sobe e as caravanas de Ambare descem para comprar minério.
   *Liga:* Haubergeron ao vale baixo e, adiante, à fronteira de Ambare
   *Perigo:* Baixo. Roubar comida em Haubergeron é o tipo de coisa que faz clãs rivais se unirem
     contra você.
-- **Travessia do Vau** *(Estrada e vau)*: ✦ Meio dia de vale até a travessia, que só é possível na
-  parte rasa e só fora da cheia. É por aqui que entram os compradores estrangeiros e por aqui que
-  sai a comida do vale.
+- **Travessia do Vau** *(Estrada e vau)*: ✦ Três dias a pé pelo vale até a travessia, que só é
+  possível na parte rasa e só fora da cheia. É por aqui que entram os compradores estrangeiros e por
+  aqui que sai a comida do vale.
   *Liga:* Ushgar a Vau de Pedra e à fronteira de Ambare
   *Perigo:* Baixo, e a regra de não portar arma à mostra é o que o mantém baixo.
-- **Volta do Vale** *(Trilha)*: ✦ Meia jornada contornando o vale por cima, porque descer e subir
-  direto é mais longo. É a trilha que Holgar Korgul fazia para ir à corte discutir com o rei, e há
-  quem ainda a chame de *o caminho do teimoso*.
+- **Volta do Vale** *(Trilha)*: ✦ Seis dias e meio a pé e de barco, contornando o vale por cima,
+  porque descer e subir direto é mais longo. É a trilha que Holgar Korgul fazia para ir à corte
+  discutir com o rei, e há quem ainda a chame de *o caminho do teimoso*.
   *Liga:* Haubergeron a Korgulvar, contornando o vale
   *Perigo:* Moderado. É a trilha menos vigiada do reino, o que é bom e ruim ao mesmo tempo.
 
@@ -3048,7 +3049,7 @@ argamassa, que o gelo aperta em vez de soltar.
 
 #### Boca Nova · *Vila*
 
-**Região.** Encosta norte, três horas acima da cidade
+**Região.** Encosta norte, acima da cidade, a vinte dias a pé
 
 **População.** ~350
 
@@ -3107,16 +3108,16 @@ título; **o Emprestador**, um velho da cidade que vive de ceder nomes de mortos
 
 **Arredores**
 
-- **Mirante da Boca** *(Marco, Comum)*: ✦ Uma saliência de rocha de onde se vê a cidade lá embaixo e
-  as lamparinas de Lampeja à noite. É onde os mineiros de Boca Nova vão quando querem lembrar que
-  existe mundo abaixo deles.
+- **Mirante da Boca** *(Marco, Comum)*: ✦ Uma saliência de rocha de onde se vê a serra descer para o
+  lado da cidade e, à noite, as lamparinas das caravanas na trilha. É onde os mineiros de Boca Nova
+  vão quando querem lembrar que existe mundo abaixo deles.
   *Distância:* Dez minutos acima da vila
   *Quem responde:* ✦ **Halgerd Fjunn**, a mestra-de-veio, que sobe ali toda véspera de abrir galeria
     nova.
 
 #### Lampeja · *Aldeia*
 
-**Região.** Terraço abrigado, meia hora abaixo da cidade
+**Região.** Terraço abrigado, abaixo da cidade, a seis dias e meio a pé
 
 **População.** ~120
 
@@ -3852,9 +3853,9 @@ escavados a cinquenta passos da parede e nem um degrau mais perto.
 
 #### Estradas e rotas
 
-- **Subida das Bocas** *(Trilha de montanha)*: ✦ Três horas de subida com corda fixa nos dois
+- **Subida das Bocas** *(Trilha de montanha)*: ✦ Vinte dias a pé, subindo, com corda fixa nos dois
   trechos ruins, mantida e trocada por Lampeja. Fecha em nevasca, e quando fecha Boca Nova fica
-  isolada por até uma semana, com provisão calculada para dez dias.
+  isolada por até um mês, com provisão calculada para quarenta dias.
   *Liga:* Rysengard a Boca Nova, passando por Lampeja
   *Perigo:* Alto no inverno. A corda fixa é reposta na primavera e todo mundo confia nela mais do
     que devia.
@@ -3863,9 +3864,10 @@ escavados a cinquenta passos da parede e nem um degrau mais perto.
   depois, e é a única estrada de Rysengard larga o bastante para duas carroças.
   *Liga:* Rysengard à fronteira de Ambare
   *Perigo:* Moderado: avalanche em dois trechos marcados com estacas vermelhas.
-- **Galeria Mestra** *(Via subterrânea)*: ✦ Quatro horas de galeria escorada, iluminada por
-  lamparina fixa a cada cinquenta passos, com trilho de madeira para vagoneta. É a única via de
-  Aedros que nunca vê o céu, e é percorrida por gente que decorou cada curva.
+- **Galeria Mestra** *(Via subterrânea)*: ✦ Dezoito dias a pé por galeria escorada, iluminada por
+  lamparina fixa a cada cinquenta passos, com trilho de madeira para vagoneta e um dormitório cavado
+  na pedra a cada dia de marcha. É a única via de Aedros que nunca vê o céu, e é percorrida por
+  gente que decorou cada curva.
   *Liga:* Rysengard a Fundo Cego, por dentro da montanha
   *Perigo:* Moderado: infiltração em dois trechos, e a regra é não parar embaixo de escora molhada.
 - **Caminho das Escoras** *(Trilha de carga)*: ✦ Trilha larga o bastante para arrastar tora, com
@@ -4079,7 +4081,7 @@ mais velha das doze casas.
 
 #### Vau das Carroças · *Vila*
 
-**Região.** Travessia do rio, a leste, um dia da cidade
+**Região.** Travessia do rio, a leste, a catorze dias de carroça da cidade
 
 **População.** ~800
 
@@ -4335,7 +4337,7 @@ a inclinação de cada trecho.
 
 #### Eira Grande · *Vila*
 
-**Região.** Planície central, uma hora da cidade
+**Região.** Planície central, a cinco dias e meio a pé da cidade
 
 **População.** ~700
 
@@ -4908,12 +4910,12 @@ junco trançado, com canoas amarradas na base de cada escada.
   légua que também servem de medida oficial de terra.
   *Liga:* Ager ao Vau das Carroças e daí à Praça dos Armazéns, em Gawic
   *Perigo:* Baixo. O risco real é engarrafamento: já houve fila de dois dias na ponte.
-- **Caminho de Hollowfield** *(Estrada rural)*: ✦ Meio dia de carroça. A última légua atravessa
+- **Caminho de Hollowfield** *(Estrada rural)*: ✦ Dezenove dias de carroça. A última légua atravessa
   milho alto dos dois lados, e é onde os carroceiros começam a reparar que a luz não muda. Quem faz
-  o caminho de ida e volta no mesmo dia chega em casa sem saber que horas são.
+  o caminho de ida e volta chega em casa sem saber que dia é.
   *Liga:* Ager a Hollowfield, cortando os milharais do sudoeste
   *Perigo:* Baixo até a última cerca. Depois dela, ninguém garante nada.
-- **Vereda dos Romeiros** *(Trilha)*: ✦ Três horas a pé, e o costume manda fazer a pé mesmo tendo
+- **Vereda dos Romeiros** *(Trilha)*: ✦ Cinco dias a pé, e o costume manda fazer a pé mesmo tendo
   carroça. Há oito pedras de descanso no caminho, cada uma com uma espiga entalhada, e os romeiros
   deixam um grão em cada.
   *Liga:* Ager a Santa Espiga
@@ -4924,8 +4926,8 @@ junco trançado, com canoas amarradas na base de cada escada.
   acordo sobre qual cor é a certa.
   *Liga:* Ager a Palha Alta e à Trilha do Gado de Lantbruk
   *Perigo:* Baixo, e as brigas aqui são sobre pasto, não sobre carga.
-- **Canal Mestre** *(Obra e caminho)*: ✦ Um canal de irrigação de três léguas com caminho de
-  manutenção ao lado, por onde se anda em duas horas. É a obra que faz Ager ser Ager, e foi
+- **Canal Mestre** *(Obra e caminho)*: ✦ Um canal de irrigação de setenta léguas com caminho de
+  manutenção ao lado: treze dias a pé de ponta a ponta. É a obra que faz Ager ser Ager, e foi
   construída por mutirão ao longo de sessenta anos.
   *Liga:* Fonte do Trigo à planície de Ager
   *Perigo:* Nenhum, e sujar a água dá multa pesada na assembleia.
@@ -5238,7 +5240,7 @@ anos; ✦ **Mordomo Fermo**, que administra tudo e nunca ergue a voz.
 - **Alameda dos Noventa Anos** *(Local natural, Comum)*: ✦ Duas fileiras de plátanos plantadas há
   noventa anos, formando um túnel verde de duas léguas. É considerada a estrada mais bonita do
   continente e serve exclusivamente para chegar a uma casa que não recebe visitas.
-  *Distância:* Duas léguas, ligando à cidade
+  *Distância:* As duas últimas léguas da estrada que vem da cidade
   *Quem responde:* ✦ **Fermo**, que manda podar duas vezes por ano e substitui árvore morta por muda
     da mesma idade aparente.
 
@@ -5861,9 +5863,9 @@ dá pouca água e muita piada.
   a curva.
   *Liga:* Fundo do Vale a Barreira e à estrada de Surass
   *Perigo:* Baixo. O prejuízo aqui é comercial: pipa reprovada volta para o vale e a safra atrasa.
-- **Alameda do Solar** *(Estrada secundária)*: ✦ Uma alameda arborizada de duas léguas, plantada
-  pela Casa de Lis há noventa anos, que é a estrada mais bonita do continente e não leva a lugar
-  nenhum além do solar.
+- **Alameda do Solar** *(Estrada secundária)*: ✦ Onze dias a pé, e as duas últimas léguas são uma
+  alameda arborizada, plantada pela Casa de Lis há noventa anos. É a estrada mais bonita do
+  continente e não leva a lugar nenhum além do solar.
   *Liga:* Venturielli a Solar de Lis
   *Perigo:* Nenhum, e a Casa de Lis mantém dois guardas nela apenas por elegância.
 
@@ -6480,7 +6482,7 @@ desapareceu no ataque, desapareceu depois dele. Não está no presente.
 **Arquitetura.** Casas encaixadas numa fenda de rocha, uma de cada lado, com uma passarela coberta
 ligando os dois lados por cima da passagem.
 
-**Relação com o reino.** Encurta em um dia a volta da cadeia.
+**Relação com o reino.** Encurta em uma semana a volta da cadeia.
 
 **Gente daqui.** ✦ **Pedagista Ilva Barn**, prima da corte de Matterhorn.
 
@@ -6627,7 +6629,7 @@ cotovelo para o vento não entrar direto.
 **Arquitetura.** Uma plataforma de pedra no pico com abrigo de dois cômodos, mastro de fumaça e um
 muro baixo em ferradura do lado do vento.
 
-**Relação com o reino.** Avisa a cadeia inteira de tempestade com meia jornada de antecedência.
+**Relação com o reino.** Avisa a cadeia inteira de tempestade com meio dia de antecedência.
 
 **Gente daqui.** ✦ **Vigia Aldo Sem, o Novo**, sobrinho do prior de Mönch.
 
@@ -6862,7 +6864,8 @@ de montanha e construção de rio.
 
 - **Volta da Cadeia** *(Rede de trilhas)*: ✦ Não é uma estrada, é um circuito de trilhas com Erebor
   no meio, e é por isso que Erebor virou o que é: qualquer trajeto entre duas vilas passa perto
-  dela. Percorrer o circuito inteiro leva onze dias no verão e é impossível no inverno.
+  dela. Percorrer o circuito inteiro leva mais de três meses, o verão todo, e é impossível no
+  inverno.
   *Liga:* As sete vilas de montanha entre si, passando por Erebor
   *Perigo:* Alto em três trechos: a passagem entre Denali e Eiger fecha primeiro e abre por último.
 - **Portão de Doherimm** *(Passagem)*: ✦ Abre uma vez por dia, ao meio-dia, e quem chega depois
@@ -7098,7 +7101,7 @@ portelos e a ordem de rega.
 
 #### Malhada · *Cidade secundária*
 
-**Região.** Planalto central, um dia ao sul da capital
+**Região.** Planalto central, a nove dias e meio a pé da capital, ao sul
 
 **População.** ~2.800
 
@@ -7814,7 +7817,7 @@ barracas de feira dispostas nos quatro quadrantes.
   *Perigo:* Baixo e tenso: os guardas dos dois lados se veem de longe uma vez por ano e não se
     cumprimentam.
 - **Canal de Fonte Duval** *(Aqueduto e caminho)*: ✦ Um canal de pedra descoberto com um caminho de
-  sirga ao lado, por onde se anda em duas horas. É a obra pública mais antiga do reino e a mais bem
+  sirga ao lado: onze dias a pé de ponta a ponta. É a obra pública mais antiga do reino e a mais bem
   conservada, porque a aldeia inteira depende de ela funcionar.
   *Liga:* Fonte Duval à cidade de Eilimoor
   *Perigo:* Nenhum, e há multa pesada para quem sujar a água.
@@ -8345,11 +8348,11 @@ onde o penhor fica à vista de quem passa.
 
 **População.** ~450
 
-**Origem.** ✦ Vila que abastece a capital de comida fresca.
+**Origem.** ✦ Vila que abastece a capital de raiz, queijo e conserva.
 
-**Economia.** Horta, ovo, leite e o abastecimento diário dos armazéns.
+**Economia.** Horta, raiz, queijo e uma carroça por dia para os armazéns da capital.
 
-**Cultura.** Levantam às três da manhã para que a cidade coma às sete.
+**Cultura.** Levantam às três da manhã para que a carroça da capital saia às sete.
 
 **Arquitetura.** Casas com quintal grande e estufa de tábua e vidro barato, ruas largas para carroça
 de horta e nenhuma construção de dois andares.
@@ -8364,13 +8367,13 @@ de horta e nenhuma construção de dois andares.
   *Aparência:* Cinquenta e um anos, atarracado, rosto queimado de sol, cabelo grisalho rente, camisa
     de trabalho e um cesto de horta que ele carrega no braço mesmo quando está vazio.
   *Jeito:* Dorme às oito da noite e considera quem dorme tarde uma pessoa não confiável.
-  *O que faz:* Abastece a capital de comida fresca todo dia, sem falhar, há vinte e dois anos.
+  *O que faz:* Manda uma carroça de comida à capital todo dia, sem falhar, há vinte e dois anos.
   *Gancho:* Ele administra também os Campos de Ezio e reclama do orçamento todo ano, com razão.
 
 **Núcleo**
 
 - **Mercado da Madrugada** *(Mercado, Relevante)*: ✦ Um mercado que abre às três e fecha às sete,
-  onde os armazéns e as cozinhas da cidade se abastecem antes de a capital acordar.
+  onde os compradores dos armazéns da capital enchem a carroça antes de o sol nascer.
   *Quem responde:* ✦ **Horteleiro Bras Ocro**, irmão da dona dos estábulos.
 
 #### Papel Selado · *Aldeia*
@@ -8778,9 +8781,9 @@ pescador construídas nos taludes das duas margens.
   sombra que existe só por causa dessa espera.
   *Liga:* Gawic a Chave do Sul e à fronteira de Växtz
   *Perigo:* Baixo, e o prejuízo é sempre de tempo e de taxa.
-- **Subida da Ermida** *(Trilha)*: ✦ Três horas de subida a pé, e o costume manda subir a pé mesmo
-  tendo montaria, porque contrato jurado por quem subiu de cavalo é considerado menos sério. É a
-  única superstição comercial de Gawic.
+- **Subida da Ermida** *(Trilha)*: ✦ Doze dias a pé, com a subida no fim, e o costume manda ir a pé
+  mesmo tendo montaria, porque contrato jurado por quem subiu de cavalo é considerado menos sério. É
+  a única superstição comercial de Gawic.
   *Liga:* Gawic a Ermida
   *Perigo:* Nenhum.
 
@@ -9118,7 +9121,7 @@ Persoutéz.
 - **Passadiços** *(Obra, Comum)*: ✦ Tábuas sobre estacas, refeitas todo ano depois da cheia por
   mutirão. Cada família é responsável por um trecho, e o trecho leva o nome dela: dizer que alguém
   *não cuida do próprio passadiço* é a maior ofensa do lugar.
-  *Distância:* Ligam a aldeia a Fyzer, meio dia de caminhada
+  *Distância:* O último meio dia da trilha que vem de Fyzer
   *Quem responde:* ✦ **Menino Curto**, o aprendiz, que faz a vistoria anual porque é leve o bastante
     para andar nas tábuas ruins.
 
@@ -9752,9 +9755,9 @@ uma cerca de vara que dá nome ao lugar e nunca foi fechada.
   *Liga:* Växtz a Fowr e daí à Estrada Larga de Gawic
   *Perigo:* Baixo, exceto por atropelamento na semana da colheita, que já matou mais gente que
     bandido.
-- **Caminho do Brejo** *(Trilha)*: ✦ Meio dia a pé sobre passadiços de madeira que a aldeia repõe
-  todo ano depois da cheia. Não passa carroça: tudo que sai do Ervanário sai nas costas de alguém, e
-  é por isso que erva de lá custa o que custa.
+- **Caminho do Brejo** *(Trilha)*: ✦ Quinze dias a pé, e o último trecho é sobre passadiços de
+  madeira que a aldeia repõe todo ano depois da cheia. Não passa carroça: tudo que sai do Ervanário
+  sai nas costas de alguém, e é por isso que erva de lá custa o que custa.
   *Liga:* Fyzer a Ervanário
   *Perigo:* Moderado: sair do passadiço no brejo é perder a bota, e às vezes mais que a bota.
 - **Estrada da Troca** *(Estrada rural)*: ✦ Movimentada por carroças que vão cheias nos dois
@@ -10055,7 +10058,7 @@ noite. Tem a maior taxa de festa e de briga do reino.
     única ponte viva entre os dois ramos da família.
   *Oferta:* Carne salgada por fardo 5 po; ração de viagem para vinte dias 2 po.
 - **Rua das Nove Portas** *(Bairro, Comum)*: ✦ Nove casas de bebida em fila, onde o tropeiro gasta
-  em uma noite o que ganhou em nove dias. A vila tem regra própria: briga na rua é tolerada, briga
+  em uma noite o que ganhou em um mês. A vila tem regra própria: briga na rua é tolerada, briga
   dentro de casa custa o preço do móvel quebrado, à vista.
   *Quem responde:* ✦ **Estalajadeira Runa Ost**, tia da contadora, que é dona de três das nove e
     árbitra informal das outras seis.
@@ -10651,8 +10654,8 @@ quem mora ali precisa apenas de vista e de vento a favor.
 #### Estradas e rotas
 
 - **Trilha do Gado** *(Rota de tropeiro)*: ✦ Não é estrada: é uma faixa larga de capim pisado, com
-  bebedouros escavados a cada meio dia de caminhada de boi. A tropa leva nove dias, e o costume
-  manda que ninguém apresse tropa alheia.
+  bebedouros escavados a cada meio dia de caminhada de boi. A tropa anda no passo de quem vai a pé:
+  dezessete dias a pé até a capital, e o costume manda que ninguém apresse tropa alheia.
   *Liga:* Boi Deitado a Lantbruk, e daí às feiras de Gawic
   *Perigo:* Baixo. Perigoso é atravessar a tropa: já morreu gente por tentar passar no meio.
 - **Estrada do Sul** *(Estrada rural)*: ✦ Vai secando conforme desce, até virar caminho de pedra e
@@ -10661,8 +10664,8 @@ quem mora ali precisa apenas de vista e de vento a favor.
   *Liga:* Lantbruk ao Ermo dos Halm e à fronteira do deserto
   *Perigo:* Moderado no trecho seco, por falta de água mais do que por qualquer outra coisa.
 - **Fim da Trilha** *(Rota de tropeiro)*: ✦ O último trecho da Trilha do Gado, onde a tropa chega
-  depois de nove dias. Há um funil de currais que a vila construiu para receber tropa grande sem que
-  ela se espalhe pelo campo.
+  depois de um mês de caminho. Há um funil de currais que a vila construiu para receber tropa grande
+  sem que ela se espalhe pelo campo.
   *Liga:* Boi Deitado e Lantbruk a Chifre Torto e às feiras de Gawic
   *Perigo:* Moderado: tropa cansada e tropeiro cansado, no mesmo lugar, ao entardecer.
 - **Vereda da Lã** *(Trilha)*: ✦ Trilha de encosta por onde descem os fardos de lã em lombo de
@@ -10799,7 +10802,7 @@ constante.
 
 #### Papelaria · *Vila*
 
-**Região.** Margem do rio, uma hora abaixo da cidade
+**Região.** Margem do rio, abaixo da cidade, a seis dias a pé
 
 **População.** ~700
 
@@ -11583,24 +11586,24 @@ o que a aldeia considera a primeira camada de proteção.
 
 #### Estradas e rotas
 
-- **Estrada dos Selos** *(Estrada principal)*: ✦ Curta, bem cuidada e com marcos de distância
+- **Estrada dos Selos** *(Estrada principal)*: ✦ Reta, bem cuidada e com marcos de distância
   aferidos, que são usados como referência oficial de légua no continente inteiro. Medir a própria
   estrada com precisão obsessiva é a piada que Zigwa faz de si mesma e leva a sério.
   *Liga:* Zigwa a Tara e daí à Estrada Larga de Gawic
   *Perigo:* Nenhum digno de nota, e a estrada é vigiada por conferentes, não por guardas.
-- **Caminho do Rio** *(Caminho de sirga)*: ✦ Uma hora a pé, sombreada, com os moinhos aparecendo um
-  a um. É o passeio de fim de tarde dos escribas da cidade, e há bancos de pedra postos pela escola
-  para quem quiser ler no caminho.
+- **Caminho do Rio** *(Caminho de sirga)*: ✦ Seis dias a pé, quase sempre na sombra, com os moinhos
+  aparecendo um a um. A primeira légua é o passeio de fim de tarde dos escribas da cidade, e há
+  bancos de pedra postos pela escola para quem quiser ler no caminho.
   *Liga:* Zigwa a Papelaria, seguindo o rio
   *Perigo:* Nenhum.
-- **Estrada dos Instrumentos** *(Estrada secundária)*: ✦ Meia jornada de estrada tão bem nivelada
-  que serve, ela própria, de instrumento: os fabricantes calibram nível de bolha usando trechos dela
-  como referência, o que a torna a estrada mais medida do mundo.
+- **Estrada dos Instrumentos** *(Estrada secundária)*: ✦ Treze dias a pé por uma estrada tão bem
+  nivelada que serve, ela própria, de instrumento: os fabricantes calibram nível de bolha usando
+  trechos dela como referência, o que a torna a estrada mais medida do mundo.
   *Liga:* Zigwa a Prumo
   *Perigo:* Nenhum, e há multa por abrir buraco nela.
 - **Caminho Sem Placa** *(Trilha)*: ✦ Não aparece em mapa nenhum de Zigwa, o que é notável num reino
-  que mede tudo. Duas horas de caminho de terra que todo escriba da capital sabe fazer e nenhum
-  admite conhecer.
+  que mede tudo. Treze dias a pé por um caminho de terra que todo escriba da capital sabe fazer e
+  nenhum admite conhecer.
   *Liga:* Zigwa a Selo Quebrado
   *Perigo:* Nenhum físico. O risco aqui é reputacional.
 
@@ -11801,7 +11804,7 @@ alto, mais antigo o dinheiro.
 
 #### Koryng · *Vila*
 
-**Região.** Base do Monte Koryng, na serra a nordeste, dois dias da capital
+**Região.** Base do Monte Koryng, na serra a nordeste, a treze dias a pé da capital
 
 **População.** ~800
 
@@ -11931,7 +11934,7 @@ de **Zoe Hurt**, e onde fica uma das entradas para a sede da Ordem da Flor de Li
 
 #### Marfim · *Cidade secundária*
 
-**Região.** Costa norte, um dia de navegação
+**Região.** Costa norte, a um dia de barco da capital
 
 **População.** ~4.000
 
@@ -12406,7 +12409,7 @@ reboco arredondou todos os cantos.
 
 **Economia.** Caça, pele, mel silvestre e coleta de cogumelo.
 
-**Cultura.** Gente de mato que desce à vila uma vez por mês e volta no mesmo dia.
+**Cultura.** Gente de mato que desce à vila duas vezes por ano e não aceita dormir lá.
 
 **Arquitetura.** Cabanas de tronco em clareiras separadas, com defumadouros de caça e apiários entre
 elas, e nenhuma rua ligando uma à outra.
@@ -12448,7 +12451,7 @@ elas, e nenhuma rua ligando uma à outra.
 **Arquitetura.** Uma torre redonda de pedra na ponta do cabo, com mastro de bandeiras no alto,
 abrigo de dois cômodos na base e um muro em ferradura contra o vento.
 
-**Relação com o reino.** Dá à capital duas horas de aviso sobre quem chega.
+**Relação com o reino.** Dá à capital um dia de aviso sobre quem chega, por fogueira.
 
 **Gente daqui.** ✦ **Vigia-mor Caio Renn**, o feitor de mercado.
 
@@ -12695,25 +12698,25 @@ na rocha e paióis de carga recolhida do mar nos fundos.
   *Liga:* Surass a Pedra Franca e à fronteira de Eilimoor
   *Perigo:* Baixo até Pedra Franca. Depois dela, o Campo de Ninguém, onde nada acontece e todo mundo
     anda mais rápido.
-- **Trilha de Koryng** *(Estrada de serra)*: ✦ Dois dias de subida, com um trecho de curva fechada
-  onde carroça grande não passa e o minério é baldeado para mulas. Foi por aqui que a party subiu, e
-  é por aqui que o minério desce.
+- **Trilha de Koryng** *(Estrada de serra)*: ✦ Treze dias a pé, ou dezoito dias de carroça, com um
+  trecho de curva fechada onde carroça grande não passa e o minério é baldeado para mulas. Foi por
+  aqui que a party subiu, e é por aqui que o minério desce.
   *Liga:* Surass a Koryng
   *Perigo:* Moderado. Depois da ocupação orc, o Parlamento mantém patrulha quinzenal, o que resolveu
     o problema e não devolveu a confiança.
-- **Rota Costeira do Norte** *(Rota marítima)*: ✦ Um dia de navegação de cabotagem, à vista da costa
-  o tempo todo. É a rota mais movimentada do reino e a primeira que qualquer marinheiro de Surass
-  aprende.
+- **Rota Costeira do Norte** *(Rota marítima)*: ✦ Um dia de barco até Marfim, em cabotagem, à vista
+  da costa o tempo todo. É a rota mais movimentada do reino e a primeira que qualquer marinheiro de
+  Surass aprende.
   *Liga:* Surass a Marfim e adiante a Agnath
   *Perigo:* Baixo, mas o trecho do paredão de Marfim tem corrente traiçoeira e já engoliu barco de
     gente experiente.
-- **Estrada do Cedro** *(Estrada de carga)*: ✦ Um dia de estrada de terra batida, larga o bastante
-  para tora longa. Tem um posto do Parlamento no meio, criado depois de 1652, onde toda carga de
-  madeira é registrada por talhão de origem.
+- **Estrada do Cedro** *(Estrada de carga)*: ✦ Treze dias de carroça por estrada de terra batida,
+  larga o bastante para tora longa. Tem um posto do Parlamento no meio, criado depois de 1652, onde
+  toda carga de madeira é registrada por talhão de origem.
   *Liga:* Surass a Val do Cedro
   *Perigo:* Baixo. O posto atrasa mais do que qualquer bandido atrasaria.
-- **Vereda da Angra** *(Trilha costeira)*: ✦ Três horas pela pedra, com dois trechos que a maré alta
-  cobre. Não passa carroça, e é por isso que a aldeia continua sendo aldeia.
+- **Vereda da Angra** *(Trilha costeira)*: ✦ Nove dias a pé pela pedra, com dois trechos que a maré
+  alta cobre. Não passa carroça, e é por isso que a aldeia continua sendo aldeia.
   *Liga:* Surass a Angra Torta, contornando a costa sul
   *Perigo:* Moderado nos trechos de maré, e a aldeia não avisa forasteiro por princípio.
 
@@ -12909,7 +12912,7 @@ cabelo no tempo exato de uma comporta encher.
 
 #### Junco · *Aldeia*
 
-**Região.** Braço morto do rio, uma hora a montante
+**Região.** Braço morto do rio, a montante da cidade, a três dias e meio a pé
 
 **População.** ~130
 
@@ -12958,7 +12961,7 @@ conhece o braço morto melhor que qualquer piloto conhece o rio.
 
 #### Foz Larga · *Cidade secundária*
 
-**Região.** Onde o rio encontra o mar, meio dia a jusante
+**Região.** Onde o rio encontra o mar, a quinze horas de barco da cidade
 
 **População.** ~2.200
 
@@ -13612,8 +13615,8 @@ madeira nas duas margens e casas de pedágio coladas nelas.
 #### Estradas e rotas
 
 - **Escada de Águas** *(Via fluvial)*: A obra que define o reino: quatro degraus de pedra de
-  Rysengard que vencem o desnível do rio. Uma barcaça leva meio dia para subir, e é dessa meia
-  jornada que vive a vila de Meia Escada.
+  Rysengard que vencem o desnível do rio. Uma barcaça leva meio dia para subir, e é desse meio
+  dia que vive a vila de Meia Escada.
   *Liga:* Pótamis ao interior, por quatro comportas em série
   *Perigo:* Baixo, e caro: passagem de comporta é 3 po por barcaça, e a fila em cheia chega a dois
     dias.
@@ -13766,8 +13769,7 @@ alcança.
 
 **População.** ~400
 
-**Origem.** ✦ Posto de vigia que virou vila: dali se avista navio três horas antes de a cidade
-avistar.
+**Origem.** ✦ Posto de vigia que virou vila: dali se avista navio um dia antes de a cidade avistar.
 
 **Economia.** ✦ Vigia, salvamento e a taxa que a cidade paga para saber quem está chegando.
 
@@ -13806,8 +13808,8 @@ mar aberto.
 **Núcleo**
 
 - **Torre de Vigia** *(Posto de guarda, Importante)*: ✦ Torre de pedra baixa e larga, feita para não
-  ser derrubada pelo vento, com dois vigias em turnos de seis horas. Daqui se avista navio três
-  horas antes da cidade, e essa vantagem de três horas é o produto que a vila vende.
+  ser derrubada pelo vento, com dois vigias em turnos de seis horas. Daqui se avista navio um dia
+  antes da cidade, e essa vantagem de um dia é o produto que a vila vende.
   *Quem responde:* ✦ **Vigia-mor Beto Sarn**, que reconhece navio pelo perfil da vela a três léguas
     e nunca errou publicamente.
   *Oferta:* Aviso antecipado de chegada, pago pela cidade por contrato anual; aviso particular a um
@@ -13827,7 +13829,7 @@ mar aberto.
 
 #### Ilha Rasa · *Aldeia*
 
-**Região.** Ilha a meio dia de navegação
+**Região.** Ilha a um dia de barco da cidade
 
 **População.** ~200
 
@@ -13993,10 +13995,10 @@ três anos à frente e nunca errou um dia.
   *Distância:* Cinco minutos acima da oficina
   *Quem responde:* ✦ **Onda Calis**, que cronometra toda maré cheia com uma ampulheta de areia de
     Ilha do Meio-Rio.
-- **Escada dos Trezentos e Sessenta** *(Obra, Comum)*: ✦ Trezentos e sessenta degraus de pedra
-  ligando a cidade à aldeia. Quem sobe conta, por costume, e a piada de Thalassa é que ninguém nunca
+- **Escada dos Trezentos e Sessenta** *(Obra, Comum)*: ✦ Trezentos e sessenta degraus de pedra, do
+  pé da colina à aldeia. Quem sobe conta, por costume, e a piada de Thalassa é que ninguém nunca
   chegou ao mesmo número duas vezes.
-  *Distância:* Liga a aldeia à cidade, uma hora
+  *Distância:* O fim do caminho que vem da cidade
   *Quem responde:* ✦ **Pedreiro Nolo Calis**, que repõe degrau gasto e jura que são trezentos e
     sessenta e um.
 
@@ -14551,15 +14553,15 @@ de oferenda no térreo e sacadas que quase se tocam sobre a rua.
   *Liga:* Thalassa à Ilha Rasa
   *Perigo:* Baixo no verão, moderado no inverno, quando já houve atraso de quinze dias e a aldeia
     comeu o que tinha.
-- **Contorno do Promontório** *(Rota costeira)*: ✦ Duas horas de barco contornando o promontório, ou
-  meia jornada a pé por cima dele. No inverno, quando a frota inteira se recolhe, o contorno vira um
-  desfile de navios entrando um atrás do outro.
+- **Contorno do Promontório** *(Rota costeira)*: ✦ Dois dias de barco contornando o promontório, ou
+  cinco dias e meio por cima dele, com uma balsa no meio. No inverno, quando a frota inteira se
+  recolhe, o contorno vira um desfile de navios entrando um atrás do outro.
   *Liga:* Thalassa à Enseada das Quilhas
   *Perigo:* Baixo por dentro da baía, e o trecho externo do promontório é onde se aprende a
     respeitar vento de través.
-- **Subida da Tábua** *(Trilha)*: ✦ Uma hora de escada de pedra subindo a colina, com trezentos e
-  sessenta degraus contados. Quem sobe buscar tábua nova conta os degraus no caminho, por costume, e
-  o número virou piada da cidade.
+- **Subida da Tábua** *(Trilha)*: ✦ Cinco dias e meio a pé, e no fim uma escada de pedra subindo a
+  colina, com trezentos e sessenta degraus contados. Quem sobe buscar tábua nova conta os degraus no
+  caminho, por costume, e o número virou piada da cidade.
   *Liga:* Thalassa a Alto da Tábua
   *Perigo:* Nenhum além do fôlego.
 
@@ -14671,7 +14673,7 @@ encontram.
 
 #### Alqueive · *Vila*
 
-**Região.** Interior florestado, dois dias a leste
+**Região.** Interior florestado, a vinte e um dias de carroça da cidade, a leste
 
 **População.** ~550
 
@@ -14840,7 +14842,7 @@ duzentos quilos.
 
 #### Marinha Seca · *Aldeia*
 
-**Região.** Interior, um dia da costa
+**Região.** Interior, a onze dias a pé da cidade
 
 **População.** ~160
 
@@ -15439,9 +15441,9 @@ iluminados a noite inteira e nenhum livro de registro à vista.
 
 #### Estradas e rotas
 
-- **Estrada da Madeira** *(Estrada de carga)*: ✦ Dois dias, com trechos de estrada de toras onde o
-  solo é mole: troncos deitados lado a lado formando um piso que range e aguenta. Cada tora tem a
-  marca do talhão de onde saiu.
+- **Estrada da Madeira** *(Estrada de carga)*: ✦ Vinte e um dias de carroça, com trechos de estrada
+  de toras onde o solo é mole: troncos deitados lado a lado formando um piso que range e aguenta.
+  Cada tora tem a marca do talhão de onde saiu.
   *Liga:* Agnath a Alqueive
   *Perigo:* Baixo, mas carroça de madeira longa vira com facilidade nas curvas, e há duas curvas
     famosas por isso.
@@ -15450,13 +15452,13 @@ iluminados a noite inteira e nenhum livro de registro à vista.
   o que a aldeia considera uma honra e cobra como serviço.
   *Liga:* As carreiras de Agnath ao mar aberto, passando por Boca Rasa
   *Perigo:* Alto sem prático. Com prático, nenhum registro de perda em quarenta anos.
-- **Caminho do Riacho** *(Trilha de carga)*: ✦ Três horas seguindo o riacho, ouvindo os malhos das
-  forjas antes de ver a vila. É o percurso mais barulhento do continente na última meia hora.
+- **Caminho do Riacho** *(Trilha de carga)*: ✦ Treze dias a pé seguindo o riacho, ouvindo os malhos
+  das forjas antes de ver a vila. É o percurso mais barulhento do continente na última meia hora.
   *Liga:* Agnath a Ferro d'Água
   *Perigo:* Baixo.
-- **Estrada do Cânhamo** *(Estrada rural)*: ✦ Um dia de estrada para dentro, afastando-se do mar, o
-  que é psicologicamente estranho para todo marinheiro que a percorre. Os carregamentos de fibra
-  fazem o caminho de volta em fardos altos que balançam.
+- **Estrada do Cânhamo** *(Estrada rural)*: ✦ Quinze dias de carroça para dentro, afastando-se do
+  mar, o que é psicologicamente estranho para todo marinheiro que a percorre. Os carregamentos de
+  fibra fazem o caminho de volta em fardos altos que balançam.
   *Liga:* Agnath a Marinha Seca
   *Perigo:* Baixo.
 
@@ -15593,7 +15595,7 @@ Aluar**, boticária do Fôlego.
 
 #### Recinto · *Vila*
 
-**Região.** Interior, meio dia a oeste
+**Região.** Interior, a seis dias a pé da cidade, a oeste
 
 **População.** ~700
 
@@ -16381,11 +16383,11 @@ círculo gravado que os lutadores pisam antes de subir à arena.
   consome e não declara.
   *Liga:* Fim de Rota aos portos do sul, e daí a Persoutéz
   *Perigo:* Baixo, e não por acaso: quem usa essa estrada tem interesse em que nada aconteça nela.
-- **Caminho da Areia** *(Estrada de carga)*: ✦ Duas horas de carroça, e reconhece-se de longe pela
-  nuvem branca. A areia é transportada em cesto coberto para não voar, e mesmo assim voa.
+- **Caminho da Areia** *(Estrada de carga)*: ✦ Oito dias de carroça e de barco, e reconhece-se de
+  longe pela nuvem branca. A areia é transportada em cesto coberto para não voar, e mesmo assim voa.
   *Liga:* Persoutéz a Poeira
   *Perigo:* Baixo, e a única reclamação é dos moradores da estrada, que vivem cobertos de pó.
-- **Vereda da Corte Antiga** *(Trilha)*: ✦ Três horas a leste, por uma trilha que passa sobre o
+- **Vereda da Corte Antiga** *(Trilha)*: ✦ Onze dias a pé a leste, por uma trilha que passa sobre o
   traçado da estrada original da primeira arena, ainda visível em trechos. Historiadores pagam guia
   para andar devagar por ela.
   *Liga:* Persoutéz a Corte Antiga
@@ -16518,7 +16520,7 @@ o vento.
 
 #### Fiorde Fundo · *Vila*
 
-**Região.** Braço de mar estreito, três horas a leste
+**Região.** Braço de mar estreito, a quatro dias a pé da cidade, a leste
 
 **População.** ~380
 
@@ -16690,7 +16692,7 @@ reparte por família.
 
 #### Ilha das Redes · *Aldeia*
 
-**Região.** Ilhota a uma hora de barco
+**Região.** Ilhota a um dia e meio de barco da cidade
 
 **População.** ~90
 
@@ -16729,9 +16731,9 @@ de quarenta metros.
   *Quem responde:* ✦ **Rendeira Alva Ilvo**, filha da mestra salgadeira, que conta malha em voz
     baixa e nunca aumentou o preço em quarenta anos.
   *Oferta:* Rede de arrasto 60 po; rede de bote 20 po; conserto 5 po.
-- **Sino da Ilha** *(Marco, Comum)*: ✦ Um sino que responde ao sino da cidade duas vezes ao dia.
-  Quando os dois não se ouvem, o vento está forte demais e ninguém atravessa. É o sistema de
-  segurança mais simples e mais eficaz do eixo portuário.
+- **Sino da Ilha** *(Marco, Comum)*: ✦ Um sino que toca duas vezes ao dia, na mesma hora do sino da
+  cidade, para guiar o barco na chegada. Quando do cais não se ouve, o vento está forte demais e
+  ninguém atravessa. É o sistema de segurança mais simples e mais eficaz do eixo portuário.
   *Quem responde:* ✦ **Sineiro Pequeno Odd**, menino de onze anos, que tem a única obrigação fixa da
     aldeia e não falta.
 
@@ -17291,14 +17293,14 @@ piso de placas com o nome de cada afogado.
   mundo em Hikåån sabe a hora.
   *Liga:* Hikåån a Fiorde Fundo e a Pedra do Cabo
   *Perigo:* Moderado: os dois trechos cobertos pela maré já mataram gente apressada.
-- **Costa de Gelo** *(Rota costeira)*: ✦ Dois dias de navegação costeira ou quatro por terra, e no
-  auge do inverno nenhum dos dois é possível: o cabo fica isolado por até seis semanas, com provisão
-  calculada para dez.
+- **Costa de Gelo** *(Rota costeira)*: ✦ Três dias de barco pela costa ou dezenove dias por terra, e
+  no auge do inverno nenhum dos dois é possível: o cabo fica isolado por até seis semanas, com
+  provisão calculada para dez.
   *Liga:* Hikåån a Cabo Norte
   *Perigo:* Alto no inverno. A vila já passou onze semanas isolada e sobreviveu comendo o que caçou.
-- **Travessia das Redes** *(Rota marítima)*: ✦ Uma hora de barco em mar aberto, feita quase todo
-  dia, com um sino na ilha que responde ao sino da cidade. Quando os dois sinos não se ouvem,
-  ninguém atravessa.
+- **Travessia das Redes** *(Rota marítima)*: ✦ Um dia e meio de barco em mar aberto, feito toda
+  semana, com um sino na ilha e outro na cidade para chamar o barco nas duas pontas. Quando a névoa
+  abafa os sinos, ninguém atravessa.
   *Liga:* Hikåån à Ilha das Redes
   *Perigo:* Moderado: o canal pega vento de través e já virou barco de gente experiente.
 
@@ -17423,7 +17425,7 @@ estalajadeiro.
 
 #### Ilha Lampeão · *Vila*
 
-**Região.** Ilha a duas horas de barco
+**Região.** Ilha a nove dias e meio de barco e a pé da cidade
 
 **População.** ~300
 
@@ -17589,7 +17591,7 @@ de dez metros.
 
 #### Ilha da Quarentena · *Aldeia*
 
-**Região.** Ilhota ao largo, a duas horas
+**Região.** Ilhota ao largo, a nove dias de barco e a pé da cidade
 
 **População.** ~70
 
@@ -17798,7 +17800,8 @@ e casas de dois andares em que o térreo é sempre loja.
 
 **Economia.** Criação, defumação de carne e o abastecimento de navio.
 
-**Cultura.** Aldeia isolada por escolha, que vem à cidade uma vez por semana e volta no mesmo dia.
+**Cultura.** Aldeia isolada por escolha, que vem à cidade duas vezes por ano e dorme no próprio
+barco.
 
 **Arquitetura.** Casas de tábua e sapé na ilha, com defumadouros de carne e currais cercados de
 vara, tudo virado para o canal de acesso.
@@ -18205,9 +18208,10 @@ polida onde os acordos são ditos em voz alta.
   *Liga:* Boca de Rio ao interior do continente
   *Perigo:* Moderado: corredeira no quarto dia e um trecho de mata fechada onde a canoa passa
     raspando.
-- **Travessia da Quarentena** *(Rota marítima)*: ✦ Duas horas de barco, feitas por uma tripulação
-  fixa que não desembarca na ilha: a carga é deixada no cais e recolhida depois que o barco sai. O
-  protocolo tem cento e vinte anos e nunca foi quebrado.
+- **Travessia da Quarentena** *(Rota marítima)*: ✦ Nove dias de barco e a pé, saindo pelo mangue e
+  dando a volta pela ponta sul, com uma tripulação fixa que não desembarca na ilha: a carga é
+  deixada no cais e recolhida depois que o barco sai. O protocolo tem cento e vinte anos e nunca foi
+  quebrado.
   *Liga:* Kahayopan à Ilha da Quarentena
   *Perigo:* Baixo em mar, alto em contágio, e é por isso que o protocolo existe.
 
@@ -18387,7 +18391,7 @@ depende dela para tudo que vem de fora.
 - **Poço do Meio** *(Recurso, Importante)*: ✦ O primeiro dos dois poços entre Edimos e Waddis, e o
   único que nunca secou. Tem uma parada de pedra em volta, construída por caravaneiros ao longo de
   décadas, cada um deixando uma pedra ao passar.
-  *Distância:* Um dia e meio pela Estrada da Borda
+  *Distância:* A nove dias de cada ponta da Estrada da Borda
   *Quem responde:* ✦ Mantido em conjunto por Borda Alta e por **Amrán Sadi**, o guardião do poço de
     Waddis, num acordo verbal que nunca precisou ser escrito.
   *Gancho:* O segundo poço, mais adiante, baixou dois palmos neste ano. Ninguém avisou as caravanas
@@ -19114,14 +19118,14 @@ onde se veem todos os níveis abaixo.
 #### Estradas e rotas
 
 - **Espiral dos Guindastes** *(Via vertical)*: ✦ A combinação de guindastes e das Pontes do Vão que
-  faz a ligação vertical da cratera. Descer do lábio ao quinto nível leva meio dia e custa mais do
-  que atravessar o deserto inteiro.
+  faz a ligação vertical da cratera. Pelos guindastes, descer do lábio ao quinto nível leva meio dia
+  e custa mais do que atravessar o deserto inteiro. Pelas rampas são quinze dias a pé.
   *Liga:* Borda Alta a todos os níveis, até Fundo Baixo
   *Perigo:* Moderado e permanente: corda arrebenta, e a mestra de cordas já cortou uma carga para
     salvar um homem.
-- **Estrada da Borda** *(Estrada de deserto)*: ✦ Três dias de descampado com dois poços no caminho,
-  ambos mapeados pela Escola de Rumo. É por ela que entra tudo que Edimos come, porque dentro da
-  cratera não se planta nada.
+- **Estrada da Borda** *(Estrada de deserto)*: ✦ Dezoito dias a pé por descampado, com dois poços no
+  caminho, ambos mapeados pela Escola de Rumo. É por ela que entra tudo que Edimos come, porque
+  dentro da cratera não se planta nada.
   *Liga:* Borda Alta a Waddis e às rotas do deserto
   *Perigo:* Alto no verão. Perder um dos dois poços é fatal, e já foi.
 - **Passarelas do Vão** *(Via suspensa)*: ✦ Passarelas de corda e tábua atravessando o vão da
@@ -19263,7 +19267,7 @@ do sol.
 
 #### Sombra de Dois · *Vila*
 
-**Região.** Oásis menor, um dia a oeste
+**Região.** Oásis menor, a sete dias a pé da cidade, a oeste
 
 **População.** ~400
 
@@ -20031,19 +20035,20 @@ onde a água é servida a quem chega, sem cobrança.
 #### Estradas e rotas
 
 - **Rota Sul** *(Rota de caravana)*: ✦ Vinte e seis marcos de pedra numerados, com cisterna nos
-  marcos dez e vinte. Viaja-se de noite no verão, e a rota inteira leva nove dias com camelo
-  carregado.
+  marcos dez e vinte e poço raso nos outros. Viaja-se de noite no verão, e são nove dias a pé até
+  Marco Vinte e mais vinte e cinco dias até Salar, no passo do camelo.
   *Liga:* Waddis a Marco Vinte e daí a Salar e ao Ermo dos Halm
   *Perigo:* Alto no verão e moderado no inverno. Perder um marco significa estar fora da rota, e
     estar fora da rota é o que mata.
-- **Rota do Oásis** *(Rota de caravana)*: ✦ Um dia até o oásis, três até a borda da cratera. É a
-  rota mais movimentada do deserto, porque liga a água à cratera e a cratera ao resto do mundo.
+- **Rota do Oásis** *(Rota de caravana)*: ✦ Sete dias a pé até o oásis e mais onze dias até a borda
+  da cratera. É a rota mais movimentada do deserto, porque liga a água à cratera e a cratera ao
+  resto do mundo.
   *Liga:* Waddis a Sombra de Dois e à Estrada da Borda de Edimos
   *Perigo:* Moderado. Tempestade de areia fecha o trecho aberto por até dois dias, e a Torre do Eco
     existe por causa disso.
 - **Rota Oeste** *(Rota de caravana)*: ✦ Rota em decadência desde que o poço secou. Ainda é usada
-  por caravana pequena que prefere cinco dias de risco a nove dias pela rota sul, e a aldeia vive
-  dessa minoria.
+  por caravana pequena que prefere dezenove dias de risco a trinta e quatro pela rota sul, e a
+  aldeia vive dessa minoria.
   *Liga:* Waddis a Poço Seco e à fronteira de Salar
   *Perigo:* Alto. Sem poço no meio, a margem de erro é zero.
 - **Travessia Cantante** *(Rota de caravana)*: ✦ Atravessa o campo de dunas altas guiando-se pelo
@@ -20174,7 +20179,7 @@ claridade.
 
 #### Crosta Nova · *Vila*
 
-**Região.** Meio da planície, quatro horas a oeste
+**Região.** Meio da planície, a quatro dias a pé da cidade, a oeste
 
 **População.** ~350
 
@@ -20192,7 +20197,7 @@ mais de um andar.
 **Relação com o reino.** ✦ Produz mais que a cidade e depende dela para tudo que não é sal.
 
 **Gente daqui.** ✦ **Cortadeira-mor Faisa Belm**, sobrinha da anciã, que corta lote desde os sete
-anos; ✦ **Carreiro Muni**, que faz a viagem do sal quatro vezes por semana.
+anos; ✦ **Carreiro Muni**, que faz a viagem do sal duas vezes por mês.
 
 **Gente**
 
@@ -20200,7 +20205,7 @@ anos; ✦ **Carreiro Muni**, que faz a viagem do sal quatro vezes por semana.
   *Aparência:* Quarenta e seis anos, magro e nodoso, pele escura queimada, cabelo preto grisalho
     curto, camisa larga e um chapéu de aba enorme costurado com retalhos, além de uma bota só, no pé
     esquerdo.
-  *Jeito:* Faz a mesma viagem quatro vezes por semana e sabe dizer a hora pelo brilho da crosta.
+  *Jeito:* Faz a mesma viagem duas vezes por mês e sabe dizer a hora pelo brilho da crosta.
   *O que faz:* Leva o sal dos lotes novos até a cidade e volta com água, e é o elo que mantém Crosta
     Nova habitável.
   *Gancho:* Ele viu, duas vezes, rastro de carroça larga onde nenhuma carroça de Salar passa.
@@ -20957,14 +20962,14 @@ ao entardecer quando a luz atravessa as paredes.
 
 #### Estradas e rotas
 
-- **Trilha do Sal** *(Rota de carga)*: ✦ Quatro horas de planície branca sem sombra nenhuma,
-  percorridas de madrugada com carro puxado por burro. O sal reflete tanto que o percurso de dia é
-  considerado tentativa de suicídio.
+- **Trilha do Sal** *(Rota de carga)*: ✦ Cinco dias e meio de carroça por planície branca sem sombra
+  nenhuma, sempre de madrugada e com carro puxado por burro. O sal reflete tanto que o percurso de
+  dia é considerado tentativa de suicídio.
   *Liga:* Crosta Nova a Salar e daí à Rota Sul
   *Perigo:* Alto ao meio-dia, nulo de madrugada. A regra é tão absoluta que ninguém precisa dizê-la.
-- **Caminho da Sombra** *(Trilha)*: ✦ Duas horas com três pontos de sombra construídos ao longo do
-  caminho, feitos de esteira sobre estacas. Cada ponto tem um pote de água que quem passa é obrigado
-  a completar.
+- **Caminho da Sombra** *(Trilha)*: ✦ Seis dias a pé, com três pontos de sombra por dia de marcha
+  construídos ao longo do caminho, feitos de esteira sobre estacas. Cada ponto tem um pote de água
+  que quem passa é obrigado a completar.
   *Liga:* Salar a Pedra Branca
   *Perigo:* Baixo, pelo simples motivo de que a regra do pote é cumprida por todo mundo há gerações.
 - **Travessia do Espelho** *(Rota sazonal)*: ✦ Na estação de chuva a travessia é feita sobre uma
@@ -21901,14 +21906,14 @@ placas de memorial cobrindo a face interna inteira.
   *Liga:* Chammonix à alta montanha, passando por Cabana Onze
   *Perigo:* Alto acima do abrigo sete. Quem passa do onze registra a intenção na Casa dos Guias ou
     não é resgatado.
-- **Descida do Vale** *(Estrada de montanha)*: ✦ Uma hora e meia de descida, e é a única estrada do
+- **Descida do Vale** *(Estrada de montanha)*: ✦ Nove dias a pé, descendo, e é a única estrada do
   reino que fica livre de neve em quase todo o inverno, por causa do abrigo do vale. É por ela que a
   comida sobe todo dia.
   *Liga:* Chammonix a Vale Verde
   *Perigo:* Baixo, o que em Chammonix é digno de nota.
-- **Subida do Refúgio** *(Trilha de altitude)*: ✦ Quatro horas acima da linha das árvores, com
-  corda-guia fixa nos últimos oitocentos metros porque em nevasca não se enxerga a mão. Sobe-se para
-  saber se dá para descer.
+- **Subida do Refúgio** *(Trilha de altitude)*: ✦ Onze dias a pé, os últimos acima da linha das
+  árvores, com corda-guia fixa nos últimos oitocentos metros porque em nevasca não se enxerga a mão.
+  Sobe-se para saber se dá para descer.
   *Liga:* Chammonix e Passo Fechado a Alto Refúgio
   *Perigo:* Alto. A corda-guia é substituída duas vezes por ano e ainda assim já arrebentou.
 
@@ -22074,7 +22079,7 @@ astrônoma-mor; **Halvar Lund**, mestre-ótico.
 
 #### Meia-Noite · *Vila*
 
-**Região.** Vale abrigado, duas horas abaixo do platô
+**Região.** Vale abrigado, abaixo do platô, a três dias a pé da cidade
 
 **População.** ~500
 
@@ -22886,20 +22891,20 @@ para que a vigília seja feita olhando para cima.
 
 #### Estradas e rotas
 
-- **Descida das Estufas** *(Estrada de montanha)*: ✦ Duas horas de descida com muro de contenção
+- **Descida das Estufas** *(Estrada de montanha)*: ✦ Três dias a pé, descendo, com muro de contenção
   contra a neve na maior parte do trajeto. É por ela que a comida sobe, todo dia, sem exceção, mesmo
   em tempestade.
   *Liga:* Aurora a Meia-Noite
   *Perigo:* Baixo, e a vila se orgulha de nunca ter falhado uma entrega em quarenta anos.
 - **Trenó do Registro** *(Linha regular)*: ✦ Um trenó a cada quinze dias, levando suprimento e
-  trazendo o registro de céu do posto extremo. Dois dias de viagem sobre gelo, com um único abrigo
-  no meio do caminho.
+  trazendo o registro de céu do posto extremo. São seis dias a pé sobre o gelo, ou três dias de
+  trenó, com um único abrigo no meio do caminho.
   *Liga:* Aurora a Vigília Norte
   *Perigo:* Alto no inverno profundo. Já houve trenó que chegou com trinta dias de atraso, e o
     registro chegou intacto.
-- **Estrada do Vidro** *(Estrada secundária)*: ✦ Duas horas de descida bem cuidada, porque vidro
-  plano quebra com solavanco. É a única estrada do norte com leito nivelado a rolo, e os carroceiros
-  vão devagar por obrigação contratual.
+- **Estrada do Vidro** *(Estrada secundária)*: ✦ Sete dias e meio de carroça, descendo por leito bem
+  cuidado, porque vidro plano quebra com solavanco. É a única estrada do norte com leito nivelado a
+  rolo, e os carroceiros vão devagar por obrigação contratual.
   *Liga:* Aurora a Lente
   *Perigo:* Baixo, e o prejuízo é sempre de carga quebrada.
 - **Rota da Manada** *(Rota nômade)*: ✦ Não é uma estrada: é o traçado que a manada faz há gerações,
@@ -23071,7 +23076,7 @@ irmão do escrivão, que faz a única cerveja do extremo norte.
 
 - **Cervejaria do Extremo** *(Ofício, Relevante)*: ✦ A única cervejaria do extremo norte, que
   abastece a fortaleza e vende para Chammonix e Aurora. A água vem do degelo e o malte vem de Ager,
-  sete dias de estrada, o que faz desta a cerveja com o transporte mais caro do continente.
+  quase dois meses de estrada, o que faz desta a cerveja com o transporte mais caro do continente.
   *Quem responde:* ✦ **Cervejeiro Odd Rooke**, irmão do escrivão de vigília, que discute com o irmão
     sobre as quarenta e uma entradas e nunca chegam a lugar nenhum.
   *Oferta:* Caneca 2 pp; barril 5 po; entrega à fortaleza, por contrato do eixo.
@@ -23092,7 +23097,7 @@ irmão do escrivão, que faz a única cerveja do extremo norte.
 
 #### Posto Dois · *Aldeia*
 
-**Região.** Meio da estrada do norte, a dois dias da fortaleza
+**Região.** Meio da estrada do norte, a oito dias e meio a pé da fortaleza
 
 **População.** ~60
 
@@ -23126,7 +23131,7 @@ ruim.
 
 - **Cavalariça do Posto** *(Estábulo, Comum)*: ✦ Muda de cavalo no meio da estrada do norte, com
   doze baias e feno estocado para um inverno inteiro. Sem ela a estrada seria intransitável para
-  mensageiro, e a fortaleza ficaria dez dias sem notícia em vez de sete.
+  mensageiro, e a fortaleza ficaria um mês sem notícia em vez de duas semanas.
   *Quem responde:* ✦ **Cabo Ilva Trost**, que comanda seis soldados, cuida de doze cavalos e escreve
     poesia ruim sobre os dois.
   *Oferta:* Muda de cavalo, gratuita para serviço do eixo; a particular, 3 po.
@@ -23147,7 +23152,7 @@ ruim.
 
 #### Posto Um · *Aldeia*
 
-**Região.** Segundo dia da estrada, contando do sul
+**Região.** Começo da estrada do norte, a treze dias a pé da fortaleza
 
 **População.** ~70
 
@@ -23204,7 +23209,7 @@ por escrito.
 
 #### Posto Três · *Aldeia*
 
-**Região.** Sexto dia da estrada, a um dia da fortaleza
+**Região.** Fim da estrada do norte, a quatro dias e meio a pé da fortaleza
 
 **População.** ~45
 
@@ -23399,7 +23404,7 @@ de guarnição ocupando o galpão do fundo.
 
 #### Estrada Baixa · *Aldeia*
 
-**Região.** Primeiro dia da estrada, ainda com vegetação
+**Região.** Entrada da estrada do norte, ainda com vegetação, a dezesseis dias a pé da fortaleza
 
 **População.** ~120
 
@@ -23727,7 +23732,7 @@ construídas com a pedra rejeitada.
 
 #### Neve Suja · *Aldeia*
 
-**Região.** Depressão ao sul da fortaleza
+**Região.** Depressão ao norte da fortaleza
 
 **População.** ~60
 
@@ -23802,9 +23807,10 @@ dela.
 
 #### Estradas e rotas
 
-- **Estrada do Norte** *(Estrada militar)*: ✦ A estrada que a fortaleza existe para guardar. Sete
-  dias desde a última cidade do sul, com postos no segundo, quarto e sexto dia. É por ela que vêm as
-  remessas dos reinos, e é ao longo dela que as caravanas sumiam, duas gerações atrás.
+- **Estrada do Norte** *(Estrada militar)*: ✦ A estrada que a fortaleza existe para guardar.
+  Dezesseis dias a pé desde a Estrada Baixa, a última aldeia com vegetação, passando pelos três
+  postos. É por ela que vêm as remessas dos reinos, e é ao longo dela que as caravanas sumiam, duas
+  gerações atrás.
   *Liga:* Os reinos do eixo a Argus, por três postos
   *Perigo:* Baixo hoje, e ninguém sabe dizer se é porque a fortaleza funciona ou porque o que fazia
     caravana sumir parou por conta própria.
@@ -23813,14 +23819,14 @@ dela.
   continente, e há degraus gastos em côncavo por causa dele.
   *Liga:* A Torre Norte às demais torres, ao longo da muralha
   *Perigo:* Nenhum registrado em trezentos anos, e é justamente isso que ninguém consegue explicar.
-- **Trecho Sul da Estrada** *(Estrada militar)*: ✦ Os dois primeiros dias da estrada do norte, ainda
-  com vegetação e alguma vida. É o trecho mais movimentado, e onde as remessas dos reinos são
-  conferidas antes de seguir para o vazio.
+- **Trecho Sul da Estrada** *(Estrada militar)*: ✦ Os primeiros dias da estrada do norte, ainda com
+  vegetação e alguma vida. É o trecho mais movimentado, e onde as remessas dos reinos são conferidas
+  antes de seguir para o vazio.
   *Liga:* Os reinos do eixo a Posto Um
   *Perigo:* Baixo.
-- **Trecho Norte da Estrada** *(Estrada militar)*: ✦ Os últimos três dias, sem árvore, sem água
-  corrente e sem nada além dos postos. É onde as caravanas sumiam, duas gerações atrás, e onde
-  ninguém viaja sozinho por escolha.
+- **Trecho Norte da Estrada** *(Estrada militar)*: ✦ Oito dias e meio a pé, o fim da estrada, sem
+  árvore, sem água corrente e sem nada além dos postos. É onde as caravanas sumiam, duas gerações
+  atrás, e onde ninguém viaja sozinho por escolha.
   *Liga:* Posto Dois a Posto Três e a Argus
   *Perigo:* Moderado, e sobretudo psicológico: quem faz esse trecho pela primeira vez chega calado.
 
@@ -24007,7 +24013,7 @@ na cidade.
 
 #### Braço de Ferro · *Cidade secundária*
 
-**Região.** Sobre a estrada do eixo do minério, um dia ao norte
+**Região.** Sobre a estrada do eixo do minério, a sete dias a pé da capital, ao norte
 
 **População.** ~3.000
 
@@ -24020,8 +24026,8 @@ quis dentro dos muros.
 **Cultura.** ✦ Cidade suja e barulhenta que a capital acha feia e da qual depende inteiramente.
 Orgulho operário e ressentimento educado.
 
-**Arquitetura.** Galpões enormes de tijolo e pátios abertos, com uma chaminé que se vê da capital em
-dia claro.
+**Arquitetura.** Galpões enormes de tijolo e pátios abertos, com uma chaminé que se vê a um dia de
+estrada em tempo claro.
 
 **Relação com o reino.** ✦ É a oficina de Lasthope. Carroça quebrada em qualquer das seis estradas
 termina aqui.
@@ -24508,19 +24514,19 @@ fora e hospedaria de sessão ligada por passagem coberta.
 
 #### Pedra Zero · *Aldeia*
 
-**Região.** Primeira légua da estrada portuária
+**Região.** Primeira parada da estrada portuária
 
 **População.** ~200
 
-**Origem.** ✦ Aldeia junto ao primeiro marco de légua da estrada do eixo portuário.
+**Origem.** ✦ Aldeia junto ao primeiro marco grande da estrada do eixo portuário.
 
 **Economia.** Manutenção de marco, aferição de distância e a hospedagem de cartógrafo.
 
 **Cultura.** Duzentas pessoas que sabem, de cor, a distância da capital a qualquer lugar do
 continente.
 
-**Arquitetura.** Um marco de pedra na primeira légua, com casa de aferição ao lado e hospedaria de
-estrada de pátio quadrado.
+**Arquitetura.** Um marco de pedra mais alto que as casas, com a casa de aferição ao lado e
+hospedaria de estrada de pátio quadrado.
 
 **Relação com o reino.** Mantém as marcas a partir das quais tudo é medido.
 
@@ -24732,7 +24738,7 @@ estradas que chegam à cidade.
 
 #### Pedra do Meio · *Aldeia*
 
-**Região.** Primeira légua da estrada do norte
+**Região.** Primeira parada da estrada do norte
 
 **População.** ~180
 
@@ -24760,7 +24766,7 @@ dela e uma hospedaria de esquina em cada quadrante.
 
 **Núcleo**
 
-- **Primeiro Marco do Norte** *(Marco, Comum)*: ✦ O primeiro marco de légua da estrada do minério,
+- **Primeiro Marco do Norte** *(Marco, Comum)*: ✦ O primeiro marco grande da estrada do minério,
   aferido com a corrente de Zigwa, e o ponto onde os comboios trocam parelha antes da subida.
   *Quem responde:* ✦ **Ovo Bram**, ferrador.
   *Gancho:* Sucata com marca de Ambare e liga que não é de Ambare foi refundida aqui. ✦
@@ -24891,12 +24897,12 @@ outro reino leva direto até lá.
 
 ### Descida do Bruto
 
-*Estrada de carga* · **Viagem:** 3 dias
+*Estrada de carga* · **Viagem:** 44 dias de barco e a pé
 
 **Rysengard** (Rysengard) ⟷ **Ambare** (Minério Parado)
 
-A artéria do eixo do minério. Trenó no inverno, carroça no verão, e é ela que mantém as Sete Bocas
-acesas.
+A artéria do eixo do minério. Trenó no inverno e carroça no verão até a costa, e dali navio, porque
+por terra a viagem inteira levaria seis meses. É ela que mantém as Sete Bocas acesas.
 
 **O que circula:** Minério bruto desce; ferramenta pronta sobe.
 
@@ -24904,7 +24910,7 @@ acesas.
 
 ### Passagem do Minério
 
-*Estrada de montanha* · **Viagem:** 2 dias, seis meses por ano
+*Estrada de montanha* · **Viagem:** 78 dias de carroça e de barco, só seis meses por ano
 
 **Rysengard** (Rysengard) ⟷ **Chammonix** (Passo Fechado)
 
@@ -24916,12 +24922,12 @@ Mantida aberta a pá pela vila de Passo Fechado. Quando fecha, Ambare para em ma
 
 ### Estrada das Barras
 
-*Estrada e via fluvial* · **Viagem:** 1 dia até o rio, 3 até o interior
+*Estrada e via fluvial* · **Viagem:** 40 dias de barco e a pé
 
 **Ambare** (Vau do Lingote) ⟷ **Pótamis** (Meia Escada)
 
-Calçada de escória preta até o Vau do Lingote, onde a carga vira barcaça e desce para a Escada de
-Águas.
+Calçada de escória preta até o Vau do Lingote, onde a carga vira barcaça e segue por água até a
+Escada de Águas, do outro lado do continente.
 
 **O que circula:** Barra selada de Ambare; volta com sal e vinho.
 
@@ -24929,12 +24935,12 @@ Calçada de escória preta até o Vau do Lingote, onde a carga vira barcaça e d
 
 ### Caminho de Ushgar
 
-*Estrada rural* · **Viagem:** 2 dias
+*Estrada rural* · **Viagem:** 32 dias de barco e a pé
 
 **Ambare** (Ambare) ⟷ **Haubergeron** (Vau de Pedra)
 
-Os compradores de Ambare descem de véu no rosto e não perguntam de onde vem o minério. A travessia
-obrigatória é o Vau de Pedra, onde ninguém entra armado.
+Os compradores de Ambare vêm por mar, uma vez por estação, descem de véu no rosto e não perguntam de
+onde vem o minério. A travessia obrigatória é o Vau de Pedra, onde ninguém entra armado.
 
 **O que circula:** Minério orc barato desce; grão e ferramenta sobem.
 
@@ -24942,7 +24948,7 @@ obrigatória é o Vau de Pedra, onde ninguém entra armado.
 
 ### Estrada das Encomendas
 
-*Estrada vigiada* · **Viagem:** 2 dias até a fronteira
+*Estrada vigiada* · **Viagem:** 34 dias de barco e a pé
 
 **Von Born** (Pouso das Cargas) ⟷ **Ambare** (Ambare)
 
@@ -24955,12 +24961,13 @@ nunca se cruzem. Von Born compra barra de Ambare pela mesma estrada.
 
 ### Estrada do Grão
 
-*Estrada principal* · **Viagem:** 2 dias
+*Estrada principal* · **Viagem:** 35 dias de barco e a pé
 
 **Ager** (Vau das Carroças) ⟷ **Gawic** (Ponte Ruiva)
 
 A estrada mais movimentada do eixo agrícola na colheita e quase vazia no resto do ano. Termina nos
-armazéns de Gawic, que escoam o que Ager planta.
+armazéns de Gawic, que escoam o que Ager planta. O grão vai de carroça até o cais e segue de barco,
+porque por terra levaria três meses e meio.
 
 **O que circula:** Trigo e cevada de Ager; volta com crédito e ferramenta.
 
@@ -24968,7 +24975,7 @@ armazéns de Gawic, que escoam o que Ager planta.
 
 ### Estrada da Divisa
 
-*Estrada rural* · **Viagem:** 1 dia
+*Estrada rural* · **Viagem:** 30 dias de carroça
 
 **Ager** (Palha Alta) ⟷ **Lantbruk** (Boi Deitado)
 
@@ -24981,7 +24988,7 @@ sem que jamais tenha havido acordo sobre a cor certa.
 
 ### Trilha do Gado
 
-*Rota de tropeiro* · **Viagem:** 9 dias com tropa
+*Rota de tropeiro* · **Viagem:** 42 dias a pé e de barco, no passo da tropa
 
 **Lantbruk** (Chifre Torto) ⟷ **Gawic** (Gawic)
 
@@ -24994,7 +25001,7 @@ para as feiras de Gawic.
 
 ### Descida das Pipas
 
-*Estrada de encosta* · **Viagem:** 2 dias até a costa
+*Estrada de encosta* · **Viagem:** 25 dias de barco e a pé
 
 **Venturielli** (Barreira) ⟷ **Surass** (Surass)
 
@@ -25007,7 +25014,7 @@ o nome da casa produtora.
 
 ### Estrada da Chave
 
-*Estrada principal* · **Viagem:** 1 dia e a espera da alfândega
+*Estrada principal* · **Viagem:** 19 dias de carroça, mais a espera da alfândega
 
 **Gawic** (Chave do Sul) ⟷ **Växtz** (Cruz do Milho)
 
@@ -25020,11 +25027,11 @@ despachante resolve em três horas o que leva três dias.
 
 ### Estrada dos Selos
 
-*Estrada principal* · **Viagem:** 1 dia
+*Estrada principal* · **Viagem:** 36 dias de carruagem e de barco
 
 **Zigwa** (Tara) ⟷ **Gawic** (Gawic)
 
-Curta, bem cuidada e com marcos aferidos que servem de referência oficial de légua no continente
+Reta, bem cuidada e com marcos aferidos que servem de referência oficial de légua no continente
 inteiro. Toda carga é conferida na balança de Tara.
 
 **O que circula:** Pesos aferidos, papel, tinta e escribas.
@@ -25033,7 +25040,7 @@ inteiro. Toda carga é conferida na balança de Tara.
 
 ### Estrada Real de Surass
 
-*Estrada principal* · **Viagem:** 2 dias, com o Campo de Ninguém no meio
+*Estrada principal* · **Viagem:** 11 dias de carruagem, com o Campo de Ninguém no meio
 
 **Surass** (Pedra Franca) ⟷ **Eilimoor** (Alta Colina)
 
@@ -25047,7 +25054,7 @@ cumprimentam.
 
 ### Rota Costeira do Norte
 
-*Rota marítima* · **Viagem:** 1 dia de cabotagem
+*Rota marítima* · **Viagem:** 8 dias e meio de barco
 
 **Surass** (Marfim) ⟷ **Agnath** (Agnath)
 
@@ -25060,7 +25067,7 @@ porto lotado da capital aos estaleiros do sul.
 
 ### Rota dos Peregrinos do Mar
 
-*Rota marítima* · **Viagem:** 3 a 6 dias
+*Rota marítima* · **Viagem:** de 10 a 14 dias de barco, conforme o porto
 
 **Thalassa** (Thalassa) ⟷ **Hikåån** (Hikåån) ⟷ **Kahayopan** (Kahayopan)
 
@@ -25073,11 +25080,11 @@ Kahayopan só para ver a água entrar no átrio.
 
 ### Rota do Sal
 
-*Rota de caravana e mar* · **Viagem:** 12 dias
+*Rota de caravana e mar* · **Viagem:** 25 dias de barco e a pé
 
 **Salar** (Salar) ⟷ **Hikåån** (Hikåån)
 
-Atravessa meio continente para que o peixe de Hikåån não apodreça antes de chegar ao mercado. Sem
+Atravessa meio continente para que Hikåån possa salgar o peixe no dia em que ele sai do mar. Sem
 ela, as Casas de Salga fecham em dois meses.
 
 **O que circula:** Sal de Salar; volta com peixe salgado e ferramenta.
@@ -25086,12 +25093,12 @@ ela, as Casas de Salga fecham em dois meses.
 
 ### Rota Sul do Deserto
 
-*Rota de caravana* · **Viagem:** 9 dias
+*Rota de caravana* · **Viagem:** 25 dias a pé
 
 **Waddis** (Marco Vinte) ⟷ **Salar** (Salar)
 
-Vinte e seis marcos de pedra numerados, com cisterna nos marcos dez e vinte. Viaja-se de noite no
-verão, e o marco dezessete está caído desde a última tempestade.
+Vinte e seis marcos de pedra numerados, com cisterna nos marcos dez e vinte e poço raso nos outros.
+Viaja-se de noite no verão, e o marco dezessete está caído desde a última tempestade.
 
 **O que circula:** Sal, tâmara, vidro e água racionada.
 
@@ -25099,7 +25106,7 @@ verão, e o marco dezessete está caído desde a última tempestade.
 
 ### Estrada da Borda
 
-*Estrada de deserto* · **Viagem:** 3 dias
+*Estrada de deserto* · **Viagem:** 18 dias a pé
 
 **Edimos** (Borda Alta) ⟷ **Waddis** (Waddis)
 
@@ -25112,7 +25119,7 @@ da cratera não se planta nada.
 
 ### Sexta Estrada
 
-*Estrada principal* · **Viagem:** 7 dias até a borda do deserto
+*Estrada principal* · **Viagem:** 75 dias a pé e de barco
 
 **Lasthope** (Fim de Estrada) ⟷ **Waddis** (Waddis)
 
@@ -25125,7 +25132,7 @@ percorrer. Termina no calor.
 
 ### Estrada do Norte
 
-*Estrada militar* · **Viagem:** 7 dias, com três postos
+*Estrada militar* · **Viagem:** 40 dias a pé
 
 **Argus** (Posto Um) ⟷ **Chammonix** (Chammonix)
 
@@ -25139,7 +25146,7 @@ caravana sumir parou por conta própria.
 
 ### Trenó do Registro
 
-*Linha regular* · **Viagem:** 2 dias
+*Linha regular* · **Viagem:** 11 dias de trenó e de barco
 
 **Aurora** (Aurora) ⟷ **Chammonix** (Alto Refúgio)
 
@@ -25153,7 +25160,7 @@ intacto.
 
 ### Estrada dos Cristais
 
-*Estrada de montanha* · **Viagem:** 4 dias
+*Estrada de montanha* · **Viagem:** 41 dias de barco e a pé
 
 **Montehara** (Doherimm) ⟷ **Ambare** (Ambare)
 
@@ -25166,7 +25173,7 @@ anão de Doherimm.
 
 ### Rio de Dentro
 
-*Via fluvial* · **Viagem:** 5 dias até as corredeiras
+*Via fluvial* · **Viagem:** 11 dias de barco e a pé, com corredeira no quarto dia
 
 **Kahayopan** (Boca de Rio) ⟷ **Montehara** (Kailash)
 
@@ -25179,7 +25186,7 @@ corredeira obriga a carregar o barco por terra.
 
 ### Estrada dos Frascos
 
-*Estrada secundária* · **Viagem:** 4 dias
+*Estrada secundária* · **Viagem:** 36 dias de barco e a pé
 
 **Persoutéz** (Fim de Rota) ⟷ **Växtz** (Ervanário)
 
@@ -25192,12 +25199,12 @@ dois galpões grandes demais.
 
 ### Caminho do Brejo Longo
 
-*Trilha e estrada* · **Viagem:** 6 dias
+*Trilha e estrada* · **Viagem:** 13 dias de barco
 
 **Växtz** (Ervanário) ⟷ **Kahayopan** (Ilha da Quarentena)
 
-Sai do brejo de Ervanário nas costas de alguém, porque não passa carroça, e chega aos boticários dos
-portos. É a razão de erva de Växtz custar o que custa.
+Sai do brejo de Ervanário nas costas de alguém, porque não passa carroça, e dali segue de barco até
+os boticários dos portos. É a razão de erva de Växtz custar o que custa.
 
 **O que circula:** Erva medicinal, tintura e encomenda de boticário.
 
@@ -25205,7 +25212,7 @@ portos. É a razão de erva de Växtz custar o que custa.
 
 ### Estrada da Madeira Feérica
 
-*Estrada de carga* · **Viagem:** 1 dia
+*Estrada de carga* · **Viagem:** 31 dias de carroça e de barco
 
 **Surass** (Val do Cedro) ⟷ **Agnath** (Alqueive)
 
@@ -25219,7 +25226,7 @@ documento explique por quê.
 
 ### As Seis Estradas
 
-*Rede de estradas* · **Viagem:** de 4 a 12 dias, conforme o eixo
+*Rede de estradas* · **Viagem:** de 25 a 85 dias a pé e de barco, conforme o eixo
 
 **Lasthope** (Lasthope) ⟷ **Gawic** (Gawic) ⟷ **Zigwa** (Zigwa) ⟷ **Thalassa** (Thalassa) ⟷ **Montehara** (Erebor) ⟷ **Ambare** (Ambare)
 

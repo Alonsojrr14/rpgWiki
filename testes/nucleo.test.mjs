@@ -113,14 +113,71 @@ test('todo lugar que abre no mapa tem descrição', () => {
     for (const r of A.REINOS) for (const a of r.assentamentos) assert.ok(a.fundacao && a.regiao && a.economia && a.cultura, a.nome);
 });
 
-test('distância de cada trecho no mapa é a que está no apêndice', () => {
-    const tabela = A.trecho(ler('livros/apendice-mundo-de-baixo.md'), 'quanto-se-anda');
+const linhasDaTabela = (livro, colunas) => [...ler(livro).matchAll(new RegExp(`^\\| \\*\\*(.+?)\\*\\* \\|${' (.+?) \\|'.repeat(colunas)}$`, 'gm'))].map(m => m.slice(1));
+
+test('distância de cada trecho dos caminhos de baixo é a mesma no mapa e no livro', () => {
+    const linhas = new Map(linhasDaTabela('livros/apendice-mundo-de-baixo.md', 3).map(([nome, ...resto]) => [nome, resto]));
     for (const c of embaixo.caminhos) {
-        const linha = tabela.split('\n').find(l => l.startsWith(`| **${c.nome}** |`));
-        assert.ok(linha, c.nome);
-        const trechos = linha.split('|')[2].split(';').map(t => t.trim().match(/^(.+) a (.+), ([\d,]+)$/).slice(1));
+        const kms = [...A.trechosDoCaminho(c.nome)];
         const cidades = c.reinos.map(r => embaixo.cidades.find(x => x.reino === r).nome);
-        assert.deepEqual(trechos, [...c.jornadas].map((j, i) => [cidades[i], cidades[i + 1], String(j).replace('.', ',')]), c.nome);
+        const total = kms.reduce((a, b) => a + b, 0);
+        const viagem = A.viagemPeloCaminho(c, total, 'pe');
+        assert.deepEqual(linhas.get(c.nome), [kms.map((km, i) => `${cidades[i]} a ${cidades[i + 1]}, ${A.distancia(km)}`).join('; '), A.distancia(total), `${A.duracao(viagem)} ${viagem.como}`], c.nome);
+    }
+});
+
+test('o tamanho de Aedros é um pouco maior que o do Brasil', () => {
+    const chao = A.chao();
+    assert.equal(chao.casas.length, chao.largura * chao.altura);
+    const terra = chao.casas.filter(Boolean).length * (chao.celula * A.VIAGEM.kmPorUnidade) ** 2;
+    assert.ok(terra > 8_510_000 && terra < 9_500_000, `${Math.round(terra)} km²`);
+});
+
+test('tempo e distância saem em palavras', () => {
+    const dias = n => A.duracao({ horas: n * 8, dias: n });
+    assert.deepEqual([.02, .05, .125, .5, 1, 1.5, 2, 26.4, 95, 140].map(dias), ['10 minutos', '25 minutos', '1 hora', '4 horas', '1 dia', '1 dia e meio', '2 dias', '26 dias', '3 meses', '4 meses e meio']);
+    assert.deepEqual([.4, 14.2, 187, 3978, 12345].map(A.distancia), ['1 km', '14 km', '185 km', '3.980 km', '12.350 km']);
+});
+
+test('viagem: a pé é o padrão, a serra atrasa, água pede barco e voar vai em linha reta', () => {
+    const [largura, altura, celula] = [60, 20, 4];
+    const tipos = ['agua', 'plano', 'mata', 'serra', 'neve', 'areia'];
+    const feito = tipo => ({ largura, altura, celula, tipos, casas: Uint8Array.from({ length: largura * altura }, (_, i) => tipos.indexOf(tipo(i % largura))) });
+    const canal = feito(x => x >= 30 && x < 40 ? 'agua' : 'plano');
+    const { kmPorUnidade: km, curvas, superficie } = A.VIAGEM;
+    const ate = (id, chao = canal) => A.viagensDeCima(chao, [20, 40], [[110, 40], [220, 40]], id);
+    const perto = (a, b) => assert.ok(Math.abs(a / b - 1) < .06, `${a} longe de ${b}`);
+    const [margem, outroLado] = ate('pe');
+    perto(margem.km, 90 * km * curvas.superficie);
+    perto(margem.dias, 90 * km * curvas.superficie / 32);
+    assert.equal(margem.como, 'a pé');
+    perto(outroLado.dias, 160 * km * curvas.superficie / 32 + 40 * km / 160);
+    assert.equal(outroLado.como, 'a pé e de barco');
+    perto(ate('cavalo')[0].dias, margem.dias * 32 / 63);
+    assert.equal(ate('cavalo')[1].como, 'a cavalo e de barco');
+    perto(ate('voando')[1].dias, 200 * km / 350);
+    assert.equal(ate('barco')[0].como, 'a pé, sem barco até lá');
+    assert.equal(ate('barco')[1].como, 'de barco e a pé');
+    perto(ate('pe', feito(() => 'serra'))[0].dias, margem.dias * 2);
+    const mapa = (a, b) => A.viagensDeCima(A.chao(), A.MAPA.reinos[a], [A.MAPA.reinos[b]], 'pe')[0].como;
+    for (const [a, b] of [['surass', 'gawic'], ['ager', 'zigwa'], ['salar', 'edimos'], ['montehara', 'kahayopan'], ['rysengard', 'zigwa']]) assert.equal(mapa(a, b), 'a pé', `${a} a ${b}`);
+    for (const [a, b] of [['montehara', 'vaxtz'], ['hikaan', 'eilimoor'], ['lasthope', 'thalassa'], ['potamis', 'kahayopan'], ['von-born', 'haubergeron']]) assert.equal(mapa(a, b), 'a pé e de barco', `${a} a ${b}`);
+    for (const nivel of ['superficie', 'subterraneo']) assert.equal(A.VIAGEM[nivel][0].id, 'pe');
+    assert.ok(superficie.every(m => m.nota.startsWith(`${m.kmh * m.horas} km por dia`)));
+});
+
+test('os caminhos de baixo respeitam o rio e as passagens estreitas', () => {
+    const ir = (nome, id) => A.contarViagem(A.viagemPeloCaminho(embaixo.caminhos.find(c => c.nome === nome), 280, id));
+    assert.equal(ir('A Espinha', 'pe'), '280 km, 10 dias a pé');
+    assert.equal(ir('A Espinha', 'cavalo'), '280 km, 8 dias de boi de sela');
+    assert.equal(ir('O Rio Mudo', 'voando'), '280 km, 4 dias de barco');
+    assert.equal(ir('A Escada do Céu', 'carroca'), '280 km, 10 dias só a pé');
+});
+
+test('as velocidades dos livros são as do mapa', () => {
+    for (const [nivel, livro] of [['superficie', 'livros/apendice-relevo.md'], ['subterraneo', 'livros/apendice-mundo-de-baixo.md']]) {
+        const linhas = linhasDaTabela(livro, 3).filter(l => /^[\d,]+ km$/.test(l[1])).map(l => l.slice(0, 3));
+        assert.deepEqual(linhas, [...A.VIAGEM[nivel]].map(m => [m.nome, `${String(m.kmh).replace('.', ',')} km`, `${m.kmh * m.horas} km`]), livro);
     }
 });
 

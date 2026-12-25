@@ -30,7 +30,7 @@ Aedros.RELEVO = [
     ['serra', 'Crista Queimada', [62, 418], 'fogo', 'Vala Queimada', [62, 422]],
     ['serra', 'Serra do Assobio', [772, 128], 'vao', 'Vão do Assobio', [780, 132]],
     ['serra', 'Serra da Vinha', [572, 214], 'vao', 'Vão da Vinha', [573, 222]],
-    ['serra', 'Monte Koryng', [884, 338], 'vao', 'Vão de Koryng', [874, 330]],
+    ['serra', 'Monte Koryng', [890, 346], 'vao', 'Vão de Koryng', [874, 330]],
     ['serra', 'Colinas de Duval', [900, 240], 'vao', 'Vala de Duval', [902, 242]],
     ['serra', 'Serra dos Mastros', [738, 536], 'vao', 'Vão dos Mastros', [728, 538]],
     ['serra', 'Serra das Seis', [572, 340], 'vao', 'Vazio de Avesso', [574, 342]],

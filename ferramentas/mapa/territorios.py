@@ -1,4 +1,7 @@
-"""Gera dados/territorios.js: fronteira de cada reino, posição e divisa de cada localidade."""
+"""Gera dados/territorios.js: fronteira de cada reino, posição e divisa de cada localidade.
+
+Lugar já publicado fica onde está: o texto da região só decide a posição dos novos.
+"""
 import json
 import re
 
@@ -43,6 +46,16 @@ RUMOS = {'nordeste': (1, -1), 'noroeste': (-1, -1), 'sudeste': (1, 1), 'sudoeste
          'sul': (0, 1), 'leste': (1, 0), 'oeste': (-1, 0)}
 COSTA = r'costa|praia|enseada|\bfoz\b|\bcabo\b|\bbaia\b|\bcais\b|\bdocas?\b|orla|mangue|fiorde|frente de agua|\bbarra\b|\bmare\b|molhe|promontorio|litoral|ponta norte'
 PORTUARIOS = {'surass', 'potamis', 'thalassa', 'agnath', 'persoutez', 'hikaan', 'kahayopan'}
+
+
+def publicado():
+    arquivo = RAIZ / 'dados/territorios.js'
+    if not arquivo.exists():
+        return [], {}
+    texto = arquivo.read_text(encoding='utf8')
+    dados = json.loads(texto[texto.index('{'):texto.rindex(';')])
+    ilhas = [np.array([p.split() for p in forma.split('L')], float) for forma in re.findall(r'M([^Z]+)Z', dados['ilhotas'])]
+    return ilhas, {s: {k: np.array(v[:2], float) for k, v in r['locais'].items()} for s, r in dados['reinos'].items()}
 
 
 def inundar(custo, sementes, divisa=None):
@@ -124,6 +137,7 @@ def ler_regiao(local, nomes, capital):
 
 def principal():
     rng = np.random.default_rng(1746)
+    ilhas_prontas, prontos = publicado()
     terra = mascara(terreno()['terra'])
     forma = terra.shape
     aspero = np.abs(ruido(forma, 90, 11, 5) - .5) * 2
@@ -214,13 +228,14 @@ def principal():
                     p = melhor[1]
                     ilhotas.append(p)
             postos[a['nome']] = p
-        saida[s] = {'postos': postos, 'area': area}
+        saida[s] = {'postos': {n: prontos.get(s, {}).get(slug(n), p) for n, p in postos.items()}, 'area': area}
 
     lote = []
     for p in ilhotas:
         ang = np.linspace(0, 2 * np.pi, 15)[:-1]
         raio = 3.6 * (1 + .45 * (rng.random(14) - .5))
         lote.append(np.stack([p[0] + raio * np.cos(ang) * 1.25, p[1] + raio * np.sin(ang)], 1).round(1))
+    lote = ilhas_prontas or lote
     quadro = Image.new('L', (LARGURA, ALTURA))
     for pol in lote:
         ImageDraw.Draw(quadro).polygon([tuple(q) for q in pol], fill=1)
@@ -254,7 +269,7 @@ def principal():
     for k, (i, nome) in enumerate(locais_de):
         if nome in distritos[slugs[i]]:
             fim[slugs[i]]['locais'][slug(nome)] = [round(float(locais_pontos[k][0]), 1), round(float(locais_pontos[k][1]), 1)]
-    ilhas = ''.join('M' + 'L'.join(f'{x} {y}' for x, y in pol) + 'Z' for pol in lote)
+    ilhas = ''.join('M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in pol) + 'Z' for pol in lote)
     texto = 'Aedros.TERRITORIOS = ' + json.dumps({'ilhotas': ilhas, 'reinos': fim}, ensure_ascii=False, separators=(',', ':')) + ';\n'
     (RAIZ / 'dados/territorios.js').write_text(texto, encoding='utf8', newline='\n')
     print(f"{len(fim)} reinos, {len(locais_pontos)} localidades, {len(ilhotas)} ilhotas, {len(texto) // 1024} KB")
