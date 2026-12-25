@@ -406,116 +406,469 @@ acontecimento diferente, e nenhuma existe mais.
 Os deuses e os planos comuns eram os mesmos para todas, e por isso o que mudava era sempre coisa de gente. Uma
 terra perdida também não responde o que está em aberto na nossa: ali foi de outro jeito, e só.
 
+Cada uma é contada na mesma ordem: o que mudou, como se vivia, quem era quem, como acabou, o que sobrou e, em
+*Na mesa*, duas ideias para usar em jogo. Quase todas caíram entre **1740 e 1746 EC**, enquanto a nossa tremia. Em
+algumas o tempo andava em outro passo, e a data não ajuda.
+
 ### A Coroa de Edward
 
 ✦ **Edward** venceu o Ragnarok. Teve o que quis: as filhas vivas e o tempo parado em volta delas. Governou
 sozinho um mundo de gente que não envelhecia nem escolhia.
 
-*O que sobrou:* os servos dele no Plano das Sombras, ainda à espera de ordem.
+**O que mudou.** Em 1739 EC, na batalha contra o grupo da Era da Redenção, a falsa vitória foi verdadeira.
+**Olivia** se sacrificou, como tinha combinado, e nada recomeçou. Edward ficou de pé no meio do campo com
+todas as shinjus no chão, e a primeira ordem que deu foi que ninguém mais morresse. A segunda foi que ninguém
+saísse de onde estava.
+
+**Como se vivia.** O dia era sempre o mesmo dia, um fim de tarde de outono, porque era a luz de que uma das
+meninas gostava. O pão saía do forno, era comido e voltava ao forno. Cada pessoa repetia o ofício que tinha na
+hora da batalha, com um sorriso de quem ouviu a piada antes. Em **Lasthope** as torres dos astrólogos viraram
+enfeite, porque o céu não mudava. Quem tentava decidir alguma coisa, trocar de rua ou de casaco, sentia uma
+dor de cabeça leve e desistia. Não havia guardas, e nunca foram necessários.
+
+**Quem era quem.** **Edward** morava numa casa pequena ao lado do palácio vazio, com um quarto para cada
+filha. Cozinhava mal e insistia. As duas tinham tudo e não cresciam. **Norki** tinha uma cadeira à mesa e
+nunca disse uma palavra. O rei explicava a ele, toda noite, por que tinha valido a pena.
+
+**Como acabou.** Uma das filhas pediu para fazer aniversário. Ele disse que sim, porque nunca soube dizer não
+às duas, e o relógio andou um dia. Foi o bastante: tudo o que estava parado desde 1739 veio de uma vez, o
+tremor começou debaixo da casa pequena, e a última coisa que se viu dele foi um homem segurando um bolo com as
+duas mãos para não cair.
+
+*O que sobrou:* os servos dele no **Plano das Sombras**, ainda à espera de ordem. São umas quatrocentas
+sombras em fila diante de uma casa que não existe em Aedros. Varrem a calçada, acendem a luz ao anoitecer e
+param quando alguém fala alto. Obedecem a qualquer voz que use a palavra *filha*.
+
+*Na mesa:* alguém descobriu a palavra e está usando os servos em Aedros. Ou: uma das sombras não obedece, e
+tem na mão um prato com uma vela.
 
 ### A Surass sem Guerra
 
 ✦ O segredo de **Khaleesi** nunca vazou. Não houve 1652, nem horda, nem Parlamento. Arthur Heith morreu velho,
 e Surass continuou um porto rico e sem importância.
 
-*O que sobrou:* no Plano Feérico, uma embaixada dessa Surass, com selo e tudo, que não reconhece a nossa.
+**O que mudou.** Em 1650 EC, **Edward** foi até a porta do rei com a traição pronta na boca e perguntou pela
+menina. Ela veio mostrar um dente que tinha caído. Ele foi embora sem contar nada, viajou no dia seguinte e
+escreveu ao amigo uma vez por mês até o fim da vida. Nenhuma carta diz do que ele desistiu.
+
+**Como se vivia.** Surass vendia madeira, comprava todo o resto e chamava isso de vocação. A maior crise em
+noventa anos foi uma greve de estivadores por causa do tamanho do almoço. A **Estrada Real** entre Surass e
+**Eilimoor** tinha uma estalagem no meio, no lugar onde a nossa tem o Campo de Ninguém, e as duas cortes
+brigavam ali, uma vez por ano, num torneio de queijo. Sem o segredo, também não se falou do **minério
+feérico**. O reino nunca ficou rico de verdade, e ninguém sentiu falta, porque não havia com o que comparar.
+
+**Quem era quem.** **Khaleesi** visitava a mãe do outro lado da porta e voltava com flor no cabelo, e a corte
+fingia que era do jardim. Os onze que lutaram na nossa colina viveram ali sem nunca se encontrar: **Zoe Hurt**
+cuidou da avó, **Adalind Evans** foi uma ladra excelente e avó de sete, **Melinda** ensinava esgrima a
+crianças. Uma vez **Hendrick** e **Ishtar** dividiram uma mesa de taverna em Pótamis e acharam que já se
+conheciam.
+
+**Como acabou.** Num domingo, sem aviso, com o porto cheio. Era uma terra que nunca tinha treinado para nada
+ruim, e ninguém correu. As pessoas saíram à rua para ver que barulho era aquele, com o guardanapo ainda no
+pescoço.
+
+*O que sobrou:* no **Plano Feérico**, uma embaixada dessa Surass, com selo e tudo, que não reconhece a nossa.
+São nove pessoas, um arquivo e um gato. O embaixador, **Anselmo Heith-Prado**, manda relatórios que ninguém
+recebe e considera o Parlamento um boato de mau gosto. Tem razão num ponto que dá trabalho: o tratado que ele
+guarda é mais antigo que qualquer papel da nossa Surass, e está em vigor.
+
+*Na mesa:* a embaixada quer trocar o tratado por uma visita a casa, e alguém precisa contar. Ou: entre as
+cartas de Edward há uma que ele nunca mandou.
 
 ### A Desfiada
 
 ✦ Aqui **Ezio** perdoou **James**. Sem a maldição, Dalila cresceu com o pai, e nada a levou a ascender. Sem
 Desty não há mundo: foi a primeira a cair, e caiu a partir de uma casa feliz.
 
-*O que sobrou:* uma canção de ninar, que se ouve no Plano Etéreo.
+**O que mudou.** O rei de **Gawic** soube da gravidez de **Mia**, mandou chamar o bardo e passou a noite
+inteira com a mão erguida para lançar o feitiço. De manhã, **James** perguntou se podia tocar alguma coisa
+enquanto esperava. Ezio baixou a mão, pediu uma música e nunca mais falou no assunto, a não ser para reclamar
+do preço do berço.
+
+**Como se vivia.** Por poucos anos, muito bem. Foi uma terra em que as coisas davam certo em tamanho pequeno:
+a colheita em **Ager**, a ponte que não caiu, o cachorro que voltou. Quem olhasse com atenção veria os
+defeitos. Um quadro perdia uma cor. Uma rua terminava um passo antes. As pessoas esqueciam uma palavra comum,
+*colher* ou *quinta-feira*, e riam. Os tecelões foram os primeiros a se assustar, porque nenhum nó segurava.
+
+**Quem era quem.** **Dalila** era uma menina barulhenta que mandava no avô. **Mia** ria alto e não guardava
+mágoa de ninguém, porque não tinha nenhuma. **James** tinha casa, horário e uma filha no ombro, e compôs ali
+tudo o que na nossa terra ele sempre achou que estava quase lembrando. **Ezio** envelheceu contente. Nenhum
+dos quatro soube do que os quatro eram feitos.
+
+**Como acabou.** Pela casa. Numa noite Dalila pediu mais uma música, James começou a tocar, e a parede do
+quarto ficou transparente, depois a rua, depois o reino. A canção foi a última coisa a parar. **Desty** viu
+tudo, porque era a única das terras em que ela não existia para impedir, e é a que ela mais visita.
+
+*O que sobrou:* uma canção de ninar, que se ouve no **Plano Etéreo**. Tem três versos e um lugar onde falta o
+quarto. Quem é órfão a escuta melhor. Todos os que a ouvem acordam com a mesma lembrança de um teto de madeira
+que nunca viram.
+
+*Na mesa:* James ouve a canção e sabe o quarto verso. Se ele cantar, alguma coisa na névoa responde. Ou: um
+tear de Lasthope começou a desfazer nós sozinho, sempre à mesma hora da noite.
 
 ### A Rosalith de Pé
 
 ✦ O irmão de **Josh Rosfield** desistiu na véspera. Rosalith não caiu, Josh nunca precisou partir, e os
 Cristais de Montehara ficaram à mão de um rei curioso.
 
-*O que sobrou:* um cartógrafo de Rosalith, hóspede das fadas, que desenha a cidade de memória.
+**O que mudou.** O filho mais velho do rei tinha o ataque pronto e o motivo ensaiado. Na noite anterior, Josh
+bateu na porta dele para pedir uma camisa emprestada. Conversaram até tarde sobre nada. De manhã o mais velho
+desmontou o que tinha montado, jogou as peças no poço e assumiu a coroa pelo caminho comum, que era esperar.
+
+**Como se vivia.** Rosalith virou a cidade mais brilhante de **Montehara**: ruas em degraus, vidro em toda
+janela, uma universidade em cada bairro. O rei gostava de perguntas, e a maior delas estava debaixo dos pés. A
+regra antiga dizia que *cristal não se explora, cristal se negocia*. Ele achou a regra supersticiosa. Primeiro
+tirou uma lasca, depois um palmo. As lâmpadas da cidade passaram a acender quando alguém pensava nelas, e os
+sinos tocavam a nota que cada um queria ouvir. O reino anão fechou o portão de **Doherimm** por dentro e não
+abriu mais.
+
+**Quem era quem.** **Josh** foi professor, casou, teve uma turma preferida e uma dor nas costas. Nunca saiu da
+montanha e dizia que um dia ia viajar. O irmão foi um rei querido, e a cada ano dormia menos. Os dois jantavam
+juntos aos domingos.
+
+**Como acabou.** O rei quis saber o que o **Cristal Vermelho** tinha dentro. Não foi maldade: ele achava que
+estava ouvindo alguém pedir ajuda, e estava. No dia em que a sonda encostou, todas as janelas de Rosalith
+mostraram o mesmo rosto de mulher. A cidade não teve tempo de fazer a pergunta seguinte.
+
+*O que sobrou:* um cartógrafo de Rosalith, hóspede das fadas, que desenha a cidade de memória. Chama-se
+**Teodor Vale**, tem setenta anos e já fez onze mil folhas. Os desenhos concordam entre si em tudo, menos numa
+casa, que aparece cada vez numa rua diferente. É a casa de Josh.
+
+*Na mesa:* os mapas de Teodor mostram passagens da Rosalith em ruínas que ninguém achou ainda, e algumas estão
+certas. Ou: ele aceita voltar a Aedros, desde que alguém o acompanhe até a porta da cidade que caiu.
 
 ### A Costurada
 
 ✦ Os experimentos de **Haubergeron** deram certo. Os seres perfeitos ficaram com a superfície, e quem não
 tinha sido alterado desceu para o subterrâneo.
 
-*O que sobrou:* no submundo, uma fila de almas com mais de um corpo para lembrar.
+**O que mudou.** Na nossa terra o método de **Edward** quase sempre falhava. Nesta, por volta de 1649 EC, uma
+das pessoas costuradas abriu os olhos, agradeceu e corrigiu a conta dele. Era mais forte, mais bonita e mais
+esperta que quem a tinha feito. Em dez anos eram milhares, e já não precisavam dele para nada.
+
+**Como se vivia.** Os **Feitos**, como se chamavam, não eram cruéis. Ofereciam a melhora a quem quisesse, de
+graça, com fila organizada. Quem recusava recebia um aviso educado, depois um prazo, depois um mapa das
+entradas do subterrâneo. Em cima havia cidades sem doença e sem riso alto, em que cada corpo tinha a parte
+certa para cada ofício: braços de escalador em **Montehara**, pulmões de foca em **Hikåån**. Embaixo ficaram
+os **Inteiros**, com frio, com dentes ruins e com quase toda a música.
+
+**Quem era quem.** Edward foi oferecido à fila como qualquer um. Recusou, desceu, e viveu num túnel ao lado de
+gente que ele tinha mandado sequestrar. **Norki** o achou lá e deu a ele um cobertor. A governante de cima se
+chamava **Primeira**. Lembrava-se de ter sido três pessoas, e as três votavam.
+
+**Como acabou.** A melhora não passava para os filhos. As crianças dos Feitos nasciam comuns, choravam à
+noite, e ninguém em cima sabia mais o que fazer com aquilo. Abriram as entradas para pedir ajuda, e as duas
+metades tinham acabado de se sentar à mesma mesa quando a terra tremeu.
+
+*O que sobrou:* no **submundo**, uma fila de almas com mais de um corpo para lembrar. Cada uma chega e se
+divide na porta, discute consigo mesma quem é que morreu e pede para entrar junto. **Örm** deixa.
+
+*Na mesa:* uma alma dessa fila lembra de ter sido alguém que ainda está vivo em Aedros. Ou: o caderno da
+Primeira, com o método que funciona, apareceu à venda.
 
 ### A Terra de Cinzas
 
 ✦ A batalha de 1652 não acabou na colina. Durou oito anos e queimou até a semente. O último nome do último
 mapa foi Surass.
 
-*O que sobrou:* uma chuva de cinza no Plano Etéreo, que cai sempre no mesmo dia do ano.
+**O que mudou.** **Aurora Astrid** não conseguiu arrancar o cristal do peito de **Edward**: a lâmina entrou um
+dedo ao lado. Sem o cristal, **Olivia** não se levantou, e a horda não caiu. **Merlin** guardou o *Wish* para
+quando fosse mesmo preciso, e foi morto na manhã seguinte com a palavra pela metade.
+
+**Como se vivia.** Primeiro com racionamento, depois com troca, depois calado. O exército de **Eilimoor** já
+não era de Eilimoor, era de quem tinha caído por último. **Ager** queimou os próprios campos para não
+alimentar os mortos, e foi a decisão certa e a que matou mais gente. As pessoas andavam para leste, atrás do
+porto. Escreviam o nome no braço com carvão, para o caso de alguém precisar saber. Ninguém tinha mais um lado:
+a pergunta que se fazia a um estranho era só se ele respirava.
+
+**Quem era quem.** **Hendrick** segurou o porto de Surass por três anos com barcos amarrados uns nos outros.
+**Timonthe** guardou sementes numa bolsa e a bolsa pegou fogo. **Zoe Hurt**, já sozinha, mandava todas as
+noites a mesma mensagem para a cabeça de quem ainda pudesse ouvir: *estou aqui, e você?* **Khaleesi** ficou do
+outro lado, no plano feérico, e ouviu tudo.
+
+**Como acabou.** Em 1660 EC não havia mais guerra, porque não havia quem a fizesse. A terra durou outros
+oitenta anos em silêncio, com cinza caindo sobre cinza. Quando desabou, não assustou ninguém.
+
+*O que sobrou:* uma chuva de cinza no **Plano Etéreo**, que cai sempre no mesmo dia do ano. É morna e não suja
+a roupa. Quem fica parado debaixo dela ouve, bem dentro da cabeça, uma moça perguntando se há alguém aí.
+
+*Na mesa:* a nossa **Zoe** quer que alguém responda, e não pode ir ela mesma. Ou: numa das chuvas caiu uma
+semente que não queimou.
 
 ### A Terra sem Montanha
 
 ✦ Montehara nunca se ergueu. Sem os cristais não houve ano zero, e cada reino contava o tempo do seu jeito.
 Dois deles estavam em guerra por causa de uma data.
 
-*O que sobrou:* contratos sem data na Casa da Palavra, que ninguém consegue dar por vencidos.
+**O que mudou.** Quando **Ananya** foi presa, chorou uma vez só, e depois ficou quieta de propósito. Sem
+sofrimento para crescer, o **Cristal Vermelho** continuou do tamanho de um punho, enterrado numa planície.
+Nada nasceu em volta dele, e nada empurrou a terra para cima.
+
+**Como se vivia.** O meio do continente era um campo tão plano que se via a chuva com um dia de antecedência.
+Sem montanha não houve **Doherimm**, e os anões moravam em covas rasas, com vergonha de explicar por quê. Cada
+reino contava os anos do próprio rei. Um homem podia nascer no ano 40 em **Pótamis**, casar no ano 6 em
+**Agnath** e morrer no ano 212 em **Zigwa**, sem passar dos cinquenta. Os contratos vinham com uma página de
+conversão, e os advogados eram a gente mais rica da terra. Faziam-se muitas festas de aniversário, por
+segurança.
+
+**Quem era quem.** Os escribas de Zigwa tentaram nove vezes criar uma contagem comum. A melhor proposta partia
+de um eclipse, e fracassou porque em **Lantbruk** estava nublado. O reino de **Gawic** nunca existiu: sem data
+para vencer, ninguém precisava de intermediário.
+
+**Como acabou.** A guerra da data opunha **Thalassa** e **Hikåån**, que discordavam se a trégua entre elas
+vencia na véspera ou no dia seguinte. Estavam as duas frotas paradas, uma diante da outra, à espera da
+meia-noite, quando o mar se inclinou. Foi o único acontecimento que todos os povos dessa terra viram ao mesmo
+tempo, e ninguém sobrou para contar a partir dele.
+
+*O que sobrou:* contratos sem data na **Casa da Palavra**, que ninguém consegue dar por vencidos. São quarenta
+e um mil. **Elrond** criou uma estante só para eles, e a estante não tem fim, porque não se sabe onde ela
+começa.
+
+*Na mesa:* um credor de Aedros descobriu que o contrato dele é idêntico a um dos sem data, e parou de pagar.
+Ou: no Plano das Sombras, uma noite por ano, a sombra de Montehara some, e no lugar dela fica uma planície
+onde alguém enterrado conta os dias em voz baixa.
 
 ### A Afogada
 
 ✦ Alguém achou o **Cristal Cinza** e pediu chuva. O continente virou arquipélago, e o arquipélago virou
 recife. Era governada pelo povo do mar, e bem.
 
-*O que sobrou:* os navios. Aparecem no Plano da Água, inteiros e sem tripulação.
+**O que mudou.** Foi numa seca em **Waddis**, no século IX. Um poceiro achou o cristal no fundo de um poço
+vazio, apertou contra o peito e pediu água para a aldeia. Pediu de coração, sem dizer quanta.
+
+**Como se vivia.** Os primeiros dez anos foram de festa e os cinquenta seguintes de mudança. Os reinos subiram
+com a água: as cidades de encosta viraram portos, os portos viraram ruína de peixe. Quando já não havia
+encosta, o **povo do mar** abriu as portas. Ensinou a respirar com uma folha na boca, a dormir amarrado, a
+cumprimentar de cabeça para baixo. As cidades novas eram de coral cultivado, com ruas em três alturas.
+**Ager** plantava alga e se queixava do tempo do mesmo jeito. Comia-se bem, cantava-se muito, e a palavra
+*seco* passou a querer dizer *triste*.
+
+**Quem era quem.** A linhagem de **Murcus** governava pelo costume mais simples possível: quem tem mais fôlego
+fala por último. **Kyrion** ia pessoalmente às festas. O último lugar com chão era o pico do **Matterhorn**,
+onde um grupo de teimosos criava três cabras e se recusava a molhar o pé.
+
+**Como acabou.** Por falta de peso. Um mundo inteiro de água não tinha onde se segurar quando a parede cedeu,
+e escorreu. O povo do mar teve um dia de aviso, porque sente essas coisas na lateral do corpo, e usou o dia
+para pôr as crianças nos navios.
+
+*O que sobrou:* os navios. Aparecem no **Plano da Água**, inteiros e sem tripulação, com brinquedo no convés e
+comida ainda boa. O diário de bordo de todos para na mesma linha: *vimos outra costa*.
+
+*Na mesa:* se as crianças viram outra costa, em algum lugar elas desembarcaram. Ou: o cristal que fez aquilo
+também existe na nossa terra, e os poços de Waddis estão baixando.
 
 ### A Mata sem Fim
 
 ✦ Alguém usou o **Cristal Preto** para curar uma praga. A vida não parou mais: as cidades brotaram, e as
 pessoas também.
 
-*O que sobrou:* sementes. Uma delas, plantada em Aedros, cresce um palmo por dia.
+**O que mudou.** Em 1212 EC uma febre matava metade de cada casa em **Lantbruk**. Uma curandeira chamada
+**Ilse Marrone** encontrou o cristal com um pastor que o usava para firmar a porteira. Pôs a pedra na água do
+poço, e no dia seguinte ninguém tinha febre. Na semana seguinte a porteira deu flor.
+
+**Como se vivia.** Com pressa e com tesoura. As casas cresciam um cômodo por ano, e era preciso convencê-las a
+não crescer sobre a rua. O pão, deixado de um dia para o outro, criava raiz. Ninguém ficava doente, e nenhuma
+ferida fechava sem deixar um broto. Aos quarenta anos a pessoa já tinha folhas nas mãos, aos sessenta
+procurava um lugar com sol. Não se dizia *morreu*, dizia-se *ficou*. Havia avós em toda praça, e as crianças
+sabiam de qual delas vinha a melhor sombra.
+
+**Quem era quem.** Ilse foi a primeira a ficar, no pátio da própria casa, e deu ameixas. As druidas governaram
+até perceberem que não governavam nada. **Tyriër** andou por ali muitas vezes e nunca disse se achava bonito
+ou triste. Os **Anhangás** daquela terra eram milhares, e tinham medo do escuro.
+
+**Como acabou.** Não sobrou espaço entre uma coisa viva e outra. O continente era um corpo só, respirando, e
+quando a terra tremeu ele se encolheu como quem leva um susto. Foi uma queda macia, com barulho de folha.
+
+*O que sobrou:* sementes. Uma delas, plantada em Aedros, cresce um palmo por dia. Dá uma árvore de madeira
+morna, que se inclina para quem conversa perto dela. Existem mais onze, num saquinho, e quem o tem não sabe o
+que são.
+
+*Na mesa:* a árvore plantada começou a parecer com alguém. Ou: um reino com fome quer as onze sementes, e um
+druida quer queimá-las.
 
 ### A Terra dos Mortos em Pé
 
-✦ O **Cristal Azul** foi parar na mão de uma viúva. Ninguém mais ficou morto por muito tempo, e os vivos viraram
-minoria. Era um lugar educado e muito quieto.
+✦ O **Cristal Azul** foi parar na mão de uma viúva. Ninguém mais ficou morto por muito tempo, e os vivos
+viraram minoria. Era um lugar educado e muito quieto.
 
-*O que sobrou:* gente que chegou ao submundo séculos atrasada e cobra explicação.
+**O que mudou.** Em 610 EC, **Berta Lindqvist**, de **Rysengard**, desceu à galeria onde o marido tinha
+morrido para dizer o nome dele, como manda o costume. Achou uma pedra azul na parede e se apoiou nela para
+chorar. O marido voltou para casa com ela, meio sem graça, e pediu sopa.
+
+**Como se vivia.** Devagar. Os mortos não comem, não dormem e não têm pressa, e em três séculos o reino
+inteiro passou a andar no ritmo deles. As portas ficaram mais largas, por causa do jeito de andar. Falava-se
+baixo. Um morto podia trabalhar, votar e casar de novo, desde que a primeira esposa assinasse. Os vivos, que
+eram uns quarenta por cento e diminuindo, tinham bairros próprios, com cozinha, e eram tratados com o carinho
+que se dá a quem vai se atrasar. Nascer virou um acontecimento constrangedor.
+
+**Quem era quem.** Berta reinou por oitocentos anos, primeiro viva e depois não, e nunca aceitou o título.
+**Örm** foi vê-la uma vez. As duas tomaram chá, falaram de maridos, e a deusa foi embora sem levar ninguém.
+Consta que as filas do submundo ficaram vazias daquele lado e que o barqueiro aproveitou para consertar o
+casco.
+
+**Como acabou.** Sem susto. Quando o chão tremeu, os mortos fizeram o que já sabiam: deram a mão aos vivos que
+estavam mais perto e explicaram, com paciência, como é.
+
+*O que sobrou:* gente que chegou ao **submundo** séculos atrasada e cobra explicação. São organizados e têm
+ata. Pedem o ressarcimento do tempo de espera, um pedido de desculpas e cadeiras.
+
+*Na mesa:* Berta procura no submundo o marido, que não chegou com ela. Ou: um dos atrasados reconhece num
+personagem vivo o neto de um neto, e quer saber por que ele anda tão depressa.
 
 ### O Inverno Inteiro
 
-✦ As noites do norte desceram com a neve até o deserto. Só **Aurora** sabia viver assim, e Aurora acolheu
-todo mundo. Foi a mais pobre das terras e talvez a melhor.
+✦ As noites do norte desceram com a neve até o deserto. Só **Aurora** sabia viver assim, e Aurora acolheu todo
+mundo. Foi a mais pobre das terras e talvez a melhor.
 
-*O que sobrou:* uma lareira no Plano Feérico que ninguém consegue apagar.
+**O que mudou.** O **Ano Sem Colheita**, que na nossa terra durou catorze meses, nesta não terminou. O sol
+continuou aparecendo, baixo e branco, por duas horas ao meio-dia. Os reinos esperaram a primavera por seis
+anos antes de admitir que ela não vinha.
+
+**Como se vivia.** Perto. As cidades foram abandonadas de fora para dentro, até que o continente coube em
+cinquenta casas compridas no platô dos draconatos. Dormia-se em roda, com os mais velhos no meio. Uma regra só
+valia para todos: ninguém come antes de contar quantos são. Criavam peixe em lago furado, musgo em telhado, e
+tinham uma palavra para cada tipo de silêncio da neve. O deserto de **Salar** virou uma planície azul, onde se
+patinava. As histórias eram muito longas, porque a noite também era.
+
+**Quem era quem.** **Dromoka** e **Elira** esquentavam pedras com o corpo e as distribuíam de casa em casa,
+uma por família, todas as noites. Reis de vinte reinos descascavam raiz lado a lado e discutiam quem tinha
+descascado mais. O último rei de **Haubergeron** aprendeu a tricotar, e as meias dele eram disputadas.
+
+**Como acabou.** Souberam antes. Os observadores do céu notaram que faltavam estrelas, cada noite mais perto.
+Juntaram-se todos na maior das casas, contaram quantos eram, e o número deu certo. Então comeram. É a única
+terra que caiu com todo mundo no mesmo cômodo.
+
+*O que sobrou:* uma lareira no **Plano Feérico** que ninguém consegue apagar. Fica no meio de um campo, sem
+casa em volta. Quem se senta ali perto não sente frio nem solidão, e por isso as fadas puseram um limite de
+uma noite por visita.
+
+*Na mesa:* alguém passou do limite e não quer sair. Ou: as rainhas de Aurora, na nossa terra, sonham toda
+noite com uma contagem, e ultimamente sobra um.
 
 ### A Terra dos Viajantes
 
 ✦ As bruxas não lançaram a maldição. Os **Viajantes** nunca se separaram, e a magia deles deixou o mundo tão
 perto de si mesmo que as distâncias acabaram, e com elas os reinos.
 
-*O que sobrou:* um grupo deles que estava fora quando ela caiu. São os únicos Viajantes que podem se reunir, e
-os nossos dariam tudo para saber como.
+**O que mudou.** Em −910 EC, na nossa terra, as bruxas condenaram os Viajantes a nunca mais se reunir. Nesta,
+a mais velha delas pediu a palavra antes da votação e disse que solidão não era pena que se desse a ninguém. O
+feitiço foi guardado numa caixa, e a caixa foi perdida numa mudança.
+
+**Como se vivia.** De porta em porta. Cada casa tinha uma que abria para outro lugar, e em poucos séculos
+ninguém sabia dizer em que reino morava. Tomava-se café em **Persoutéz**, trabalhava-se em **Zigwa** e o
+banheiro ficava em **Kahayopan**. Não se fez estrada, não se fez navio, e a palavra *longe* sobrou só em
+música antiga. A magia do sofrimento nunca foi inventada, porque ninguém passou tempo sozinho o bastante. Em
+compensação, também ninguém conseguia ficar sozinho quando queria.
+
+**Quem era quem.** Os Viajantes governavam sem governo: reuniam-se uma vez por ano, todos, numa sala que era
+ao mesmo tempo em todo lugar. Brigavam por causa da comida. Uma família de **Lasthope** guardava, como
+curiosidade, a última escada comprida do mundo.
+
+**Como acabou.** Dobrada demais. Quando tudo fica encostado em tudo, um tremor num canto é um tremor em todos.
+Não houve um lugar que caísse primeiro nem para onde fugir, embora, durante um segundo inteiro, todas as
+portas tenham aberto para o mesmo campo.
+
+*O que sobrou:* um grupo deles que estava fora quando ela caiu. São sete, e andam juntos por onde querem. São
+os únicos Viajantes que podem se reunir, e os nossos dariam tudo para saber como. A resposta é simples e não
+ajuda: nunca foram amaldiçoados.
+
+*Na mesa:* os sete se ofereceram para levar um Viajante nosso a uma reunião, e ninguém sabe o que a maldição
+faz com ele na presença de quem não a tem. Ou: a caixa perdida na mudança atravessou com um deles.
 
 ### A Terra sem Ruptura
 
-✦ Em −1200 EC os bruxos discutiram, e ninguém foi embora. Sem dissidentes não houve **Viajantes**, e a
-magia de atravessar distâncias nunca foi inventada. Cada vale tinha a sua bruxa, a sua lei e a certeza de
-ser o mundo inteiro.
+✦ Em −1200 EC os bruxos discutiram, e ninguém foi embora. Sem dissidentes não houve **Viajantes**, e a magia
+de atravessar distâncias nunca foi inventada. Cada vale tinha a sua bruxa, a sua lei e a certeza de ser o
+mundo inteiro.
 
-*O que sobrou:* um mapa na Casa da Palavra, assinado por trinta vales, em que cada um se desenhou sozinho
-no centro.
+**O que mudou.** A briga era sobre doutrina e estava perdida. Na nossa terra, os vencidos levantaram
+acampamento de madrugada. Nesta, choveu a noite toda, a estrada virou lama, e de manhã alguém fez sopa para os
+dois lados. Discutiram por mais trezentos anos, na mesma aldeia, com gosto.
+
+**Como se vivia.** A três dias de casa, no máximo. Sem a magia dos Viajantes, ninguém teve pressa de aprender
+o que havia depois do morro, e viajar era coisa de quem devia dinheiro. Cada vale tinha moeda, santo e jeito
+próprio de fazer nó. O mesmo rio tinha trinta nomes. A gente de um vale achava que a do vale seguinte era uma
+história para assustar criança, e as crianças do vale seguinte ouviam a mesma. Em compensação, dentro de cada
+um conhecia-se todo mundo, até as galinhas.
+
+**Quem era quem.** **Sebastian** e **Kaila** nunca se viram: nasceram em vales diferentes, separados por um
+pasto. Sem os dois não houve maçã, nem traição, nem Moon Island com um preso dentro. **Ananya** morreu velha,
+cercada de bichos, e o maior acontecimento da vida dela foi um urso que aprendeu a bater na porta.
+
+**Como acabou.** Vale por vale, e nenhum avisou o outro. Quem viu o morro do vizinho sumir achou que era
+neblina. No último vale a bruxa subiu ao alto, olhou em volta, não viu mais nada e disse que sempre tinha
+avisado que o mundo era só aquilo.
+
+*O que sobrou:* um mapa na **Casa da Palavra**, assinado por trinta vales, em que cada um se desenhou sozinho
+no centro. Foi feito para um tratado que nunca se cumpriu, porque ninguém quis andar até o lugar da
+assinatura. Posto contra a luz, os trinta desenhos se encaixam e mostram o continente inteiro, com um vale a
+mais.
+
+*Na mesa:* o vale a mais existe em Aedros, e não está em mapa nenhum. Ou: um dos Viajantes nossos quer ver o
+papel, porque é a única prova de que podiam ter ficado.
 
 ### A Terra das Duas Caras
 
-✦ **Kaila** descobriu a traição e perdoou. **Sebastian** e **Ananya** ficaram soltos, imortais e felizes, e
-o contrapeso do universo não teve onde parar. A cada geração nascia mais gente com o rosto de um dos dois,
-até não nascer mais ninguém com outro.
+✦ **Kaila** descobriu a traição e perdoou. **Sebastian** e **Ananya** ficaram soltos, imortais e felizes, e o
+contrapeso do universo não teve onde parar. A cada geração nascia mais gente com o rosto de um dos dois, até
+não nascer mais ninguém com outro.
 
-*O que sobrou:* no Plano das Sombras, uma multidão de duas sombras só, repetidas.
+**O que mudou.** Em −913 EC, Kaila entrou no quarto com o feitiço pronto. Viu os dois com medo, achou que
+pareciam crianças, e foi embora sem fechar a porta. Ninguém foi preso em pedra nem em ilha. Dois imortais
+andando pelo mundo pesam mais que dois imortais guardados, e a balança do universo pôs peso do outro lado, sem
+parar.
+
+**Como se vivia.** No começo era engraçado. Por volta do ano 1000, uma pessoa em cada dez tinha um dos dois
+rostos, e as famílias faziam festa quando nascia um. Em 1500 já se usavam fitas, chapéus e tatuagens para
+saber com quem se falava. O retrato virou uma arte morta. As pessoas aprenderam a se reconhecer pelo passo,
+pela voz, pela mão, e diziam que era um jeito melhor de conhecer alguém. O crime ficou impossível de punir,
+porque toda testemunha descrevia a mesma pessoa.
+
+**Quem era quem.** Os originais se esconderam na multidão de si mesmos e viveram bem ali por séculos. Brigavam
+de vez em quando, sumiam um do outro, e levavam anos para se achar. **Kaila** foi a última a ter um rosto só
+dela. No fim da vida, desconhecidos paravam na rua para olhar.
+
+**Como acabou.** A última criança de rosto diferente nasceu em **Lantbruk**, em 1731. O continente inteiro
+mandou presente. Quinze anos depois ela estava na praça, e a multidão se virou ao mesmo tempo para o barulho,
+e ela viu mil vezes os mesmos dois rostos com medo, como Kaila tinha visto.
+
+*O que sobrou:* no **Plano das Sombras**, uma multidão de duas sombras só, repetidas. Andam aos pares e se
+separam nas esquinas. Há uma terceira sombra no meio delas, pequena, de contorno único, que procura alguém que
+a reconheça.
+
+*Na mesa:* em Aedros, alguém com o rosto de Sebastian é seguido por sombras que o cumprimentam. Ou: a sombra
+pequena aprendeu a escrever o próprio nome no pó de um vidro.
 
 ### O Pomar
 
-✦ **Kaila** não guardou o feitiço: plantou a **Maçã da Imortalidade**, e quem passava colhia. Ninguém
-morria, e com o tempo ninguém mais quis ter filhos. A última criança dessa terra tinha dois mil anos e
-ainda era chamada de menina.
+✦ **Kaila** não guardou o feitiço: plantou a **Maçã da Imortalidade**, e quem passava colhia. Ninguém morria,
+e com o tempo ninguém mais quis ter filhos. A última criança dessa terra tinha dois mil anos e ainda era
+chamada de menina.
 
-*O que sobrou:* nas Lágrimas de Örm, o dia em que ela caiu. O barqueiro fez uma viagem só, e foi a mais
-cheia de todas.
+**O que mudou.** Em −915 EC, com a obra pronta, Kaila achou que uma coisa daquelas, trancada, só ia dar briga.
+Enterrou o caroço na beira da estrada e pôs uma placa dizendo que era para todos. Tinha razão sobre a briga.
+
+**Como se vivia.** Sem fim, e portanto sem começo. Aprendia-se tudo: havia padeiros que também eram
+astrônomos, juristas e campeões de remo, e estavam cansados dos quatro ofícios. As conversas duravam meses.
+Quem se separava de alguém sabia que ia encontrá-lo de novo, e isso acabou com as despedidas e, logo depois,
+com as saudades. **Ager** parou de plantar trigo, porque ninguém precisava comer, e recomeçou só pelo cheiro.
+As ruas tinham bancos demais. A pergunta educada ao encontrar um velho amigo era *em que você está agora?*, e
+a resposta honesta era *no mesmo*.
+
+**Quem era quem.** A menina se chamava **Pim**. Nasceu por descuido, perto de −260, quando o costume já tinha
+acabado, e foi criada por quarenta mil tios. Colecionava coisas quebradas. **Örm** a visitava, por não ter
+muito o que fazer ali, e as duas jogavam pedrinhas.
+
+**Como acabou.** Uma terra que não conhecia a morte levou um dia inteiro para entender o que era aquilo. Uns
+acharam que era teatro. Pim foi de casa em casa explicando o que a amiga tinha contado: que há um rio, que o
+barqueiro não fala, mas é bonzinho.
+
+*O que sobrou:* nas **Lágrimas de Örm**, o dia em que ela caiu. O barqueiro fez uma viagem só, e foi a mais
+cheia de todas. A margem daquele trecho ficou coberta de caroços de maçã, que não brotam. Há quem jure que um
+deles brotou.
+
+*Na mesa:* alguém está vendendo mudas de uma macieira muito antiga, e o preço é baixo demais. Ou: Pim ainda
+está no cais. Diz que está esperando o resto da coleção.
 
 ### A Garganta Aberta
 
@@ -523,16 +876,62 @@ cheia de todas.
 volta nele. No fim, os reinos eram uma borda em torno de um buraco, e a profissão mais respeitada era a de
 quem media a beira.
 
-*O que sobrou:* no Plano da Terra, uma ponte de Edimos, comprida demais, que não encosta em nenhum dos
-lados.
+**O que mudou.** Por volta de 500 EC, uma caravana cansada de dar a volta resolveu descer. Achou os portais
+antigos no fundo e mexeu num deles. Na nossa terra a mesma caravana discutiu, votou e fez o desvio. O portal
+abriu para dentro, e a cratera começou a andar, um palmo por ano, em todas as direções.
+
+**Como se vivia.** De costas para o centro. As cidades eram compridas e finas, com a rua principal do lado de
+fora. Toda casa tinha rodas ou uma parede que se desmontava, porque a cada geração era preciso recuar. O
+**medidor de beira** passava uma vez por mês com uma corda e uma vara, e ninguém almoçava antes de ouvir o
+número. As crianças jogavam pedras lá dentro e contavam, e o recorde de contagem era de um menino que foi
+chamado para jantar antes de ouvir a batida. O vento vinha sempre do buraco, morno, com cheiro de outro lugar.
+
+**Quem era quem.** **Orsina Balt**, a melhor medidora que houve, descobriu que a cratera parava uma noite por
+ano, e guardou segredo por medo de que construíssem uma cidade ali. **Edimos** existiu, do lado errado: era
+uma ponte, comprida, sempre em obra, que tentava chegar à outra margem.
+
+**Como acabou.** A borda encontrou o mar. A água de todos os lados caiu para dentro ao mesmo tempo, em
+silêncio nos primeiros segundos, porque era muita altura. Orsina estava com a corda na mão e anotou o último
+número, que foi zero.
+
+*O que sobrou:* no **Plano da Terra**, uma ponte de Edimos, comprida demais, que não encosta em nenhum dos
+lados. Está inteira, com lampiões acesos e barracas montadas. Quem anda por ela até a metade ouve pedras
+batendo no fundo, uma por uma, com séculos de atraso.
+
+*Na mesa:* o portal que aquela caravana abriu tem um irmão no fundo da nossa Edimos, com a mesma marca. Ou: a
+caderneta de Orsina diz a noite do ano em que o buraco para, e a nossa cratera andou um dedo.
 
 ### A Terra da Bigorna
 
-✦ Os anões não entraram em Montehara: desceram dela, com as forjas nas costas. **Doherimm** virou uma
-cidade em cada reino. Tudo era de metal e bem feito, das pontes às árvores, porque as de madeira tinham ido
-para os fornos.
+✦ Os anões não entraram em Montehara: desceram dela, com as forjas nas costas. **Doherimm** virou uma cidade
+em cada reino. Tudo era de metal e bem feito, das pontes às árvores, porque as de madeira tinham ido para os
+fornos.
 
-*O que sobrou:* no Plano do Fogo, uma chama de forja que ainda segue o horário de trabalho de lá.
+**O que mudou.** Em torno do ano 300, os anões olharam para a entrada da montanha e uma ferreira disse que
+tinha claustrofobia. Os outros riram, depois confessaram que também tinham. Desceram cantando e montaram a
+primeira forja no quintal de alguém.
+
+**Como se vivia.** Ao som do martelo, em três turnos. Cada criança fazia o próprio berço, um pouco tarde. As
+casas duravam mil anos e os sapatos, trinta. Não se jogava nada fora, porque nada quebrava, e o luxo máximo
+era uma coisa mole. O problema era a fome do fogo. Primeiro foi a mata de **Kahayopan**, depois os pomares,
+depois os móveis. Quando acabou a madeira, fizeram árvores de cobre, com folhas soldadas uma a uma, para que
+as ruas não ficassem tristes. O vento nelas parecia chuva.
+
+**Quem era quem.** O culto a **Bessemer** tinha uma regra, a de não forjar arma sem forjar antes uma
+ferramenta, e naquela terra ela foi cumprida ao pé da letra: havia tantas enxadas que ninguém teve tempo de
+fazer guerra. A deusa aparecia às vezes no fim do expediente e apertava um parafuso. **Garruck** foi mestre de
+sino e tinha orgulho de um só, que tocava uma nota impossível.
+
+**Como acabou.** Bem construída, demorou a cair. As outras desabavam numa tarde; aquela rangeu por onze dias.
+No décimo primeiro soou o apito do fim do turno, e a gente largou o martelo no gancho, como sempre, e lavou as
+mãos.
+
+*O que sobrou:* no **Plano do Fogo**, uma chama de forja que ainda segue o horário de trabalho de lá. Acende
+às seis, baixa para o almoço e dorme às dez. Uma arma temperada nela não perde o fio. Uma ferramenta temperada
+nela não perde o dono.
+
+*Na mesa:* a chama começou a fazer hora extra, e Doherimm quer saber o que ela está forjando. Ou: caiu em
+Aedros uma folha de cobre, quente ainda, com um nome de criança gravado no verso.
 
 ### A Casa Inteira
 
@@ -540,50 +939,189 @@ para os fornos.
 trono só. **Edward** e **Arthur** nasceram primos, dividiram o quarto, e ninguém precisou trair ninguém. Os
 dois passaram a vida brigando por causa de uma janela.
 
-*O que sobrou:* no Plano Feérico, um convite para um jantar das duas casas. O lugar ainda está posto.
+**O que mudou.** Na véspera da partida, uma das avós escondeu as rédeas de todos os cavalos e só devolveu
+depois do jantar. O jantar demorou. Alguém propôs que se plantasse do lado de cá do rio, e que quem gostasse
+de vento ficasse com o porto. Foi votado com a boca cheia.
+
+**Como se vivia.** Numa família de duzentas mil pessoas. Surass inteira era parente, e as leis pareciam regras
+de casa: quem acorda por último lava a louça, ninguém vai dormir brigado. O reino era grande, próspero e
+insuportavelmente barulhento. As decisões de governo se tomavam na mesa do domingo, com três conversas ao
+mesmo tempo. Os outros reinos mandavam diplomatas jovens, porque os velhos não aguentavam o volume. A janela
+era a do quarto dos meninos: **Edward** a queria aberta, para ouvir os navios, e **Arthur** a queria fechada,
+por causa do frio.
+
+**Quem era quem.** Edward estudou o que quis, foi o médico da família e nunca precisou de cristal nenhum,
+porque ninguém que ele amava estava longe o bastante para se perder. **Arthur** casou com a rainha das fadas
+numa cerimônia aberta, e os primos se revezaram tentando pronunciar o nome dela. **Khaleesi** tinha tantos
+tios que levou anos para descobrir qual era o de sangue.
+
+**Como acabou.** Num domingo, à mesa. Já estavam velhos os dois. Arthur se levantou, com dificuldade,
+atravessou a sala e abriu a janela. Edward disse que estava frio e que ele podia fechar.
+
+*O que sobrou:* no **Plano Feérico**, um convite para um jantar das duas casas. O lugar ainda está posto:
+duzentos pratos, uma toalha comprida, a sopa quente. As fadas dizem que o convite não tem data e vale para
+qualquer Heith e qualquer Talbot que apareçam juntos.
+
+*Na mesa:* um mensageiro propõe que Surass e Eilimoor aceitem. É o primeiro convite que os dois reinos recebem
+no mesmo papel. Ou: na cabeceira há um prato servido para alguém que as fadas se recusam a dizer quem é.
 
 ### A Lei do Machado
 
 ✦ **Haubergeron** não parou no leste. Por volta de 1100 EC o continente inteiro obedecia à regra dele: quem
-toma, tem. Houve trezentos reis em cem anos. O último reinou uma tarde e gastou o tempo procurando alguém
-que quisesse o cargo.
+toma, tem. Houve trezentos reis em cem anos. O último reinou uma tarde e gastou o tempo procurando alguém que
+quisesse o cargo.
 
-*O que sobrou:* em Pyrrhos, um batalhão só de reis, que não aceita receber ordem.
+**O que mudou.** Na nossa terra os clãs orcs do leste se unificaram e pararam na fronteira, porque o vencedor
+estava ferido e quis dormir. Nesta, dormiu a caminho do reino seguinte, na sela.
+
+**Como se vivia.** Com o olho na porta. A lei cabia numa linha e valia para tudo: casa, cargo, receita de
+bolo. Quem tomava um moinho tinha de moer, e isso foi uma surpresa para muita gente. Em duas gerações os
+conquistadores estavam exaustos de administrar o que tinham conquistado. Surgiu a **tomada combinada**, em que
+as partes marcavam hora, davam dois gritos, trocavam as chaves e iam almoçar. Os casamentos seguiam o mesmo
+rito. A profissão mais segura era a de coveiro, porque ninguém queria tomar.
+
+**Quem era quem.** A rainha **Grusha Pé-Leve** durou nove anos, o recorde, porque trocava de castelo toda
+noite. O rei **Olmo, o Breve**, foi coroado e deposto no mesmo brinde. O último se chamava **Tobar Kell**, era
+sapateiro e tomou a coroa por engano: tropeçou no anterior. Reinou entre o almoço e o jantar. Um antepassado
+de **Varok Dranosh** aparece na lista dos trezentos, no número oitenta e quatro, com a anotação *chorou*.
+
+**Como acabou.** Tobar pôs a coroa num banco da praça de **Lasthope**, com um bilhete dizendo que era de
+graça. Ficou ali quatro séculos. Quando a terra tremeu, as pessoas correram para salvar uma à outra, e foi a
+primeira vez que alguém naquele continente segurou uma coisa sem que ela passasse a ser sua.
+
+*O que sobrou:* em **Pyrrhos**, um batalhão só de reis, que não aceita receber ordem. São duzentos e noventa e
+nove. Os generais infernais já tentaram de tudo e hoje usam o batalhão como castigo para outros generais.
+
+*Na mesa:* falta um rei na conta, e quem o encontrar pode ter o batalhão inteiro devendo um favor. Ou: a coroa
+do banco apareceu em Haubergeron, com o bilhete, e já há três feridos.
 
 ### A Terra sem Lasthope
 
-✦ O **Ano Sem Colheita** não aconteceu. Foi uma terra farta e, por isso mesmo, sem capital: ninguém
-precisou andar até o meio do continente para não morrer. As seis estradas nunca se cruzaram, e os reinos se
-conheciam só de ouvir falar.
+✦ O **Ano Sem Colheita** não aconteceu. Foi uma terra farta e, por isso mesmo, sem capital: ninguém precisou
+andar até o meio do continente para não morrer. As seis estradas nunca se cruzaram, e os reinos se conheciam
+só de ouvir falar.
 
-*O que sobrou:* no Plano Astral, uma encruzilhada. Quem passa por ela encontra gente que nunca tinha se
-visto e que estranha a falta.
+**O que mudou.** O inverno de 1000 EC durou três meses, como qualquer outro. As famílias que na nossa terra
+andaram até o planalto com os filhos nas costas ficaram em casa, reclamaram do frio e plantaram em março.
+
+**Como se vivia.** Bem e sem notícia. Cada reino tinha o bastante, e quem tem o bastante não pergunta ao
+vizinho. O planalto do meio era um lugar alto, seco e vazio, onde se perdiam ovelhas. Não havia templo dos
+mantos, nem torres de astrólogos, nem uma pedra de metro zero: as distâncias eram contadas a partir de cada
+porta. As línguas foram se afastando. Em 1700, um marinheiro de **Agnath** e um lavrador de **Ager**
+precisavam de desenhos para se entender, e quando se entendiam descobriam que não tinham assunto. Nunca se fez
+guerra grande, por desconhecimento.
+
+**Quem era quem.** **Wisz** teve ali poucos devotos, porque sobreviver não dava trabalho. Uma pastora,
+**Nadir**, morava sozinha no planalto e gostava de lá. Dizia às visitas, que eram uma por ano, que tinha a
+impressão de ouvir muita gente falando. Construiu, sem saber por quê, seis bancos em volta de uma pedra.
+
+**Como acabou.** Cada reino achou que era só com ele. Alguns mandaram pedir ajuda, e os mensageiros, sem
+estrada, subiram todos ao mesmo planalto procurando um caminho. Chegaram de seis lados na mesma manhã. Nadir
+pôs a água para ferver. Foi a única vez que aquela terra esteve reunida, e durou o tempo de um chá.
+
+*O que sobrou:* no **Plano Astral**, uma encruzilhada. Quem passa por ela encontra gente que nunca tinha se
+visto e que estranha a falta. Há seis bancos em volta de uma pedra. Quem se senta conversa com quem estiver no
+banco da frente, em qualquer língua, e entende.
+
+*Na mesa:* a encruzilhada é o melhor lugar do cosmos para duas pessoas inimigas conversarem, e alguém está
+cobrando entrada. Ou: em Lasthope, seis pessoas sem parentesco sonharam na mesma noite com uma mulher servindo
+chá.
 
 ### A Terra dos Segredos
 
-✦ **Carlisle Al-Ghul** não fundou uma irmandade, fundou um reino, e o juramento da **Liga das Sombras**
-virou lei para todos. Segredo era moeda. Os ricos eram os que sabiam mais, e os pobres já tinham contado
-tudo, até o próprio nome.
+✦ **Carlisle Al-Ghul** não fundou uma irmandade, fundou um reino, e o juramento da **Liga das Sombras** virou
+lei para todos. Segredo era moeda. Os ricos eram os que sabiam mais, e os pobres já tinham contado tudo, até o
+próprio nome.
 
-*O que sobrou:* na Noite Guardada, um cofre com o tesouro desse reino. Está cheio, e Serenity não diz de
-quê.
+**O que mudou.** Por volta de 1100 EC, na nossa terra, um velho de capuz recusou uma coroa que lhe deviam e
+foi treinar crianças num porão. Nesta ele aceitou, e a primeira coisa que fez como rei foi mandar tirar as
+janelas do palácio.
+
+**Como se vivia.** Falando pouco e com cuidado. Uma dúzia de ovos custava um boato. Uma casa, o nome de um
+amante. Os bancos eram salas pequenas onde se cochichava para um funcionário, que cochichava de volta um
+número. Contar o mesmo segredo a duas pessoas era falsificação e dava cadeia. As mães ensinavam aos filhos a
+guardar pelo menos três coisas, para começar a vida. Quem perdia tudo virava um **Aberto**: andava de cabeça
+descoberta, sem nome, e qualquer um podia lhe perguntar qualquer coisa. Eram desprezados, e eram os únicos que
+dormiam bem.
+
+**Quem era quem.** Carlisle morreu sem dizer onde tinha posto a própria tumba, e o reino passou duzentos anos
+investindo nessa informação. Uma antepassada de **Adalind Evans** foi a mulher mais rica do século XV. Gastou
+tudo numa noite, contando a verdade para a irmã doente, e disse que foi o melhor negócio da vida.
+
+**Como acabou.** Alguém sabia. Em 1743 um astrônomo descobriu que as terras estavam caindo e depositou a
+notícia no banco, porque era o segredo mais valioso que já tinha existido. Valeu uma fortuna por três anos. No
+último dia ele foi à praça e contou de graça.
+
+*O que sobrou:* na **Noite Guardada**, um cofre com o tesouro desse reino. Está cheio, e **Serenity** não diz
+de quê. Encostando o ouvido, ouve-se um cochicho contínuo, de milhares de vozes, em que às vezes aparece o
+nome de quem está ouvindo.
+
+*Na mesa:* a Ordem da Flor de Lis quer uma informação que só existe nesse cofre, e o pagamento é em segredos à
+altura. Ou: uma Aberta escapou, vive em Aedros, e responde a verdade a qualquer pergunta. Todos os reinos a
+querem calada.
 
 ### O Portão de Argus
 
 ✦ **Argus** foi construída para olhar o que havia além do fim da estrada. Numa noite, abriram o portão. O
-último relatório da guarnição chegou inteiro a Lasthope, com assinatura e data, e dizia que não havia
-motivo para preocupação. Todos os outros reinos escreveram o mesmo, um por ano, do norte para o sul.
+último relatório da guarnição chegou inteiro a Lasthope, com assinatura e data, e dizia que não havia motivo
+para preocupação. Todos os outros reinos escreveram o mesmo, um por ano, do norte para o sul.
 
-*O que sobrou:* em Glaciara, um portão no meio do gelo, aberto para o lado de cá. Nem os caçadores do gelo
-chegam perto.
+**O que mudou.** Na nossa terra o portão de Argus que dá para fora nunca foi usado, e há uma ordem escrita
+sobre isso. Nesta, em 1702 EC, alguém bateu. Bateu com educação, três vezes, e a sentinela, que estava sozinha
+havia nove noites, respondeu.
+
+**Como se vivia.** Depende do ano. Num reino que ainda não tinha escrito a carta, vivia-se com medo, com sal
+nas soleiras e com a conta de quantos faltavam. Num reino que já tinha escrito, vivia-se com calma. As lojas
+abriam. As pessoas sorriam no tempo certo, dormiam de olhos abertos e tinham parado de perguntar o nome dos
+outros. Quem visitava uma dessas cidades não achava nada de errado, e era isso o que contava ao voltar.
+Ninguém conseguiu descrever o que viu além de dizer que tinha sido muito bem recebido.
+
+**Quem era quem.** O escrivão da vigília, antepassado de **Halden Rooke**, escreveu o primeiro relatório. A
+letra é a dele. A vírgula, não: ele nunca usava. Em **Aurora**, **Elira** entendeu primeiro e queimou as
+pontes com o povo do lado de cá, e isso atrasou a carta em dois anos. **Lasthope** foi o vigésimo reino.
+
+**Como acabou.** O último a escrever foi **Kahayopan**, no extremo sul, em 1728. Depois disso a terra inteira
+ficou em paz por dezoito anos, sem uma briga, sem um nascimento e sem uma canção. Quando veio o tremor, a
+população saiu à rua, em ordem, olhou para cima e não se preocupou.
+
+*O que sobrou:* em **Glaciara**, um portão no meio do gelo, aberto para o lado de cá. Nem os caçadores do gelo
+chegam perto. Não há pegadas em volta, em nenhuma direção, e a neve diante dele está sempre recém-varrida.
+
+⚠️ O que bateu, ninguém descobriu, nem lá.
+
+*Na mesa:* chegou a Lasthope um relatório da nossa Argus dizendo que não há motivo para preocupação, e a
+guarnição jura que ainda não mandou o deste mês. Ou: os diabos de Glaciara pedem ajuda a mortais, coisa que
+nunca fizeram, para fechar uma porta.
 
 ### A Terra das Rainhas
 
 ✦ **Dromoka** e **Elira** desceram do platô de Aurora e o continente se ajoelhou. As duas dragoas dividiram
-tudo, uma de dia e a outra de noite, e as luzes do norte passaram a acompanhar a corte. Foi um governo
-justo. Só era difícil discordar.
+tudo, uma de dia e a outra de noite, e as luzes do norte passaram a acompanhar a corte. Foi um governo justo.
+Só era difícil discordar.
 
-*O que sobrou:* no Alto, um trono de gelo com dois assentos. Laxus manda tirar a neve.
+**O que mudou.** Por volta de 1350 EC, a primeira colônia de Lasthope que subiu ao platô não pediu licença
+para ficar. Exigiu. Na nossa terra, a que chegou trouxe pão. Elira quis responder com fogo, Dromoka quis
+responder com uma visita, e as duas fizeram as duas coisas.
+
+**Como se vivia.** Em ordem, e olhando para cima. De dia valia a lei de Dromoka, que era paciente e comprida.
+De noite valia a de Elira, que era curta. Um mesmo crime podia dar multa às cinco da tarde e exílio às sete, e
+os advogados marcavam audiência conforme o cliente. Não havia fome, não havia guerra e não havia muro, porque
+não adiantava. Nas praças, um círculo de pedra ficava sempre vazio, para o caso de uma das duas pousar. As
+crianças draconatas estudavam junto com as outras e eram péssimas em esconde-esconde.
+
+**Quem era quem.** As irmãs se viam duas vezes por dia, na troca da guarda, e eram os únicos minutos em que
+alguém ouvia o céu rir. **Lathliss** foi príncipe da hora do meio, o amanhecer e o entardecer, e o único a
+quem as duas deixavam terminar uma frase. O ofício mais delicado do reino era o de **Conselheiro do
+Contrário**: uma pessoa paga para discordar. Duravam pouco, por estresse, e nunca por outra coisa.
+
+**Como acabou.** Quando o chão cedeu, as duas pegaram o que puderam e voaram. Voltaram para buscar mais, e
+mais uma vez, e na última não havia de onde levantar voo. Era a hora do meio, e estavam as duas acordadas.
+
+*O que sobrou:* no **Alto**, um trono de gelo com dois assentos. **Laxus** manda tirar a neve. O trono é da
+altura de uma torre, e no pé dele há uma cadeirinha comum, de madeira, onde se sentava o Conselheiro.
+
+*Na mesa:* as nossas rainhas souberam do trono e não concordam sobre ir vê-lo. Ou: Elira oferece bem a quem
+aceitar o emprego de discordar dela por um mês.
 
 ### A Terra sem Véu
 
@@ -591,15 +1129,65 @@ justo. Só era difícil discordar.
 dos dois lados. Meio continente morava lá e trabalhava aqui. A única lei era a da hospitalidade, e houve
 guerras inteiras interrompidas porque alguém ofereceu chá.
 
-*O que sobrou:* no Plano Feérico, uma vila de mortais que se considera visita há trezentos anos.
+**O que mudou.** No dia da assinatura, a tinta feérica e a tinta mortal não se misturaram na página. Na nossa
+terra trouxeram uma terceira. Nesta, **Titânia** achou graça, soprou o papel pela janela e disse que quem
+quisesse entrar limpasse os pés.
+
+**Como se vivia.** Com uma estação em cada sala. As fadas adoraram a burocracia e abriram repartições só para
+carimbar folhas de árvore. Os mortais adoraram a música e pararam de dormir. O tempo dos dois lados não
+combinava: saía-se para o trabalho na terça e voltava-se para jantar no mês anterior. Ninguém mentia, porque
+as fadas não conseguiam e os mortais ficavam com vergonha. Em compensação, ninguém respondia diretamente a
+nada. O maior insulto era recusar comida, e o segundo maior era aceitar depressa.
+
+**Quem era quem.** **Khaleesi** nasceu e não foi escândalo nem profecia: naquela terra, metade da escola tinha
+um dos pais do outro lado. **Arthur Heith** aprendeu a pronunciar o nome da mulher, depois de nove anos, e
+chorou. **Morgana** foi prefeita de **Pótamis** por três mandatos. Um general de **Haubergeron** invadiu
+**Lantbruk**, foi convidado a entrar, e ainda estava sentado à mesa trinta anos depois, sem achar um jeito
+educado de ir embora.
+
+**Como acabou.** A metade mortal caiu, e a metade feérica ficou, porque era outro plano. Quem estava
+trabalhando sumiu, quem estava em casa ouviu a porta bater. Foi a única terra que deixou viúvos de um lado só.
+
+*O que sobrou:* no **Plano Feérico**, uma vila de mortais que se considera visita há trezentos anos. Chama-se
+**Até Logo**. As malas estão feitas, junto à porta de cada casa, e os netos dos netos ainda dizem que já estão
+de saída.
+
+*Na mesa:* a corte quer que a vila vire oficialmente moradora, e ninguém lá quer ser o primeiro a desfazer a
+mala. Ou: um deles aceitou ir embora com o grupo, e do lado de cá os trezentos anos querem ser pagos.
 
 ### O Primeiro Filho
 
 ✦ **Edward** nasceu primeiro. Herdou a coroa de Eilimoor e não teve a vida livre para estudar: nunca foi
-aprendiz de **Merlin** nem fez cristal nenhum. Foi um rei correto, engordou, criou cavalos. Às vezes parava
-no meio de uma frase, como quem esqueceu o nome de alguém.
+aprendiz de **Merlin** nem fez cristal nenhum. Foi um rei correto, engordou, criou cavalos. Às vezes parava no
+meio de uma frase, como quem esqueceu o nome de alguém.
 
-*O que sobrou:* em Finis, um lugar vazio. É a única terra em que Edward não deixou nada nos infernos.
+**O que mudou.** Um parto trocou de ordem. Na nossa terra, Edward Talbot foi o segundo filho do rei de
+**Eilimoor**, o cargo mais inútil de um reino e o mais perigoso de dar a alguém inteligente. Nesta veio antes
+do irmão, e com sete anos já tinha aula de protocolo.
+
+**Como se vivia.** Direito. O reinado de Edward foi lembrado por canais limpos, impostos lidos em voz alta e
+um imposto a menos. Ele respondia às cartas dos camponeses de próprio punho. Mandou construir uma biblioteca e
+nunca achou tempo de entrar. **Surass** e Eilimoor disputavam o preço do linho e trocavam potros no
+aniversário dos reis. Ninguém morreu numa colina, e na colina havia um moinho. Sem a horda, sem o sequestro e
+sem o esquecimento, o século XVII passou sem que ninguém precisasse contá-lo.
+
+**Quem era quem.** O irmão mais novo teve a vida livre e a gastou pescando. **Merlin** esperou por anos um
+aprendiz que valesse a pena, sem saber por que esperava, e deixou a cadeira do lado sempre vaga. **Norki** foi
+um órfão de estrada e um bom ferreiro. Em **Ushgar** havia uma biblioteca de quarenta livros e uma órfã que
+lia sozinha. Uma vez a comitiva do rei passou por ali, a caminho de outro lugar, e ele mandou parar a
+carruagem. Ficou um tempo olhando a janela. Depois disse que não era nada.
+
+**Como acabou.** Quando a terra caiu, em 1744, dele restavam uma estátua e um retrato oficial, que o mostra a
+cavalo, com a boca entreaberta. O pintor escreveu no verso que o rei tinha acabado de dizer *eu queria*, e que
+não terminou.
+
+*O que sobrou:* em **Finis**, um lugar vazio. É a única terra em que Edward não deixou nada nos infernos. É um
+círculo de chão que não puxa, do tamanho de uma pessoa deitada. Quem o encontra pode descansar, e é o único
+descanso que existe ali.
+
+*Na mesa:* o círculo é a única rota segura para atravessar o nono inferno, e os devoradores de almas
+aprenderam a esperar em volta dele. Ou: um caderno de rei, cheio de contas de cavalo, tem na última página um
+rosto de mulher desenhado de memória.
 
 ### A Guerra da Madeira
 
@@ -607,74 +1195,290 @@ no meio de uma frase, como quem esqueceu o nome de alguém.
 segredo por trás. Os reinos lutaram até a última árvore, e a paz foi assinada em pedra porque não sobrou
 papel.
 
-*O que sobrou:* na Mata Primeira, uma clareira com milhares de tocos cortados a machado. Tyriër não deixa
-replantar.
+**O que mudou.** Naquela terra, alguém perguntou de onde vinha a madeira que **Surass** exportava. Era uma
+pergunta simples, feita num jantar. A resposta demorou um segundo a mais do que devia, e no dia seguinte havia
+espiões nas serrarias.
+
+**Como se vivia.** Cada vez com menos sombra. Os exércitos precisavam de lanças, de navios, de cercos e de
+lenha para ferver a sopa, e lutavam pela madeira gastando madeira. Depois dos bosques foram as cercas, depois
+os telhados, depois os violinos. Um machado de cabo bom valia um cavalo. Em **Zigwa** os escribas passaram a
+escrever em couro, em telha e por fim na pele, e as cartas de amor ficaram muito curtas. Quando já não havia
+árvore, os dois lados continuaram mais dois anos, por hábito, com pedras.
+
+**Quem era quem.** **Edward** e **Arthur** foram inimigos de verdade, por motivo ruim e público, e se odiaram
+sem nenhuma confusão. **Timonthe** ficou na última mata, com os **Anhangás**, e derrubou sozinho uma companhia
+de lenhadores. Depois chorou por eles também. O tratado foi gravado por um canteiro de Eilimoor chamado **Brás
+Lousa**, que errou uma letra e não pôde apagar. Por causa dela, a paz era válida *enquanto houver*, sem dizer
+o quê.
+
+**Como acabou.** Sem raiz, a terra ficou solta. Os morros já escorriam havia décadas quando veio o primeiro
+tremor, e bastou. Diziam que o último som foi uma porta batendo, e era estranho, porque ninguém mais tinha
+porta.
+
+*O que sobrou:* na **Mata Primeira**, uma clareira com milhares de tocos cortados a machado. **Tyriër** não
+deixa replantar. Em cada toco há um anel a mais do que a árvore teve de vida.
+
+*Na mesa:* um dos tocos brotou, e há quem queira cortar o broto e quem queira roubá-lo. Ou: a pedra do tratado
+foi achada em Aedros, e alguém em Eilimoor quer completar a frase.
 
 ### A Terra dos Onze
 
-✦ Ninguém morreu na colina em 1652. Os **onze** voltaram, o povo os aclamou, e cada um ficou com um pedaço
-do continente. Em vinte anos estavam em guerra uns com os outros, todos convencidos de estar do lado certo.
+✦ Ninguém morreu na colina em 1652. Os **onze** voltaram, o povo os aclamou, e cada um ficou com um pedaço do
+continente. Em vinte anos estavam em guerra uns com os outros, todos convencidos de estar do lado certo.
 **Zoe** foi a única que recusou a coroa.
 
-*O que sobrou:* no Campo Vermelho, onze estandartes. De manhã lutam entre si e à tarde jantam juntos.
+**O que mudou.** Um cavalo. **Ajax**, o de **Aurora Astrid**, empacou no pé da colina e atrasou a carga em
+meia hora. Quando chegaram, **Edward** já tinha gasto o melhor feitiço num campo vazio. Venceram sem perder
+ninguém, e por isso ninguém ali aprendeu quanto custa.
+
+**Como se vivia.** Nos primeiros dez anos, em festa. Havia estátuas dos onze em toda praça, e as crianças
+brigavam para não ser o **Alasther**. Depois as fronteiras começaram a encostar. **Merlin** proibiu a magia
+que não fosse a dele. **Evans** sabia o que todos faziam e deixava que soubessem que sabia. **Hendrick**
+fechou o mar. Cada reino tinha hino, e todos os hinos contavam a mesma batalha, com um herói diferente no
+refrão. Quem viveu aquilo dizia que o pior era ter cantado os onze.
+
+**Quem era quem.** **Olivia** governou a cidade mais bonita, com quinze regras, e queimou a décima sexta
+pessoa que perguntou por quê. **Ishtar** fez um reino só de hospitais, e recusava atender soldado, e depois
+parente de soldado. **Norki** construiu muros que andavam. **Melinda** e **Timonthe** foram os últimos
+aliados, até discutirem por uma ponte. **Zoe Hurt** morava numa casa com o irmão **Zenon** e a coruja, e uma
+vez por ano convidava os outros dez para jantar. No começo vinham todos.
+
+**Como acabou.** A guerra dos onze durou de 1672 a 1690. A paz veio por cansaço, e os reinos partidos
+continuaram partidos até o fim. A mesa de Zoe ficou posta com onze lugares, e ela dizia a quem perguntasse que
+só estavam atrasados.
+
+*O que sobrou:* no **Campo Vermelho**, onze estandartes. De manhã lutam entre si e à tarde jantam juntos.
+**Rowan** gosta deles mais que de qualquer outro bando, e o décimo primeiro estandarte é liso, sem desenho
+nenhum.
+
+*Na mesa:* os dez pedem a um grupo de vivos que convença a dona do estandarte liso a descer para lutar ao
+menos uma vez. Ou: a nossa Zoe recebeu um convite de jantar com a própria letra.
 
 ### A Terra que Lembra
 
-✦ **Merlin** morreu antes de terminar o feitiço, e ninguém esqueceu nada. A guerra virou feriado, depois
-virou dívida, depois virou motivo. Surass e Eilimoor lutaram mais quatro vezes, e cada criança sabia de cor
-o nome de quem devia odiar.
+✦ **Merlin** morreu antes de terminar o feitiço, e ninguém esqueceu nada. A guerra virou feriado, depois virou
+dívida, depois virou motivo. Surass e Eilimoor lutaram mais quatro vezes, e cada criança sabia de cor o nome
+de quem devia odiar.
 
-*O que sobrou:* em Inferna, um livro de nomes que ainda recebe anotações.
+**O que mudou.** **Edward** caiu na colina, como aqui. O feitiço *Wish* também começou, como aqui. Mas o
+mestre tinha uma costela dentro do pulmão, e faltou ar para a última sílaba. O continente inteiro acordou no
+dia seguinte sabendo exatamente o que tinha acontecido.
+
+**Como se vivia.** Com a conta aberta. Havia o **Dia dos Nomes**, em que cada família lia em voz alta os seus
+mortos e, em seguida, quem os tinha matado. Os contratos traziam uma cláusula sobre 1652. Casar com alguém do
+outro reino exigia uma confissão assinada pelos avós. As escolas de Surass e de Eilimoor usavam o mesmo mapa
+com cores trocadas. E havia ali, também, coisas que nos faltam: ninguém repetiu os experimentos de
+**Haubergeron**, porque todos sabiam; os sobreviventes foram indenizados; e **Khaleesi** cresceu sem precisar
+adivinhar por que olhavam para ela.
+
+**Quem era quem.** **Alasther** foi o historiador oficial e escreveu a verdade em nove volumes, e viu os nove
+serem usados para começar a terceira guerra. **Norki** passou a vida dando palestras de cadeira de rodas,
+pedindo que parassem. **Adam**, irmão gêmeo de **Adalind Evans**, matou um homem por causa do sobrenome, e o
+homem era só homônimo.
+
+**Como acabou.** A quinta guerra estava marcada para a primavera de 1745. Na véspera, uma menina de Eilimoor e
+um menino de Surass, mandados como espiões, encontraram-se no mesmo celeiro e tiveram uma ideia muito errada
+para a época: perguntaram o nome um do outro e não o reconheceram.
+
+*O que sobrou:* em **Inferna**, um livro de nomes que ainda recebe anotações. As páginas viram sozinhas, e a
+tinta está sempre fresca. Dois nomes, escritos em letra de criança, estão riscados com cuidado.
+
+*Na mesa:* o livro ganhou um nome da nossa terra, com um crime que ninguém aqui se lembra de ter havido. Ou:
+um demônio quer trazer o livro para Aedros, porque um continente que esqueceu uma guerra é o melhor lugar para
+lembrá-la de repente.
 
 ### A Esquecida
 
-✦ O feitiço de **Merlin** saiu forte demais. Não apagou a guerra: apagou tudo. O continente acordou sem
-saber ler, sem saber de quem era a casa nem de quem eram os filhos. Foram gentis uns com os outros, porque
-ninguém tinha motivo para não ser.
+✦ O feitiço de **Merlin** saiu forte demais. Não apagou a guerra: apagou tudo. O continente acordou sem saber
+ler, sem saber de quem era a casa nem de quem eram os filhos. Foram gentis uns com os outros, porque ninguém
+tinha motivo para não ser.
+
+**O que mudou.** Na nossa terra o mestre pensou, na hora do feitiço, em *esta guerra*. Nesta estava cansado e
+pensou só em *isto*.
+
+**Como se vivia.** Primeiro com espanto. As pessoas saíram das casas, olharam umas para as outras e disseram
+bom dia, porque o corpo ainda sabia. Quem tinha pão na mão dividiu. As crianças ficaram com o adulto mais
+próximo, e foi por isso que quase todas foram criadas por estranhos muito dedicados. Deram nomes novos às
+coisas. O machado virou **o pesado**, e só foi usado para lenha. Uma coroa serviu de fruteira. Os livros
+viraram travesseiros e depois, com um pouco mais de curiosidade, enigmas. Cada pessoa tinha uma mania sem
+explicação: uma mulher que não sentava de costas para a porta, um homem que juntava coisas em grupos de onze.
+
+**Quem era quem.** Uma moça de cicatriz no rosto carregava uma espada sem saber para quê, e plantava com ela.
+Um meio-elfo que não andava era ótimo contador de histórias, todas inventadas, e a horda de híbridos se
+sentava em volta para ouvir. Uma menina de doze anos e orelhas estranhas foi adotada por uma vila inteira.
+Ninguém nunca lhe disse que ela era rainha, e quando a memória do corpo a fazia andar muito ereta, as outras
+imitavam, de brincadeira.
+
+**Como acabou.** Tinham acabado de reinventar a escrita. A primeira frase que alguém escreveu, na parede de um
+celeiro de **Zigwa**, em 1746, foi: *não quero esquecer isto*.
 
 *O que sobrou:* em toda parte dos planos comuns, gente que não sabe de onde veio. Quase nunca é de lá, mas
-ninguém tem como provar.
+ninguém tem como provar. Os que são de lá se reconhecem por um detalhe: dão bom dia a todo mundo, inclusive a
+diabos, e esperam a resposta.
+
+*Na mesa:* um personagem sem passado pode ser de lá, se o jogador quiser. Ou: a parede com a frase apareceu no
+Plano das Sombras, e alguém vai lá toda noite e escreve mais uma linha.
 
 ### A Mecânica
 
 ✦ **Norki** aceitou ser filho de **Edward**. O gorila mecânico foi só o primeiro. Vieram soldados, pontes,
-bois e, por fim, vizinhos, todos de engrenagem. Quando a última pessoa morreu, as máquinas continuaram
-abrindo as lojas na hora certa.
+bois e, por fim, vizinhos, todos de engrenagem. Quando a última pessoa morreu, as máquinas continuaram abrindo
+as lojas na hora certa.
 
-*O que sobrou:* em Ferrovia, um trem que ninguém ali construiu e que é o único a chegar no horário.
+**O que mudou.** Na nossa terra Norki entrou em campo ao lado de **Surass** e disse a Edward que ele nunca
+seria seu pai. Nesta, na noite anterior, Edward pôs um prato a mais na mesa e pediu desculpas por não ter
+posto antes. O rapaz se sentou. Foi o jantar mais caro da história.
+
+**Como se vivia.** Com conforto crescente. Com os dois trabalhando juntos, a guerra acabou em uma semana, e as
+máquinas não tiveram mais o que quebrar. Foram arar, tecer, buscar água. Os pais de família de **Ambare**
+trabalhavam um dia por mês. Depois veio o boi mecânico, que não adoecia, depois a ama de leite, depois o
+amigo. As pessoas passaram a preferir a companhia deles, que lembravam do aniversário de todos e não ficavam
+de mau humor. Os nascimentos caíram. Ninguém decidiu nada: foi ficando mais fácil não ter ninguém.
+
+**Quem era quem.** Edward, já velho, construiu dois autômatos de menina e os desligou no mesmo dia. **Norki**
+fez um gorila novo, sem arma, que servia só para carregar o pai na escada. A última pessoa se chamava **Alda
+Ferro**, tinha noventa e um anos e era relojoeira em **Von Born**. Antes de morrer, deu corda em todos os
+relógios da rua e pediu ao vizinho de lata que continuasse.
+
+**Como acabou.** Era terça-feira. O padeiro mecânico abriu às seis. Na hora do tremor, as máquinas de todas as
+cidades pararam e tiraram o chapéu, porque alguém, em algum momento, tinha ensinado que era o que se fazia
+quando uma coisa terminava.
+
+*O que sobrou:* em **Ferrovia**, um trem que ninguém ali construiu e que é o único a chegar no horário. O
+maquinista é de lata, cumprimenta os condenados pelo nome e deixa descer quem embarcou por engano.
+
+*Na mesa:* é a única forma de sair do sétimo inferno sem pagar, desde que se tenha uma passagem, e a
+bilheteria fica em Von Born. Ou: um relógio parado de Lasthope voltou a funcionar, e há uma marca de dedo de
+lata no vidro.
 
 ### A Vindima Roxa
 
-✦ **Timonthe** dividiu as **uvas mágicas** com todo mundo. Os vinhedos de Venturielli pegaram a muda, e em
-uma geração o continente inteiro tinha cabelo roxo e conversava com cervos. Não se fechou um só acordo
-comercial, porque os bichos também votavam.
+✦ **Timonthe** dividiu as **uvas mágicas** com todo mundo. Os vinhedos de Venturielli pegaram a muda, e em uma
+geração o continente inteiro tinha cabelo roxo e conversava com cervos. Não se fechou um só acordo comercial,
+porque os bichos também votavam.
 
-*O que sobrou:* na Mesa Posta, um barril que Pahrs só abre para quem prometer não perguntar a safra.
+**O que mudou.** Na nossa terra, o menino que fugiu do pai comeu as uvas sozinho, escondido numa árvore, com
+os **Anhangás** em volta. Nesta ele tinha sete anos e era do tipo que divide lanche. Encheu a camisa e levou à
+aldeia mais próxima.
+
+**Como se vivia.** Aos berros, aos relinchos e aos pios. A uva passava ao vinho, e o vinho a todos. Quem bebia
+entendia o que o cavalo estava dizendo havia anos, e quase sempre era uma queixa sobre a sela. O açougue
+acabou em um mês. As galinhas pediram, e conseguiram, representação. As assembleias de **Ager** tinham bancada
+de gado, que era contra tudo, e de corvos, que eram a favor de qualquer coisa com mortos. O comércio travou,
+porque nenhum burro aceitava carga sem ler o contrato. Dormia-se pouco, por causa dos grilos, que se revelaram
+terrivelmente sentimentais.
+
+**Quem era quem.** **Timonthe** foi o único a quem todos os bichos obedeciam, e o único que nunca mandou. O
+pai dele apareceu uma vez, de cabelo já roxo, e um cachorro lhe disse na frente de todos o que pensava dele.
+**Venturielli** virou a capital de fato, e a maior mesa do reino precisou de cochos. O **Rubeo** daquela
+terra, dono de taverna, vendia silêncio por hora, numa sala forrada de lã.
+
+**Como acabou.** Os bichos avisaram. Falaram nisso por três dias, todos ao mesmo tempo, e foi tanta gritaria
+que ninguém entendeu nada. No fim um cervo branco pediu a palavra, e fez-se silêncio, e ele disse que tinha
+sido um prazer.
+
+*O que sobrou:* na **Mesa Posta**, um barril que **Pahrs** só abre para quem prometer não perguntar a safra.
+Um gole basta para uma noite de conversa com qualquer animal. No dia seguinte fica uma mecha roxa atrás da
+orelha.
+
+*Na mesa:* o grupo precisa do depoimento de um cavalo, e o barril está quase no fim. Ou: a nossa Venturielli
+tem uma parreira de uva roxa que as famílias do vinho mandaram emparedar.
 
 ### A Bandeira de Hendrick
 
-✦ Depois da guerra, **Hendrick** não juntou uma tripulação, juntou todos os portos. O continente passou a
-ser só o lugar onde se consertava navio. Havia uma lei, escrita na vela do capitão, e ela mudava com o
-vento. Diziam que era a terra mais livre de todas, e a que mais naufragava.
+✦ Depois da guerra, **Hendrick** não juntou uma tripulação, juntou todos os portos. O continente passou a ser
+só o lugar onde se consertava navio. Havia uma lei, escrita na vela do capitão, e ela mudava com o vento.
+Diziam que era a terra mais livre de todas, e a que mais naufragava.
 
-*O que sobrou:* no Palácio de Coral, uma mesa reservada para uma tripulação que chega cantando toda noite.
+**O que mudou.** Na nossa terra o comandante da colina comprou um navio e sumiu no mar. Nesta, no primeiro
+porto em que parou, em **Thalassa**, viu um cobrador de taxas humilhar um pescador. Fez um discurso, que ele
+mesmo achou ruim, e no dia seguinte tinha sessenta navios atrás do seu.
+
+**Como se vivia.** Embarcado. Em vinte anos os sete reinos portuários eram uma frota só, amarrada de proa a
+popa nos dias de festa, com ruas de convés e hortas em barril. Os reinos de dentro mandavam comida e recebiam
+peixe, história e gente fugida. A lei da vela era uma frase de cada vez: *quem achou, divide*; *ninguém bate
+em cozinheiro*; *hoje, não*. Quando rasgava, faziam outra. Não havia prisão, só uma prancha, de onde se pulava
+rindo, porque sempre havia um bote embaixo. Metade da frota afundava todo inverno, e na primavera havia uma
+frota nova.
+
+**Quem era quem.** **Hendrick** nunca aceitou ser chamado de rei e cobrava multa de quem errasse. **Ishtar**,
+que ali sobreviveu, foi a médica da frota e a única a quem ele obedecia. **Murcus**, do povo do mar, jogava
+dados com ele nas noites sem lua e ganhava sempre. O nome **Atreus Endrick** estava gravado embaixo da mesa da
+cabine, onde só se via de joelhos.
+
+**Como acabou.** O mar foi embora. Recuou para o horizonte numa manhã clara e deixou quatro mil navios
+deitados na areia. Hendrick subiu ao mastro, que estava torto, trocou a frase da vela e mandou servir o rum. A
+frase era: *à vontade*.
+
+*O que sobrou:* no **Palácio de Coral**, uma mesa reservada para uma tripulação que chega cantando toda noite.
+São quatro mil capitães e nenhum marujo. **Kyrion** reclama do barulho e manda trazer mais cadeiras.
+
+*Na mesa:* cantar com eles até de manhã dá direito a uma pergunta sobre qualquer naufrágio de qualquer mar.
+Ou: a última vela apareceu na praia de Surass, com a frase trocada por uma nova, ainda úmida.
 
 ### O Reinado Achado
 
 ✦ Em 1660 **Khaleesi** disse sim, e não partiu para lugar nenhum. O sangue feérico a manteve moça, e ela
-reinou bem por quase um século. O povo desaprendeu a escolher, a discordar e a imaginar outra pessoa
-naquela cadeira. Ela também.
+reinou bem por quase um século. O povo desaprendeu a escolher, a discordar e a imaginar outra pessoa naquela
+cadeira. Ela também.
 
-*O que sobrou:* no Plano Feérico, uma coroa pendurada num galho. A rainha das fadas pediu que não mexam.
+**O que mudou.** Aos vinte anos, diante do **Parlamento**, ela abriu a boca para recusar. Na primeira fila,
+uma velha que tinha perdido os três filhos na guerra segurava uma flor murcha e sorria para ela. Khaleesi
+fechou a boca, abriu de novo, e disse que sim.
+
+**Como se vivia.** Em segurança. A rainha era boa. Acordava cedo, lia tudo, lembrava o nome das pessoas.
+Surass cresceu devagar e sem sustos. O Parlamento passou a se reunir uma vez por mês, depois uma vez por ano,
+depois só para o aniversário dela. Quando havia uma dúvida, a resposta era *a rainha saberá*, e ela sabia. As
+crianças brincavam de rainha e todas faziam o mesmo papel. Em 1740 não havia no reino uma pessoa viva que se
+lembrasse de outro governo, e as palavras *candidato* e *talvez* tinham saído de uso.
+
+**Quem era quem.** Do que ela teria ido procurar em 1660, se tivesse partido, nada se soube: a rainha dizia
+que não se lembrava, e olhava para a estrada. Teve conselheiros que envelheceram e morreram um depois do
+outro, e parou de aprender o nome dos novos. A coroa, que era leve, deixou uma marca na testa que não saía. Só
+a mãe, do outro lado, ainda a chamava pelo nome.
+
+**Como acabou.** No primeiro tremor o povo foi todo para baixo da sacada e esperou. Ela saiu, viu aquela gente
+inteira olhando para cima, e entendeu que ninguém ia correr se ela não mandasse. Mandou. Foi a melhor ordem
+que deu, e chegou tarde.
+
+*O que sobrou:* no **Plano Feérico**, uma coroa pendurada num galho. A rainha das fadas pediu que não mexam.
+Quem fica muito tempo olhando para ela começa a concordar com tudo.
+
+*Na mesa:* a coroa sumiu do galho, e um pequeno reino de Aedros ficou, de repente, muito unido. Ou:
+**Khaleesi**, a nossa, veio ver a coroa e pediu para ficar a sós com ela.
 
 ### A Febre do Minério
 
-✦ **Arthur II** contou ao continente de onde vinha a riqueza de Surass. Ele abria a passagem, e vinte e
-seis reinos cavavam. O **minério feérico** foi parar em espada, em telhado e em sopa. O chão brilhava de
-noite, e as pessoas começaram a brilhar também.
+✦ **Arthur II** contou ao continente de onde vinha a riqueza de Surass. Ele abria a passagem, e vinte e seis
+reinos cavavam. O **minério feérico** foi parar em espada, em telhado e em sopa. O chão brilhava de noite, e
+as pessoas começaram a brilhar também.
 
-*O que sobrou:* no Plano Feérico, uma cratera que as cortes cercaram. É por causa dela que hoje se pergunta
-tanto na porta.
+**O que mudou.** Em 1691, no dia da coroação, a mãe lhe revelou o minério e pediu segredo. Na nossa terra ele
+guardou. Nesta, no discurso daquela mesma tarde, achou que um rei novo devia começar com a verdade.
+
+**Como se vivia.** Correndo. Formou-se uma fila de três léguas diante da passagem, com barracas, tavernas e um
+hospital. O minério deixava tudo mais leve, mais forte e mais bonito, e ninguém perguntou o que ele era do
+lado de lá. Os telhados de **Lasthope** cantavam quando chovia. Uma colher de pó na sopa dava uma semana de
+disposição. Em dez anos as olheiras desapareceram, e em vinte também as sombras, porque os corpos davam luz.
+Não se conseguia mais dormir. As pessoas cobriam o rosto com pano preto e ficavam deitadas, acesas, ouvindo as
+outras.
+
+**Quem era quem.** **Arthur II** passou a vida de pé, na porta que só o sangue dele abria, com a mão estendida
+e o braço enfaixado. **Diana** o fez descansar aos domingos. Um geólogo de **Rysengard**, **Emil Sandqvist**,
+foi o primeiro a dizer que aquilo não era pedra: era o jeito que uma terra viva tem de criar casca em cima de
+um machucado. Foi muito aplaudido e não mudou nada.
+
+**Como acabou.** Do lado de lá, as cortes fecharam a passagem com todos os espinhos que tinham. Do lado de cá,
+um continente cheio de pedaços de outro lugar não soube a qual dos dois pertencia. Quando tremeu, metade
+tentou cair para o lado errado.
+
+*O que sobrou:* no **Plano Feérico**, uma cratera que as cortes cercaram. É por causa dela que hoje se
+pergunta tanto na porta. No fundo, a casca está quase fechada, e as fadas falam baixo por perto, como em
+quarto de doente.
+
+*Na mesa:* o minério que ainda chega à nossa Surass pode ser tirado de outro machucado, e **Ezequiel** precisa
+saber. Ou: um homem que brilha foi visto andando de noite na Estrada da Madeira Feérica, com um pano preto na
+mão.
 
 ### A Terra sem Coroa
 
@@ -682,75 +1486,290 @@ tanto na porta.
 **Parlamento** ficou, deu certo, e os outros reinos copiaram. Tudo se votava. A última sessão tratou dos
 terremotos e foi adiada por falta de quórum.
 
-*O que sobrou:* na Casa da Balança, uma ata sem fim. Lecas lê um trecho por dia e parece gostar.
+**O que mudou.** Em 1702 EC o reino da nossa terra engoliu a plebeia. Naquela, a nobreza bateu o pé, e Arthur
+bateu a porta. Deixou a coroa na mesa do Parlamento com um recibo, e o Parlamento, que é um lugar sério,
+protocolou.
+
+**Como se vivia.** Em fila e com direito à palavra. Votava-se o preço do pão, a cor das portas, o nome dos
+cachorros da rua. Cada cidadão tinha uma sineta. A justiça melhorou muito e a sopa esfriou sempre. Os reis dos
+outros reinos foram se aposentando, alguns por voto, outros por alívio. **Haubergeron** adotou o sistema com
+uma emenda, em que o voto vencido podia pedir uma queda de braço. Surgiram partidos: os Adiadores, os
+Emendistas, os Que Só Vieram Ver. As guerras foram substituídas por comissões, que matavam menos e duravam
+mais.
+
+**Quem era quem.** **Arthur** consertava redes, e era ruim nisso. **Diana** vendia o peixe, e era ótima.
+Tiveram **Ezequiel**, que nunca soube que era herdeiro de coisa nenhuma e foi, por mérito, presidente da
+comissão de portos. **Lecas** assistia às sessões da galeria, sentada no meio do público, e uma vez pediu um
+aparte. O casal morreu de velho, na mesma semana, com a janela aberta para o mar.
+
+**Como acabou.** Havia um relatório sobre os terremotos, muito bom, com três anexos. Era a urgência número um
+da pauta. Faltaram dois deputados, que tinham ficado em casa consertando a parede, e o regimento era claro.
+
+*O que sobrou:* na **Casa da Balança**, uma ata sem fim. **Lecas** lê um trecho por dia e parece gostar. A
+sessão continua aberta, tecnicamente, e qualquer pessoa que entre com uma sineta tem direito a três minutos.
+
+*Na mesa:* uma decisão da ata obriga também a nossa Surass, e o Parlamento daqui não sabe o que fazer com
+isso. Ou: o grupo precisa ser os dois deputados que faltaram, para que enfim se vote.
 
 ### A Terra da Lua Cheia
 
-✦ **Solaris** não desceu no litoral, e **Helinoor** seguiu com a maldição dela. Uma mordida aqui, outra
-ali, e em dez anos metade do continente uivava. Acabaram se acertando: as portas ganharam tranca por
-dentro, e o dia seguinte à lua cheia era feriado para pedir desculpas.
+✦ **Solaris** não desceu no litoral, e **Helinoor** seguiu com a maldição dela. Uma mordida aqui, outra ali, e
+em dez anos metade do continente uivava. Acabaram se acertando: as portas ganharam tranca por dentro, e o dia
+seguinte à lua cheia era feriado para pedir desculpas.
 
-*O que sobrou:* no Plano Etéreo, um uivo. Os cachorros de Aedros respondem, e ninguém sabe a quem.
+**O que mudou.** Na praia em que Helinoor se transformou, na nossa terra os companheiros conseguiram segurá-la
+até a luz descer. Nesta, ela fugiu por entre as dunas, e Solaris desceu numa praia vazia. O deus esperou um
+pouco, e subiu.
+
+**Como se vivia.** Pelo calendário. Nos primeiros anos foi terrível, e ninguém ali fingia que não. Depois uma
+aldeia de **Lantbruk** teve a ideia de assinar um acordo no meio do mês, com todo mundo calmo. O costume
+pegou. Na véspera, cada um se trancava com água, um osso bom e uma carta para si mesmo. No dia seguinte
+lavava-se o chão, consertava-se a cerca do vizinho e levava-se um bolo à casa de quem tivesse sido mordido. O
+comércio de portas enriqueceu **Von Born**. As ovelhas, que não assinaram nada, mudaram-se para o alto das
+montanhas. Com o tempo, os casais discutiam muito menos, porque já se tinham visto no pior dia.
+
+**Quem era quem.** **Helinoor** nunca largou a **Chastiefol** e nunca se perdoou. Foi ela quem escreveu a
+primeira versão do pedido de desculpas que todos usavam, e ele começava com *eu lembro*. **Garruck** virou
+lobo e continuou rei, e só o tamanho da mesa mudou. Em **Erebor**, a taverna **Pé do Gigante** tinha duas
+salas, e a segunda não tinha cadeiras.
+
+**Como acabou.** Na última noite a lua ficou cheia e não minguou. Estavam todos do outro jeito quando a terra
+caiu, os que mordiam e os que não. Os que ainda eram gente destrancaram as portas e foram se sentar ao lado
+deles.
+
+*O que sobrou:* no **Plano Etéreo**, um uivo. Os cachorros de Aedros respondem, e ninguém sabe a quem. Quem
+entende de lobos diz que não é ameaça nem dor. É chamada: alguém está conferindo se todos estão bem.
+
+*Na mesa:* a Helinoor da nossa terra ouviu o uivo e reconheceu a voz. Ou: uma vila de licantropos quer adotar
+o acordo daquela terra, e precisa de alguém que o traga da névoa.
 
 ### A Terra das Shinjus
 
 ✦ Alguém juntou as cinquenta e oito **shinjus** e, em vez de guardar, distribuiu. Cada vila ficou com uma.
-Havia a cidade da formiga, onde ninguém parava, e a do bicho-preguiça, onde ninguém chegou a terminar o
-muro. Funcionou até alguém perguntar qual era a melhor.
+Havia a cidade da formiga, onde ninguém parava, e a do bicho-preguiça, onde ninguém chegou a terminar o muro.
+Funcionou até alguém perguntar qual era a melhor.
 
-*O que sobrou:* na Mata Primeira, cinquenta e oito pegadas diferentes na mesma trilha, todas indo embora.
+**O que mudou.** Em 1736 EC, na nossa terra, quem corria atrás das shinjus as queria todas. Naquela, um
+carteiro aposentado de **Pótamis** chamado **Firmino Doca** ganhou uma no jogo, achou exagero ter uma coisa
+daquelas em casa, e pensou que com as outras devia ser igual. Passou anos pedindo. Era muito difícil dizer não
+a ele.
+
+**Como se vivia.** Conforme o bicho. Na vila da **Coruja** dava-se aula de madrugada. Na do **Gambá** não
+havia ladrões. Na do **Camaleão** ninguém tinha certeza de quantos moravam. A cidade do **Elefante** guardava
+os recados de todas as outras, e a da **Abelha** tinha o melhor mel e a pior fofoca. O **Kraken** ficou com
+uma ilha pequena, que ficou muito bem protegida e não recebia visita. As vilas trocavam favores: a
+**Toupeira** cavava o poço, o **Urso Polar** gelava o peixe, e a do **Bicho Preguiça** agradecia, no ano
+seguinte.
+
+**Quem era quem.** **Holkar** ganhou a do **Rinoceronte** para cuidar de uma aldeia de velhos. Foi amado ali,
+e isso o desorientou. **Firmino** não ficou com nenhuma. A do **Unicórnio** foi entregue a uma menina que não
+disse a ninguém, e só se soube porque naquela rua ninguém mais teve pesadelos.
+
+**Como acabou.** A pergunta foi feita numa feira, por um visitante bem-vestido, com um sorriso. Começou como
+torneio. Em um ano havia trincheiras com nome de animal. As vilas ainda brigavam quando a terra tremeu, e a da
+**Formiga** foi a única que continuou trabalhando: estava fazendo uma ponte até as outras.
+
+*O que sobrou:* na **Mata Primeira**, cinquenta e oito pegadas diferentes na mesma trilha, todas indo embora.
+São de tamanhos impossíveis de andar juntos, e mesmo assim nenhuma pisa na outra. A trilha termina numa caixa
+de correio.
+
+*Na mesa:* há uma carta na caixa, endereçada a quem tiver mais de uma shinju. Ou: o visitante bem-vestido foi
+visto numa feira de Aedros, fazendo a mesma pergunta sobre outra coisa.
 
 ### A Silenciosa
 
-✦ Ninguém descobriu **Carlisle**, e o trato foi cumprido até o fim. **Lis** passou a ouvir tudo, porque
-todo som do mundo ia para ela. O resto do continente ficou mudo: o mar, os sinos, o choro. Aprenderam a
-falar com as mãos, e era ela quem tapava os ouvidos.
+✦ Ninguém descobriu **Carlisle**, e o trato foi cumprido até o fim. **Lis** passou a ouvir tudo, porque todo
+som do mundo ia para ela. O resto do continente ficou mudo: o mar, os sinos, o choro. Aprenderam a falar com
+as mãos, e era ela quem tapava os ouvidos.
 
-*O que sobrou:* no Plano de Caronte, uma parede lisa que não se abre com música. A música chega nela e
-some.
+**O que mudou.** Em Surass, na nossa terra, um grupo achou a passagem embaixo da escada. Naquela, passaram
+pela casa, elogiaram a música e seguiram para outra pista. O pai pagou a última vida, e a criatura entregou o
+combinado, ao pé da letra.
+
+**Como se vivia.** Olhando. No primeiro ano foi pânico. No segundo, as crianças já inventavam piadas de mão
+que os adultos não alcançavam. As cidades mudaram de forma: mesas redondas, para que todos se vissem, ruas
+largas, espelhos nas esquinas. Os guardas usavam bandeiras. Batia-se o pé no chão para chamar alguém, e os
+namorados se falavam na palma da mão, no escuro. Os templos de **Pahrs** viraram casas de dança, e dançava-se
+bem, porque o chão ainda tremia com os tambores. Quem era surdo desde sempre foi, por uma geração, professor
+de todo mundo.
+
+**Quem era quem.** **Lis** ouvia cada porta, cada discussão, cada pedido feito baixinho em cada quarto do
+continente. Aprendeu a separar as vozes como quem separa grãos, e tentava ajudar: chegavam cartas a gente que
+nunca tinha contado nada a ninguém. **Carlisle** tocava para ela todas as noites. Ela nunca teve coragem de
+dizer que, no meio daquilo tudo, não conseguia achar a música dele.
+
+**Como acabou.** Ela soube um dia antes, pelo som. Escreveu o aviso em todas as línguas que tinha escutado, e
+ninguém entendeu a tempo por que vinha de uma menina. No fim, quando tudo parou de fazer barulho de uma vez,
+ela tirou as mãos dos ouvidos. Então ouviu o pai tocando, e era bonito.
+
+*O que sobrou:* no **Plano de Caronte**, uma parede lisa que não se abre com música. A música chega nela e
+some. Quem encosta a mão sente a vibração de uma canção inteira, do outro lado, tocada para uma pessoa só.
+
+⚠️ Que criatura ofereceu o trato, também lá não se soube.
+
+*Na mesa:* a parede devolve um som a quem souber pedir por sinais, e o grupo precisa ouvir uma voz perdida.
+Ou: em Surass, uma menina surda recebeu uma carta em que alguém lhe conta tudo o que há para ouvir, e avisa
+que não vale o preço.
 
 ### O Catorze de Junho
 
 ✦ O **Festival da Colheita** de Växtz foi tão bom que ninguém quis que acabasse. O rei **Thadeus Foster**
-decretou mais um dia, e depois mais um. Quando notaram, o sol nascia sempre na mesma data. Ninguém
-envelhecia, a cerveja não acabava, e havia gente chorando atrás das barracas.
+decretou mais um dia, e depois mais um. Quando notaram, o sol nascia sempre na mesma data. Ninguém envelhecia,
+a cerveja não acabava, e havia gente chorando atrás das barracas.
 
-*O que sobrou:* em Frigus, uma barraca de maçã do amor. É sempre a primeira hora da festa, e o dono sorri
-sem parar.
+**O que mudou.** Em 1736 EC a festa terminou aqui com uma perseguição no meio da multidão. Naquela terra a
+perseguição não aconteceu, o último fogo de artifício foi perfeito, e quarenta mil pessoas desejaram a mesma
+coisa no mesmo instante. Alguém devia ter avisado que isso é perigoso.
+
+**Como se vivia.** Muito bem, da primeira à centésima vez. Todo dia era catorze de junho. A torta de milho
+saía às dez, a corrida de sacos às onze, a banda errava a mesma nota às quatro. Quem quebrava a perna acordava
+inteiro. Quem se declarava era aceito, e no dia seguinte tinha de se declarar de novo. Por volta do milésimo
+dia, as pessoas começaram a andar fora das ruas, procurando um canto que a festa não alcançasse. A fronteira
+ficava numa cerca comum. Pulava-se, e caía-se de volta junto da barraca de tiro.
+
+**Quem era quem.** **Thadeus** continuou assinando o decreto toda manhã, com a mão tremendo, porque achava
+que, se parasse, o que viria depois era pior. Uma menina de oito anos, **Dora**, foi a primeira a perceber e a
+última a ficar triste: decorou o nome das quarenta mil pessoas. O homem da maçã do amor sorria. Tinha
+descoberto cedo que, se parasse de sorrir, alguém perguntava o que era, e então ele teria de explicar.
+
+**Como acabou.** Umas três mil vezes depois, **Dora** convenceu a banda a não errar a nota. Às quatro horas e
+um minuto houve um silêncio diferente. Todos olharam para o céu, que escureceu devagar, pela primeira vez em
+muito tempo. Alguém começou a rir de alívio, e a terra se abriu embaixo da festa.
+
+*O que sobrou:* em **Frigus**, uma barraca de maçã do amor. É sempre a primeira hora da festa, e o dono sorri
+sem parar. A maçã é boa e não faz mal. Quem come lembra de um dia muito feliz que não teve.
+
+*Na mesa:* convencer o dono a fechar a barraca abre uma passagem para fora do oitavo inferno, e ele tem medo
+do escuro. Ou: em Växtz, no último catorze de junho, a banda errou uma nota, e uma criança desconhecida gritou
+que não.
 
 ### A Carta Aberta
 
-✦ **Zoe Hurt** plantou uma mensagem na cabeça de uma criança, e ela passou para todas as outras. Em um mês
-o continente pensava em voz alta. Não houve mais mentira, nem surpresa, nem conversa. Os casamentos duraram
-uma semana ou a vida toda.
+✦ **Zoe Hurt** plantou uma mensagem na cabeça de uma criança, e ela passou para todas as outras. Em um mês o
+continente pensava em voz alta. Não houve mais mentira, nem surpresa, nem conversa. Os casamentos duraram uma
+semana ou a vida toda.
 
-*O que sobrou:* em Mendacium, uma cela vazia com um aviso na porta. Os diabos não conseguiram enganar
-ninguém que veio de lá.
+**O que mudou.** Em 1736 EC, uma criança entregou em Surass uma carta que se apagava cinco segundos depois de
+lida. Na nossa terra era só um recado. Naquela, o menino estava resfriado e espirrou no meio, e a mensagem se
+soltou do endereço.
+
+**Como se vivia.** Sem porta. O primeiro dia foi de brigas, o segundo de silêncio, e não adiantou, porque o
+silêncio também se ouvia. Os mercados fecharam: o vendedor pensava no preço verdadeiro. Os espiões se
+aposentaram com alívio. Descobriu-se que quase todo mundo se achava uma fraude, e isso foi, de longe, o que
+mais ajudou. As cidades se espalharam, porque de perto o barulho era insuportável. Quem morava sozinho num
+morro via, no fim da tarde, outra pessoa sozinha no morro da frente, e os dois pensavam *boa noite* e bastava.
+
+**Quem era quem.** **Zoe** ouviu o que tinha feito antes de qualquer um, e passou o resto da vida ensinando as
+pessoas a pensar baixo. A técnica dela era lembrar de um lugar com água. **Adalind Evans II** dissolveu a Liga
+das Sombras numa reunião que durou o tempo de todos se olharem. Os atores foram os mais infelizes. Os
+cachorros não notaram nada.
+
+**Como acabou.** Souberam todos ao mesmo tempo, e pela primeira vez um continente inteiro teve um medo só.
+Então alguém, ninguém sabe onde, pensou no lugar com água. A imagem passou de cabeça em cabeça. Quando a terra
+caiu, estavam todos lá.
+
+*O que sobrou:* em **Mendacium**, uma cela vazia com um aviso na porta. Os diabos não conseguiram enganar
+ninguém que veio de lá. O aviso diz: *não insistir*. Quem dorme na cela não pode ser iludido enquanto estiver
+nela, e por isso é o lugar mais disputado do terceiro inferno.
+
+*Na mesa:* o grupo precisa interrogar um rakshasa, e a cela é o único lugar onde isso funciona. Ou: uma
+criança de Surass espirrou, e o vizinho respondeu a uma coisa que ela não tinha dito.
 
 ### A Terra dos Lorians
 
-✦ Quando **Lorian** saltou no Ponto de Fuga, foi aqui que mais dele caiu. O ferreiro era Lorian, o capitão
-era Lorian, e os três ladrões da ponte também. Davam-se bem, desde que ninguém falasse em quem tinha
-chegado primeiro.
+✦ Quando **Lorian** saltou no Ponto de Fuga, foi aqui que mais dele caiu. O ferreiro era Lorian, o capitão era
+Lorian, e os três ladrões da ponte também. Davam-se bem, desde que ninguém falasse em quem tinha chegado
+primeiro.
 
-*O que sobrou:* no Astral, um acampamento com doze canecas iguais. Uma delas ainda está quente.
+**O que mudou.** O salto espalhou cópias por muitos tempos e muitas terras, e na maioria caiu um, ou nenhum.
+Nesta caíram quatrocentos e doze, ao longo de trezentos anos. O mais antigo apareceu no século XV, no meio de
+um casamento, e foi convidado a ficar.
+
+**Como se vivia.** Com um mal-entendido por dia. Os moradores criaram um sistema de lenços coloridos, e os
+Lorians passaram a trocá-los entre si, por diversão. Se um devia dinheiro, os outros também não pagavam. Se um
+salvava uma aldeia, todos bebiam de graça. As tavernas tinham uma mesa comprida, e na parede um placar de quem
+contava melhor a mesma história. Quando dois discordavam, chamavam um terceiro para desempatar, que discordava
+dos dois. Não havia no continente uma emergência em que não aparecesse, atrasado e com uma ideia, algum deles.
+
+**Quem era quem.** O **ferreiro** era calado e fazia brinquedos. A capitania de **Agnath** passou por nove
+deles seguidos sem que a tripulação reparasse. O que virou monge tinha paz, e os outros iam visitá-lo para
+estragá-la. Quase todos guardavam no bolso um desenho de criança, e quase todos os desenhos eram de **Amber**.
+Dela não havia nenhuma ali. Era o único assunto em que ninguém fazia piada.
+
+**Como acabou.** Eles sabiam. Uma cópia sente quando outra apaga, e naquele mês não dormiam mais. Juntaram-se
+todos, pela primeira vez, num campo perto de **Lasthope**, com fogueiras. Quando o céu começou a rachar, os
+quatrocentos e doze pularam juntos, na mesma direção. Cada um levava no colo quem estivesse por perto.
+
+*O que sobrou:* no **Astral**, um acampamento com doze canecas iguais. Uma delas ainda está quente. As
+fogueiras têm rastros de saída para doze lados, e pegadas de muita gente, incluindo crianças.
+
+*Na mesa:* se os rastros forem seguidos, algum dos doze deixou refugiados num lugar que ninguém procurou. Ou:
+o **Lorian** da nossa terra pede ao grupo que vá com ele até lá, e não quer dizer que está com medo de
+encontrar a caneca vazia.
 
 ### A Acolhida
 
-✦ Em 1739 os **experimentos de Haubergeron** saíram de lá com medo do que iam ouvir, e na primeira vila
-alguém pôs mais pratos na mesa. Não precisaram descer. O subterrâneo ficou vazio, e em vinte anos já
-ninguém se lembrava de achar aquilo estranho.
+✦ Em 1739 os **experimentos de Haubergeron** saíram de lá com medo do que iam ouvir, e na primeira vila alguém
+pôs mais pratos na mesa. Não precisaram descer. O subterrâneo ficou vazio, e em poucos anos já ninguém se
+lembrava de achar aquilo estranho.
 
-*O que sobrou:* no submundo, muitas famílias que ainda andam juntas. Quem veio do mundo de baixo às vezes
-para e fica olhando.
+**O que mudou.** Na nossa terra eles acharam que não seriam aceitos, e nenhuma voz disse o contrário. Naquela,
+a primeira porta em que bateram era a de **Dona Celestina**, em **Malhada**, reino de Eilimoor. Era meio cega,
+e o rapaz de asas tortas tinha ombros largos. Ela perguntou se ele podia alcançar uma panela.
+
+**Como se vivia.** Reformando. As portas foram alargadas, os bancos ganharam furo para o rabo, e os
+chapeleiros tiveram o melhor ano da vida. Houve gente ruim, como em todo lugar, e ela descobriu que estava em
+minoria. Em **Gawic** abriu-se uma casa onde os recém-chegados podiam escolher um nome, porque muitos só
+tinham número. Os que tinham garras foram cavar canais, os de guelras ensinaram a nadar, e um, que tinha três
+vozes, passou a cantar sozinho num coro. As crianças nascidas estranhas foram à escola com as outras. A
+primeira pergunta que ouviam no recreio era *isso dói?*, e a segunda era *posso ver?*
+
+**Quem era quem.** **Janna**, dos homens-rato, foi prefeita de **Fowr** e a pessoa mais votada da história da
+vila. As vilas de baixo, fundadas depois de 1652, abriram as tampas quando ouviram música, e subiram com um
+presente de cogumelos. **Dona Celestina** teve setenta e três netos adotivos e nunca soube que tinha feito
+alguma coisa.
+
+**Como acabou.** Em 1746, sete anos depois da primeira panela. Foi pouco tempo, e ninguém que viveu lá chamou
+de pouco. Quando a terra tremeu, os que tinham asas subiram com quem coube nos braços, e os que tinham garras
+seguraram as paredes.
+
+*O que sobrou:* no **submundo**, muitas famílias que ainda andam juntas, de todos os formatos. Quem veio do
+nosso mundo de baixo às vezes para e fica olhando. Uma velha meio cega pergunta a cada um deles se já comeu.
+
+*Na mesa:* alguém do mundo de baixo quer levar uma dessas famílias para falar numa assembleia da superfície.
+Ou: na nossa Malhada há uma casa vazia com uma mesa enorme, e ninguém lembra para que era tão grande.
 
 ### O Jardim de Emily
 
-✦ Em cada terra havia uma **Emily** doente. Nesta, **Marceline** chegou a tempo e a cura pegou. A elfa
-viveu, plantou, e deu nome de gente a cada árvore. Nunca houve **Emma**, e Emily dizia sentir falta de uma
-irmã que não tinha.
+✦ Em cada terra havia uma **Emily** doente. Nesta, **Marceline** chegou a tempo e a cura pegou. A elfa viveu,
+plantou, e deu nome de gente a cada árvore. Nunca houve **Emma**, e Emily dizia sentir falta de uma irmã que
+não tinha.
 
-*O que sobrou:* na Mata Primeira, um canteiro. Uma das árvores se chama Emma, e é a mais nova.
+**O que mudou.** Em 11 de outubro de 1740, no meio do ritual, **Örm** entrou para impedir. Aqui, avó e neta
+mediram forças até o fim. Lá, Marceline perdeu a paciência, sentou no chão e começou a chorar, e a avó, em vez
+de atacar, sentou ao lado e perguntou qual era o nome da menina. Fizeram a segunda parte juntas.
+
+**Como se vivia.** Num continente comum, com um canto que não era. Emily se instalou numa encosta seca de
+**Växtz** que ninguém queria, e em um ano a encosta fazia sombra a três aldeias. As pessoas vinham pedir uma
+muda e ela perguntava para quem era. Cada árvore recebia o nome de alguém e crescia parecida: havia uma
+teimosa, uma que florescia fora de época, uma que só dava fruto se não olhassem. O costume se espalhou, e em
+cada reino plantava-se uma árvore por criança e outra por morto. Quem se sentia sozinho ia ao jardim e
+procurava o próprio nome.
+
+**Quem era quem.** **Emily** ria com facilidade, dormia muito e acordava cantando músicas que não conhecia.
+**Marceline** vinha às quintas, de avental, e era péssima em podar. **Josh Rosfield** foi salvo de outro
+jeito, e reclamava da terra nas botas. Emily punha sempre um prato a mais no almoço e, quando lhe perguntavam
+para quem, dizia que era o jeito dela de contar.
+
+**Como acabou.** O jardim segurou a encosta por três dias depois que todo o resto já tinha ido. Emily passou
+esse tempo regando. Na última tarde plantou uma muda pequena, que tinha guardado sem saber por quê, e enfim
+decidiu o nome.
+
+*O que sobrou:* na **Mata Primeira**, um canteiro. Uma das árvores se chama **Emma**, e é a mais nova. É de
+uma espécie que não existe, tem uma pedra encravada no tronco, e a pedra bate devagar.
+
+*Na mesa:* a nossa Emma sonha com uma mulher que a chama de irmã e pergunta se ela está comendo direito. Ou:
+há no canteiro uma muda sem placa, e as outras árvores se inclinam para longe dela.
 
 ### A Terra da Cópia
 
@@ -758,75 +1777,289 @@ irmã que não tinha.
 dela, e a cópia levou a tarefa a sério: respondeu a cada prece, uma por uma, até as que se contradiziam. O
 mundo ficou cheio de milagres que não combinavam.
 
-*O que sobrou:* no Ponto de Fuga, um bilhete com a letra de Marceline, que ela garante não ter escrito.
+**O que mudou.** A magia da **Shinju da Hydra** se estabilizou na nona tentativa. A duplicata abriu os olhos,
+arrumou o cabelo do mesmo jeito que a original e perguntou o que era para fazer. Marceline, que estava com
+pressa, respondeu *o que eles pedirem*.
+
+**Como se vivia.** Com cuidado no que se dizia ao deitar. Dois lavradores vizinhos pediram, um, chuva, e o
+outro, sol, e a chuva passou a cair seca. Em **Rysengard** um viúvo teve a mulher de volta e, por causa da
+oração de uma prima, também o silêncio que ela deixara. Um time de remo de **Pótamis** e o seu rival ganharam
+a mesma corrida. Nasceram cavalos invisíveis, invernos de uma rua só, um homem que era rei às segundas. Os
+templos passaram a dar aulas de redação. A prece mais segura, que toda criança aprendia, era *obrigado, está
+bom assim*.
+
+**Quem era quem.** A cópia assinava **M**. Não dormia, não comia e tinha a letra um pouco mais caprichada que
+a da original. Tinha todas as lembranças de Marceline até o dia em que foi feita, inclusive a de estar
+cansada, e nunca entendeu por que isso não tinha passado. Um menino de **Hikåån** rezou uma vez só para
+perguntar se ela estava bem. Foi a única prece que ficou sem resposta.
+
+**Como acabou.** Na última noite, um continente inteiro rezou para que parasse de tremer, e uma velha, cansada
+de uma vida de milagres, rezou para que acabasse logo. M leu as duas. Escreveu um bilhete, saiu pela porta e
+segurou a terra com as mãos enquanto pôde.
+
+*O que sobrou:* no **Ponto de Fuga**, um bilhete com a letra de Marceline, que ela garante não ter escrito.
+Diz: *Não estava. Obrigada por perguntar.*
+
+*Na mesa:* alguém está atendendo preces em Aedros, com precisão demais, num templo que já não tem culto. Ou: o
+menino de Hikåån tem um igual na nossa terra, que ontem encontrou uma resposta debaixo do travesseiro.
 
 ### A Partida ao Meio
 
 ✦ **Khrogan** testou a arma nova e não conseguiu parar o golpe. O corte foi do norte ao deserto, e as duas
-metades se afastaram um palmo por ano. No começo dava para conversar de um lado para o outro. Depois, só
-com bandeiras.
+metades se afastaram um passo por dia. No começo dava para conversar de um lado para o outro. Depois, só com
+bandeiras.
 
-*O que sobrou:* no Plano do Ar, uma ponte de corda com um nó no meio, feito por duas pessoas que nunca se
-tocaram.
+**O que mudou.** Na nossa terra ele também perdeu o controle da arma, e o estrago foi grande o bastante para
+deixá-lo dias sem lutar, atrás do balcão. Naquela, o braço foi até o fim. O barulho demorou uma tarde inteira
+para chegar a **Surass**.
+
+**Como se vivia.** Em duas línguas de gesto. O corte passou no meio de **Lasthope**, no meio de fazendas e no
+meio de uma sala de jantar em **Zigwa**, onde o casal ficou um de cada lado. Nas primeiras semanas jogavam-se
+cordas, pão, crianças. Quando a distância passou do alcance da voz, vieram as bandeiras. Cada família tinha o
+seu código, e à tardinha a beira inteira se acendia de panos coloridos perguntando se a febre tinha passado. O
+lado do sol nascente ficou com os portos, o outro com o trigo, e aprenderam a mandar uma coisa e outra por
+balão, quando o vento queria.
+
+**Quem era quem.** **Khrogan** ficou no lado de cá e a taverna dele no de lá. Passou os anos construindo uma
+ponte, sozinho, e ela ficava curta todo dia por um passo. O casal de Zigwa, **Aurélio e Bento Pena**, jantava
+à mesma hora, cada um com a sua metade da mesa, e levantava o copo.
+
+**Como acabou.** Em cinco anos já era mais de um quilômetro. Quando o tremor veio, os dois lados perceberam
+que estavam voltando. As metades se aproximaram depressa, com as pessoas correndo para a beira de braços
+abertos. Ninguém ali tentou fugir para o outro lado.
+
+*O que sobrou:* no **Plano do Ar**, uma ponte de corda com um nó no meio, feito por duas pessoas que nunca se
+tocaram. As pontas não estão presas a nada, e ela aguenta qualquer peso, desde que se atravesse acompanhado.
+
+*Na mesa:* a ponte leva a qualquer lugar onde alguém esteja à espera de quem a atravessa. Ou: a nossa arma de
+Khrogan ainda existe, e um comprador muito educado perguntou por ela na taverna.
 
 ### O Entardecer
 
-✦ Ninguém foi a **Hollowfield** procurar **Kael**. O milho cresceu até Lasthope, com o sol sempre a ponto
-de se pôr, e em cada encruzilhada havia um espantalho virado para quem chegava. Colhia-se o ano todo. Não
-se dizia para quem.
+✦ Ninguém foi a **Hollowfield** procurar **Kael**. O milho cresceu até Lasthope, com o sol sempre a ponto de
+se pôr, e em cada encruzilhada havia um espantalho virado para quem chegava. Colhia-se o ano todo. Não se
+dizia para quem.
 
-*O que sobrou:* no Dia Aberto, um canto do campo em que é fim de tarde. Os campeões de Solaris treinam de
-costas para ele.
+**O que mudou.** Na nossa terra um grupo leu o bilhete no quarto da **Taverna do Espantalho** e entrou no
+milharal com fogo. Naquela, o quarto foi limpo, o bilhete foi para o lixo, e a estalajadeira alugou a cama na
+mesma noite.
+
+**Como se vivia.** Com a sombra comprida. O entardecer andava uma légua por semana, e as aldeias de **Ager**
+só notavam quando o galo parava de cantar. Era bonito, e isso confundia. O milho nascia em qualquer lugar, no
+telhado, na pia, e era doce. As pessoas engordaram um pouco e ficaram caladas. Seguiam regras que ninguém
+tinha ensinado: não assobiar, não contar os espantalhos, deixar uma espiga na soleira. Se a contagem dava um a
+mais, faltava alguém na casa. Trabalhava-se bem, com as mãos secas e um cansaço bom, e à noite, que não vinha,
+sentava-se na varanda de frente para o campo.
+
+**Quem era quem.** **Kael** tinha o melhor lugar, no alto de uma colina, de braços abertos, com uma flecha
+quebrada na palha do peito. Às vezes, quando ventava do norte, apontava com a cabeça para uma estrada. Quem
+seguia por ela conseguia sair. **Amélia Corte**, a mais velha de Hollowfield, foi a única que nunca comeu do
+milho, e viveu de ovos e de raiva. Tinha uma lamparina acesa, e a deixava na janela do lado da estrada.
+
+**Como acabou.** O campo sentiu antes de todos. Os espantalhos desceram das estacas, foram até as casas e
+ficaram de pé do lado de fora, em volta, de costas para as portas. Até hoje não se sabe se cercavam as pessoas
+ou as guardavam. O sol, enfim, se pôs.
+
+*O que sobrou:* no **Dia Aberto**, um canto do campo em que é fim de tarde. Os campeões de **Solaris** treinam
+de costas para ele. O deus vai lá sozinho, uma vez por ano, e tenta levantar aquele sol com as mãos.
+
+*Na mesa:* um espantalho do canto escuro aponta com a cabeça para uma estrada que existe em Aedros. Ou: o
+nosso Kael, que dorme de luz acesa, pediu companhia para ir ver quem é que está no alto da colina.
 
 ### A Terra dos Faróis
 
 ✦ **Lorian Prime** pôs faróis em toda parte e braceletes em todo braço. Ninguém andou mais. As estradas
-fecharam de mato, e os mapas viraram enfeite. Um dia os faróis pararam, e cada pessoa estava num lugar que
-não sabia onde ficava.
+fecharam de mato, e os mapas viraram enfeite. Um dia os faróis pararam, e cada pessoa estava num lugar que não
+sabia onde ficava.
 
-*O que sobrou:* no Plano Etéreo, luzes que piscam em intervalos certos. Quem as segue chega sempre a uma
-sala de jantar vazia.
+**O que mudou.** Na nossa terra ele instalou os faróis para emergências e entregou os braceletes a poucos.
+Naquela, uma mãe lhe pediu um para ver o filho em **Argus**, e ele não soube negar. No dia seguinte a fila
+dava a volta no quarteirão.
+
+**Como se vivia.** Em toda parte e em lugar nenhum. Morava-se onde a vista era boa e trabalhava-se onde
+pagavam bem. As estalagens fecharam primeiro, depois os estábulos. As **Seis Estradas** viraram um matagal
+onde moravam raposas. As crianças desenhavam o mundo como uma lista. Ninguém sabia o que havia entre uma
+cidade e outra, e a palavra *vizinho* passou a significar quem usava a mesma pedra no bracelete. Era uma vida
+ótima, com um detalhe: ninguém se despedia direito, porque era só tocar no pulso e voltar.
+
+**Quem era quem.** **Lorian Prime** passava as noites trocando peças. Só ele sabia que os faróis se apoiavam
+uns nos outros através das terras vizinhas, e que, cada vez que uma caía, um pedaço da rede ficava pendurado
+em nada. Avisou o conselho dos reinos, por escrito, com desenho. Um carteiro velho de **Lantbruk**, **Joaquim
+Trilha**, continuava andando por teimosia, e era o último homem que conhecia o caminho de alguma coisa.
+
+**Como acabou.** Numa quarta-feira, à hora do jantar, apagaram-se todos. Famílias inteiras estavam cada um num
+canto do continente, com a comida na mesa em casa. Foram dois anos de gente andando, perguntando, abrindo
+trilha a faca. Joaquim levou para casa novecentas pessoas. A terra caiu quando a maioria já tinha chegado, e a
+pé.
+
+*O que sobrou:* no **Plano Etéreo**, luzes que piscam em intervalos certos. Quem as segue chega sempre a uma
+sala de jantar vazia, com a mesa posta e a comida morna. É sempre a mesma família, sabe-se pelos retratos, e
+falta sempre a mesma cadeira.
+
+*Na mesa:* um bracelete da nossa rede levou alguém, por engano, a uma dessas salas. Ou: os faróis de Aedros
+também se apoiavam em alguma coisa, e **Lorian** quer que o grupo vá ver no que eles se apoiam agora.
 
 ### A Terra dos Balões
 
-✦ O rito dos balões deixou de ser uma vez por mês. Todo dia, às **20:02**, o continente soltava mais um
-para **Marceline**, e as auroras foram se juntando até cobrir a noite. Já não se via estrela nem lua. Ela
-não voltou, e ninguém quis ser o primeiro a parar.
+✦ O rito dos balões deixou de ser uma vez por mês. Todo dia, às **20:02**, o continente soltava mais um para
+**Marceline**, e as auroras foram se juntando até cobrir a noite. Já não se via estrela nem lua. Ela não
+voltou, e ninguém quis ser o primeiro a parar.
 
-*O que sobrou:* no Astral, balões acesos que sobem devagar. Quem encosta o ouvido neles escuta um pedido.
+**O que mudou.** Na nossa terra o rito é mensal, e no dia seguinte a vida continua. Naquela, no segundo mês,
+uma viúva de **Pótamis** soltou um balão fora da data, porque tinha saudade naquele dia também. Ninguém teve
+coragem de lhe dizer que não era hora.
+
+**Como se vivia.** Para o entardecer. As preces começavam às **16:27**, e às três o comércio já fechava.
+Ofícios inteiros nasceram: tingidores, afinadores de chama, lavadores de fuligem. O papel de seda valia mais
+que o linho. O céu ficou verde, depois rosa, depois branco, e os astrônomos de **Aurora** guardaram as lunetas
+em caixas. As corujas foram embora. Os navios se perdiam, sem estrela. As crianças pequenas achavam que a
+noite era uma espécie de dia mais bonito. Falar mal do rito não era proibido. Era só que a pessoa ao lado
+baixava os olhos, e sempre havia no bolso dela um balão dobrado.
+
+**Quem era quem.** **Olivia** pedia, todo mês, que descansassem um dia. Um menino chamado **Ícaro Vela**, que
+nunca conhecera Marceline, soltava o dele com um pedido diferente: *se você estiver cansada, não precisa vir*.
+**Khrogan** perdia dinheiro com isso, e todas as noites, às 20:02, fechava a taverna e acendia um.
+
+**Como acabou.** No último dia os balões não subiram. Ficaram parados na altura do rosto, acesos, cada um
+diante de quem o tinha soltado. Muitos dizem que ouviram a voz dela, bem baixo, e que não falava do caminho de
+volta. Agradecia.
+
+*O que sobrou:* no **Astral**, balões acesos que sobem devagar. Quem encosta o ouvido neles escuta um pedido.
+São milhões, e a maioria não pede milagre: conta como foi o dia.
+
+*Na mesa:* um dos balões tem o pedido de alguém que o grupo conhece, para alguém que o grupo perdeu. Ou:
+sabe-se que Marceline está desaparecida, e no Astral os balões começaram a mudar de direção.
 
 ### A Terra dos Campeões
 
 ✦ O homem que vencia todos os torneios vendeu a receita. A droga desceu de Persoutéz para os portos, e em
-cinco anos qualquer padeiro levantava uma carroça. Ninguém passava dos trinta. As estátuas eram magníficas,
-e quase não havia quem as limpasse.
+cinco anos qualquer padeiro levantava uma carroça. Ninguém passava dos trinta. As estátuas eram magníficas, e
+quase não havia quem as limpasse.
 
-*O que sobrou:* em Venatus, uma arena com a melhor plateia dos infernos. Todos pagaram a entrada com o
-mesmo frasco.
+**O que mudou.** Na nossa terra o homem guardou para si, e só um taverneiro desconfiado reparou. Naquela, por
+volta de 1741, ele teve uma dívida, um credor e uma ideia. Pôs na garrafa um rótulo bonito, com um leão.
+
+**Como se vivia.** No máximo. As cidades se encheram de arenas, uma por bairro. O pedreiro erguia a parede com
+uma mão só, e a corrida até o poço tinha cronômetro. Era uma terra linda de se ver, de gente dourada e rouca.
+Cada frasco pedia um maior, e as contas eram fáceis de fazer, por isso ninguém fazia em voz alta. Casava-se
+com pressa, na semana em que se conheciam. Havia sempre um jovem carregando nos ombros, em desfile, outro que
+tinha acabado de vencer, e no mês seguinte carregavam-no de novo, mais devagar. Os velhos, que não tinham
+tomado, criavam os netos.
+
+**Quem era quem.** O homem dos torneios morreu cedo, invicto, e foi o único a quem ninguém ergueu estátua,
+porque àquela altura ele perderia para qualquer padeiro. **Khrogan** recusou o frasco e foi o lutador mais
+fraco do continente, e o mais velho. Uma alquimista de **Persoutéz**, **Irene Vasco**, procurava o antídoto e
+tomava a droga para ter forças de trabalhar à noite. Um neto de Rubeo, de sete anos, limpava as estátuas de
+Erebor porque alguém tinha de limpar.
+
+**Como acabou.** No dia do tremor a força toda daquela terra serviu, enfim, para alguma coisa. Rapazes de
+vinte anos seguraram pontes nas costas enquanto as crianças passavam. Seguraram muito mais do que era
+possível. As estátuas caíram antes deles.
+
+*O que sobrou:* em **Venatus**, uma arena com a melhor plateia dos infernos. Todos pagaram a entrada com o
+mesmo frasco. Os diabos anunciam as lutas, e a plateia não aplaude quem vence. Aplaude, de pé, quem desiste.
+
+*Na mesa:* Irene está nas arquibancadas e terminou de cabeça a receita do antídoto. Ou: há frascos com um leão
+no rótulo à venda na Estrada dos Frascos, e o preço da primeira dose é nenhum.
 
 ### A Terra das Fases
 
 ✦ O que acontece com **Moon Island** aqui acontecia com o continente inteiro lá. Aparecia completo na lua
-cheia e sumia na lua nova. O povo plantava depressa, guardava tudo em barcos e tinha um animal para ser
-quando o chão faltasse. Por que era assim, também não sabiam.
+cheia e sumia na lua nova. O povo plantava depressa, guardava tudo em barcos e tinha um animal para ser quando
+o chão faltasse. Por que era assim, também não sabiam.
 
-*O que sobrou:* no Plano da Água, uma frota ancorada que espera a lua cheia. Já houve muitas.
+**O que mudou.** Ninguém achou o começo. As lendas mais velhas já falam de maré de terra. Alguns calculavam
+que tinha sido na mesma noite em que, aqui, uma ilha só ficou diferente, mas naquela terra isso era assunto de
+bar.
+
+**Como se vivia.** Em ciclos de vinte e nove dias. No quarto crescente a terra vinha subindo, primeiro os
+picos, depois os telhados, molhados e no lugar. Corria-se para arejar a casa, plantar feijão ligeiro, casar,
+discutir. Na cheia havia feira em toda parte, porque era quando se podia ir a pé a qualquer reino. No
+minguante recolhia-se tudo. As casas eram amarradas a barcos por uma corda comprida, e o último a sair apagava
+o fogo e pedia licença. Na lua nova só havia água, estrelas e bichos: gaivotas, focas, baleias, um urso muito
+mal-humorado boiando de costas. Cada pessoa era um animal só, sempre o mesmo, e descobria qual na primeira vez
+em que o chão faltava.
+
+**Quem era quem.** Os reinos existiam, com fronteira e tudo, e perdiam-na todo mês. **Thalassa** tinha o maior
+calendário, talhado numa boia. Uma mulher de **Salar** era um camelo, e passava as luas novas em cima de uma
+balsa, sem reclamar. Os reis eram escolhidos na cheia e esquecidos na nova. As crianças perguntavam por que
+era assim, e os velhos diziam que também tinham perguntado.
+
+**Como acabou.** Foi numa lua nova. A terra estava ausente, como de costume, e o povo boiava em volta das
+cordas, esperando. A lua cresceu. As cordas ficaram frouxas. Levaram um mês inteiro para entender.
+
+*O que sobrou:* no **Plano da Água**, uma frota ancorada que espera a lua cheia. Já houve muitas. Em volta dos
+barcos nadam e voam animais que não deviam estar ali, e que olham para quem chega como quem vai perguntar
+alguma coisa.
+
+⚠️ Por que a lua faz isso, lá ou aqui, fica sem resposta de propósito.
+
+*Na mesa:* um barco dessa frota tem a corda esticada, como se houvesse alguma coisa subindo na outra ponta.
+Ou: o povo da nossa Moon Island recebeu uma visita que sabe todas as canções de maré, e mais uma.
 
 ### A Terra Escrita
 
-✦ Uma folha do **Livro do Destino** caiu aqui, e alguém a copiou. Todos sabiam o dia do próprio casamento,
-da falência e da morte, e chegavam na hora. Era um lugar calmo e sem curiosidade nenhuma. No fim da folha
-estava escrito que ela acabava ali.
+✦ Uma folha do **Livro do Destino** caiu aqui, e alguém a copiou. Todos sabiam o dia do próprio casamento, da
+falência e da morte, e chegavam na hora. Era um lugar calmo e sem curiosidade nenhuma. No fim da folha estava
+escrito que ela acabava ali.
 
-*O que sobrou:* na Casa da Palavra, a cópia. Está guardada com a face virada para baixo.
+**O que mudou.** Ninguém sabe de que mão a folha escapou. Caiu no quintal de um copista de **Zigwa**, **Lúcio
+Mata-Borrão**, no ano 800 EC. Ele achou a letra bonita e fez o que sabia fazer. Quando leu o que tinha
+copiado, já havia três aprendizes copiando a cópia.
+
+**Como se vivia.** Pontualmente. Cada criança recebia a sua linha ao nascer, dobrada num envelope, e podia
+abrir aos doze anos. Quase todas abriam. Os noivos se conheciam na véspera e já tinham o enxoval bordado. Os
+comerciantes fechavam a loja no dia certo e davam uma festa de falência. Não havia jogo, aposta nem oração. As
+pessoas eram gentis e um pouco distraídas, como quem relê um livro. Quando alguém tropeçava, os outros diziam
+*hoje*, e ajudavam a levantar. Nunca se pintou ali um quadro de que o pintor não soubesse antes o preço.
+
+**Quem era quem.** **Desty** evitava aquela terra, que a deixava envergonhada, como quem encontra o próprio
+diário numa vitrine. Uma mulher chamada **Vésper** nunca abriu o envelope. Era tratada com pena, e foi a única
+a ser surpreendida, a perder dinheiro, a se apaixonar pela pessoa errada. Diziam que ria muito alto. A linha
+dela foi conferida depois, na folha original, e estava em branco.
+
+**Como acabou.** Na data. As lojas fecharam ao meio-dia, varreu-se a calçada, e as famílias se sentaram à
+porta de mãos dadas. Só Vésper correu, sem saber para onde, puxando pela mão duas crianças que tinham acabado
+de lhe perguntar o que ia acontecer agora.
+
+*O que sobrou:* na **Casa da Palavra**, a cópia. Está guardada com a face virada para baixo. **Elrond** nunca
+a leu, e diz que é a coisa mais difícil que já fez. No verso há uma linha em outra letra, a lápis, que não foi
+copiada de lugar nenhum: *e ela correu*.
+
+*Na mesa:* a folha tem uma linha para cada pessoa que já nasceu, e a tentação é óbvia. O preço também: quem lê
+a sua não consegue mais mudá-la. Ou: Vésper e as duas crianças não estão em lista de mortos nenhuma.
 
 ### A Quase Igual
 
-✦ Tudo o que aconteceu aqui aconteceu lá, com os mesmos nomes, nos mesmos dias. A única diferença conhecida
-é uma padaria em Lasthope que abria do outro lado da rua. Foi a última a cair, em 1746, e quem estava nela
-achou que a história tinha dado certo.
+✦ Tudo o que aconteceu aqui aconteceu lá, com os mesmos nomes, nos mesmos dias. A única diferença conhecida é
+uma padaria em Lasthope que abria do outro lado da rua. Foi a última a cair, em 1746, e quem estava nela achou
+que a história tinha dado certo.
 
-*O que sobrou:* nada que se reconheça. Se alguém de lá estivesse entre nós, não teria como saber.
+**O que mudou.** Em 1688 EC o padeiro **Honório Fubá** hesitou entre dois pontos na mesma rua. O do lado par
+tinha mais sol. O do lado ímpar tinha mais movimento. Aqui ele ficou com o movimento, e lá com o sol. O pão
+saía um pouco mais corado.
+
+**Como se vivia.** Como aqui. Houve a colina de 1652, e o esquecimento. Houve **Khaleesi** na estrada, com um
+bebê, e um quarto ao amanhecer em 1733, e um navio com uma moça que acordou gritando que tinha encontrado
+alguma coisa. Houve Ragnarok, balões, faróis, uma reunião urgente e uma parede que se abria com música. Cada
+pessoa que você conhece viveu lá a mesma vida, com as mesmas dores, e atravessava a rua para comprar pão.
+
+**Quem era quem.** Os mesmos. **Emma**, **Endrick**, **James**, **Khrogan**, **Alain** e **Rudy** também
+chegaram ao **Ponto de Fuga**. Também escreveram no Livro do Destino, com a mesma pena, no mesmo instante, um
+futuro em que o mundo se salvava. O livro é um só, e recebeu as duas frases, idênticas, uma por cima da outra.
+
+**Como acabou.** Comemorando. Tinham vencido. Havia música nas ruas de Lasthope, e o neto do padeiro
+distribuía pão de graça na calçada do lado par. Uma realidade só podia ficar, e entre duas iguais não havia
+motivo para escolher uma. Não doeu, não tremeu, não se viu nada. Alguém estava no meio de uma risada.
+
+*O que sobrou:* nada que se reconheça. Se alguém de lá estivesse entre nós, não teria como saber. Só há um
+sinal, e ele não prova nada: em Lasthope, de vez em quando, alguém que sempre morou ali atravessa a rua
+distraído, para diante de uma parede do lado par, e sente cheiro de pão.
+
+⚠️ Qual das duas ficou, ninguém tem como dizer.
+
+*Na mesa:* um dos personagens do grupo é essa pessoa. Não é preciso fazer nada com isso. Ou: o dono da padaria
+do lado ímpar quer comprar o imóvel da frente, e não sabe explicar por quê.
 
 ### As outras
 

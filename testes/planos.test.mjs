@@ -22,6 +22,7 @@ test('o desenho e a lista de planos falam das mesmas coisas', () => {
     const grupo = nome => A.PLANOS.find(g => g.grupo === nome).planos;
     assert.deepEqual(ordenar(D.infernos.map(i => i[0])), ordenar(grupo('Os nove infernos').map(p => p[0])));
     assert.deepEqual(ordenar(D.moradas.map(m => `deus/${m[0]}`)), ordenar(planos.filter(p => p[3]?.startsWith('deus/') && p[0] !== 'a-casa-do-tear').map(p => p[3])));
+    assert.match(ler('css/planos.css'), /\.p-trama \{[^}]*pointer-events: none/, 'o fio dos Caminhos não pode tapar o que está embaixo');
     // Desty mora fora da roda, e os Caminhos não são um lugar: passam por todos os domínios.
     const perto = ([x, y], raio) => D.caminhos.some(c => c.some(([a, b]) => Math.hypot(a - x, b - y) < raio));
     for (const [n, x, y] of D.moradas) assert.ok(perto([x, y], 130), `nenhum caminho passa por ${n}`);
@@ -34,7 +35,13 @@ test('as terras perdidas são muitas, e cada uma diz o que mudou e o que sobrou'
     const comNome = perdidas.filter(p => p[4] !== 'outra');
     assert.ok(comNome.length >= 52);
     assert.equal(new Set(comNome.map(p => p[4])).size, comNome.length);
-    for (const [id] of comNome) assert.match(A.trecho(texto, id), /^\s*✦[\s\S]+\*O que sobrou:\* \S/, id);
+    const partes = ['**O que mudou.**', '**Como se vivia.**', '**Quem era quem.**', '**Como acabou.**', '*O que sobrou:*', '*Na mesa:*'];
+    for (const [id] of comNome) {
+        const t = A.trecho(texto, id), onde = partes.map(p => t.indexOf(p));
+        assert.match(t, /^\s*✦/, id);
+        assert.ok(onde.every((x, i) => x > (onde[i - 1] ?? 0)), `${id}: falta uma parte ou está fora de ordem`);
+        assert.ok(t.length > 1700, `${id}: descrição curta`);
+    }
 });
 
 test('os mundos não se tocam: entre eles não havia passagem', () => {

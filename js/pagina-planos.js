@@ -71,7 +71,7 @@
         ${nome(762, 1336, 'Lágrimas de Örm', 'menor dir p-perto')}${nome(D.caronte[0] + 14, D.caronte[1] + 56, 'Caronte', 'menor')}
         ${D.moradas.map(([deus, x, y]) => { const p = daMorada.get(deus); return embaixo(x, y + R.morada * (deus === 'orm' ? 1.18 : 1), [p.curto, p.nome]); }).join('')}
         ${D.infernos.map(([id, x, y, rx]) => nome(x + rx + 16, y + 6, planos.get(id).nome, 'esq')).join('')}
-        ${nome(D.fuga[0] + D.fuga[2] + 24, D.fuga[1], 'Ponto de Fuga', 'esq')}${nome(D.casa[0], D.casa[1] + D.casa[2] + 24, 'Desty')}${nome(400, 1790, 'Os Caminhos')}
+        ${nome(D.fuga[0] + D.fuga[2] + 24, D.fuga[1], 'Ponto de Fuga', 'esq')}${nome(D.casa[0], D.casa[1] + D.casa[2] + 24, 'Desty')}${nome(400, 1790, 'Os Caminhos', 'p-abre').replace('<text', '<text data-plano="os-caminhos"')}
         <g class="p-era" data-de="unica">${nome(CX, CY + R.aedros + 32, 'Aedros', 'grande')}</g>
         <g class="p-era" data-de="multiverso">${nome(CX, CY + D.mundos[0][3] + 6, 'Aedros', 'p-perto')}
             ${emMundos.filter(m => m[0] !== 'outra').map(([d, x, y, r]) => nome(x, y + r + 4, deDesenho.get(d).curto, `terra ${r > 20 ? 'p-junto' : r > 15 ? 'p-colado' : 'p-rente'}`)).join('')}</g>
