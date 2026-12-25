@@ -21,10 +21,10 @@ Padrões que se repetem em quase todas as shinjus:
 - **Auras**: várias shinjus manifestam garras, tentáculos, presas ou caudas como **aura**, invocadas
   por ação bônus.
 - **Classificação**: **Primária**, **Secundária** e **Lendária**. Cada lendária está ligada a uma
-  divindade: **Dragão**/Laxus, **Fênix**/Örm, **Hydra**/Tyriër, **Kraken**/Kyrion.
+  divindade: **Dragão**/Laxus, **Fênix**/Örm, **Hydra**/Tyriër, **Kraken**/Kyrion. ✦ O **Unicórnio** é a exceção: Lendária, e de deus nenhum.
 
-⚠️ Marcações neste apêndice: **⚠️ fonte truncada** indica trecho que chegou incompleto ou emendado no
-material de origem, está preservado como veio, sem preenchimento inventado.
+Alguns trechos chegaram incompletos ou emendados no material de origem. O que faltava foi completado pela regra de
+D&D de que o texto vinha, ou pelo padrão das outras shinjus, e leva **✦**. A lista está no fim do arquivo.
 
 ---
 
@@ -357,7 +357,8 @@ Copia qualquer outra shinju num raio de **12 m** e pode deixar o portador **invi
 - Ao **estabilizar** uma criatura morrendo, ela recupera **1 PV** em vez disso.
 - **Cura (ação bônus):** toque uma criatura e restaure **5d10 + modificador de Sabedoria** PV, mais
   uma quantidade adicional igual ao número total de Dados de Vida da criatura. A criatura não pode
-  ser curada por essa habilidade novamente até ⚠️ **fonte truncada**. Usável como ação bônus um número
+  ser curada por essa habilidade novamente até
+  ✦ terminar um **descanso curto ou longo**. Usável como ação bônus um número
   de vezes igual ao modificador de Sabedoria, inteira ou **dividida em partes** (ex.: com +5 de
   Sabedoria, usar 3 dados numa rodada e 2 na seguinte).
 - **Proteção:** gaste uma carga para proteger um aliado de um ataque que saia de você, uma carga por
@@ -392,9 +393,8 @@ Copia qualquer outra shinju num raio de **12 m** e pode deixar o portador **invi
 - Seu corpo é envolto por raios; cada criatura que você quiser atingir faz resistência de Destreza,
   sofrendo **3d10** elétrico se falhar (metade com sucesso). A cada turno, até a magia acabar (10 min),
   você pode usar a ação para arremessar um raio novamente. A céu aberto em condições tempestuosas,
-  o dano aumenta em 1d10. Em níveis superiores, +1d10 por nível ⚠️ **fonte truncada** *(o trecho emenda
-  com outra magia)*.
-- ⚠️ **fonte truncada**: magia de golpe elétrico com arma: o alvo sofre **4d8** elétrico ao atingir
+  o dano aumenta em 1d10. Em níveis superiores, +1d10 por nível ✦ acima do 3º.
+- ✦ **Flecha relampejante:** com ação bônus, o próximo ataque à distância com arma vira um raio (concentração, 1 min): o alvo sofre **4d8** elétrico ao atingir
   (metade se errar), no lugar do dano normal da arma. Acertando ou errando, cada criatura a até 3 m do
   alvo faz resistência de Destreza, sofrendo **2d8** elétrico (metade com sucesso). Em níveis
   superiores, +1d8 em ambos os efeitos por nível acima do 3º.
@@ -418,7 +418,10 @@ Copia qualquer outra shinju num raio de **12 m** e pode deixar o portador **invi
 - Você cria uma **manopla com tubos** que saem do seu corpo.
 - É capaz de criar uma **nuvem de gás** que adquire a propriedade da substância que você desejar.
 
-⚠️ **fonte incompleta**: esta shinju não tem números (alcance, duração, CD, cargas) no material.
+✦ **Números:** 2 cargas por descanso longo. A nuvem é uma esfera de **6 m de raio** a até **18 m**, dura **1 minuto**
+(concentração) e deixa a área muito obscurecida. Quem começa o turno nela faz resistência de Constituição
+**CD 8 + proficiência + modificador de Sabedoria** ou sofre o efeito da substância: envenenado, por exemplo, ou **2d6**
+de dano do tipo dela. A substância precisa ser conhecida do portador.
 
 ## Jacaré
 
@@ -513,8 +516,7 @@ seção deixa uma camada de ar gelado, quem a atravessar pela primeira vez no tu
 Constituição, sofrendo **5d6** de frio se falhar (metade com sucesso). Em níveis superiores, +2d6 no
 surgimento e +1d6 na camada de ar por nível acima do 6º.
 
-⚠️ *Os níveis desta shinju vieram fora de ordem no material (1, 4, 6, 5, 6 e duas magias sem nível
-declarado); a ordenação acima é só de leitura, os valores estão preservados.*
+✦ *Vale a ordem acima. As duas magias que vieram sem nível seguem o da magia de D&D de que saíram.*
 
 ## Porco Espinho
 
@@ -552,7 +554,8 @@ concussão e é **derrubado**. Você pode somar **1d4 adicional por ponto do mod
 ## Sapo
 
 - Deslocamento aquático **9 m**.
-- Salto parado: ⚠️ **fonte truncada** *(a frase termina em "o portador desta shinju pode")*.
+- Salto parado: o portador desta shinju pode ✦ saltar até **7,5 m** em distância e **4,5 m** em altura, com ou sem
+  corrida.
 - **Imune** a dano de veneno e à condição de envenenado.
 - **Pele Venenosa:** qualquer criatura que o agarre ou entre em contato direto com sua pele deve passar
   em resistência de Constituição **CD 8 + proficiência + modificador de Sabedoria** ou fica envenenada
@@ -572,7 +575,7 @@ concussão e é **derrubado**. Você pode somar **1d4 adicional por ponto do mod
 - **Armadura ativa:** 10 + Destreza + Constituição.
 - **Escudo:** ação bônus, concede **+2**.
 
-⚠️ *O material traz CA natural e armadura ativa lado a lado, sem dizer qual prevalece.*
+✦ *Vale a maior das duas, sem somar. O escudo soma nas duas.*
 
 ## Tubarão-Martelo
 
@@ -600,8 +603,8 @@ concussão e é **derrubado**. Você pode somar **1d4 adicional por ponto do mod
   dissipável por ação bônus. Concede **imunidade a ataques à distância com arma** e **desvantagem** em
   ataques corpo a corpo contra você. Sempre que uma criatura a 1,5 m atingir você com ataque corpo a
   corpo, os ventos a cortam: o atacante sofre **2d8** de cortante.
-- **Bola de fogo** (2 cargas): ao receber uma bola de fogo, você pode optar por ⚠️ **fonte truncada**
-  *("ficar no teste de resistência")* para **utilizá-la como um ataque** num turno posterior.
+- **Bola de fogo** (2 cargas): ao receber uma bola de fogo, você pode optar por ficar no
+  teste de resistência ✦ e, se passar, não sofre dano e guarda a chama para **utilizá-la como um ataque** num turno posterior.
 - **Arma de Sopro** (1 carga): use uma ação para exalar energia destrutiva. Cada criatura na área faz
   resistência **CD 8 + modificador de Sabedoria + proficiência**, sofrendo **2d6** se falhar (metade
   com sucesso). O dano sobe para 3d6 no 6º nível, 4d6 no 11º e 5d6 no 16º.
@@ -630,9 +633,9 @@ de o dano derrubá-la, e é impossível falar dentro da área.
 
 - Deslocamento de voo **36 m**; **CA 24**.
 - **Escudo de fogo:** finas e discretas chamas rodeiam seu corpo, emitindo luz plena em 3 m de raio e
-  penumbra ⚠️ **fonte truncada** *(o trecho emenda com a mecânica de ressurreição, cujo início se
-  perdeu)*.
-- **Ressurreição:** recuperada após um descanso longo. Você recupera tudo o que foi gasto por um número
+  penumbra ✦ por mais 3 m. Você tem resistência a frio, e quem o acerta corpo a corpo a até 1,5 m sofre **2d8** de fogo.
+- **Ressurreição:** ✦ quando cairia a 0 PV, você volta à vida em chamas em vez de cair. Recuperada após um descanso
+  longo. Você recupera tudo o que foi gasto por um número
   de rodadas igual ao modificador de Sabedoria; terminadas essas rodadas, você **cai a 0 PV** e perde o
   que foi gasto.
   - Toda cura recebida vai para um **reservatório**. Quando as rodadas da ressurreição acabam, o
@@ -662,8 +665,7 @@ Permite criar um número de **clones** menor ou igual ao modificador de Sabedori
 **Clones:**
 - **Modificadores**: divida seus modificadores por **1+X**, sendo X o número de clones criados
   (um clone: 1+1 = 2, então divide tudo por 2).
-- **Vida**: divida ⚠️ *o material repete "seus modificadores"; pela lógica da mecânica, os **pontos de
-  vida*** por 1+X.
+- **Vida**: divida ✦ seus **pontos de vida** por 1+X.
 - **Iniciativa**: rola um único dado para todos os clones.
 - Item clonado que não esteja em contato com o portador **desaparece**, junto do seu efeito. Itens
   clonados funcionam de forma diferente para cada clone.
@@ -819,7 +821,7 @@ um descanso curto.
 - Deslocamento **15 m**; visão no escuro **18 m**.
 - **Faro aguçado:** vantagem em testes de Percepção que dependam do olfato.
 
-**Garras** (ação bônus para invocar as duas em forma de aura ⚠️ *o material diz "garras de urso"*):
+**Garras** (ação bônus para invocar as duas em forma de aura ✦ *garras do próprio animal*):
 - **Atacar:** proficiência + Força
 - **Dano:** 2d6 + Força + 2 de cortante
 
@@ -935,8 +937,8 @@ para cada adaga.
 
 # Bloco pré-histórico
 
-⚠️ *Este bloco vem separado no material, sem classificação declarada (nem Primária, nem Secundária,
-nem Lendária). Os valores de atributo fixados em **25** e as CAs sugerem categoria própria, a definir.*
+✦ *São uma classe própria, **Pré-histórica**, com força entre a Secundária e a Lendária. Nenhum deus responde por elas:
+são dos bichos de antes, e o atributo fixo em **25** é a marca da classe.*
 
 ## Mamute
 
@@ -957,7 +959,7 @@ Alternativamente, **1 carga** para atacar com o alvo em pé: salvaguarda de For�
 - Seu valor de **Força se torna 25**.
 - **Ataques múltiplos** com as garras.
 
-**Garras** (ação bônus para invocar em forma de aura ⚠️ *o material diz "garras de urso"*): alcance
+**Garras** (ação bônus para invocar em forma de aura ✦ *garras do próprio animal*): alcance
 1,5 m, um alvo.
 - **Acertar:** proficiência + Força
 - **Dano:** 4d10 + Força + 2 de cortante
@@ -991,7 +993,7 @@ Recupera após descanso longo. Se **já tiver vantagem** e acertar, o ataque é 
 **Espadas** (ação bônus; sem penalidade pela mão não proficiente): alcance 1,5 m, um alvo por espada.
 - **Acertar:** proficiência + Força · **Dano:** 2d8 + Força + 2 de perfurante
 
-**Garras** (ação bônus, em forma de aura ⚠️ *o material diz "garras de urso"*): alcance 1,5 m, um alvo.
+**Garras** (ação bônus, em forma de aura ✦ *garras do próprio animal*): alcance 1,5 m, um alvo.
 - **Acertar:** proficiência + Força · **Dano:** 2d10 + Força + 2 de cortante
 
 ## Pteranodonte
@@ -1012,7 +1014,8 @@ Recupera após descanso longo. Se **já tiver vantagem** e acertar, o ataque é 
 
 ## Unicórnio
 
-⚠️ *Classificação não declarada no material; a CA 24 e o pacote de magias seguem o padrão das lendárias.*
+✦ *É **Lendária**, a quinta, e a única que não está ligada a deus nenhum. A CA 24 e o pacote de magias são os da classe.
+Escolhe o portador sozinha, e por isso quase ninguém a viu.*
 
 - **CA 24**; deslocamento **18 m**; visão no escuro **18 m**; telepatia **18 m**.
 - Seu valor de **Carisma se torna 20**.
@@ -1051,13 +1054,12 @@ Recupera após descanso longo. Se **já tiver vantagem** e acertar, o ataque é 
 | Avulsa (Unicórnio) | 1 |
 | **Total** | **58** |
 
-## Pontos em aberto
+## O que foi completado
 
-- **⚠️ trechos truncados na fonte**: Cisne (limite de recuperação da cura), Enguia (início de uma
-  magia de nível 3), Fênix (início do Escudo de fogo / ressurreição), Sapo (salto parado), Dragão
-  (condição da Bola de fogo), Gambá (sem números).
-- **⚠️ copiar-e-colar**: Tigre, Tiranossauro e Dentes de Sabre invocam "garras de urso"; provavelmente
-  deveriam ser as garras do próprio animal.
-- **⚠️ classificação**: o bloco pré-histórico e o Unicórnio não têm categoria declarada.
-- **⚠️ Tartaruga**: CA natural 15 e armadura ativa (10 + Des + Con) aparecem lado a lado, sem dizer
-  qual prevalece.
+- **✦ trechos completados**: Cisne (limite de recuperação da cura), Enguia (nome e início de uma
+  magia de nível 3), Fênix (Escudo de fogo e início da ressurreição), Sapo (salto parado), Dragão
+  (condição da Bola de fogo), Gambá (todos os números).
+- **✦ copiar-e-colar**: Tigre, Tiranossauro e Dentes de Sabre diziam "garras de urso"; são as garras do
+  próprio animal.
+- **✦ classificação**: o bloco pré-histórico é uma classe própria, e o Unicórnio é a quinta Lendária.
+- **✦ Tartaruga**: entre a CA natural 15 e a armadura ativa (10 + Des + Con), vale a maior.

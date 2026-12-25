@@ -44,6 +44,16 @@ test('as terras perdidas são muitas, e cada uma diz o que mudou e o que sobrou'
     }
 });
 
+test('cada plano comum diz como é, o que vale lá e como usar na mesa, e nada ficou em aberto', () => {
+    const doMundo = new Set(perdidas.map(p => p[0]));
+    for (const [id] of planos.filter(p => !doMundo.has(p[0]))) {
+        const t = A.trecho(texto, id);
+        assert.ok(t.length > 1300, `${id}: descrição curta`);
+        for (const parte of ['**Como é', '**Hoje.**', '*Na mesa:*']) assert.ok(t.includes(parte), `${id}: falta ${parte}`);
+    }
+    for (const livro of ['apendice-planos', 'glossario', 'apendice-shinjus', 'livro-04-guerra-esquecida', 'livro-06-era-da-redencao', 'livro-07-saga-das-duplicatas']) assert.ok(!ler(`livros/${livro}.md`).includes('⚠'), `${livro}: ponto em aberto`);
+});
+
 test('os mundos não se tocam: entre eles não havia passagem', () => {
     D.mundos.forEach(([a, x, y, r], i) => D.mundos.slice(i + 1).forEach(([b, x2, y2, r2]) =>
         assert.ok(Math.hypot(x - x2, y - y2) > r + r2, `${a} encosta em ${b}`)));

@@ -5,7 +5,8 @@ está no [mapa dos planos](../planos.html), que mostra as duas eras.
 
 > A regra é do mestre: **havia vários planos materiais, e eles não conversavam entre si; os outros planos
 > eram os mesmos para todos; hoje só existe um plano material.** O que leva **✦** foi escrito para
-> preencher o desenho e pode ser trocado. O que leva **⚠️** está em aberto.
+> preencher o desenho e pode ser trocado. O que estava em aberto foi decidido a pedido dele, e a lista está no
+> [glossário](glossario.md#o-que-estava-em-aberto). Só a lua de Moon Island continua sem resposta, de propósito.
 
 ## A regra
 
@@ -54,8 +55,8 @@ Nada disto muda a regra de D&D. As magias funcionam como no livro; o que muda é
 | **Projeção Astral** | Plano Astral | O corpo fica |
 | **Viagem Planar** | Qualquer plano que exista | ✦ Pede um diapasão afinado para o plano. Os afinados para os mundos perdidos não soam mais |
 | **Portal** | Qualquer plano que exista | O deus dono do lugar pode recusar |
-| Os portais antigos, no fundo de Edimos | ⚠️ Não se sabe | Já estavam lá quando a cratera se chamava Garganta do Diabo |
-| Os **Caminhos** | Qualquer plano, em qualquer tempo | ⚠️ Só se viu acontecer com Desty ou Lorian levando |
+| Os portais antigos, no fundo de Edimos | ✦ Um plano comum cada um | ✦ Obra dos **Primeiros**, a gente de Giliath e Amuriah, de antes dos Viajantes. É a mesma pedra sem argamassa de Osso Branco e do Fundo da Baía |
+| Os **Caminhos** | Qualquer plano, em qualquer tempo | ✦ Só entra quem já esteve fora do tempo, ou quem vai pela mão de alguém que esteve |
 | Morrer | Submundo | Pelas Lágrimas de Örm. A volta é que é difícil |
 
 ### O que não é outro plano
@@ -69,14 +70,33 @@ Nada disto muda a regra de D&D. As magias funcionam como no livro; o que muda é
 
 O mundo dos vivos: o continente, os mares, o céu e o que há embaixo da terra.
 
-**Na Era do Multiverso.** Era uma entre muitas, e não sabia. ✦ Nada a distinguia das outras, a não ser que
-foi nela que a história deu certo.
+**Como é.** Um continente, vinte e seis reinos e um mar em volta. Tem **Lasthope** no meio, onde se cruzam as
+seis estradas, **Montehara** erguida como espinha, o deserto de um lado e o gelo do outro. Embaixo de tudo
+isso há outro mapa quase igual, o do [mundo de baixo](apendice-mundo-de-baixo.md), com cidades, lagos e
+florestas próprias. É o único lugar do cosmos em que as coisas começam. ✦ Nos outros planos tudo já é, sempre
+foi ou acabou. Só aqui se nasce, se muda de ideia e se chega atrasado.
 
-**Hoje.** É a única. ✦ Tudo o que os planos comuns dividiam entre muitos mundos agora cai aqui: toda porta
-do plano feérico, toda prece, todo morto.
+**Quem vive lá.** Todas as raças de D&D, e gente que não cabe em nenhuma: os descendentes dos experimentos de
+**Haubergeron**, o povo do mar, os Viajantes, sempre sozinhos. ✦ É também onde os deuses mais gostam de vir.
+**Solaris** e **Serenity** descem com frequência. **Tyriër** não desce porque nunca subiu direito.
 
-*Gancho:* ✦ alguém em Lasthope mantém há anos o mesmo mapa do céu, e jura que depois de 1746 há mais
-estrelas do que antes.
+**O que vale lá.** ✦ O tempo anda para a frente, os mortos vão embora e uma palavra dada pode ser quebrada. As
+três coisas parecem defeito a quem vem de fora. As fadas pagam caro para ver um pôr do sol que não volta, e
+diabos de passagem ficam horas olhando uma fila de padaria.
+
+**Onde encosta nos outros.** ✦ Nas portas do Feérico, nos portais do fundo de **Edimos**, nas auroras do norte
+e em qualquer lugar onde alguém esteja morrendo. No extremo norte, para lá de **Argus**, a terra simplesmente
+não foi terminada: é onde o mundo encosta no [Nada](#o-nada).
+
+**Na Era do Multiverso.** Era uma entre muitas, e não sabia. ✦ Nada a distinguia das outras, a não ser que foi
+nela que a história deu certo.
+
+**Hoje.** É a única. ✦ Tudo o que os planos comuns dividiam entre muitos mundos agora cai aqui: toda porta do
+plano feérico, toda prece, todo morto.
+
+*Na mesa:* ✦ alguém em Lasthope mantém há anos o mesmo mapa do céu, e jura que depois de 1746 há mais estrelas
+do que antes. Ou: um cartógrafo de Zigwa mediu o continente de novo, com cuidado, e a soma dá um palmo a mais
+do que dava em 1745.
 
 ### Plano Feérico
 
@@ -85,19 +105,54 @@ da rainha das fadas, mãe de **Khaleesi**, cujo nome só um feérico pronuncia. 
 que reergueu Surass, e só a linhagem dela tem acesso a ele. Tem pactos com os reinos mortais desde cerca de
 1400 EC.
 
+**Como é.** ✦ Tem as mesmas montanhas e os mesmos rios de Aedros, exagerados. Um riacho daqui é lá uma
+queda-d'água, uma roseira é um bosque. Cada região vive numa estação só, e muda-se de estação andando. A luz é
+a de um fim de tarde depois da chuva. Tudo escuta: convém agradecer às pontes. O **minério** aflora em lâminas
+claras, como a casca que se forma sobre um machucado, e é isso mesmo que ele é.
+
+**Quem vive lá.** Duas cortes. A de **Titânia** é a das portas abertas, da hospitalidade levada até o exagero.
+A de **Morgana** é a do que se deve, e ninguém ali esquece um favor. ✦ Acima das duas está a **rainha das
+fadas**, a quem as duas respondem. Não é Titânia nem Morgana, e não tem outro título porque nunca precisou. O
+nome dela é inteiro só na garganta de um feérico: na de um mortal ele sai como vento. **Arthur Heith** tentou
+por anos, e ela gostava de ouvir.
+
+**O que vale lá.** Os três pactos: hospitalidade, passagem e silêncio. ✦ Na prática, quem entra por convite
+não pode ser ferido até a terceira refeição; quem come sem agradecer fica devendo; e quem promete em voz alta
+já cumpriu ou já perdeu. O tempo não combina com o daqui. Uma noite de festa pode custar uma tarde ou um
+inverno, e as fadas avisam, se alguém perguntar.
+
 **Na Era do Multiverso.** ✦ Um só para todos os mundos. As fadas eram as únicas que sabiam, porque recebiam
 visitas da mesma pessoa duas vezes, com vidas diferentes. Não contavam: estava no pacto, na parte do silêncio.
 
 **Hoje.** ✦ Todas as portas dão em Aedros. Há hóspedes que entraram por um mundo que não existe mais e não têm
 para onde voltar. Pelas leis da hospitalidade, a corte não pode expulsá-los.
 
-*Gancho:* ✦ um desses hóspedes tem o rosto de alguém que o grupo conhece, e pede que o levem para casa.
+✦ Entre eles estão a embaixada de uma [Surass que nunca teve guerra](#a-surass-sem-guerra), a vila de [Até
+Logo](#a-terra-sem-veu), que há trezentos anos está de saída, e o cartógrafo de [Rosalith](#a-rosalith-de-pe).
+Há uma [lareira](#o-inverno-inteiro) que não se apaga, uma [mesa posta para duzentos](#a-casa-inteira), uma
+[coroa num galho](#o-reinado-achado) e uma [cratera](#a-febre-do-minerio) perto da qual se fala baixo.
+
+*Na mesa:* ✦ um desses hóspedes tem o rosto de alguém que o grupo conhece, e pede que o levem para casa. Ou:
+Morgana cobra um favor feito a um bisavô do grupo, e o recibo está em ordem.
 
 ### Plano das Sombras
 
-✦ O espelho apagado do mundo. As mesmas serras e as mesmas ruas, sem cor, sem gente e com as janelas
-fechadas. Não é a morte: é o lugar por onde a morte passa. Sombras, espectros e quem se perdeu no caminho
-do rio ficam por aqui.
+✦ O espelho apagado do mundo. As mesmas serras e as mesmas ruas, sem cor, sem gente e com as janelas fechadas.
+Não é a morte: é o lugar por onde a morte passa. Sombras, espectros e quem se perdeu no caminho do rio ficam
+por aqui.
+
+**Como é.** ✦ É Aedros à noite, sem lua, vista por uma vidraça suja. Não faz frio, mas a pele acha que faz. As
+cores voltam por um instante quando se acende um fogo, e depois cansam. Os sons chegam atrasados: ouve-se o
+próprio passo depois de já ter parado. As portas estão fechadas por educação, não por tranca. Atrás de cada
+uma há a sombra do cômodo, com a sombra dos móveis no lugar exato.
+
+**Quem vive lá.** ✦ Sombras que perderam o dono, espectros e os **desviados**, mortos que desceram do barco no
+lugar errado e procuram a margem. Não são maus. São insistentes. Há também quem venha por ofício: ladrões da
+antiga **Liga das Sombras** treinavam aqui, e o nome vem disso.
+
+**O que vale lá.** ✦ Ninguém deve entrar sem ter quem o chame de volta. A sombra de quem visita se solta aos
+poucos, primeiro nas pontas, e convém contar os dedos dela a cada hora. Dizer o próprio nome em voz alta
+segura tudo por um tempo. Uma vela de **Örm** acesa do lado de cá aparece lá como um farol.
 
 **Na Era do Multiverso.** ✦ Era a sombra de todos os mundos sobrepostos, e por isso ninguém reconhecia direito
 as ruas.
@@ -105,12 +160,35 @@ as ruas.
 **Hoje.** ✦ Ficou nítido, porque só há um mundo para refletir. Só que sobraram prédios que não correspondem a
 nada.
 
-*Gancho:* ✦ no lugar da Surass de sombra há uma torre a mais, com uma luz acesa.
+✦ Os prédios a mais têm moradores. Os servos da [Coroa de Edward](#a-coroa-de-edward) ainda varrem a calçada
+de uma casa que nunca houve, e pelas ruas de Lasthope de sombra anda uma [multidão de dois
+rostos](#a-terra-das-duas-caras). Uma noite por ano a sombra de Montehara some, e no lugar fica uma planície.
+
+*Na mesa:* ✦ no lugar da Surass de sombra há uma torre a mais, com uma luz acesa. Ou: a sombra de um dos
+personagens voltou de lá sabendo uma coisa que ele não sabe.
 
 ### Plano Etéreo
 
 ✦ A névoa que encosta em tudo. Quem entra nela vê o mundo ao lado, desbotado, e atravessa parede. É onde os
 fantasmas ficam presos: perto demais dos vivos para ir embora.
+
+**Como é.** ✦ Branco, sem peso e sem direção. Anda-se querendo ir, devagar, como dentro d'água. O mundo dos
+vivos aparece ao lado, em cinza, com o som de quem fala no cômodo vizinho. Paredes são véus. Só o que foi
+muito amado ou muito temido tem cor: um brinquedo, uma aliança, uma forca. Quanto mais longe se vai da borda,
+menos se vê, até restar só a névoa e a impressão de que ela respira.
+
+**Quem vive lá.** Os **fantasmas**. ✦ Ficam porque alguma coisa os segura: uma frase não dita, um corpo sem
+enterro, uma porta que juraram vigiar. Não veem uns aos outros, e cada um acredita que é o único. É a parte
+mais triste do plano e a mais fácil de consertar, porque basta um vivo apresentar dois deles.
+
+**O que vale lá.** ✦ Nada feito na névoa toca o mundo, a não ser que alguém do outro lado esteja prestando
+muita atenção. Por isso crianças, velhos e cachorros percebem mais. Fogo não aquece, ferro não corta, e música
+atravessa inteira.
+
+✦ As batidas da **Galeria Selada**, em **Rysengard**, vêm daqui. São os mineiros do turno que ficou do lado de
+dentro quando a galeria foi fechada às pressas, há oito gerações. O registro sumiu porque quem mandou fechar
+teve vergonha. Eles seguem o rito: batem no ritmo do martelo e esperam que digam o nome deles. Com a névoa
+mais larga, ouve-se melhor.
 
 **Na Era do Multiverso.** ✦ Era o que separava uma Aedros da outra. Dava para entrar na névoa, mas quem andava
 nela sempre saía no mundo de onde tinha vindo.
@@ -118,7 +196,12 @@ nela sempre saía no mundo de onde tinha vindo.
 **Hoje.** ✦ A névoa é larga demais para um mundo só. No fundo dela veem-se contornos de cidades que caíram.
 Não se chega a elas: são só o molde.
 
-*Gancho:* ✦ um dos contornos começou a ficar mais nítido.
+✦ Do fundo vêm coisas de lá: uma [canção](#a-desfiada) sem o quarto verso, uma [chuva de
+cinza](#a-terra-de-cinzas) que cai sempre no mesmo dia, um [uivo](#a-terra-da-lua-cheia) e [luzes que
+piscam](#a-terra-dos-farois) em intervalos certos.
+
+*Na mesa:* ✦ um dos contornos começou a ficar mais nítido. Ou: a lista dos nomes da Galeria Selada existe, e
+está com uma família que prefere pagar para que não seja lida.
 
 ## O anel dos elementos
 
@@ -129,32 +212,103 @@ mundos e alimentava todos; com um só para alimentar, corre mais forte.
 
 ### Plano da Água
 
-✦ Um mar sem fundo e sem superfície, de onde **Kyrion** tirou os oceanos. Tem corrente, tem luz e tem
-cidades que nunca viram chão. O **povo do mar** diz que veio daqui, e ninguém consegue provar que não.
+✦ Um mar sem fundo e sem superfície, de onde **Kyrion** tirou os oceanos. Tem corrente, tem luz e tem cidades
+que nunca viram chão. O **povo do mar** diz que veio daqui, e ninguém consegue provar que não.
 
-*Gancho:* ✦ um poço de Edimos passou a dar água salgada, com maré.
+**Como é.** ✦ Não há fundo, superfície nem lado. A luz vem de toda parte, em verde, e muda de cor com a
+temperatura. As correntes são estradas, têm nome e hora. Entre elas ficam bolsões parados onde a água é tão
+antiga que guarda formas: quem passa por um deles sente um rosto, uma escada, um barco que já não existe. O
+silêncio é cheio, feito de estalos e cantos muito longe.
+
+**Quem vive lá.** ✦ Elementais, baleias que nunca subiram para respirar, e cidades de coral cultivado onde se
+vive em três alturas. O **povo do mar** tem ali parentes que se consideram a família principal. Os **grungs**
+também vêm de lá. Passam sem querer, um por vez, pelos poços fundos, e por isso aparecem avulsos em qualquer
+reino e não têm aldeia em nenhum.
+
+**O que vale lá.** ✦ Quem não respira água precisa de magia ou de um favor. Quem respira precisa de permissão,
+porque cada corrente é de alguém. O sal é a escrita do lugar: uma mensagem dissolvida em água do mar só se lê
+com água do mar. Era sal assim que havia no saquinho que **Murcus** deu ao grupo de **Norki**.
+
+**Hoje.** ✦ O plano devolve o que não é seu. Os [navios da Afogada](#a-afogada) boiam inteiros, sem ninguém e
+com brinquedos no convés, e uma [frota ancorada](#a-terra-das-fases) espera uma lua que ali não existe.
+
+*Na mesa:* ✦ um poço de Edimos passou a dar água salgada, com maré. Ou: um grung de Waddis quer voltar para
+casa e não lembra em qual poço caiu.
 
 ### Plano da Terra
 
 ✦ Rocha em todas as direções, com cavernas no lugar de céu. **Tyriër** ergueu Montehara com o que trouxe
 daqui. Os veios se movem, devagar, e quem dorme encostado na parede acorda do outro lado dela.
 
-*Gancho:* ✦ um mestre de galeria de Montehara abriu um túnel que não estava ali ontem.
+**Como é.** ✦ Escuro, morno e devagar. As cavernas são grandes o bastante para ter tempo próprio, com nuvens
+de poeira e chuva de areia. Há florestas de cristal, rios de cascalho que correm um dedo por dia e paredes tão
+polidas que devolvem o rosto. De vez em quando tudo estala, de ponta a ponta, e o que era teto vira chão. Quem
+mora ali não chama isso de desastre. Chama de virada, e aproveita para arrumar a casa.
+
+**Quem vive lá.** ✦ Elementais que levam um mês para dizer bom-dia, vermes que comem ferro e povos cegos que
+leem o relevo com os pés. Alguns anões de **Doherimm** afirmam ter avós aqui. O **Cristal Vermelho** tem
+raízes que descem até este plano, e nas noites de lua nova elas pulsam.
+
+**O que vale lá.** ✦ Tudo o que é enterrado em Aedros com intenção pesa um pouco aqui. Tesouro, morto,
+segredo: há uma galeria para cada coisa. Tirar uma pedra exige deixar outra. Mineiro nenhum explica por quê,
+mas todos os veios que se esgotaram cedo foram abertos por quem não deixou.
+
+**Hoje.** ✦ Ficou uma [ponte de Edimos](#a-garganta-aberta) comprida demais, com lampiões acesos, que não
+encosta em lado nenhum. Quem para no meio ouve pedras chegando ao fundo com séculos de atraso.
+
+*Na mesa:* ✦ um mestre de galeria de Montehara abriu um túnel que não estava ali ontem. Ou: a pedra que
+deixaram no lugar do último veio está pedindo para ser trocada, e já sabe pelo quê.
 
 ### Plano do Fogo
 
 ✦ Um dia que não acaba, sobre um chão que queima. É daqui a primeira brasa da forja de **Bessemer** e o fogo
 da transformação, de **Örm**. As **Lágrimas de Örm** o atravessam: é a única água que ele não seca.
 
-*Gancho:* ✦ a chama de uma fornalha de Doherimm, acesa há mil e quatrocentos anos, começou a responder
-quando falam com ela.
+**Como é.** ✦ O céu é cor de forja e o horizonte treme. O chão é brasa coberta por uma casca escura que
+aguenta o peso de quem não para. Há montanhas de vidro, mares de metal derretido com maré e ondas, e jardins
+de chama em que cada cor tem um cheiro. O som é um sopro constante, como o de um fole do tamanho do mundo. Não
+há sombra, porque tudo é aceso.
+
+**Quem vive lá.** ✦ Salamandras, elementais e cortesãos de cidades de latão que vendem calor a quem precisa e
+cobram em lembranças frias. As fênix nascem aqui e fingem que não. **Bessemer** vem buscar brasa pessoalmente
+e paga sempre.
+
+**O que vale lá.** ✦ O fogo daqui não destrói: decide. O que entra sai como aquilo que é de verdade. Uma
+espada ruim vira um prego bom. Uma mentira queima antes do papel em que foi escrita. Por isso existe o
+costume, entre ferreiros velhos, de jogar no forno uma carta antes de mandá-la.
+
+✦ As **Lágrimas de Örm** cruzam o plano por um leito de pedra negra. Nas margens dá para respirar, e é ali que
+se encontram os poucos viajantes que chegaram vivos.
+
+**Hoje.** ✦ Uma [chama de forja](#a-terra-da-bigorna) continua no horário de um mundo que acabou: acende às
+seis, baixa para o almoço e dorme às dez. Os elementais começaram a imitá-la.
+
+*Na mesa:* ✦ a chama de uma fornalha de Doherimm, acesa há mil e quatrocentos anos, começou a responder quando
+falam com ela. Ou: alguém comprou calor na cidade de latão e agora não lembra do inverno em que a mãe morreu.
 
 ### Plano do Ar
 
 ✦ Céu para cima e para baixo. **Laxus** soprou daqui os ventos. Há ilhas soltas, tempestades com nome e
 criaturas que nunca pousaram. O último suspiro de quem morre volta para cá, porque o ar é empréstimo.
 
-*Gancho:* ✦ os bisões voadores migraram este ano para um ponto do céu onde não há nada.
+**Como é.** ✦ Não há onde cair, e leva-se um dia para acreditar nisso. As ilhas são de pedra leve, presas umas
+às outras por cordas, por raízes ou por teimosia. As tempestades têm nome, rota e reputação, e as velhas são
+recebidas com respeito. De manhã, se é que é manhã, passam rebanhos de nuvens tocados por alguém que não se
+vê. Um grito dado ali dá a volta e chega às costas de quem gritou.
+
+**Quem vive lá.** ✦ Aves que dormem voando, bisões voadores de passagem, elementais distraídos e uma gente
+alta e magra que nunca pisou em nada e tem pena de quem pisa. Colecionam objetos pesados e os expõem em redes,
+como raridade.
+
+**O que vale lá.** ✦ O ar é empréstimo. Cada criatura de Aedros respira uma medida que saiu daqui, e o último
+suspiro devolve a conta. Os suspiros chegam mornos e com som: um nome, uma risada, às vezes só alívio. Há uma
+encosta onde o vento os junta. Quem sabe escutar encontra o de alguém, mas só uma vez, porque ouvir solta.
+
+**Hoje.** ✦ Entre duas ilhas balança uma [ponte com um nó no meio](#a-partida-ao-meio), sem pontas presas.
+Aguenta qualquer peso, desde que se atravesse acompanhado.
+
+*Na mesa:* ✦ os bisões voadores migraram este ano para um ponto do céu onde não há nada. Ou: o suspiro de
+alguém que todos dão por morto nunca chegou.
 
 ## O caminho dos mortos
 
@@ -163,22 +317,63 @@ criaturas que nunca pousaram. O último suspiro de quem morre volta para cá, po
 O rio que leva todas as almas ao submundo. A água é calma e não se vê o fundo. Um barqueiro de manto negro
 conduz o barco, sem falar. **Dalila** desceu por ele antes de se tornar **Desty**.
 
+**Como é.** ✦ Largo, liso e sem reflexo. Não há vento, e mesmo assim o barco anda. A margem do lado de cá muda
+para cada um: um cais de infância, uma rua, um quarto de hospital. A do outro lado é sempre a mesma, escura,
+com um fogo baixo. O rio passa pela borda de quase todos os planos, e onde ele passa as coisas ficam mais
+quietas. Dizem que a água é salgada, e é. O nome não é figura.
+
+**Quem o conduz.** ✦ O barqueiro é **Caronte**. O manto é negro, as mãos são de quem trabalha, e ele não fala
+com ninguém. Não por crueldade: já fizeram a ele todas as perguntas que existem, e a resposta era sempre a
+mesma travessia. Quem canta percebe que ele rema no ritmo. É a única conversa que aceita.
+
+**O que vale lá.** ✦ Uma pessoa por vida, e uma direção só. Não se paga em moeda. Paga-se contando, durante a
+viagem, uma coisa que nunca se contou, mesmo que ele não responda. Quem não quer contar viaja do mesmo jeito,
+só que parece mais longo. Pular do barco é possível, e tem consequência: ver o [Plano de
+Caronte](#plano-de-caronte).
+
 **Na Era do Multiverso.** ✦ Um rio com uma nascente em cada mundo. Os mortos de todos eles viajavam no mesmo
 barco, sem saber.
 
 **Hoje.** ✦ Uma nascente só. O barco vai mais vazio, e o barqueiro continua parando nos cais onde ninguém
 embarca.
 
+✦ O dia em que caiu [o Pomar](#o-pomar), a terra em que ninguém morria, foi uma viagem só, a mais cheia de
+todas. A margem daquele trecho ainda tem caroços de maçã.
+
+*Na mesa:* ✦ alguém está no cais há semanas e o barco não para, porque a pessoa ainda não morreu. Ou: Caronte
+entregou um remo a um dos personagens, sem explicar.
+
 ### Plano de Caronte
 
 Um lugar do outro lado da morte, à margem do rio. Chega-se por um acampamento com uma fogueira. Uma parede
-lisa só se abre com **música**; atrás dela, um altar, as celas e uma pista: **"Siga a maré"**
-([Livro VII, cap. 13](livro-07-saga-das-duplicatas.md)).
+lisa só se abre com **música**; atrás dela, um altar, as celas e uma pista: **"Siga a maré"** ([Livro VII,
+cap. 13](livro-07-saga-das-duplicatas.md)).
 
-**Na Era do Multiverso.** Já existia, e não pertencia a mundo nenhum.
+**Como é.** ✦ É a casa do **barqueiro**, o lugar onde ele encosta o barco quando não há travessia. A fogueira
+do acampamento é dele e nunca está quente demais. A parede só cede à música porque foi feita assim: um homem
+que não conversa quis uma campainha. Lá dentro, a sala é alta e úmida, com marcas de maré nas paredes, umas
+acima das outras, como altura de criança em batente de porta. Do teto pendem remos quebrados, um para cada
+século.
 
-**Hoje.** ✦ Continua aberto, e as celas continuam ocupadas. ⚠️ Por quem, o material nunca disse. ⚠️ Também não
-se disse se Caronte é o barqueiro do rio.
+**Quem está nas celas.** ✦ **Os que pularam do barco.** Gente que, no meio da travessia, quis voltar a nado.
+Não chegaram a Örm nem voltaram à vida, e soltos virariam espectros. Caronte os recolhe com a rede e os guarda
+até que aceitem terminar a viagem. As celas não têm tranca por dentro nem por fora. Quem está ali sabe disso,
+e fica, porque sair é escolher um lado.
+
+**O que vale lá.** ✦ *Siga a maré* é a instrução da casa. Quando o rio sobe, a água leva o altar de cela em
+cela. O altar é uma mesa de despedida: põe-se nele o que se deixou por fazer, e quem está preso olha. Se
+reconhecer, levanta e embarca. Se não, a maré baixa e tenta-se de novo. Levar o altar a todas as celas é o que
+Caronte faz todas as noites, e foi o que o grupo fez por ele uma vez.
+
+**Na Era do Multiverso.** Já existia, e não pertencia a mundo nenhum. ✦ As celas eram muitas, e às vezes a
+mesma pessoa ocupava duas, uma ao lado da outra, sem se cumprimentar.
+
+**Hoje.** ✦ Continua aberto, e as celas continuam ocupadas. Quem embarca abre lugar para outro que pulou. Há
+uma novidade: uma [parede que não se abre com música](#a-silenciosa), e que veio de uma terra onde não havia
+som.
+
+*Na mesa:* ✦ alguém numa das celas pulou do barco porque ouviu ser chamado, e quem chamou está vivo. Ou:
+Caronte sumiu por uma noite, e o rio não anda sem ele.
 
 ## O Astral e as moradas
 
@@ -188,12 +383,29 @@ se disse se Caronte é o barqueiro do rio.
 veem daqui são ideias que alguém ainda não teve. As moradas dos deuses flutuam no Astral, cada uma no seu
 canto, em volta do mundo.
 
-**Na Era do Multiverso.** ✦ Era o ponto mais perto de onde se via que os mundos eram muitos. Quem
-olhava para dentro da roda via vários no meio.
+**Como é.** ✦ Prata em cima, prata embaixo e uma luz sem origem. A distância não é de léguas, é de interesse:
+chega-se depressa ao que importa e nunca ao que tanto faz. Passam por ali restos do que foi pensado com força,
+como uma escadaria, meia cidade, o cavalo de um poema. As ideias que alguém ainda não teve brilham ao longe.
+Quem encosta numa delas acorda no meio da noite, em Aedros, procurando papel.
+
+**Quem vive lá.** ✦ Quase ninguém mora, muita gente passa. São magos em projeção, com o fio prateado preso às
+costas, mensageiros de **Elrond**, sonhadores perdidos e os **deuses**, quando vão uns às casas dos outros. O
+próprio tempo passa por ali distraído, e por isso não se envelhece nem se tem fome.
+
+**O que vale lá.** ✦ Quem pensa claro é forte, e quem hesita afunda. O fio não se corta com lâmina comum, mas
+pode ser esquecido, e é assim que a maioria se perde. Não se deve pensar com raiva em ninguém: a pessoa sente.
+
+**Na Era do Multiverso.** ✦ Era o ponto mais perto de onde se via que os mundos eram muitos. Quem olhava para
+dentro da roda via vários no meio.
 
 **Hoje.** ✦ Quem olha para dentro vê um só, e em volta dele as marcas redondas dos outros.
 
-*Gancho:* ✦ uma viajante astral copiou o desenho das marcas, e uma delas não está vazia.
+✦ Perto das marcas há sinais de gente. Uma [encruzilhada com seis bancos](#a-terra-sem-lasthope) onde qualquer
+língua se entende, um [acampamento com doze canecas](#a-terra-dos-lorians), uma delas quente, e milhões de
+[balões acesos](#a-terra-dos-baloes) contando como foi o dia.
+
+*Na mesa:* ✦ uma viajante astral copiou o desenho das marcas, e uma delas não está vazia. Ou: um mago voltou
+da projeção para o corpo errado, e os dois donos querem resolver com calma.
 
 ### As moradas dos deuses
 
@@ -214,119 +426,598 @@ não escolhe. Mantém a porta.
 ✦ Morada de **Lecas**. Um lago tão parado que não se sabe qual metade é o reflexo. Quem mente ali vê a própria
 imagem ficar calada. Foi onde se selou o Acordo da Balança.
 
+**Como é.** ✦ Um horizonte de água e céu, sem margem. A casa não tem paredes: é uma laje branca à flor do
+lago, com uma cadeira, e diante dela dois pratos do tamanho de pátios, suspensos por correntes que sobem até
+onde não se vê. Um passo faz ondas, e as ondas voltam para perguntar se foi preciso. **Lecas** usa a venda
+para trabalhar e a tira para ouvir.
+
+**Quem vive lá.** ✦ Juízes que foram honestos contra o próprio interesse, e uns poucos réus que se levantaram
+para dizer que a pena era justa. Servem de testemunhas. Ninguém ali é advogado, porque ninguém fala por outro.
+
+**O que vale lá.** ✦ Tudo tem peso, inclusive o que não foi feito. Uma ajuda negada pesa. Uma raiva engolida
+também, e do lado bom. Quem quiser saber se acertou pode subir num dos pratos, e a deusa põe no outro o que a
+escolha custou aos demais. Nenhum deus entra no domínio de outro sem passar por aqui antes, desde o **Acordo
+da Balança**, cuja marca ainda está na laje: doze mãos em círculo e um lugar vazio. O vazio é de **Desty**,
+que não quis assinar uma coisa que já sabia.
+
+**Hoje.** ✦ Lecas lê, todos os dias, um trecho da [ata sem fim](#a-terra-sem-coroa) de um mundo que votava
+tudo. A sessão continua aberta, e quem entrar com uma sineta tem três minutos.
+
+*Na mesa:* ✦ os pratos estão parados fora do nível, e nenhum deus admite ter mexido. Ou: um tirano morto pede
+revisão, e os números dele fecham.
+
 ### A Casa da Palavra
 
 ✦ Morada de **Elrond**, o que já foi **Verus**. Um arquivo aberto ao vento, com todo contrato já jurado. Os
 que foram assinados nos mundos perdidos continuam nas estantes, e continuam valendo.
 
-*Gancho:* ✦ alguém de Aedros herdou uma dívida feita por outra versão de si.
+**Como é.** ✦ Estantes sem casa em volta, numa colina onde sempre venta. As folhas batem como asas e nenhuma
+voa. Há contratos em pergaminho, em couro, em casca, em nó de corda e em cicatriz, este último com a pessoa
+junto, tomando chá. O vento sabe ler: quem fecha os olhos ouve, bem baixo, tudo o que já foi prometido.
+
+**Quem vive lá.** ✦ Mensageiros que morreram a caminho e chegaram mesmo assim. Entregam aqui o que levavam, e
+depois ficam, porque se acostumaram a correr. **Elrond** recebe cada um na porta. Atende também pelo nome
+antigo, **Verus**, quando quem chama é antigo.
+
+**O que vale lá.** ✦ Uma palavra dada não envelhece. Pode-se consultar qualquer contrato de que se seja parte,
+mas a leitura é em voz alta, e o outro lado ouve onde estiver. Quem rasga um papel aqui vê a própria
+assinatura sumir de todos os outros. Mentir não é proibido: só não sai som.
+
+**Hoje.** ✦ Os contratos dos mundos perdidos enchem uma ala inteira. Há [quarenta e um mil sem
+data](#a-terra-sem-montanha), que não se conseguem dar por vencidos, um [mapa assinado por trinta
+vales](#a-terra-sem-ruptura) e, com a face virada para baixo, a [cópia de uma folha do Livro do
+Destino](#a-terra-escrita). Elrond nunca a leu.
+
+*Na mesa:* ✦ alguém de Aedros herdou uma dívida feita por outra versão de si. Ou: falta na estante o pacto de
+1400 com as cortes feéricas, e enquanto faltar ele não vale.
 
 ### O Alto
 
 ✦ Morada de **Laxus**. Um cume que atravessa a própria tempestade. Não tem parede nem teto, e o trovão é a
 única conversa. Os suspiros devolvidos chegam aqui.
 
+**Como é.** ✦ Rocha nua, gelo e um céu de três andares. Embaixo ficam as nuvens, no meio a tempestade, e em
+cima um azul tão limpo que dói. Do cume vê-se todo o tempo que faz no mundo, chuva por chuva. Não há caminho
+de subida. Chega-se por ter sido carregado pelo vento ou por não ter desistido. Um raio caído ali não some:
+fica de pé, frio, como uma árvore.
+
+**Quem vive lá.** ✦ Águias, dragões velhos e pilotos que levaram o barco até o porto antes de morrer. Também
+os moinhos: todo moinho de vento que parou em Aedros gira ali, por gentileza. **Laxus** não tem trono e quase
+não aparece. Percebe-se que ele chegou porque todos param de falar.
+
+**O que vale lá.** ✦ Só se diz o que se diria gritando. Conversa miúda o vento leva, e não por grosseria, ele
+só não a escuta. Quem tiver uma pergunta deve fazê-la ao céu e esperar: a resposta é uma direção. Os últimos
+suspiros, depois de passar pelo [Plano do Ar](#plano-do-ar), são soltos daqui, e viram a primeira respiração
+de alguém.
+
+**Hoje.** ✦ Há no cume um [trono de gelo com dois assentos](#a-terra-das-rainhas), da altura de uma torre, e
+ao pé dele uma cadeirinha de madeira. Laxus manda tirar a neve.
+
+*Na mesa:* ✦ um raio em pé rachou, e dentro há alguém dormindo. Ou: faz nove dias que nenhuma criança nasce em
+Thalassa, e o vento no Alto parou.
+
 ### O Dia Aberto
 
 ✦ Morada de **Solaris**. Um campo dourado em que o sol está sempre a pino e ninguém faz sombra. Os seus
 campeões treinam ali, e ninguém consegue se esconder de ninguém.
+
+**Como é.** ✦ Trigo até onde a vista chega, sem cerca, com estradas retas de terra batida. O calor é bom, de
+janeiro cedo. As construções não têm porta nem canto: são pátios, colunas, arquibancadas baixas. O sol não
+anda. Quem se cansa dele descansa de olhos abertos, e acorda mais descansado do que se tivesse dormido.
+
+**Quem vive lá.** ✦ Lavradores e guerreiros, lado a lado, porque para **Solaris** os dois fazem a mesma coisa:
+levantam cedo e enfrentam o dia. Os leões andam soltos e dormem no meio da estrada. Os campeões que empunharam
+a **Chastiefol** têm, cada um, uma marca de mão no cabo de uma lança de pedra. As mais novas são as de
+**Helinoor** e **Endrick**, que ainda estão vivos.
+
+**O que vale lá.** ✦ Tudo se faz à vista. Um desafio tem de ser dito na cara, e quem perde almoça com quem
+ganhou. A falta de sombra incomoda mais do que parece: as pessoas descobrem quanto contavam com ela. Quem
+chega com um segredo ruim sua frio, e o costume da casa é oferecer água e esperar que fale.
+
+**Hoje.** ✦ Num canto do campo é [fim de tarde](#o-entardecer). O milho ali é alto e há um espantalho de
+costas. Solaris vai sozinho, uma vez por ano, e tenta levantar aquele sol com as mãos.
+
+*Na mesa:* ✦ apareceu no campo uma sombra sem dono, e ela está crescendo. Ou: a próxima marca na lança de
+pedra já tem o contorno da mão de um dos personagens.
 
 ### O Campo Vermelho
 
 ✦ Morada de **Rowan**. Uma planície de lanças fincadas onde a batalha recomeça toda manhã, com os lados
 trocados. Ninguém odeia ninguém. É o único lugar em que a guerra é só o que Rowan queria que fosse.
 
+**Como é.** ✦ Terra batida, capim queimado e estandartes de todos os reinos, inclusive dos que não existem
+mais. Ao amanhecer soa uma trompa e os exércitos se formam. Ao meio-dia é o pior. Ao entardecer a trompa soa
+de novo, os caídos se levantam batendo a poeira, e procura-se o adversário da manhã para perguntar como ele
+fez aquilo. À noite há fogueiras até o horizonte.
+
+**Quem vive lá.** ✦ Quem morreu lutando de frente e não tinha raiva. Há uma companhia só de cozinheiros de
+campanha, que é a mais respeitada. **Rowan** luta todos os dias, cada dia de um lado, com a armadura mais
+comum que encontra. Os lobos de guerra o reconhecem e disfarçam mal.
+
+**O que vale lá.** ✦ Ninguém bate em quem caiu, ninguém ri de quem correu, e os lados são sorteados. Quem mata
+com ódio não se levanta mais ali: acorda em [Pyrrhos](#pyrrhos), que é a mesma planície sem a noite. Os
+generais visitam o campo para aprender, e a primeira lição é sempre a mesma, a conta de quantos eram.
+
+**Hoje.** ✦ O bando preferido de Rowan são [onze estandartes](#a-terra-dos-onze) que lutam entre si de manhã e
+jantam juntos. O décimo primeiro é liso.
+
+*Na mesa:* ✦ um dos caídos não se levantou ao entardecer, e a guerra parou pela primeira vez. Ou: Rowan
+sorteou o grupo para comandar os dois lados.
+
 ### A Primeira Bigorna
 
 ✦ Morada de **Bessemer**. A oficina onde o arado e a espada saíram do mesmo golpe. Fica acesa mesmo quando ela
 não está, e houve um tempo longo em que ela não estava.
+
+**Como é.** ✦ Um galpão baixo, comprido, com o teto preto de fumaça e a porta sempre encostada. No centro está
+a bigorna, com uma mossa funda no meio: é a do primeiro golpe, aquele de que saíram o arado e a espada. Nas
+paredes ficam as ferramentas aposentadas de todos os ofícios, cada uma com o cabo gasto do lado certo. Cheira
+a ferro, óleo e pão, porque alguém sempre aproveita o calor.
+
+**Quem vive lá.** ✦ Artesãos que morreram com um trabalho pela metade e vieram terminar. Chegam aflitos e,
+quando acabam, começam outro. **Bessemer** trabalha entre eles, de avental, e quem não a conhece costuma pedir
+que ela segure a outra ponta.
+
+**O que vale lá.** ✦ Faz-se primeiro a ferramenta e depois a arma, sempre. Erro não se esconde: pendura-se num
+prego, com data. A deusa nunca pergunta para que é a peça. Pergunta se está bem-feita, e devolve sem pena o
+que não estiver. Uma peça aprovada ali ganha uma marca minúscula, uma espiga e uma lâmina cruzadas.
+
+**Hoje.** ✦ Ela voltou. Passou anos fora, sem o próprio corpo, enquanto **Olivia** o habitava, e nesse tempo o
+fogo foi mantido por aprendizes que não sabiam se ela viria. Quando a **Realidade Única** devolveu cada uma ao
+seu lugar, Bessemer entrou, viu a forja acesa e trabalhou três dias sem falar com ninguém. Há um banco novo ao
+lado da bigorna, com o nome de **Marceline**, e ninguém se senta nele.
+
+*Na mesa:* ✦ entre os erros pendurados há um com a data de amanhã. Ou: Bessemer precisa de alguém que tenha
+visto a irmã, e aceita pagar com o que souber fazer.
 
 ### O Palácio de Coral
 
 Morada de **Kyrion**, pelo que contam os marinheiros: coral e ossos de dragões marinhos, com sereias por
 mensageiras. ✦ Os afogados passam uma noite ali antes de seguir para Örm.
 
+**Como é.** ✦ Fica na beira do [Plano da Água](#plano-da-agua), num fundo de areia clara. As torres são
+costelas de dragões marinhos, cobertas de coral vivo que muda de cor quando alguém mente ou se apaixona. Os
+salões têm maré: de manhã nada-se, à noite caminha-se. Cada navio afundado tem ali uma vaga no cais, com o
+nome pintado de novo, e os sinos de bordo tocam juntos quando chega mais um.
+
+**Quem vive lá.** ✦ Sereias, polvos escrivães, capitães e a corte de **Kyrion**, que é barulhenta e muda de
+humor com o tempo. O deus aparece de tridente nas festas e de rede no ombro nos outros dias. Quem o encontra
+sem reconhecê-lo costuma receber um peixe e um conselho.
+
+**O que vale lá.** ✦ Afogado nenhum chega sozinho. Alguém o espera com um cobertor, dá-lhe uma refeição quente
+e pergunta o nome do barco. Passa uma noite, e de manhã a corrente o leva ao rio. Durante essa noite, e só
+nela, pode mandar um recado: ele chega a Aedros numa garrafa, e por isso não se deve quebrar garrafa de praia
+sem olhar.
+
+**Hoje.** ✦ Uma tripulação de [quatro mil capitães e nenhum marujo](#a-bandeira-de-hendrick) chega cantando
+toda noite e já não vai embora de manhã. Kyrion reclama e manda pôr mais cadeiras.
+
+*Na mesa:* ✦ uma garrafa traz recado de alguém que não se afogou. Ou: há uma vaga no cais com o nome de um
+navio que ainda está sendo construído em Agnath.
+
 ### A Mata Primeira
 
 ✦ Morada de **Tyriër**. A floresta de antes das estradas, com todo bicho que já existiu. Os **Anhangás** vêm e
 vão sem precisar de porta.
+
+**Como é.** ✦ Árvores da grossura de casas, musgo até o joelho e uma luz que chega em moedas. Não há trilha,
+mas quem anda com calma percebe que a mata abre passagem. Todo bicho que já existiu está ali, inclusive os que
+ninguém em Aedros viu vivos: mamutes nas clareiras frias, sombras de asa grande nos vales. À noite os sons são
+tantos que viram um só, e as pessoas dormem melhor do que em casa.
+
+**Quem vive lá.** ✦ Druidas, guardas-florestais e caçadores que agradeciam. Os **Anhangás** atravessam sem
+porta porque para eles é a mesma mata. As **shinjus** têm aqui os seus originais, um animal de cada, e
+portador nenhum que tenha encontrado o seu contou o que conversaram. **Tyriër** não tem casa. A montanha do
+fundo se mexe de vez em quando.
+
+**O que vale lá.** ✦ Mata-se para comer, e diz-se obrigado. Fogo, só em pedra. Não se tem pressa: quem corre
+acaba chegando ao ponto de onde saiu. A deusa fala por bicho, por vento e por fruta que cai, e quando não quer
+responder faz chover um pouco.
+
+**Hoje.** ✦ Três coisas chegaram de fora. Uma [clareira de tocos](#a-guerra-da-madeira) que ela não deixa
+replantar, uma [trilha com cinquenta e oito pegadas](#a-terra-das-shinjus), todas indo embora, e um
+[canteiro](#o-jardim-de-emily) com uma árvore chamada **Emma**.
+
+*Na mesa:* ✦ o original de uma shinju quer conhecer quem a carrega, e mandou um filhote buscar. Ou: alguém
+entrou na mata com um machado e ela abriu passagem.
 
 ### A Noite Guardada
 
 ✦ Morada de **Serenity**. Um vale de luar onde fica tudo o que se contou em segredo. Quem sonha às vezes o
 atravessa e acorda com a sensação de ter ouvido o que não devia.
 
+**Como é.** ✦ Um vale fundo, de grama prateada, com um lago redondo que reflete uma lua que não está no céu.
+As flores só abrem se ninguém olhar. Por toda parte há caixas, gavetas, potes, buracos em tronco, todos
+fechados, cada um com um segredo dentro. Falam-se baixo as coisas mais simples, e até o riso sai em voz de
+quarto. O escuro é macio e não esconde perigo nenhum.
+
+**Quem vive lá.** ✦ Corujas, amantes que nunca puderam ser vistos e gente que levou para o túmulo o segredo de
+outra pessoa. **Serenity** passeia de manto, com os pés molhados. Reconhece todos pela voz. Quem ela
+cumprimenta pelo nome de criança sabe que está seguro.
+
+**O que vale lá.** ✦ Nada do que se ouve ali pode ser repetido: a frase some da boca. Mas é permitido lembrar.
+Quem precisa muito se livrar de um segredo pode deixá-lo num pote, e dorme em paz, com uma condição: se alguém
+perguntar, terá esquecido de verdade. Os sonhos dos druidas passam por cima do vale, e Serenity às vezes sopra
+um pouco para que mudem de rumo.
+
+✦ Ela sabe quase tudo o que os outros deuses procuram. Nunca perguntaram do jeito certo, e ela nunca avisou
+que havia um.
+
+**Hoje.** ✦ Há um [cofre](#a-terra-dos-segredos) cheio, tesouro de um reino onde segredo era dinheiro.
+Encostando o ouvido, ouve-se às vezes o próprio nome.
+
+*Na mesa:* ✦ um pote quebrou, e uma pessoa em Aedros acaba de lembrar o que tinha pedido para esquecer. Ou:
+Serenity quer devolver um segredo ao dono, e o dono é um dos personagens.
+
 ### A Mesa Posta
 
 ✦ Morada de **Pahrs**. Uma festa ao anoitecer que não termina e não cansa. Há sempre um lugar vazio, e ele é
 de quem chegar.
 
+**Como é.** ✦ Uma mesa só, comprida, que passa por um pomar, por uma praia, por uma rua enfeitada e por dentro
+de uma taverna muito parecida com a **Espadas e Javalis**. O céu está sempre naquela meia hora em que se
+acendem as lanternas. A comida é a que a avó de alguém fazia. A música troca de mão sem parar, e quem não sabe
+tocar bate na mesa. Ninguém fica bêbado além da conta, porque o vinho percebe.
+
+**Quem vive lá.** ✦ Quem dividiu. É o único critério: há reis, ladrões e uma senhora de **Ager** que repartiu
+um ovo em seis. **Pahrs** serve, dança, apresenta pessoas e some quando duas delas começam a conversar de
+verdade. Casais que se perderam em vida costumam chegar com anos de diferença, e o que veio antes guarda o
+lugar com o casaco.
+
+**O que vale lá.** ✦ Não se come sozinho, não se canta contra ninguém e não se pergunta quem convidou. Um
+pedido feito num brinde é ouvido. Quem usa o amor para enganar não é expulso: a música só vai ficando longe, e
+a pessoa se vê andando por uma estrada escura que termina em [Venatus](#venatus).
+
+✦ O lugar vazio não é de ninguém em especial. É de quem chegar, e está sempre no meio, nunca na ponta.
+
+**Hoje.** ✦ Num canto há um [barril de vinho roxo](#a-vindima-roxa). Um gole basta para uma noite de conversa
+com qualquer animal.
+
+*Na mesa:* ✦ pela primeira vez há dois lugares vazios. Ou: alguém vivo tem comparecido à festa em sonho, e o
+par dele começou a guardar o casaco.
+
 ### O Tabuleiro
 
-✦ Morada de **Wisz**. Um salão quadriculado, com torres que são estantes. A partida é jogada desde a
-Discórdia dos Domínios. As peças têm nome, e é falta de educação procurar o próprio.
+✦ Morada de **Wisz**. Um salão quadriculado, com torres que são estantes. A partida é jogada desde a Discórdia
+dos Domínios. As peças têm nome, e é falta de educação procurar o próprio.
+
+**Como é.** ✦ O salão é do tamanho de uma cidade, e as casas pretas e brancas são praças. As torres são
+estantes de verdade, com escadas e gente lendo. As peças têm a altura de uma pessoa, e cada uma foi esculpida
+em algo diferente: osso, sal, vidro, madeira de navio. Um lance pode levar cem anos. Quando uma peça é movida,
+ouve-se um arrastar comprido, e em algum lugar de Aedros alguém muda de ideia.
+
+**Quem vive lá.** ✦ Mestras, conselheiros, generais que venceram sem batalha e uma turma de crianças que
+morreram cedo e aprendem a jogar com **Wisz**, que deixa que ganhem uma em cada três. As corujas são as
+bibliotecárias. Todo livro que se perdeu num incêndio está aqui, um pouco chamuscado.
+
+**O que vale lá.** ✦ Perguntas são bem-vindas, e respostas custam outra pergunta. É proibido aconselhar quem
+não pediu. Pode-se olhar o tabuleiro à vontade, mas procurar a peça com o próprio nome é falta de educação e
+também um erro: quem a encontra passa a jogar por ela, e joga pior.
+
+✦ O adversário de Wisz é a própria **Discórdia**. A partida começou com aquela guerra e serve para que ela não
+recomece: enquanto houver um lance a pensar, ninguém vira a mesa.
+
+**Hoje.** ✦ Desde 1746 há peças que não se mexem e não podem ser retiradas. São as dos mundos que caíram. Wisz
+joga em volta delas, com cuidado, e diz que atrapalham menos do que ajudam.
+
+*Na mesa:* ✦ é a vez de Wisz há onze dias e ela pediu a opinião de um mortal. Ou: uma peça dos mundos perdidos
+andou uma casa sozinha.
 
 ### O Submundo
 
 Domínio de **Örm**. Uma paisagem de sombras e fogo, onde o rio termina. É o umbral por onde todo morto passa e
 de onde descem os nove infernos.
 
+**Como é.** ✦ Escuro e aceso ao mesmo tempo. O fogo é baixo, cor de vela, e está em toda parte: em tigelas, em
+nichos, na mão das pessoas. O rio termina numa praia de pedra preta, e dali sai uma rua larga, com bancos,
+porque muita gente chega cansada. Ao fundo há uma porta que sobe e uma escada que desce. Não cheira a morte.
+Cheira a pavio apagado e a roupa guardada.
+
+**Quem vive lá.** Os mortos, de passagem ou à espera de alguém. ✦ **Örm** recebe pessoalmente os que chegam
+assustados. Foi **Mia** em vida, uma órfã criada numa casa que não era a dela, e trata cada um como quem sabe
+o que é entrar numa sala sem conhecer ninguém. Lembra o nome de todos. Tem mania de ajeitar gola.
+
+**O que vale lá.** Todos passam por ela, e dali descem ou sobem *conforme o que mereceram*. ✦ Örm não escolhe:
+segura a porta, e a porta sabe. Pode-se esperar por alguém, sem limite de tempo. O que não se pode é voltar. A
+exceção foi aberta duas vezes, para as próprias netas, e ela viu quanto custou. É por isso que tentou impedir
+o ritual de **Emily**.
+
+✦ Uma vela acesa em Aedros por um morto acende aqui a tigela dele. As que ninguém acende, ela acende.
+
+**Os nove infernos** descem por aquela escada. ✦ São mais velhos que o nome que têm: quem lhes deu nome foi um
+vivo, e a história está [logo abaixo](#pyrrhos).
+
 **Na Era do Multiverso.** Recebia os mortos de todos os mundos.
 
 **Hoje.** ✦ Guarda gente que morreu em mundos que nunca existiram. Não há ninguém vivo que lembre delas nem
 que acenda vela por elas, e Örm acende.
 
-*Gancho:* ✦ Örm pede a um grupo de vivos que descubra um nome.
+✦ Chegam também em grupo. Há [almas com mais de um corpo para lembrar](#a-costurada), [atrasados com ata e
+reclamação](#a-terra-dos-mortos-em-pe) e [famílias de todos os formatos](#a-acolhida), com uma velha meio cega
+que pergunta a cada um se já comeu.
+
+*Na mesa:* ✦ Örm pede a um grupo de vivos que descubra um nome. Ou: uma tigela se acendeu sozinha, com o nome
+de alguém que está vivo e sentado à mesa com o grupo.
 
 ## Os nove infernos
 
 Nove camadas, uma embaixo da outra, da guerra ao nada. São **os 9 Infernos de Talewdbardot**: ficam no domínio
-de **Örm** e levam o nome de **Edward**. ⚠️ Por que o vilão dá nome ao que é da deusa, o mestre ainda não disse.
+de **Örm** e levam o nome de **Edward**. ✦ Levam porque foi ele quem os mapeou, descendo vivo à procura de uma
+brecha na morte, e assinou o mapa com o próprio nome embaralhado. Os infernos são dela, o mapa é dele.
+
+✦ Nenhum é eterno por decreto. Cada camada prende pela mesma falta que levou a alma até ali, e solta quem a
+desfaz. Quase ninguém percebe, e os diabos não têm motivo para avisar. A exceção é a última.
 
 ### Pyrrhos
 
 O **primeiro**, da guerra e da decadência. Terra rachada, rios de cinza e ruínas. Os exércitos infernais se
 formam aqui, com almas de soldados e generais. Habitam-no balors e hordas de barbazu.
 
+**Como é.** O solo é seco e rachado, e das fendas sai um vapor que arde nos olhos. Rios de cinza correm
+devagar entre muralhas caídas. ✦ Reconhecem-se nas ruínas pedaços de cidades: uma torre, um chafariz, uma rua
+inteira de portas arrombadas. São as cidades que alguém destruiu, vistas pelo lado de quem morava. O céu tem a
+cor de um incêndio atrás do morro, e o incêndio nunca chega.
+
+**Quem vive lá.** Os **balors** comandam e as hordas de **barbazu** obedecem. Abaixo deles estão as almas:
+soldados que gostaram, generais que mandaram os outros. ✦ Usam a farda que tinham, remendada mil vezes. As
+patentes se invertem a cada campanha, e quem deu a ordem passa a cumpri-la.
+
+**Como castiga.** ✦ A guerra não acaba e nunca é explicada. Marcha-se para tomar uma colina, toma-se a colina,
+e do alto vê-se outra. O adversário não aparece direito, só a fumaça dele. O castigo não é a dor, é a falta de
+motivo. Alguns param no meio do campo e perguntam em voz alta para que serve aquilo, e há quem diga que essa
+pergunta, feita com sinceridade, abre a escada de volta.
+
+**Quem deu nome aos nove.** ✦ **Edward Talbot.** Os infernos existem desde os primeiros mortos, os da
+Discórdia dos Domínios, e Örm nunca precisou chamá-los de nada. Quando ele soube que ia perder os três amores,
+procurou uma brecha no caminho da morte e desceu vivo, camada por camada, medindo e anotando. Foi o primeiro
+mapa. Assinou **Talewdbardot**, que é o nome dele embaralhado, porque não quis que o encontrassem. Todo mago
+que veio depois copiou o mapa, e o nome ficou. Örm podia ter apagado a assinatura. Deixou, para que se lembre
+até onde vai um homem que não aceita uma despedida.
+
+**Hoje.** ✦ Um [batalhão de duzentos e noventa e nove reis](#a-lei-do-machado) não aceita ordem de ninguém, e
+os balors o usam para castigar outros generais.
+
+*Na mesa:* ✦ o mapa original de Talewdbardot está à venda, e tem uma décima página arrancada. Ou: um soldado
+fez a pergunta certa, está na escada, e precisa que alguém confirme que é sincero.
+
 ### Venatus
 
 O **segundo**, da luxúria e da manipulação. Uma arena de caça sem borda, onde a presa é quem acreditou na
 promessa. Súcubos, íncubos, rakshasas e diabos camaleônicos.
+
+**Como é.** ✦ É o mais bonito dos nove, e é assim que começa. Jardins ao anoitecer, corredores de sebe alta,
+música atrás da próxima curva. O ar é morno e cheira ao perfume de alguém de quem se teve saudade. Tudo indica
+que se está quase chegando. Só depois de muito tempo a pessoa repara que os corredores não têm saída, que há
+marcas de unha nas sebes e que os passos atrás dela pararam quando ela parou.
+
+**Quem vive lá.** **Súcubos** e **íncubos**, que tomam a força de quem se rende. **Rakshasas**, que caçam por
+gosto e conversam bem. E os **diabos camaleônicos**, que tomam a forma exata do que a vítima mais deseja.
+
+✦ Foi um destes que procurou **Carlisle**, em Surass. Um pai queria que a filha surda ouvisse, e a criatura
+apareceu com a forma de uma solução. O trato era típico daqui: verdadeiro, por pouco tempo, e com o preço em
+outras pessoas. A runa triangular é a marca de caça dela.
+
+**Como castiga.** Com promessa. ✦ Quem enganou por desejo é enganado por desejo. A presa corre atrás de um
+rosto e nunca o alcança, ou alcança e ele muda. Quando desiste, é a vez de ser perseguida. Os diabos não
+precisam mentir muito, porque a vítima completa.
+
+**O que vale lá.** ✦ Todo trato é cumprido ao pé da letra e desfeito com cobrança. A defesa é simples e quase
+ninguém consegue: não querer nada enquanto se atravessa.
+
+**Hoje.** ✦ Há uma [arena com a melhor plateia dos infernos](#a-terra-dos-campeoes), que não aplaude quem
+vence. Aplaude de pé quem desiste, e isso preocupa a gerência.
+
+*Na mesa:* ✦ a criatura de Carlisle perdeu um trato e quer compensar com outro, desta vez com alguém do grupo.
+Ou: um íncubo se apaixonou de verdade e pede asilo na Mesa Posta.
 
 ### Mendacium
 
 O **terceiro**, da mentira. Nada é o que parece, e cada alma revive a maior farsa que contou. Mariliths e
 erinyes. É daqui o **quartzo do terceiro inferno** que compõe o Núcleo Arcano de **Emma**.
 
+**Como é.** ✦ Depende de quem olha. O chão é uma rua conhecida, com um detalhe fora do lugar. As casas têm
+fachada e não têm fundo. Há espelhos que mostram a pessoa um pouco melhor do que é, e é difícil sair da frente
+deles. Tudo o que se lê muda quando se lê de novo. A única coisa verdadeira do terceiro inferno é o
+**quartzo**, que cresce nas rachaduras, transparente, e por isso mesmo ninguém repara nele.
+
+**Quem vive lá.** As **mariliths** planejam, as **erinyes** cobram, e as almas falsárias representam. ✦ Cada
+uma tem um palco e um público, e o público são as pessoas que ela enganou, sentadas em silêncio, sabendo.
+
+**Como castiga.** Revive-se a maior farsa que se contou, do começo, com todos os detalhes. ✦ No fim há sempre
+uma pausa em que dá para dizer a verdade. Quase todos improvisam mais uma mentira, por hábito, e a cortina
+sobe outra vez. As mariliths não trapaceiam nisso. Não é preciso.
+
+**O que vale lá.** ✦ Uma verdade dita ali em voz alta racha paredes, e é por isso que o quartzo tem valor. Ele
+guarda o que é real. O pedaço que está no Núcleo Arcano de **Emma** foi tirado daqui por **Marceline**, para
+que o que Emma lembrasse fosse dela mesma.
+
+✦ Dizem que **Talewdbardot** pagou a passagem por esta camada com seis juramentos, todos ridículos, entre eles
+nunca comer rã no café da manhã e nunca usar lança com a mão esquerda. Cumpriu os seis até morrer. Foram as
+únicas promessas que cumpriu.
+
+**Hoje.** ✦ Uma [cela vazia](#a-carta-aberta) tem um aviso na porta: *não insistir*. Quem dorme nela não pode
+ser iludido enquanto estiver dentro.
+
+*Na mesa:* ✦ uma marilith oferece ao grupo uma informação verdadeira, e eles têm de descobrir por que ela
+faria isso. Ou: o quartzo de Emma começou a responder a outro pedaço, ainda preso à parede.
+
 ### Inferna
 
 O **quarto**, da traição. O fogo não consome a carne, consome a esperança. Governa quem traiu mais. Pit fiends
 e diabos do enxofre.
+
+**Como é.** ✦ Um palácio em chamas que não desaba. As labaredas são altas, silenciosas e quase frias. Encostar
+nelas não queima a pele: some uma coisa boa que se esperava, e a pessoa nem percebe qual. Os salões ficam em
+volta de um trono, e todos os corredores têm cortinas, porque sempre há alguém atrás. Cheira a enxofre e a
+vela de aniversário.
+
+**Quem vive lá.** Os **pit fiends** se tratam por arquiduque e governam enquanto não são derrubados. Os
+**diabos do enxofre** guardam as portas. ✦ As almas são de quem vendeu os seus: o irmão que falou, o amigo que
+abriu o portão, o guarda que dormiu por dinheiro. Andam em pares, cada uma vigiando a outra.
+
+**Como castiga.** O trono é de quem traiu mais, e para subir é preciso trair quem ajudou a subir. ✦ Lá em cima
+o rei sabe exatamente o que vem. As cascas que se veem pelos cantos são de gente a quem o fogo já tirou toda a
+esperança. Continuam em pé, por costume, e respondem quando chamadas.
+
+**O que vale lá.** ✦ Uma confiança verdadeira apaga o fogo em volta. Dois viajantes que se deem as costas sem
+medo atravessam a camada em um dia. Os arquiduques sabem, e gastam todos os recursos para plantar uma dúvida
+pequena.
+
+✦ Muitos perguntam se **Edward** está aqui, pelo que fez a **Arthur Heith**. Não está. Há um lugar com o nome
+dele ao lado do trono, e está vazio, porque no fim ele se arrependeu com sinceridade e nenhuma camada segura
+quem faz isso. Está no [submundo](#o-submundo), sentado num banco da rua larga, à espera de que Arthur queira
+falar com ele. Já faz tempo, e ele não reclama.
+
+**Hoje.** ✦ Um [livro de nomes](#a-terra-que-lembra) de uma guerra que ninguém esqueceu continua a receber
+anotações. Dois nomes, em letra de criança, estão riscados com cuidado.
+
+*Na mesa:* ✦ um arquiduque quer abdicar e não acha quem confie que é verdade. Ou: o lugar de Edward amanheceu
+com marca de uso.
 
 ### Fornacium
 
 O **quinto**, da servidão. Uma fornalha com martelos do tamanho de torres, onde as almas forjam ou são
 forjadas. Kytons e forgemasters.
 
+**Como é.** ✦ Um só galpão, sem parede do outro lado. Martelos do tamanho de torres sobem e descem num
+compasso que se sente nos dentes. Entre um golpe e outro há um segundo de silêncio, e a vida inteira ali se
+organiza em volta dele: fala-se nesse segundo, respira-se nesse segundo. Esteiras levam lâminas, elmos,
+correntes e, às vezes, gente.
+
+**Quem vive lá.** Os **forgemasters** desenham as armas dos exércitos de Pyrrhos. Os **kytons** andam pelas
+filas com correntes vivas, que apertam sozinhas quem diminui o ritmo. ✦ As almas são de quem fez dos outros
+ferramenta: o dono de escravos, o capataz, o mestre que assinava a obra do aprendiz.
+
+**Como castiga.** Uns forjam, outros são forjados, e trocam de lugar sem aviso. ✦ Quem passa pelo martelo sai
+com a forma de que a fábrica precisa naquele dia: gancho, dobradiça, banco. Continua sentindo tudo. Nenhuma
+peça fica pronta, porque o controle de qualidade recusa todas, e o controle de qualidade também é um
+condenado.
+
+**O que vale lá.** ✦ É o avesso exato da [Primeira Bigorna](#a-primeira-bigorna): o mesmo ofício sem a
+pergunta. **Bessemer** não entra. Manda, de tempos em tempos, um aprendiz deixar na porta uma ferramenta
+bem-feita. Quem a encontra lembra que sabia trabalhar, e nos turnos seguintes a corrente não o acha.
+
+**Hoje.** ✦ Desde que o Multiverso acabou há menos encomendas, e a fábrica não sabe parar. Está estocando. Os
+corredores do fundo já não se atravessam, de tanta arma empilhada que não foi feita para guerra nenhuma.
+
+*Na mesa:* ✦ alguém em Haubergeron está comprando o estoque. Ou: uma alma usou o segundo de silêncio, todos os
+dias, durante cem anos, para dizer uma frase. O grupo chegou a tempo de ouvir a última palavra.
+
 ### Glaciara
 
 O **sexto**, da solidão. Um deserto de gelo no escuro, iluminado só por estrelas distantes. Gelugons, sombras
 congeladas e caçadores do gelo.
+
+**Como é.** Gelo até onde não se vê, vento que corta e estrelas pequenas, muito longe, que não aquecem
+ninguém. ✦ Debaixo do gelo há luzes fracas. Cada uma é uma pessoa. De cima parece um céu, e quem caminha evita
+olhar para baixo. A neve abafa a voz a dois passos, e um grupo que não ande de mãos dadas deixa de ser um
+grupo em uma hora.
+
+**Quem vive lá.** Os **gelugons** patrulham em silêncio. As **sombras congeladas** já não sentem nada e andam
+sem rumo. Os **caçadores do gelo** farejam medo e solidão, e nunca passam fome. ✦ As almas são de quem fechou
+a porta para alguém que ia morrer do lado de fora: o que negou abrigo, o que não respondeu à carta, o que viu
+e foi dormir.
+
+**Como castiga.** Com a ausência dos outros. ✦ O condenado ouve gente conversando perto e nunca a encontra. Às
+vezes acha uma casa com a luz acesa, bate, e alguém lá dentro diz para esperar. É a própria voz.
+
+**O que vale lá.** ✦ O gelo não resiste a companhia. Se alguém deita em cima de uma das luzes e fala com ela,
+ele amolece. Ninguém sai sozinho de Glaciara, e essa é a regra inteira.
+
+**Hoje.** ✦ No meio do nada há [um portão aberto para o lado de cá](#o-portao-de-argus), com a neve
+recém-varrida na frente. Os gelugons mudaram a rota para não passar por ele. É a única coisa de que têm medo,
+e sabem o que é: do outro lado está [o Nada](#o-nada).
+
+*Na mesa:* ✦ uma das luzes sob o gelo pisca em código, e a mensagem é para outra luz. Ou: um caçador do gelo
+começou a seguir o grupo sem atacar, porque nunca tinha visto ninguém dividir um cobertor.
 
 ### Ferrovia
 
 O **sétimo**, da máquina. Fábricas, minas e trilhos que levam o condenado de um tormento a outro. Diabos de
 ferro e os mephistófeles mecânicos, que desenharam tudo.
 
+**Como é.** Fábricas, minas e trilhos, sem um metro de chão que não seja ferro. ✦ O céu é um teto de canos. Há
+relógios em toda parte, todos certos, e uma sirene que marca um turno depois do outro sem intervalo. Os trens
+passam cheios, param em estações de nome comprido, e a próxima é sempre igual à anterior. Uma voz educada pede
+desculpas pelo transtorno.
+
+**Quem vive lá.** Os **diabos de ferro** mantêm tudo funcionando. Os **mephistófeles mecânicos** desenharam
+cada parafuso e ainda fazem melhorias. ✦ As almas são de quem tratou pessoas como número: o que calculou
+quantos podiam morrer na obra, o que cortou a comida e apresentou a economia. Têm crachá e meta.
+
+**Como castiga.** ✦ Sem ódio nenhum, e isso é o pior. Ninguém ali é torturado, só processado. Há um formulário
+para cada dor e uma fila para cada formulário. Quem trabalha muito é promovido a uma função igual, com outro
+nome. Com o tempo a pessoa se encaixa, e quando se dá conta uma das mãos já é uma alavanca.
+
+**O que vale lá.** ✦ A máquina não sabe lidar com gentileza sem motivo. Um favor feito fora do procedimento
+trava uma linha inteira. Os mephistófeles passam noites procurando a falha e nunca a encontram no desenho.
+
+✦ Não é obra de **Norki**, embora perguntem. Os planos dele servem para proteger alguém, e os daqui não têm
+ninguém dentro.
+
+**Hoje.** ✦ O único trem no horário é o que [ninguém ali construiu](#a-mecanica). O maquinista é de lata, sabe
+o nome de todos e deixa descer quem embarcou por engano.
+
+*Na mesa:* ✦ o grupo tem de arranjar um crachá, e o crachá começa a funcionar bem demais. Ou: um mephistófeles
+quer conhecer Norki, só para perguntar como ele faz.
+
 ### Frigus
 
 O **oitavo**, do tempo suspenso. Uma neblina em que cada instante dura o que quiser. Lichs infernais,
 espectros gelados e gárgulas de gelo.
 
+**Como é.** Uma neblina gelada em que tudo quase acontece. ✦ Uma gota pende do telhado há um século. Uma
+pessoa corre com o pé no ar. Os sons chegam esticados, e só depois de um dia se entende que aquilo era uma
+palavra. Relógios há muitos, cada um parado na hora que importou para alguém. O frio não é do ar. É o de ter
+ficado tempo demais no mesmo pensamento.
+
+**Quem vive lá.** Os **lichs infernais**, que deram tudo para não acabar e conseguiram. Os **espectros
+gelados** e as **gárgulas de gelo**, que só despertam se alguém se apressa. ✦ As almas são de quem fez o tempo
+dos outros parar: o que não deixou o filho partir, o que guardou a casa como um museu, o que prendeu alguém a
+uma promessa velha.
+
+**Como castiga.** Num instante só. ✦ Escolhe-se, sem saber, o minuto a que se é mais apegado, e fica-se nele.
+No começo parece prêmio. Depois começam a aparecer os defeitos: a frase que não termina, o abraço que não
+aperta. Sai quem consegue desejar o minuto seguinte, mesmo sabendo o que ele traz.
+
+**O que vale lá.** ✦ O tempo não corre igual para duas pessoas. Amarrar uma corda entre os viajantes evita que
+um passe uma tarde e o outro uma vida. **Desty** não entra: aqui há só um fio, e ele está esticado.
+
+**Hoje.** ✦ Fica aqui uma [barraca de maçã do amor](#o-catorze-de-junho) onde é sempre a primeira hora da
+festa. O dono sorri sem parar. É o único lugar quente do oitavo inferno.
+
+*Na mesa:* ✦ a gota do telhado caiu. Ou: um lich quer morrer e perdeu a conta de onde guardou a própria alma,
+e a pista está num minuto que é de outra pessoa.
+
 ### Finis
 
 O **nono** e último. Silêncio, e um chão que puxa. Quem chega aqui deixa de ser alguém. Só há devoradores de
 almas e o que sobrou delas.
+
+**Como é.** ✦ Não tem cenário. Há um chão liso, cinzento, que cede um pouco como areia molhada e puxa para
+baixo. Não há eco. A própria lembrança do caminho começa a falhar: primeiro os nomes das camadas, depois a
+razão de ter descido, depois o rosto de quem veio junto. Quem carrega uma vela vê a chama continuar acesa e
+deixar de iluminar.
+
+**Quem vive lá.** Os **devoradores de almas**, feitos de vazio, que não têm maldade porque não têm nada. ✦ E
+as **almas extintas**, que já fazem parte do chão. De vez em quando o chão murmura, e é uma delas que quase
+lembrou.
+
+**Como castiga.** ✦ Não castiga, termina. Para cá não vem quem fez o pior, vem quem quis que nada mais
+existisse além de si: o tirano que mandou queimar o que não pudesse levar. Aqui consegue. Resta só ele, e
+depois nem isso. É o único destino do cosmos do qual Örm não guarda a porta. Guarda uma lista, e lê os nomes
+em voz alta uma vez por ano, para que ao menos tenham sido ditos.
+
+**O que vale lá.** ✦ O chão só puxa quem está sozinho no próprio pensamento. Contar uma história em voz alta
+segura os pés. Grupos que voltaram dizem que o que os salvou foi alguém ter insistido numa piada.
+
+✦ Embaixo de Finis não há um décimo inferno. Há [o Nada](#o-nada), e o chão é fino.
+
+**Hoje.** ✦ Existe um [círculo que não puxa](#o-primeiro-filho), do tamanho de uma pessoa deitada, vindo da
+única terra em que Edward não desceu até ali. É o único descanso da camada.
+
+*Na mesa:* ✦ o chão disse um nome inteiro, e é o de um antepassado de alguém do grupo. Ou: um devorador ficou
+parado diante de uma pessoa que cantava, e agora a segue sem saber por quê.
 
 ## Fora da roda
 
@@ -336,66 +1027,144 @@ O lugar onde não existe tempo nem espaço. No desenho é um círculo vazio, que
 representa, e fica do lado de fora porque não fica em lugar nenhum. Aqui nasceram **Marceline** e
 **Bessemer**, aqui está o **Livro do Destino**, e quem nasce aqui pode existir antes de ter nascido.
 
+**Como é.** ✦ Não se chega: percebe-se que já se estava. Não há chão, e fica-se em pé. Quem tenta descrever
+fala de uma porta sem moldura, de uma folha em branco ou do silêncio depois de uma pergunta. Tudo o que
+aconteceu e o que vai acontecer está à mesma distância, como estrelas. Um passo pode dar num parto, numa
+batalha ou numa manhã qualquer de outra pessoa. O **Livro do Destino** é a única coisa com peso, e está sempre
+aberto.
+
+**Quem passou por lá.** **Desty**, que o guarda. **Edward**, no dia do parto. **Marceline** e **Bessemer**,
+que nasceram ali, sem respirar, em dois tempos diferentes. **Lorian**, que saltou inteiro e chegou em muitos.
+E os seis da Saga das Duplicatas, que foram os últimos a escrever.
+
+**O que vale lá.** **Quem nasce fora do tempo pode existir antes de ter nascido.** É a lei que explica
+Bessemer, Desty e Örm. ✦ Há outra, menos conhecida: quem esteve ali uma vez fica com a porta. Não envelhece
+por isso nem ganha poder, mas passa a poder entrar nos [Caminhos](#os-caminhos) por conta própria.
+
+✦ No Livro só se escreve o próprio futuro, e só uma vez. Quem tenta escrever o de outra pessoa descobre que
+assinou. Foi o que Edward fez com o das filhas, *sem saber das consequências*.
+
 **Na Era do Multiverso.** Todos os mundos davam nele, e ele não dava em nenhum. Daqui se escolhia onde e
 quando cair.
 
 **Hoje.** Continua o mesmo, porque nele não há um hoje. O Livro também continua, e tem páginas em branco.
 
-*Gancho:* ✦ os protagonistas escreveram o fim do Multiverso. O que está escrito pode ser lido, e o que pode
-ser lido pode ser rasgado.
+✦ Fica preso à capa do Livro [um bilhete](#a-terra-da-copia) com a letra de Marceline, que ela não escreveu.
+
+*Na mesa:* ✦ os protagonistas escreveram o fim do Multiverso. O que está escrito pode ser lido, e o que pode
+ser lido pode ser rasgado. Ou: alguém que nunca esteve no Ponto de Fuga está assinado numa página de 1739.
 
 ### Os Caminhos
 
-**Não são um lugar.** São os fios por onde tudo o que acontece vai de um instante ao outro, e **atravessam todos os
-domínios e o Multiverso inteiro**: passam pelas moradas, pelos elementos, pelos infernos, por cada terra e pelo
-Nada. Quem os vê, vê **auroras**, às vezes sobre um chão de **areia**. **Edward** os estudava quando conheceu
-**Desty**, que os tece e guarda.
+**Não são um lugar.** São os fios por onde tudo o que acontece vai de um instante ao outro, e **atravessam
+todos os domínios e o Multiverso inteiro**: passam pelas moradas, pelos elementos, pelos infernos, por cada
+terra e pelo Nada. Quem os vê, vê **auroras**, às vezes sobre um chão de **areia**. **Edward** os estudava
+quando conheceu **Desty**, que os tece e guarda.
 
-O grupo da Era da Redenção se acostumou a vê-los. Foi deles que **Lorian** tirou a força para abrir o portal de
-auroras que levou todos ao laboratório de Edward, antes de tudo, e foi neles que o grupo encontrou Desty na
-última batalha. No fim, **Marceline** se desfez em caminhos e foi embora por todos eles ao mesmo tempo
-(Sessão final, pt 2).
+O grupo da Era da Redenção se acostumou a vê-los. Foi deles que **Lorian** tirou a força para abrir o portal
+de auroras que levou todos ao laboratório de Edward, antes de tudo, e foi neles que o grupo encontrou Desty na
+última batalha. No fim, **Marceline** se desfez em caminhos e foi embora por todos eles ao mesmo tempo (Sessão
+final, pt 2).
 
-✦ Como passam por toda parte, entra-se neles de qualquer lugar, e não há porta para vigiar. O que se vê lá dentro
-muda com quem olha. A areia é a mesma da pequena ampulheta que **Zoe** deu a Desty.
+✦ Como passam por toda parte, entra-se neles de qualquer lugar, e não há porta para vigiar. O que se vê lá
+dentro muda com quem olha. A areia é a mesma da pequena ampulheta que **Zoe** deu a Desty.
 
-**Na Era do Multiverso.** Iam de terra em terra, e eram a única coisa que ligava uma à outra. ✦ Ninguém os seguia
-até o fim: na terra seguinte, o caminho já parecia ter sido sempre dali. Na última batalha começaram a se despedaçar.
+**Quem pode entrar.** ✦ **Ver, qualquer um aprende. Entrar, só quem já esteve fora do tempo, ou quem vai pela
+mão de alguém que esteve.** Ver pede estudo, paciência e uma noite de aurora. Foi o que Edward fez por anos, e
+era até onde ele chegava quando conheceu Desty na beira de um deles. Entrar pede ter passado pelo [Ponto de
+Fuga](#ponto-de-fuga), por nascimento, por salto ou por visita. É o caso de **Desty**, **Marceline**,
+**Bessemer** e **Lorian**, do próprio **Edward** depois do parto, e dos seis protagonistas da **Saga das
+Duplicatas**. Quem é levado precisa segurar a mão até o fim. Se soltar, não cai: fica no instante em que
+soltou, e alguém tem de voltar para buscá-lo.
 
-**Hoje.** ✦ Continuam atravessando todos os domínios, e no centro só passam por Aedros. Onde havia outra terra, o fio
-acaba no ar. As auroras do rito dos balões e as do céu de Aurora são o mais perto que um vivo chega de os ver sem
-morrer.
+**Como é por dentro.** ✦ Auroras dos dois lados, como cortinas, e nelas cenas que passam sem som. A areia guarda
+pegadas, e a pessoa às vezes encontra as suas indo na direção contrária. Não há fome, sono nem hora. Os ruídos
+do próprio corpo parecem muito altos. O que se vê muda com quem olha: um soldado vê estradas, uma tecelã vê
+fios, uma criança vê um quintal muito grande. A areia é a mesma da pequena ampulheta que **Zoe** deu a Desty.
 
-*Gancho:* ✦ há pegadas novas na areia. São de alguém que anda de costas.
+**O que vale lá.** ✦ Pode-se olhar para trás, e não se deve andar para trás. Não se pega nada do chão. Uma
+promessa feita ali é cumprida em algum tempo, nem sempre no de quem prometeu. Como passam por toda parte, não
+há porta para vigiar, e por isso Desty não vigia: conhece cada passo pelo peso.
 
-⚠️ Se qualquer um pode aprender a entrar neles, ou só quem Desty e Lorian levam, o material não diz.
+**Na Era do Multiverso.** Iam de terra em terra, e eram a única coisa que ligava uma à outra. ✦ Ninguém os
+seguia até o fim: na terra seguinte, o caminho já parecia ter sido sempre dali. Na última batalha começaram a
+se despedaçar.
+
+**Hoje.** ✦ Continuam atravessando todos os domínios, e no centro só passam por Aedros. Onde havia outra
+terra, o fio acaba no ar. As auroras do rito dos balões e as do céu de Aurora são o mais perto que um vivo
+chega de os ver sem morrer.
+
+*Na mesa:* ✦ há pegadas novas na areia. São de alguém que anda de costas. Ou: um estudioso de Zigwa aprendeu a
+ver os Caminhos e oferece uma fortuna a quem lhe der a mão.
 
 ### A Casa do Tear
 
-✦ Onde **Desty** vive. É uma casa de lavoura no meio de um trigal, do lado de fora da roda, a poucos passos do Ponto
-de Fuga: a casa de **Ushgar** em que ela cresceu quando se chamava **Dalila**, refeita de memória. A memória erra em
-detalhes, e ela deixou os erros. Metade do céu é noite, metade é manhã, e cada cômodo está numa hora diferente.
+✦ Onde **Desty** vive. É uma casa de lavoura no meio de um trigal, do lado de fora da roda, a poucos passos do
+Ponto de Fuga: a casa de **Ushgar** em que ela cresceu quando se chamava **Dalila**, refeita de memória. A
+memória erra em detalhes, e ela deixou os erros. Metade do céu é noite, metade é manhã, e cada cômodo está
+numa hora diferente.
 
-✦ Na sala há um tear, e nele o manto que ela veste, que nunca ficou pronto. O pano sai pela janela, sobe e se desfaz
-em fios. É ali que os caminhos passam mais perto uns dos outros, mas não é ali que começam. Na cozinha, a mesa está
-posta para três. Ela come sozinha.
+✦ Na sala há um tear, e nele o manto que ela veste, que nunca ficou pronto. O pano sai pela janela, sobe e se
+desfaz em fios. É ali que os caminhos passam mais perto uns dos outros, mas não é ali que começam. Na cozinha,
+a mesa está posta para três. Ela come sozinha.
 
-**Na Era do Multiverso.** ✦ Já era uma só. Da janela viam-se todas as terras, e ela conhecia cada uma pelo avesso, que
-é o lado em que se veem os nós.
+**Como é por dentro.** ✦ Na cozinha é sempre manhã, e o café está passando. No quarto é a noite em que ela leu
+até tarde. No corredor é inverno, e convém levar um xale. Há um cômodo trancado, com um berço duplo que nunca
+foi usado, e ela tira o pó. Na varanda fica a ampulheta de **Zoe**, deitada, para não correr. Os quadros da
+parede mudam quando não se olha. Um deles mostra três pessoas numa mesa de rei em **Gawic**, e nunca
+aconteceu.
 
-**Hoje.** ✦ O tear continua. Falta no manto um pedaço do tamanho de uma mão, e ela não o tece de novo. Quem pergunta
-ouve que aquele pedaço está emprestado.
+**Quem aparece.** ✦ Pouca gente. **Zoe**, que foi mestra dela, entra sem bater. **Örm** vem aos domingos, e as
+duas ainda estão aprendendo a conversar. **Bessemer** conserta as dobradiças. **James** esteve ali uma vez,
+por alguns minutos, e a cadeira em que ele se sentou continua afastada da mesa. A quem se perde nos Caminhos
+ela dá sopa, uma direção e nenhuma explicação.
 
-*Gancho:* ✦ alguém tem sentado no terceiro lugar da mesa. O prato amanhece usado, e Desty, que vê o passado e o
-futuro ao mesmo tempo, não sabe de quem é.
+**O que vale lá.** ✦ Pode-se perguntar o que quiser, e ela responde ao que for possível ouvir sem estragar.
+Não se deve tocar no pano. Um visitante tocou, por curiosidade, e passou o resto da vida com saudade de um
+filho que não teve.
+
+**Na Era do Multiverso.** ✦ Já era uma só. Da janela viam-se todas as terras, e ela conhecia cada uma pelo
+avesso, que é o lado em que se veem os nós.
+
+**Hoje.** ✦ O tear continua. Falta no manto um pedaço do tamanho de uma mão, e ela não o tece de novo. Quem
+pergunta ouve que aquele pedaço está emprestado.
+
+*Na mesa:* ✦ alguém tem sentado no terceiro lugar da mesa. O prato amanhece usado, e Desty, que vê o passado e
+o futuro ao mesmo tempo, não sabe de quem é. Ou: Desty pede que alguém fique com a casa por uma noite, e não
+diz aonde vai.
 
 ### O Nada
 
 O que havia antes de **Desty** abrir o tempo, e o que há do lado de fora. Não é escuro nem frio, porque não é.
 
+**Como é.** ✦ A pergunta não se aplica, e quem esteve perto diz que o pior é isso. Não é um buraco nem uma
+escuridão. É a parte em que os olhos param de procurar. Alguns descrevem uma calma muito grande. Outros não
+conseguem mais dizer a palavra *depois*.
+
+**Onde encosta.** ✦ Por fora de tudo, embaixo de [Finis](#finis) e num ponto do próprio mundo. Depois de
+**Argus** a terra não foi terminada: **Tyriër** parou ali, e ninguém lhe perguntou por quê. Quem anda o
+bastante para o norte vê a neve ficar lisa, depois o vento parar, depois o chão perder a cor. Foi para olhar
+isso que os reinos ergueram uma muralha virada para fora, e foi por não saberem explicar que nenhum documento
+diz o motivo.
+
+**O que ele faz.** ✦ Nada, no sentido exato. Não tem vontade nem fome. Mas quem entra deixa o contorno, e às
+vezes o contorno volta. Parece a pessoa, fala como ela, lembra de tudo e não está preocupado com coisa alguma.
+As caravanas que sumiram no norte entraram ali. Foi um contorno desses que bateu no [portão da outra
+Argus](#o-portao-de-argus). Reconhece-se por um detalhe: não deixa pegada, porque pegada é uma coisa que
+alguém fez.
+
+**O que vale lá.** ✦ O que tem nome demora a se desfazer. Por isso se dá nome a barco, a espada e a criança
+antes de qualquer viagem ao norte, e por isso o Livro de Vigília de Argus manda escrever a palavra *nada* toda
+noite. Enquanto alguém a escreve, ela é só uma palavra.
+
 **Na Era do Multiverso.** ✦ Era o mesmo.
 
-**Hoje.** ✦ Foi para onde os mundos caíram. Não há registro de coisa alguma que tenha voltado.
+**Hoje.** ✦ Foi para onde os mundos caíram. Não há registro de coisa alguma que tenha voltado. Os contornos
+não contam. Não voltaram: são o que falta.
+
+*Na mesa:* ✦ a garrafa que a estalagem de Argus guarda para o próximo que chegar do norte foi aberta esta
+noite, e na neve não há pegadas. Ou: alguém do grupo passou um segundo do outro lado, e desde então está muito
+tranquilo.
 
 ## As terras perdidas ✦
 
@@ -1087,7 +1856,8 @@ população saiu à rua, em ordem, olhou para cima e não se preocupou.
 *O que sobrou:* em **Glaciara**, um portão no meio do gelo, aberto para o lado de cá. Nem os caçadores do gelo
 chegam perto. Não há pegadas em volta, em nenhuma direção, e a neve diante dele está sempre recém-varrida.
 
-⚠️ O que bateu, ninguém descobriu, nem lá.
+✦ O que bateu, lá ninguém descobriu. Foi um contorno devolvido pelo [Nada](#o-nada): a primeira patrulha, de volta
+sem ninguém dentro.
 
 *Na mesa:* chegou a Lasthope um relatório da nossa Argus dizendo que não há motivo para preocupação, e a
 guarnição jura que ainda não mandou o deste mês. Ou: os diabos de Glaciara pedem ajuda a mortais, coisa que
@@ -1605,7 +2375,8 @@ ela tirou as mãos dos ouvidos. Então ouviu o pai tocando, e era bonito.
 *O que sobrou:* no **Plano de Caronte**, uma parede lisa que não se abre com música. A música chega nela e
 some. Quem encosta a mão sente a vibração de uma canção inteira, do outro lado, tocada para uma pessoa só.
 
-⚠️ Que criatura ofereceu o trato, também lá não se soube.
+✦ Lá ninguém soube que criatura ofereceu o trato. Era a mesma daqui, um diabo camaleônico de [Venatus](#venatus), e
+cumprir ao pé da letra é o jeito dele de rir.
 
 *Na mesa:* a parede devolve um som a quem souber pedir por sinais, e o grupo precisa ouvir uma voz perdida.
 Ou: em Surass, uma menina surda recebeu uma carta em que alguém lhe conta tudo o que há para ouvir, e avisa
@@ -1992,7 +2763,7 @@ cordas, esperando. A lua cresceu. As cordas ficaram frouxas. Levaram um mês int
 barcos nadam e voam animais que não deviam estar ali, e que olham para quem chega como quem vai perguntar
 alguma coisa.
 
-⚠️ Por que a lua faz isso, lá ou aqui, fica sem resposta de propósito.
+Por que a lua faz isso, lá ou aqui, fica sem resposta de propósito.
 
 *Na mesa:* um barco dessa frota tem a corda esticada, como se houvesse alguma coisa subindo na outra ponta.
 Ou: o povo da nossa Moon Island recebeu uma visita que sabe todas as canções de maré, e mais uma.
@@ -2056,7 +2827,7 @@ motivo para escolher uma. Não doeu, não tremeu, não se viu nada. Alguém esta
 sinal, e ele não prova nada: em Lasthope, de vez em quando, alguém que sempre morou ali atravessa a rua
 distraído, para diante de uma parede do lado par, e sente cheiro de pão.
 
-⚠️ Qual das duas ficou, ninguém tem como dizer.
+✦ Ficou a do lado ímpar, que é a nossa. Quem vive nela não tem como provar.
 
 *Na mesa:* um dos personagens do grupo é essa pessoa. Não é preciso fazer nada com isso. Ou: o dono da padaria
 do lado ímpar quer comprar o imóvel da frente, e não sabe explicar por quê.

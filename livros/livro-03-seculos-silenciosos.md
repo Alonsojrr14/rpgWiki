@@ -221,6 +221,7 @@ sabendo dele.
   silenciosos, e por motivo de contrato, não de fé (cap. 6). Conta a partir de Montehara porque foi o
   único evento que todo o continente viu ao mesmo tempo, e por isso já nasceu com setecentos e
   cinquenta anos de atraso.
-- **⚠️ em aberto**: quem é a **rainha das fadas**, mãe de Khaleesi. O material diz que nenhum ser
+- **✦ resolvido**: quem é a **rainha das fadas**, mãe de Khaleesi. É a soberana a quem as duas cortes respondem, e
+  não é **Titânia** nem **Morgana**. O nome continua sem ser escrito, porque a resposta é essa. O material diz que nenhum ser
   não-feérico consegue pronunciar o nome dela, o que é uma resposta boa demais para eu estragar
   inventando um.

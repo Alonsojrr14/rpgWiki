@@ -74,8 +74,10 @@ de quem tinha direito a ela. O irmão não desapareceu no ataque, **desapareceu 
 uma frase completamente diferente.
 
 Isso muda a leitura do livro inteiro. Josh passa a vida procurando justiça, respostas e a
-restauração da cidade, e a resposta é o irmão. ⚠️ Se ele sabe disso, e desde quando, o material não
-diz.
+restauração da cidade, e a resposta é o irmão. ✦ **Ele sabe.** Descobriu pouco antes de virar cristal,
+quando reconheceu a magia do irmão numa ruína, e pediu ao biógrafo que deixasse isso de fora. A.A. Wolff atendeu: é a
+única coisa que falta no livro, e a página de guarda traz a palavra *perdoe* sem dizer a quem. ✦ O **Cristal Matter**,
+que alimentava a cidade, foi com Clive.
 
 Ele foi **companheiro de viagem** dos protagonistas, e é o mesmo Josh que Marceline salvou
 transformando-o no cristal que hoje bate no peito de Emma (Livro VII, cap. 10). Quem lê o PDF

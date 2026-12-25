@@ -263,7 +263,7 @@
                     { com: 'personagem/zoe-hurt', como: 'Quem mandou atravessar', inverso: 'Espelho que indicou' }
                 ]
             }),
-        deLoja("Q'Zarafet", 'Artefato', 'ampulheta-de-chronos', 'Ampulheta de Chronos', "A peça mais cara da Q'Zarafet", "O artigo mais caro da tabela da Q'Zarafet. A tabela traz o preço e não diz o que a ampulheta faz.", '200 moedas de ouro'),
+        deLoja("Q'Zarafet", 'Artefato', 'ampulheta-de-chronos', 'Ampulheta de Chronos', "A peça mais cara da Q'Zarafet", "O artigo mais caro da tabela da Q'Zarafet. ✦ Virada, desfaz os últimos seis segundos para quem a segura. Funciona uma vez, e a areia não volta.", '200 moedas de ouro'),
 
         item('Livro', 'livro-do-destino', 'Livro do Destino', 'Onde o futuro pode ser reescrito',
             'Guardado por Desty. Quem alcança o Ponto de Fuga pode, em raros momentos, escrever nele o que será.', {
@@ -340,9 +340,9 @@
                 trechos: [{ titulo: 'A carta que some', doc: L6, secao: 'capitulo-3-surass-ez-e-a-carta-que-some-sessao-3' }],
                 relacoes: [{ com: 'personagem/zoe-hurt', como: 'Autora', inverso: 'Carta que escreveu' }]
             }),
-        item('Objeto', 'saquinho-de-murcus', 'Saquinho de Murcus', 'O presente que ninguém anotou',
-            'Murcus o entregou ao grupo com uma pedra talhada em aquan, que Norki leu e sorriu. O que havia no saquinho não ficou registrado.', {
-                ficha: [['Veio com', 'Uma pedra talhada em aquan'], ['Quem recolheu', 'Norki'], ['Conteúdo', 'Sem registro']],
+        item('Objeto', 'saquinho-de-murcus', 'Saquinho de Murcus', 'O sal que mostra a profecia',
+            'Murcus o entregou ao grupo com uma pedra talhada em aquan, que Norki leu e sorriu. ✦ No saquinho havia sal de leitura: dissolvido em água do mar, mostra a parte da profecia escrita para o povo do mar.', {
+                ficha: [['Veio com', 'Uma pedra talhada em aquan'], ['Quem recolheu', 'Norki'], ['Conteúdo', '✦ Sal de leitura']],
                 trechos: [{ titulo: 'No fundo do mar', doc: L6, secao: 'capitulo-2-a-verdade-de-hendrick-sessao-2' }],
                 relacoes: [{ com: 'personagem/murcus', como: 'Quem o deu', inverso: 'Presente ao grupo' }]
             }),

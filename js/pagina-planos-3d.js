@@ -122,6 +122,8 @@
         const corpo = painel.querySelector('.texto-plano');
         try {
             corpo.innerHTML = A.ligarNegritos(await lerTexto(p.id));
+            // Link para outro plano abre aqui mesmo; o resto do apêndice abre no leitor.
+            corpo.querySelectorAll('a[href^="#"]').forEach(a => { const id = a.hash.slice(1), aqui = C.P.has(id); if (aqui) a.dataset.plano = id; a.href = aqui ? `?plano=${id}` : A.urlDoc(TEXTO, id); });
             corpo.querySelectorAll('p > strong:first-child').forEach(s => { const de = EPOCA[s.textContent]; if (de) { s.parentElement.classList.add('de-uma-era'); s.parentElement.dataset.eraDe = de; } });
             marcarEpoca();
         } catch { corpo.innerHTML = '<p class="aviso">Este texto não carregou. Recarregue a página para tentar de novo.</p>'; }
@@ -145,7 +147,7 @@
         return pintar();
     }
     document.querySelector('.nivel').onclick = e => { const b = e.target.closest('button'); if (b) trocarEra(b.dataset.era); };
-    painel.addEventListener('click', e => { const b = e.target.closest('[data-plano]'); if (b) { abrir(b.dataset.plano); painel.focus({ preventScroll: true }); } });
+    painel.addEventListener('click', e => { const b = e.target.closest('[data-plano]'); if (b && !e.ctrlKey && !e.metaKey) { e.preventDefault(); abrir(b.dataset.plano); painel.focus({ preventScroll: true }); } });
     for (const b of document.querySelectorAll('.mapa-zoom button')) { b.innerHTML = A.icone(b.dataset.zoom); b.onclick = () => ({ mais: () => C.zoom(.62), menos: () => C.zoom(1.6), tudo: () => abrir('') })[b.dataset.zoom](); }
 
     // ---------- girar, nomes e a descida pelo rio

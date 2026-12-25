@@ -171,7 +171,10 @@ poder que ele carregava no peito, ele mesmo fez: um **cristal roxo**. É ele que
 leva o nome de Roxo.
 
 Cravado no peito, o cristal o regenera de qualquer ferida, e é por isso que ele parece impossível de
-matar na colina de 1652. ⚠️ De que ele fez o cristal, o material não diz.
+matar na colina de 1652. ✦ Fez de **minério feérico**, que é
+a casca que uma terra viva cria sobre um machucado, e por isso ele fecha feridas. Tirou-o pela mão da própria
+**Khaleesi**, menina, no tempo em que ainda era o tio da casa: a passagem só abria para ela. Fundiu-o com o próprio
+sangue e com a magia do sofrimento, que os Viajantes inventaram, e a cor roxa veio disso.
 
 Isso fecha o círculo do material: **Aurora** arranca esse cristal do peito dele e o crava no peito de
 **Olivia**, e é o mesmo cristal que, fora do tempo, Edward coloca no peito de uma filha recém-nascida,
@@ -198,8 +201,9 @@ Três dos onze atravessaram a guerra e sumiram do material. Não sumiram do mund
 
 **Hendrick virou pirata.** O comandante de fato do campo de batalha acabou capitão de um navio, e
 ficou conhecido no continente inteiro por esse nome de mar. O nome verdadeiro, o primeiro, quase
-ninguém sabe: **Atreus Endrick**. ⚠️ A coincidência com o nome do paladino da campanha atual está
-registrada de propósito, e não foi explicada em mesa.
+ninguém sabe: **Atreus Endrick**. ✦ A coincidência com o nome do paladino da campanha atual não
+é parentesco: é homenagem. Nos portos canta-se a balada de um certo Endrick que amarrou os barcos uns nos outros, e
+muita criança foi batizada por ela. Quem canta não sabe que o homem da balada é o capitão da mesa ao lado.
 
 **Alasther virou bibliotecário de Surass**, e autor. O aprendiz novo de Merlin passou o resto da
 vida entre livros, com o nome de **Alaster Crowley**, e assinava o que escrevia como

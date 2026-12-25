@@ -261,8 +261,9 @@ tudo no mesmo dia que o pai, e no mesmo dia ficou sabendo que a filha sabia desd
 de Desty não foi guardado de um mortal apenas: foi guardado do panteão inteiro, inclusive da própria
 mãe, porque contar a alguém que pudesse agir seria o mesmo que desfazer.
 
-⚠️ O momento exato em que os personagens da Redenção descobrem a maldição não está datado: o
-material diz que aconteceu, não diz em que sessão.
+✦ **Quando foi.** Nos meses da Ordem da Flor de Lis, entre a volta de James (cap. 9) e a reunião urgente (cap. 12).
+Ele contou a cena a Emma e depois, já sem conseguir guardar, à mesa do jantar, com os veteranos da Redenção, Ezio e
+Örm presentes. Bastou alguém perguntar em que casa Mia tinha crescido.
 
 ## Capítulo 10: Emma e a voz no cristal
 
@@ -378,8 +379,9 @@ resposta mágica: nenhuma shinju, nenhum pacto, nenhuma bênção. Ele usava dro
 e é por isso que nunca tinha demonstrado capacidade física antes, o que era exatamente o detalhe que
 chamou a atenção de Khrogan atrás do balcão. ✦ O que ele tomava veio das rotas de alquimia que
 descem de Persoutéz para os portos, e cobrava o preço de sempre: cada vitória custava mais dose que
-a anterior. ⚠️ Se ele morreu disso, se foi desmascarado ou se ainda está competindo, o mestre não
-disse.
+a anterior. ✦ Foi **desmascarado**. Em 1747 o corpo cedeu no meio de uma final em
+Erebor, diante de todo mundo, e ele confessou ainda no chão. Está vivo, não ergue uma caneca cheia, e passa os dias
+na taverna de Khrogan contando aos mais novos quanto custou.
 
 ✦ **Kael sobreviveu.** Foi solto dos cipós, tratado e levado para fora de Hollowfield. Voltou ao
 norte, para a caravana que estava seguindo quando desapareceu, e não quis contar a ninguém o que
@@ -389,7 +391,9 @@ estrada é a única sequela que a mesa chegou a comentar.
 ✦ **O plano de Caronte continua aberto.** O altar foi movido, as celas foram percorridas, a maré foi
 seguida e a passagem se fechou atrás do grupo, mas ninguém fechou o plano: ele é anterior à Saga e
 sobreviveu à Realidade Única, porque não é um pedaço do multiverso, é um lugar do outro lado da
-morte, e a morte não foi cancelada. As celas continuam ocupadas. ⚠️ Por quem, o material nunca disse.
+morte, e a morte não foi cancelada. As celas continuam ocupadas. Por quem: ✦ por gente que pulou do
+barco no meio da travessia e ainda não aceitou terminá-la. ✦ **Caronte é o barqueiro** das Lágrimas de Örm, e o plano é
+a casa dele. Ver [Plano de Caronte](apendice-planos.md#plano-de-caronte).
 
 ---
 

@@ -26,7 +26,7 @@
     const secundaria1 = shinju('Secundária', 'Livro 1');
     const primaria2 = shinju('Primária', 'Livro 2');
     const secundaria2 = shinju('Secundária', 'Livro 2');
-    const semClasse = { classeNaFicha: 'Não declarada; fica no bloco pré-histórico' };
+    const semClasse = { classeNaFicha: '✦ Pré-histórica, entre a Secundária e a Lendária' };
     const preHistorica = (artigo, bicho, resumo) => shinju('Pré-histórica')(artigo, bicho, resumo, semClasse);
 
     Aedros.registrar('item', [
@@ -103,7 +103,7 @@
         preHistorica('do', 'Pteranodonte', 'Dá Destreza 25, voo de 30 m e asas de aura que atacam em pleno movimento.'),
 
         shinju('Avulsa')('do', 'Unicórnio', 'Dá CA 24, telepatia, resistência à magia, cura pelo toque e teletransporte para um lugar conhecido.', {
-            epiteto: 'Shinju avulsa, sem classe declarada', classeNaFicha: 'Não declarada; os números seguem o padrão das lendárias'
+            epiteto: 'A quinta lendária, sem deus', classeNaFicha: '✦ Lendária, a única que não está ligada a um deus'
         })
     ]);
 })();

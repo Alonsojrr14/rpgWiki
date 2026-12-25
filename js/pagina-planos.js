@@ -193,6 +193,8 @@
             const texto = A.trecho(await A.buscarTexto(TEXTO), p.id);
             if (texto === null) throw new Error(p.id);
             corpo.innerHTML = A.ligarNegritos(A.markdown(texto, TEXTO).html);
+            // Link para outro plano abre aqui mesmo; o resto do apêndice abre no leitor.
+            corpo.querySelectorAll('a[href^="#"]').forEach(a => { const id = a.hash.slice(1), aqui = planos.has(id); if (aqui) a.dataset.plano = id; a.href = aqui ? `?plano=${id}` : A.urlDoc(TEXTO, id); });
             const EPOCA = { 'Na Era do Multiverso.': 'multiverso', 'Hoje.': 'unica' };
             corpo.querySelectorAll('p > strong:first-child').forEach(s => {
                 const de = EPOCA[s.textContent];
@@ -227,7 +229,8 @@
     });
     painel.addEventListener('click', e => {
         const b = e.target.closest('[data-plano]');
-        if (!b) return;
+        if (!b || e.ctrlKey || e.metaKey) return;
+        e.preventDefault();
         escolher(b.dataset.plano);
         painel.focus({ preventScroll: true });
         if (estreito.matches) scrollTo({ top: 0, behavior: calmo.matches ? 'auto' : 'smooth' });

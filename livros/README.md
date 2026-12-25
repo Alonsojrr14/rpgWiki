@@ -75,6 +75,7 @@ correspondente do [Livro VI](livro-06-era-da-redencao.md).
 
 - **EC** = Era Comum. O ano 0 EC é a formação de Montehara e o nascimento dos cristais.
 - O **presente canônico** é posterior a 1746 EC, já na Realidade Única (Livro VII, cap. 16).
-- Trechos marcados com **⚠️ lacuna** não têm resposta no material original, são pontos em aberto.
+- O que estava em aberto foi decidido em 25/12/2026 e está listado no [glossário](glossario.md#o-que-estava-em-aberto).
+  **Lacuna** marca o que se perdeu e não volta, como as Sessões 12 a 19.
 - Trechos marcados com **✦ novo** foram escritos nesta reorganização para preencher vazios
   cronológicos, e podem ser reescritos sem quebrar nada do que já era canônico.

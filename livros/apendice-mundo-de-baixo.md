@@ -1405,11 +1405,16 @@ construiu. ✦ Os cartógrafos os marcam em branco:
 - A pedra encaixada sem argamassa que aparece em **Osso Branco**, no **Fundo da Baía** e no sexto
   nível de **Edimos**.
 
-⚠️ O que há em cada um continua em aberto de propósito.
+✦ Os de baixo não sabem o que são, e o mestre sabe. Na Galeria Selada batem os mineiros do turno que ficou preso
+quando a fecharam às pressas: estão no [Plano Etéreo](apendice-planos.md#plano-etereo) e só querem que digam o nome
+deles. Atrás da porta de Fowr está a **cabeça de Carlisle Al-Ghul**, que ainda fala. E a pedra sem argamassa é obra
+dos **Primeiros**, a gente de Giliath e Amuriah, que abriu os portais de Edimos.
 
 ---
 
 ## Fios soltos
 
-- ⚠️ Se o povo de **Janna** veio dos mesmos experimentos, ninguém disse ainda.
-- ⚠️ Se **Varok Dranosh** sabia do que Edward fazia, também não.
+- **✦ resolvido**: o povo de **Janna** veio dos experimentos de **Edward**. Holkar comprou a família em Haubergeron,
+  e quem vendeu não disse de onde vinha.
+- **✦ resolvido**: **Varok Dranosh** sabia dos experimentos e lucrava com eles: entregava prisioneiros e recebia em
+  armas e em gente alterada para o trabalho. Do que Edward pretendia com aquilo, nunca perguntou.

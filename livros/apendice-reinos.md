@@ -13718,8 +13718,8 @@ a última dos homens-rato.
     pesada, e Fowr não tem carroça dessa bitola. ✦
 - **Porta Fechada por Fora** *(Ruína, Especial)*: ✦ Porta de pedra com a marca de **Carlisle Al-
   Ghul** cortada na verga e a mesma frase da estátua da dungeon das moedas. Trancada por fora, sem
-  fechadura visível e sem sinal de ter sido aberta desde que foi fechada. ⚠️ O que há atrás nunca
-  foi jogado em mesa.
+  fechadura visível e sem sinal de ter sido aberta desde que foi fechada. Em mesa
+  ninguém a abriu ainda.
   *Onde fica:* Fim do ramo fundo, quase um dia de caminhada
   *Quem responde:* ✦ **Adalind Evans II** assumiu pessoalmente a guarda deste ponto e proibiu a Liga
     de tocar nele sem ela presente.
@@ -33908,8 +33908,8 @@ astrônoma-mor; **Halvar Lund**, mestre-ótico.
   *Jeito:* Mede o gesto como quem mede um cálculo, e responde sem tirar a venda.
   *O que faz:* Reina sobre Aurora junto com a irmã **Elira**. É mãe de **Lathliss**, draconato, que
     nasceu no reino e depois saiu dele para a estrada (Livro VI).
-  ⚠️ O material de mesa fixa o trono partilhado, a linhagem e a aparência das duas; o resto da corte
-    nunca foi registrado, e não vai ser inventado aqui.
+  ✦ As duas não mantêm corte. Despacham com o Colégio dos observadores, e um conselheiro que
+    não sirva para discordar não dura.
 - **Elira** *(Rainha de Aurora)*
   *Aparência:* Dragoa branca, irmã de Dromoka. Na forma humana: pele muito clara, cabelo branco
     prateado até os ombros, comprido e desgrenhado, olhos azul-claros à mostra, faixa preta na

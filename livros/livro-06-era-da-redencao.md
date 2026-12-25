@@ -145,8 +145,11 @@ O mapa completo tem quatro ramos, e todos foram percorridos até o fim:
   mesma frase da estátua da dungeon das moedas. ✦ Está trancada **por fora**, o que significa que
   quem a fechou queria manter alguma coisa dentro, e não gente de fora.
 
-⚠️ O que há atrás da porta do ramo fundo não foi aberto em mesa, e não vou inventar: é o único ponto
-da rede que continua fechado.
+✦ Atrás da porta está a **cabeça de Carlisle Al-Ghul**, e ela ainda fala. A frase dele era uma instrução: *"se
+cortarem minha cabeça, eu morrerei com eles e caminhos serão revelados, mas serão eles os certos?"* Os discípulos
+cortaram, a pedido dele, e o feitiço pegou. A cabeça guarda todos os segredos que a Liga já teve, responde sempre a
+verdade e nunca avisa quando a pergunta foi a errada. Depois do terceiro que voltou de lá arruinado, trancaram por
+fora. **Adalind Evans II** sabe, e é por isso que não deixa ninguém chegar perto. Em mesa a porta continua fechada.
 
 ## Capítulo 9: "Não somos licantropos, somos experimentos" · [*Sessão 6*](../arquivos%20de%20sessoes/Sessão%206.docx) e [*8*](../arquivos%20de%20sessoes/Sessão%208.docx)
 
@@ -157,8 +160,8 @@ derrotaria, e que a morte dele foi a liberdade que ele havia prometido a ela.
 E diz a frase que reabre a lore inteira: *"Nós não somos verdadeiros licantropos, somos
 experimentos."* Não sabem de quem, só sabem que **Holkar os comprou**.
 
-⚠️ **Edward** fazia experimentos com gente sequestrada em Haubergeron (Livro IV, cap. 12). Se o povo de
-Janna saiu de lá, ninguém disse ainda.
+✦ Eram de **Edward**, que fazia experimentos com gente sequestrada em Haubergeron (Livro IV, cap. 12). O povo de
+Janna saiu de lá, e Holkar, que é de Haubergeron, sabia onde comprar.
 
 Depois disso, **Olivia** aparece com notícias: Marco está a salvo, em missão para Gawic.
 
@@ -260,7 +263,13 @@ eram o disfarce.
 
 Se ele quiser desfazer o trato, a criatura vem cobrar.
 
-⚠️ O registro não diz que criatura é essa, nem o que foi feito de Carlisle e de Lis depois.
+✦ **A criatura** é um **diabo camaleônico** de [Venatus](apendice-planos.md#venatus), o segundo inferno, que toma a
+forma do que a pessoa mais deseja. A runa triangular é a marca de caça dele.
+
+✦ **O que foi feito dos dois.** Carlisle desfez o trato, e a criatura veio cobrar. Levou a magia e não levou a menina.
+Ele se entregou ao Parlamento e cumpre pena em Surass. **Lis** voltou ao silêncio, vive com a gente da Casa do Bill e
+aprendeu a tocar pela vibração da madeira. Aos domingos ela toca, e deixam o pai ouvir do pátio da prisão.
+O **Sr. Henry** foi uma das vítimas.
 
 > **Lacuna definitiva (L-11)**: as Sessões 12 a 19 se perderam, e o registro não existe mais. Este
 > capítulo vem da Sessão 20, e a sua posição exata na campanha não pôde ser confirmada.
@@ -359,7 +368,9 @@ continente. Aedros, visto por dentro, é um formigueiro. Ver o
   **Grimmor, Porunga, Necro, Aslam e Vexen** são personagens de outra mesa, convocados pela crise
   multiversal, não pertencem à cronologia de Aedros.
 - **Resolvido, confirmado pelo mestre**: **Murcus é a líder do povo do mar**. Foi ela quem entregou o
-  saquinho ao grupo, na Sessão 2 (cap. 2). ⚠️ O que havia dentro dele continua sem registro.
+  saquinho ao grupo, na Sessão 2 (cap. 2). ✦ Dentro havia **sal de leitura**:
+  dissolvido em água do mar, faz aparecer a parte da profecia escrita para o povo do mar. Foi por faltar a água que
+  Norki não conseguiu ler nada em casa.
 - **Resolvido, confirmado pelo mestre**: o **assassino de Surass** é **Carlisle** (cap. 18).
 - **✦ resolvido**: **Lathliss e Lorian ficaram viajando.** Nenhum dos dois se fixou em reino, corte
   ou cargo ao fim da campanha, nem mesmo Lathliss na corte da mãe, em **Aurora**; os dois seguiram

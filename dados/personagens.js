@@ -297,7 +297,7 @@
         p('varok-dranosh', 'Varok Dranosh', 'O rei orc de Haubergeron', 'Antagonista', [REDENCAO],
             'Governou Haubergeron pela força, com trabalho de prisioneiros. Foram orcs do grupo dele que levaram as crianças de Koryng.', {
                 raca: 'Orc', oficio: 'Rei', reino: 'reino/haubergeron',
-                ficha: [['Regra de sucessão', 'Quem toma, tem']],
+                ficha: [['Regra de sucessão', 'Quem toma, tem'], ['Os experimentos', '✦ Sabia deles e lucrava: entregava prisioneiros']],
                 trechos: [linha('Varok Dranosh'), noLivro('Haubergeron e a lei do machado', 3, 'capitulo-7-haubergeron-e-a-lei-do-machado-900-ec')]
             }),
         p('sauron', 'Sauron', 'O morador que só se alcança voando', 'Aliado', [REDENCAO],
@@ -354,18 +354,18 @@
         p('carlisle-de-surass', 'Carlisle de Surass', 'O assassino do porto', 'Antagonista', [REDENCAO],
             'Matava por um trato com uma criatura: cada vida dava à filha surda um pouco de audição. Fingia luto por ela na taverna Casa do Bill.', {
                 reino: 'reino/surass', mencoes: ['Carlisle de Surass', '**Carlisle**, que bebe', '**Carlisle**, pai de Lis', '**O assassino é Carlisle'],
-                ficha: [['Família', ['Lis, filha', 'Esposa morta']], ['Marca', 'Uma runa triangular nas vítimas'], ['Não confundir com', 'Carlisle Al-Ghul, fundador da Liga das Sombras']],
+                ficha: [['Família', ['Lis, filha', 'Esposa morta']], ['Marca', 'Uma runa triangular nas vítimas'], ['Destino', '✦ Desfez o trato, entregou-se e cumpre pena em Surass'], ['Não confundir com', 'Carlisle Al-Ghul, fundador da Liga das Sombras']],
                 trechos: [linha('Carlisle'), noLivro('O assassino de Surass', 6, 'capitulo-18-o-assassino-de-surass-sessao-20')],
                 relacoes: [gente('lis', 'Filha', 'Pai')]
             }),
         p('lis', 'Lis', 'A menina que voltou a ouvir por instantes', 'Coadjuvante', [REDENCAO],
             'Filha surda de Carlisle de Surass. O pai a dava por morta em público, mas ela estava viva atrás de uma porta secreta da casa.', {
                 reino: 'reino/surass', mencoes: ['**Lis**', 'Lis está viva', 'Lis é surda'],
-                ficha: [['Família', ['Carlisle, pai', 'Mãe morta']], ['Condição', 'Surda']],
+                ficha: [['Família', ['Carlisle, pai', 'Mãe morta']], ['Condição', 'Surda'], ['Destino', '✦ Vive com a gente da Casa do Bill e toca pela vibração da madeira']],
                 trechos: [noLivro('O assassino de Surass', 6, 'capitulo-18-o-assassino-de-surass-sessao-20')]
             }),
         p('sr-henry', 'Sr. Henry', 'O curandeiro que sumiu', 'Coadjuvante', [REDENCAO],
-            'Curandeiro querido em Surass. Desapareceu na época dos assassinatos do porto, e todos acharam que só tinha se mudado.', {
+            'Curandeiro querido em Surass. Desapareceu na época dos assassinatos do porto, e todos acharam que só tinha se mudado. ✦ Foi uma das vítimas.', {
                 oficio: 'Curandeiro', reino: 'reino/surass',
                 trechos: [noLivro('O assassino de Surass', 6, 'capitulo-18-o-assassino-de-surass-sessao-20')]
             }),
@@ -473,7 +473,7 @@
         p('kaila', 'Kaila', 'A bruxa que inventou a imortalidade', 'Coadjuvante', [ANTES],
             'Criou o feitiço da imortalidade. Traída por Sebastian e Ananya, prendeu um numa ilha e a outra num cristal, e daí nasceram as duplicatas.', {
                 oficio: 'Bruxa',
-                ficha: [['Nascimento', '950 anos antes da Era Comum'], ['Obra', 'O feitiço da imortalidade']],
+                ficha: [['Nascimento', '950 anos antes da Era Comum'], ['Obra', 'O feitiço da imortalidade'], ['Morte', '✦ −913 EC, logo depois de prender os dois']],
                 trechos: [noLivro('A Maçã e o Feitiço', 2, 'capitulo-3-a-maca-e-o-feitico-da-imortalidade-915-ec'), noLivro('A traição descoberta', 2, 'capitulo-4-a-traicao-descoberta-913-ec')],
                 relacoes: [gente('ananya', 'Petrificou e aprisionou', 'Quem a petrificou'), grupo('viajantes', 'Conta como Viajante', 'Integrante, apesar da formação de bruxa')]
             }),

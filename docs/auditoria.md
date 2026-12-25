@@ -114,6 +114,8 @@ Espiga. Os documentos das sessões ficaram como estavam. As miúdas, só com o t
   nomes de ruas e bairros. O traçado de cada planta é calculado, não desenhado à mão.
 - **Pontes e travessias.** Onde cada estrada cruza a água, e se é por ponte ou de barco, foi calculado sobre o mapa a
   partir do tempo que o texto já dizia. As pontes não têm nome, menos as que já estavam nos livros.
+- **As decisões 78 a 100 do glossário.** O mestre pediu, em 25/12/2026, que tudo o que estava em aberto fosse decidido a
+  partir do cânone. Todas levam ✦ e ele pode trocar qualquer uma.
 - **Chastiefol.** Os quatro valores que faltavam na ficha: a duração do Guardião, o atributo da Purificação, o dano do
   golpe único de Aumente e a propriedade "luva". Estão com ✦ em `livros/apendice-chastiefol.md`.
 - **Moon Island.** O texto de cada fase em `dados/lua.js`. A wiki repete a frase do mestre, "se transformar em um único

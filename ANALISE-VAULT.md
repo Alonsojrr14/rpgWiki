@@ -114,7 +114,7 @@ Desty. O loop está fechado: a filha ensinou, através de Zoe, a própria mãe.
 1. **Cristal Vermelho**: a nota diz que os cristais "surgiram em 0 EC", mas Kaila prende Ananya nele
    em 913 antes de EC. A Linha do Tempo concilia dizendo que ele **cresceu** em 0 EC.
 2. **Kaila morreu quando?** Uma nota diz "logo após criar o feitiço" (915 antes de EC), outra a mostra
-   agindo em 913. **⚠️ continua em aberto**: a resposta do mestre não decidiu a data.
+   agindo em 913. **Resolvido**: em 913, logo depois de prender os dois (decisão 97 do glossário).
 3. **Kaila é viajante?** A mesma nota a exclui da facção e a lista como membro. **Resolvido: sim, é.**
    Bruxa de formação, Viajante de facção, o que explica ser noiva de Sebastian e ter criado o feitiço.
 4. **Viajantes**: existem desde 1200 antes de EC com esse nome, mas o nome viria da maldição de 910
@@ -161,11 +161,11 @@ escrita, nem minha nem de ninguém, até o mestre querer:
 - Quem é o pai de **Arthur II e de Mia**, a pessoa desconhecida da Linhagem?
 - Onde **Khaleesi** esteve entre 1660 e 1671, e depois de 1691?
 
-**Ainda sem resposta**, e estes valem perguntar de novo:
+**Respondidos depois**:
 
-- Quem é a **mulher de cabelos roxos** que aparece na morte de Dalila?
+- ~~Quem é a **mulher de cabelos roxos** que aparece na morte de Dalila?~~ **Respondido ✦: Zoe Hurt.**
 - ~~Quem é **"Z"** das cartas de Koryng?~~ **Respondido: é Zoe Hurt.**
-- Qual a relação entre **Talewdbardot** e **Örm**, já que ele nomeia os infernos dela?
+- ~~Qual a relação entre **Talewdbardot** e **Örm**, já que ele nomeia os infernos dela?~~ **Respondido ✦: ele os mapeou.**
 - ~~Quem são os **três amores** de Edward.~~ **Respondido: Desty, Arthur e Khaleesi.**
 
 **Respondido:** o que aconteceu com Edward entre a biblioteca e a colina está no Livro IV, cap. 12:
@@ -218,7 +218,7 @@ seu grupo", nunca usar lança com a mão esquerda.
 | **Emma** | O Núcleo Arcano tem **três** componentes: fragmentos de Emily, **quartzo de Mendacium** e uma **filactéria de lich feita do coração de Marceline**. Ela carrega um pedaço de Emily e um de Marceline. |
 | **Elaine** | Viajante, **passageira no corpo de Khrogan**. Explica o objetivo dele, "saber do passado". |
 | **Rudy** | Sexto PC. Objetivo: **ser reconhecido**. |
-| **Giliath e Amuriah** | **Fundadores de Aedros**, deram o **Cristal Matter** ao mundo. Como se encaixam no panteão está em aberto. |
+| **Giliath e Amuriah** | **Fundadores de Aedros**, deram o **Cristal Matter** ao mundo. ✦ São os primeiros mortais, os Primeiros. |
 
 Objetivos pessoais dos PCs, que o portal não registrava: Endrick quer **reconhecimento do rei**,
 Khrogan quer **saber do passado**, Alain quer **ser livre**, Emma quer **trazer Marceline de volta**,

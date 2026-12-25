@@ -179,11 +179,11 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 53 | O assassino de Surass | **Carlisle**, pai de Lis. Matava por um trato com uma criatura, para que a filha surda pudesse ouvir por um curto período. **Lis está viva.** Ver Livro VI, cap. 18. |
 | 54 | Haubergeron hoje | **Reino fantasma.** Os acampamentos orcs não existem mais. O verbete do apêndice descreve o reino como era na Era da Redenção. As ruas, os marcos e as casas de comércio mostram quem ficou e quem voltou. |
 | 55 | Os orcs, o Parlamento e a guerra | ✦ É a versão que se conta em **Koryng**, não a causa real. O **Parlamento** continua sendo de 1652; antes dele havia em Surass um corpo político que virou o Parlamento, e o povo usa o nome atual para os dois. |
-| 56 | Grungs | Existem **indivíduos avulsos**, e **nenhuma população conhecida** nos 26 reinos. A origem fica em aberto. |
+| 56 | Grungs | Existem **indivíduos avulsos**, e **nenhuma população conhecida** nos 26 reinos. ✦ Vêm do **Plano da Água** (decisão 95). |
 | 57 | Helinoor | **Paladina**, criada em **Rysengard**. ✦ A ordem para a qual recruta é de **Solaris**, por causa do vínculo dela com a Chastiefol, e não de Örm. |
 | 58 | Marceline depois da Saga | O Multiverso virou **mito**, o culto se dividiu e ela está **desaparecida**. |
 | 59 | Por que Merlin apagou a guerra | Para esconder **o objetivo** dela. |
-| 60 | Os experimentos de Haubergeron | Obra de **Edward**, com gente **sequestrada**: partes de animais, monstros e outras raças juntadas para fazer os **seres perfeitos**, por alquimia misturada com magia e ciência. Saíam quase sempre criaturas feias. Cerca de **40% da população** de Aedros estava concentrada em Haubergeron, alvo direto deles. Emigraram e se dispersaram depois de 1739 EC. ⚠️ Não foi dito se **Varok Dranosh** participava nem se o povo de **Janna** veio de lá. |
+| 60 | Os experimentos de Haubergeron | Obra de **Edward**, com gente **sequestrada**: partes de animais, monstros e outras raças juntadas para fazer os **seres perfeitos**, por alquimia misturada com magia e ciência. Saíam quase sempre criaturas feias. Cerca de **40% da população** de Aedros estava concentrada em Haubergeron, alvo direto deles. Emigraram e se dispersaram depois de 1739 EC. ✦ **Varok Dranosh** sabia e lucrava, e o povo de **Janna** veio de lá (decisões 85 e 86). |
 | 61 | O mundo de baixo | O subterrâneo de Aedros é **um formigueiro** e um **espelho do mundo superior**: cidades, lagos, florestas e caminhos que ligam os reinos. Quem o povoou foram os **experimentos de Edward** e os descendentes, que nasciam estranhos: acharam que não seriam aceitos em cima. Desceram em **duas ondas**: depois de **1652 EC** (as pequenas vilas) e depois de **1739 EC** (a leva grande, que as tornou cidades). Ver [Apêndice: O Mundo de Baixo](apendice-mundo-de-baixo.md). ✦ As populações do apêndice contam só a superfície. |
 | 62 | Onde fica Surass | Na **costa leste**, como no mapa. |
 | 63 | Moon Island no mapa | Fica no canto noroeste, fora dos 26 reinos. O mapa pintado mostra a forma dela numa noite de **lua crescente**. |
@@ -201,6 +201,43 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 75 | Os planos e o Multiverso | Regra do mestre: havia **vários planos materiais**, que **não conversavam entre si**; os **outros planos eram os mesmos para todos**. Com a Realidade Única ficou **um só plano material**, e os outros continuam. ✦ O resto do desenho está em [apendice-planos.md](apendice-planos.md) e no [mapa dos planos](../planos.html). |
 | 76 | Os Caminhos | **Não são um lugar fixo: atravessam todos os domínios e o Multiverso** (dito pelo mestre). Aparecem na Sessão final, pt 2: feitos de **auroras**, sobre **areia**. **Edward** os estudava quando conheceu **Desty**, **Lorian** tira deles o poder do portal, e **Marceline** vira caminhos no fim. Desty os tece, mas mora em outro lugar: ✦ a **Casa do Tear**. Ver [apendice-planos.md](apendice-planos.md). |
 | 77 | As terras perdidas | ✦ São **52** com nome, todas inventadas. Cada uma é Aedros com **um acontecimento diferente**, e deixou um resto num plano comum. O verbete diz o que mudou, como se vivia, quem era quem, como acabou e como usar em jogo. O que aconteceu numa terra perdida **não responde** os mistérios da nossa. |
+
+---
+
+## O que estava em aberto
+
+✦ Em 25 de dezembro de 2026 o mestre pediu que tudo o que estava em aberto fosse decidido a partir do cânone. São as
+decisões abaixo. Todas podem ser trocadas por ele. Dentro do mundo, quase ninguém sabe destas respostas.
+
+| # | Questão | Decisão ✦ | Em que se apoia |
+|---|---------|-----------|-----------------|
+| 78 | Quem pode entrar nos Caminhos | **Ver, qualquer um aprende. Entrar, só quem já esteve fora do tempo, ou quem vai pela mão de alguém que esteve.** | Edward os estudou por anos e só chegou à beira; todos os que entraram nasceram, saltaram ou pisaram no Ponto de Fuga, ou foram com Lorian e Desty. |
+| 79 | Por que os infernos levam o nome de Edward | Ele desceu vivo, à procura de uma brecha na morte, e fez o primeiro mapa. Assinou **Talewdbardot**. Os infernos são de **Örm**, o mapa é dele. | Ele sabia que perderia os três amores e procurou poder para impedir. O anagrama combina com quem não queria ser achado. |
+| 80 | Quem é Caronte | **É o barqueiro** das Lágrimas de Örm. O plano é a casa dele. | O plano fica à margem do rio, e a parede só responde à música: ele não fala. |
+| 81 | Quem está nas celas | **Quem pulou do barco** no meio da travessia e não aceita terminá-la. *Siga a maré* é como o altar chega a cada cela. | O registro manda levar o altar a todas as celas seguindo a maré. |
+| 82 | O que há atrás da porta de Fowr | A **cabeça de Carlisle Al-Ghul**, que ainda fala e sempre diz a verdade, mesmo à pergunta errada. | A frase dele: *"se cortarem minha cabeça, eu morrerei com eles e caminhos serão revelados, mas serão eles os certos?"* E a porta é trancada por fora. |
+| 83 | Quem bate na Galeria Selada | Os **mineiros do turno que ficou preso** quando a fecharam. Estão no Etéreo e querem que digam o nome deles. | Batem na cadência do rito de Rysengard, que é dizer o nome de um morto antes de descer. |
+| 84 | Quem ergueu a pedra sem argamassa e os portais de Edimos | **Os Primeiros**, a gente de **Giliath e Amuriah**, fundadores de Aedros: os primeiros mortais, de antes dos Viajantes. Cada portal dá para um plano comum. | É a mesma técnica em quatro lugares, e o livro de Josh cita os dois como fundadores. |
+| 85 | De onde veio o povo de Janna | **Dos experimentos de Edward.** Holkar comprou a família em Haubergeron. | Janna diz *somos experimentos*, e Holkar é de lá. |
+| 86 | O que Varok Dranosh sabia | **Sabia e lucrava**: entregava prisioneiros. Do propósito, nunca perguntou. | Ele governava com trabalho de prisioneiros no lugar onde os experimentos aconteciam. |
+| 87 | De que é feito o cristal de Edward | De **minério feérico**, fundido com o sangue dele e com a magia do sofrimento. | Regenera como o minério, que é casca de terra viva; e só a linhagem de Khaleesi abre a passagem, o que dá mais um motivo para ele a ter por perto. |
+| 88 | Endrick e Atreus Endrick | **Homenagem, não parentesco**: a balada dos barcos amarrados. | Quase ninguém sabe o nome verdadeiro do capitão. |
+| 89 | Quem é a rainha das fadas | A soberana **acima de Titânia e de Morgana**. O nome continua impronunciável, e a resposta é essa. | Khaleesi ficou *ao lado de* Titânia e Morgana, que são citadas à parte da mãe dela. |
+| 90 | A criatura do trato de Carlisle | Um **diabo camaleônico de Venatus**. Desfeito o trato, levou a magia e não levou Lis. Carlisle está preso em Surass, e **Lis** vive com a gente da Casa do Bill. O **Sr. Henry** foi vítima. | Venatus é o inferno das promessas que não se cumprem, e esse diabo vira o que a pessoa mais deseja. |
+| 91 | O saquinho de Murcus | **Sal de leitura**: dissolvido em água do mar, mostra a parte da profecia do povo do mar. | Cada parte da profecia só a própria raça lê, e Norki não conseguiu ler nada em terra. |
+| 92 | Quando a maldição foi descoberta | Nos meses da **Ordem da Flor de Lis**, entre a volta de James e a reunião urgente. | É o único trecho em que os veteranos, Ezio e James convivem. |
+| 93 | O homem dos torneios | **Desmascarado em 1747**, vivo e sem força. Conta a história na taverna de Khrogan. | Cada vitória custava mais dose que a anterior. |
+| 94 | Josh sabe do irmão? | **Sabe**, e pediu ao biógrafo que deixasse de fora. O **Cristal Matter** foi com **Clive**. | A.A. Wolff conta tudo, menos isso; e Clive atacou atrás de poder. |
+| 95 | De onde vêm os grungs | Do **Plano da Água**, pelos poços fundos, um por vez. | Explica por que há indivíduos e nenhuma população. |
+| 96 | O que há além de Argus | **A terra não foi terminada**, e ali o mundo encosta no **Nada**. As caravanas entraram nele. O que às vezes volta é só o contorno. | Nenhum corpo ou carga foi recuperado, e o Nada é o que há do lado de fora. |
+| 97 | Quando Kaila morreu | Em **−913 EC**, logo depois de prender os dois. O feitiço levou o que restava dela. | Uma nota a mata em −915, outra a mostra agindo em −913. A segunda é uma cena. |
+| 98 | A mulher de cabelos roxos na morte de Dalila | **Zoe Hurt**, que foi buscar a aprendiz. | Zoe é a mestra de Desty e aparece onde ninguém a chamou. |
+| 99 | Regras de shinju incompletas | Completadas e marcadas no [apêndice](apendice-shinjus.md#o-que-foi-completado). As pré-históricas são classe própria, e o **Unicórnio** é a quinta **Lendária**. | O texto que faltava é o das magias e criaturas de D&D de onde os trechos vieram. |
+| 100 | A Ampulheta de Chronos | Virada, **desfaz os últimos seis segundos** para quem a segura. Funciona uma vez, e a areia não volta. | É a peça mais cara da loja, e o nome promete tempo. |
+
+**O que continua sem resposta, porque o mestre quis assim:** quem matou Arthur II e Diana; quem é o pai de Arthur II e
+de Mia; onde Khaleesi esteve nos anos sumidos; se Sebastian ainda está em Moon Island; por que a ilha acompanha a lua; e
+o que houve nas Sessões 12 a 19. São as decisões 18, 47 e 64.
 
 ---
 
@@ -276,7 +313,7 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | **Thadeus Foster** | Rei de Växtz. |
 | **Talbot** | **É o sobrenome de Edward.** O nome completo do antagonista é **Edward Talbot**, e os experimentos que formaram a horda de 1652 eram obra dele mesmo, não de um terceiro. |
 | **Talewdbardot** | Nome sob o qual Edward Talbot opera, e **anagrama de "Edward Talbot"**. É o nome que batiza a cosmologia do submundo: os 9 Infernos de Talewdbardot. |
-| **Hendrick** / **Atreus Endrick** | O comandante de campo da Guerra Esquecida. Depois dela virou **pirata e capitão de navio**, e é por esse nome de mar que o continente o conhece; **Atreus Endrick** é o nome verdadeiro, que quase ninguém sabe. É na cabine dele que a Era da Redenção começa. ⚠️ A coincidência com o nome do paladino **Endrick** nunca foi explicada em mesa. |
+| **Hendrick** / **Atreus Endrick** | O comandante de campo da Guerra Esquecida. Depois dela virou **pirata e capitão de navio**, e é por esse nome de mar que o continente o conhece; **Atreus Endrick** é o nome verdadeiro, que quase ninguém sabe. É na cabine dele que a Era da Redenção começa. ✦ O nome do paladino **Endrick** é homenagem, não parentesco (decisão 88). |
 | **Alasther** / **Alaster Crowley** | Aprendiz novo de Merlin, ✦ monge antes disso, e um dos onze de 1652. Sobreviveu, virou **bibliotecário de Surass** e **autor**, com o pseudônimo de **A.A. Wolff**: as biografias de Zoe Hurt e de Josh Rosfield são dele. |
 | **Aurora Astrid** | Guerreira rúnica dos onze; arrancou o cristal do peito de Edward. Depois da guerra virou **dona de armas em Surass**. |
 | **Rudy** | **Sexto protagonista** da Saga das Duplicatas. |

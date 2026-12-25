@@ -108,7 +108,7 @@
                 aliases: ['homens-rato', 'homem-rato'], habitat: 'Túneis sob Fowr, em Växtz',
                 ficha: [
                     ['Conhecidos', ['Jader', 'Janna']],
-                    ['Quem os comprou', 'Holkar'],
+                    ['Quem os comprou', 'Holkar'], ['Quem os fez', '✦ Edward, em Haubergeron'],
                     ['O que construíram', '✦ O ramo do orfanato, na rede de túneis sob Fowr']
                 ],
                 trechos: [
@@ -162,7 +162,7 @@
         criatura('Monstro', 'criatura-do-trato', 'Criatura do trato', 'Vidas em troca de som',
             'Ofereceu a Carlisle, de Surass, magia para a filha surda ouvir por pouco tempo. O preço é uma vida de cada vez.', {
                 mencoes: ['Criatura do trato'],
-                ficha: [['O trato', 'Cada vítima dá a Lis um pouco de audição'], ['Se for desfeito', 'Ela vem cobrar'], ['Identidade', 'O registro da Sessão 20 não diz que criatura é']],
+                ficha: [['O trato', 'Cada vítima dá a Lis um pouco de audição'], ['Se for desfeito', 'Ela vem cobrar'], ['Identidade', '✦ Um diabo camaleônico de Venatus, o segundo inferno']],
                 trechos: [{ titulo: 'O assassino de Surass', doc: L6, secao: 'capitulo-18-o-assassino-de-surass-sessao-20' }],
                 relacoes: [gente('carlisle-de-surass', 'Quem fez o trato', 'Com quem fez o trato'), gente('lis', 'Quem recebe a audição', 'Origem da audição emprestada')]
             }),
@@ -293,7 +293,7 @@
         criatura('Povo', 'grungs', 'Grungs', 'Os homens-sapo sem terra conhecida',
             '✦ Homens-sapo vistos de raro em raro por quem viaja. Nenhum dos 26 reinos tem população conhecida deles.', {
                 aliases: ['Grung'],
-                ficha: [['População', '✦ Nenhuma conhecida, só indivíduos avulsos'], ['Origem', '✦ Ninguém sabe']],
+                ficha: [['População', '✦ Nenhuma conhecida, só indivíduos avulsos'], ['Origem', '✦ O Plano da Água. Passam um por vez, pelos poços fundos']],
                 trechos: [{ titulo: 'O mundo', doc: 'LORE.md', secao: '1-o-mundo' }]
             }),
         criatura('Povo', 'halflings', 'Halflings', 'Os cervejeiros da Festim',
