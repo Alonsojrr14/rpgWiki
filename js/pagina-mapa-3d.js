@@ -12,7 +12,7 @@
 
     try {
         await Promise.all(['assets/tres/tres.js', 'js/mapa3d-forma.js', 'gerado/indice-locais.js', 'gerado/mapa-reinos.js', 'gerado/subterraneo.js', 'gerado/relevo-3d.js', 'dados/territorios.js', 'dados/tuneis.js', 'dados/fundos.js', 'dados/estradas.js'].map(A.script));
-        await A.script('js/mapa3d-pecas.js');
+        await Promise.all(['js/mapa3d-pecas.js', 'js/mapa3d-vida.js'].map(A.script));
         await Promise.all(['js/mapa3d-cena.js', 'js/mapa3d-mundo.js', 'js/mapa3d-cidade.js'].map(A.script));
     } catch { return falhar('O mapa não carregou', 'Verifique a conexão e recarregue a página.'); }
 
@@ -48,7 +48,7 @@
     const LUA = 'conceito/moon-island';
 
     const W3 = A.mundo3D(C, { pedir, leve, calmo, lugares, embaixo, imagem });
-    const cidades = A.cidades3D(C, { pedir, leve });
+    const cidades = A.cidades3D(C, { pedir, leve, calmo });
     let nivel = 'superficie', aberto = { tipo: 'geral' }, pino = null, meio = 'pe';
     const luaDeHoje = A.idadeDaLua();
     let lua = A.LUA.fases.find(f => f.id === params.get('lua'))?.idade ?? null;
@@ -287,7 +287,7 @@
         document.title = `${p.nome} no mapa em 3D | Aedros`;
         abrirFolha(true);
         gravar();
-        focar(p.x, p.y, max(C.ctl.minDistance * 1.1, l.r * 1.5), .6);
+        focar(p.x, p.y, c.vida ? .8 : max(C.ctl.minDistance * 1.1, l.r * 1.5), .6);
     }
 
     // ---------- folha: painel ao lado no computador, gaveta embaixo no celular
@@ -440,6 +440,7 @@
         const l = Object.fromEntries(Object.values(camadas).map(c => [c.value, c.checked])), g = W3.camadas;
         C.U.faixas.value = l.fronteiras ? 1 : 0;
         g.fronteiras.visible = l.fronteiras; g.estradas.visible = l.estradas; g.rotas.visible = l.rotas; g.tuneis.visible = l.tuneis; g.viajantes.visible = l.viajantes;
+        cidades.ligarVida(l.viajantes);
         g.entradas.visible = g.entradasDeBaixo.visible = l.entradas;
         quadros = 0;
     }

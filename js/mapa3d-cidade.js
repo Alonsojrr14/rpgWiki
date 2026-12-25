@@ -71,8 +71,8 @@
     const daCasa = U => {
         const m = new T.MeshLambertMaterial();
         m.onBeforeCompile = s => {
-            Object.assign(s.uniforms, { noite: U.noite });
-            s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 cor;attribute vec2 jan;varying vec4 vC;varying vec2 vJ;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvC=cor;vJ=jan;');
+            Object.assign(s.uniforms, { noite: U.noite, tempo: U.tempo });
+            s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 cor;attribute vec2 jan;varying vec4 vC;varying vec2 vJ;uniform float tempo;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvC=cor;vJ=jan;if(abs(cor.a*255.-213.)<.5)transformed+=normal*(jan.y*.001*jan.x*.3*sin(tempo*4.6-jan.x*.8+position.x*31.));');
             s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>${MATERIA}`).replace('#include <color_fragment>', PINTAR)
                 .replace('#include <emissivemap_fragment>', `float escuro=smoothstep(.1,1.,noite);
                     totalEmissiveRadiance+=vec3(1.,.55,.2)*acesa*escuro*3.6+parede*vec3(1.,.5,.18)*.07*noite*smoothstep(7.,0.,vJ.y);
@@ -81,8 +81,8 @@
         return m;
     };
 
-    A.cidades3D = (C, { pedir, leve }) => {
-        const material = daCasa(C.U), prontas = new Map(), pedidas = new Map();
+    A.cidades3D = (C, { pedir, leve, calmo }) => {
+        const material = daCasa(C.U), vida = A.vida3D(C, { leve }), prontas = new Map(), pedidas = new Map();
         const LIMITE = min(C.FUROS, leve ? 2 : 3);
         const vagas = Array(C.FUROS).fill(null);
 
@@ -175,12 +175,13 @@
 
             const pontos = d.pinos.map(p => ({ ...p, x: l.x + p.p[0] * d.s, y: l.y + p.p[1] * d.s, h: (hypot(p.p[0], p.p[1]) * d.s > l.r * 1.2 ? C.alturaEm(l.x + p.p[0] * d.s, l.y + p.p[1] * d.s) : l.h) + max(5, p.topo) * d.s }));
             const bairros = d.bairros.map(b => ({ ...b, x: l.x + b.c[0] * d.s, y: l.y + b.c[1] * d.s, h: l.h + 14 * d.s }));
-            return { lugar: l, grupo: g, dados: d, pontos, bairros, Rp, usada: performance.now() };
+            return { lugar: l, grupo: g, dados: d, vida: d.vida && vida.criar(d, l, g), pontos, bairros, Rp, usada: performance.now() };
         }
 
         function derrubar(c) {
             const i = vagas.indexOf(c);
             c.grupo.removeFromParent();
+            c.vida?.sair();
             c.grupo.traverse(o => { if (o.isInstancedMesh) return o.dispose(); if (o.geometry) o.geometry.dispose(); const m = o.material; if (m && m !== material && m !== C.daPeca) { m.userData.uniformes?.tPlanta.value?.dispose(); m.dispose(); } });
             if (i >= 0) { vagas[i] = null; C.furar(i, 1e5, 1e5, 0); }
             prontas.delete(c.lugar.chave);
@@ -206,6 +207,13 @@
         }
         // Os furos no chão valem para um nível só: ao trocar, as cidades do outro saem.
         const limpar = baixo => { for (const c of [...prontas.values()]) if (c.dados.baixo !== baixo) derrubar(c); };
-        return { chamar, prontas, limpar };
+        // Na cidade viva dá para chegar mais perto, até a altura dos telhados. Ao sair, o limite volta sem dar tranco.
+        const DE_LONGE = C.ctl.minDistance, DE_PERTO = .25;
+        C.passos.push(dt => {
+            let dentro = false;
+            for (const c of prontas.values()) if (c.vida) { c.vida.passo(calmo ? 0 : dt); if (hypot(C.ctl.target.x + C.MX - c.lugar.x, C.ctl.target.z + C.MZ - c.lugar.y) < c.lugar.r * 1.1) dentro = true; }
+            C.ctl.minDistance = dentro ? DE_PERTO : min(DE_LONGE, max(DE_PERTO, C.ctl.getDistance()));
+        });
+        return { chamar, prontas, limpar, ligarVida: vida.ligar };
     };
 })();

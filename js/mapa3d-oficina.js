@@ -1,7 +1,7 @@
 // A oficina do mapa em 3D: roda fora da tela (Web Worker), para as contas pesadas não travarem o arrasto.
 // Pede-se { id, tarefa, ... } e ela devolve { id, ... }. As plantas são as mesmas de js/planta.js, que o mapa já usa.
 (() => {
-    importScripts('nucleo.js', 'territorio.js', 'geometria.js', 'viagem.js', 'planta.js', 'mapa3d-forma.js', 'mapa3d-obras.js', '../dados/mapa.js', '../dados/lua.js', '../dados/rios.js', '../dados/viagem.js', '../dados/chao.js',
+    importScripts('nucleo.js', 'territorio.js', 'geometria.js', 'viagem.js', 'planta.js', 'mapa3d-forma.js', 'mapa3d-obras.js', 'mapa3d-vida.js', '../dados/mapa.js', '../dados/lua.js', '../dados/rios.js', '../dados/viagem.js', '../dados/chao.js',
         '../dados/plantas.js', '../dados/territorios.js', '../dados/estradas.js', '../dados/tuneis.js', '../dados/fundos.js', '../gerado/mapa-reinos.js', '../gerado/subterraneo.js', '../gerado/relevo-3d.js');
     const A = self.Aedros, F = A.FORMA_3D, T = A.TERRITORIOS, S = A.SUBTERRANEO;
     const { hypot } = Math;
@@ -37,10 +37,10 @@
             const saidas = comNome(baixo ? A.saidasDeBaixo(S, debaixo.map(([c, p]) => [c, p]), chave) : A.saidasDeCima(A.MAPA_REINOS.reinos, chave));
             const aguas = baixo ? S.marcos.filter(m => m.embaixo && /^Lago|água/.test(m.especie)) : [];
             const planta = A.planta(A.contextoDaPlanta(reg, { chao: A.chao(), xy, saidas, baixo, capital: id === capitalDe(reino), aguas }));
-            const { casas, soltas } = A.obras3D(planta, r / planta.R);
+            const viva = A.CIDADES_VIVAS.includes(chave), { casas, soltas, vida } = A.obras3D(planta, r / planta.R, viva);
             const limpo = p => p.map(q => [q[0], q[1]]);
             return [{
-                chave, soltas: soltas.map(o => ({ ...o, p: [...o.p] })), R: planta.R, s: r / planta.R, solo: planta.solo, baixo, mar: planta.mar, ilha: planta.ilha, casas, quantas: planta.casas.length,
+                chave, vida: vida && A.caminhosDaCidade(planta, vida), soltas: soltas.map(o => ({ ...o, p: [...o.p] })), R: planta.R, s: r / planta.R, solo: planta.solo, baixo, mar: planta.mar, ilha: planta.ilha, casas, quantas: planta.casas.length,
                 vias: planta.vias.map(v => ({ classe: v.classe, larg: v.larg, nome: v.nome, linha: limpo(v.linha) })),
                 quadras: planta.quarteiroes.map(limpo), solos: planta.solos.map(s => limpo(s.p)), campos: planta.campos.map(c => ({ p: limpo(c.p), tom: c.tom })), aguas: planta.aguas.map(limpo),
                 piers: planta.piers.map(p => ({ p: [...p.p], a: p.a, c: p.c, larg: p.larg })), pontes: planta.pontes.map(o => ({ p: [...o.p], a: o.a, c: o.c, larg: o.larg })), muros: planta.muros.map(limpo), torres: limpo(planta.torres), fortes: planta.fortes.map(f => ({ patio: limpo(f.patio), torre: limpo(f.torre) })),

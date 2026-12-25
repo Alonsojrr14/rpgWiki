@@ -64,10 +64,30 @@ test('mapa em 3D: cada construção é um sólido fechado, virado para fora, e t
     for (const [tipo, obra] of [['Templo de Örm', 'templo'], ['Farol', 'farol'], ['Arena', 'arena'], ['Cemitério', 'cemiterio'], ['Estaleiro', 'estaleiro'], ['Fortificação', 'forte'], ['Mercado', 'mercado'], ['Mina', 'mina'], ['Banho', 'banho']]) assert.equal(O.deQue(tipo)[0], obra, tipo);
 });
 
+test('mapa em 3D: na cidade viva se anda pela rua, sem atravessar casa, e quem não é vivo não paga por isso', () => {
+    for (const chave of A.CIDADES_VIVAS) {
+        // A planta que a oficina usou, com as mesmas saídas.
+        const escolher = A.caminhosDaCidade;
+        let planta;
+        A.caminhosDaCidade = (p, f) => { planta = p; return escolher(p, f); };
+        const l = cima.lugares.find(x => x.chave === chave), c = O.pedir('cidade', { chave, r: l.r }), { rotas, parados, fumos } = c.vida;
+        A.caminhosDaCidade = escolher;
+        assert.ok(rotas.length > 40 && parados.length > 40 && fumos.length > 100, chave);
+        let dentro = 0, total = 0;
+        for (const r of rotas) {
+            assert.ok(r.linha.every(Number.isFinite) && r.fim > 10 && r.peso > 0, `${chave}: caminho torto`);
+            for (let i = 3; i < r.linha.length; i += 15) { const q = [r.linha[i], r.linha[i + 1]]; assert.ok(r.linha[i + 2] > r.linha[i - 1], 'caminho parado'); total++; if (planta.casas.some(k => Math.hypot(k.c[0] - q[0], k.c[1] - q[1]) < 20 && A.geometria.dentro(k.p, q))) dentro++; }
+        }
+        assert.ok(dentro / total < .02, `${chave}: ${dentro} de ${total} pontos dentro de casa`);
+    }
+    const outra = cima.lugares.find(x => x.chave === 'local/surass/surass') || cima.lugares.find(x => !A.CIDADES_VIVAS.includes(x.chave));
+    assert.equal(O.pedir('cidade', { chave: outra.chave, r: outra.r }).vida, null);
+});
+
 test('mapa em 3D: mora na seção Beta e não entra no mapa nem nos planos', () => {
     assert.match(ler('js/casca.js'), /\['Beta', \[\s*\['mapa-3d\.html'/);
     for (const p of ['mapa.html', 'planos.html']) assert.doesNotMatch(ler(p), /mapa3d|mapa-3d|tres\.js/, p);
-    for (const f of ['pagina-mapa-3d.js', 'mapa3d-cena.js', 'mapa3d-mundo.js', 'mapa3d-cidade.js', 'mapa3d-oficina.js', 'mapa3d-obras.js']) for (const [, caminho] of ler(`js/${f}`).matchAll(/'((?:\.\.\/)?(?:assets|js|gerado|dados)\/[\w./-]+\.\w+)'/g)) assert.ok(existsSync(`${RAIZ}/${caminho.replace('../', '')}`), `${f}: ${caminho}`);
+    for (const f of ['pagina-mapa-3d.js', 'mapa3d-cena.js', 'mapa3d-mundo.js', 'mapa3d-cidade.js', 'mapa3d-oficina.js', 'mapa3d-obras.js', 'mapa3d-vida.js']) for (const [, caminho] of ler(`js/${f}`).matchAll(/'((?:\.\.\/)?(?:assets|js|gerado|dados)\/[\w./-]+\.\w+)'/g)) assert.ok(existsSync(`${RAIZ}/${caminho.replace('../', '')}`), `${f}: ${caminho}`);
 });
 
 test('mapa em 3D: cabe no celular', () => {
