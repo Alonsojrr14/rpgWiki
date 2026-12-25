@@ -230,7 +230,7 @@
         p('ezio', 'Ezio', 'O rei de Gawic', 'Protagonista', [REDENCAO, SAGA],
             'Protagonista da Era da Redenção. Depois da campanha voltou, virou rei de Gawic, espalhou a palavra de Laxus pelo reino e ergueu um templo para ele. Adotou Mia quando ela era criança e, já rei, com ela adulta, amaldiçoou James por engravidá-la, num feitiço que apagou da memória dele o próprio ato.', {
                 oficio: 'Rei', reino: 'reino/gawic',
-                ficha: [['Família', 'Mia, filha adotiva'], ['Coroa', 'Virou rei depois que voltou da campanha da Redenção'], ['Fé', 'Laxus, a quem ergueu um templo em Gawic'], ['Arma', 'A espada de Laxus, que muda de adaga para espada'], ['Não confundir com', 'Ezequiel, o Ez, rei de Surass']],
+                ficha: [['Família', ['O pai, rei de Gawic antes dele', 'Mia, filha adotiva']], ['Coroa', 'Virou rei depois do pai, quando já tinha voltado da campanha da Redenção'], ['Fé', 'Laxus, a quem ergueu um templo em Gawic'], ['Arma', 'A espada de Laxus, que muda de adaga para espada'], ['Não confundir com', 'Ezequiel, o Ez, rei de Surass']],
                 trechos: [linha('Ezio'), noLivro('Ezio volta para casa', 6, 'ezio-volta-para-casa'), noLivro('A maldição de Ezio', 7, 'por-que-ele-nao-sabia-a-maldicao-de-ezio')],
                 relacoes: [deus('orm', 'Filha adotiva', 'Pai adotivo'), deus('laxus', 'Deu-lhe uma espada; é o deus que ele segue', 'Levou o culto a Gawic e ergueu um templo'), gente('endrick', 'Paladino e aprendiz', 'Rei e mestre'), gente('james', 'Amaldiçoou', 'Quem o amaldiçoou'), grupo('ordem-da-flor-de-lis', 'Convocou com urgência', 'Rei que a convocou')]
             }),

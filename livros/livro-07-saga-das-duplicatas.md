@@ -128,10 +128,11 @@ ninguém tinha contado ao leitor.
 
 **Mia era filha adotiva de Ezio.** Khaleesi teve dois filhos: Arthur II, que ficou na linha do trono
 de Surass, e **Mia**, que cresceu longe do irmão, adotada por Ezio em **Gawic**. Não era uma pupila nem
-uma agregada: era filha, criada como filha.
+uma agregada: era filha, criada como filha na casa de um rei: o **pai de Ezio**, que
+reinava em Gawic.
 
 A ordem das coisas importa. Quando Ezio adotou Mia, **ela era criança**. Quando voltou para casa, depois
-da campanha da Redenção (Livro VI), **ele ainda não era rei**: a coroa veio depois da volta. E só depois da
+da campanha da Redenção (Livro VI), **ele ainda não era rei**: o rei era o pai, e a coroa só passou a ele depois da volta. E só depois da
 coroa, com **Mia já adulta**, aconteceu o que vem a seguir.
 
 **James era um bardo que tocava para Ezio de vez em quando.** Não era da corte, não morava lá, não

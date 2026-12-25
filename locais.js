@@ -1151,7 +1151,7 @@ const REINOS = [
 {
     nome: 'Gawic', eixo: 'Agricultura', deuses: 'Laxus, Tyriër, Solaris, Serenity, Wisz',
     resumo: 'Reino agrícola que virou reino de comércio. É o reino de Ezio.',
-    governo: 'Rei **Ezio**, protagonista da Era da Redenção, coroado depois que voltou da campanha. É o mesmo que treinou **Endrick** e adotou **Mia**. Não confundir com **Ezequiel (Ez)**, rei de Surass.',
+    governo: 'Rei **Ezio**, protagonista da Era da Redenção, coroado depois do pai, quando já tinha voltado da campanha. É o mesmo que treinou **Endrick** e adotou **Mia**. Não confundir com **Ezequiel (Ez)**, rei de Surass.',
     economia: 'Escoa o que os vizinhos plantam: praças de negócio, armazéns e crédito. Quem quer vender grão longe passa por Gawic.',
     povo: '✦ Gente de intermediação, que se orgulha de nunca ter precisado de exército para influenciar os vizinhos. **Ezio** espalhou por aqui a palavra de **Laxus**, e a capital tem um templo dele. ✦ O costume pegou pela estrada: carreteiro prende uma pena no toldo antes de sair, armazém novo ganha um moinho de vento no telhado, e em noite de temporal deixa-se uma janela aberta, para o deus ver a casa.',
     assentamentos: [

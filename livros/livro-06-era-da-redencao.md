@@ -363,7 +363,7 @@ continente. Aedros, visto por dentro, é um formigueiro. Ver o
 
 ### Ezio volta para casa
 
-**Ezio** voltou para casa sem ser rei. A coroa de **Gawic** veio depois, e com ela a palavra de **Laxus**:
+**Ezio** voltou para casa sem ser rei: quem reinava em **Gawic** era o pai dele. A coroa veio depois, e com ela a palavra de **Laxus**:
 espalhou-a pelo reino e
 ergueu um templo para o deus que, durante a campanha, o visitava em sonho. Foi num desses sonhos, na
 [Sessão 6](../arquivos%20de%20sessoes/Sessão%206.docx), que Laxus lhe jogou a espada, com o queixo no

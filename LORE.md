@@ -170,7 +170,7 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 - **Venturielli**: vinhedo e festa; abastece Surass e Lasthope.
 - **Montehara**: a montanha dos cristais; abriga **Doherimm** e o reino anão de **Garruck**. Suas vilas no presente, uma por montanha: **Matterhorn**, **Denali**, **Eiger**, **Elbrus**, **Mönch**, **Kailash** e **Erebor**. No passado teve também a cidade de **Rosalith**, de Josh Rosfield, derrubada pelo ataque mágico do **irmão de Josh**, que queria o poder.
 - **Eilimoor**: rival histórica de Surass; lado de Edward na Guerra Esquecida.
-- **Gawic**: comércio; reino de **Ezio**, que depois da campanha voltou, virou rei, espalhou a palavra de **Laxus** e ergueu um templo para ele.
+- **Gawic**: comércio; reino de **Ezio**. O pai dele era o rei; Ezio voltou da campanha, virou rei depois dele, espalhou a palavra de **Laxus** e ergueu um templo para ele.
 - **Växtz**: Festival da Colheita; rei **Thadeus Foster**. Vilas: **Fowr** (a maior, forte no comércio) e **Fyzer** (agrícola, vive do comércio alimentício).
 - **Lantbruk**: agricultura de frio: raiz, pasto, carne e couro.
 - **Zigwa**: pesos, medidas e registros de safra; escribas de Wisz.

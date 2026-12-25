@@ -12048,7 +12048,7 @@ séria, inclusive os sobrinhos.
 
 Reino agrícola que virou reino de comércio. É o reino de Ezio.
 
-**Governo.** Rei **Ezio**, protagonista da Era da Redenção, coroado depois que voltou da campanha. É o mesmo que
+**Governo.** Rei **Ezio**, protagonista da Era da Redenção, coroado depois do pai, quando já tinha voltado da campanha. É o mesmo que
 treinou **Endrick** e adotou **Mia**. Não confundir com **Ezequiel (Ez)**, rei de Surass.
 
 **Economia.** Escoa o que os vizinhos plantam: praças de negócio, armazéns e crédito. Quem quer vender grão longe
