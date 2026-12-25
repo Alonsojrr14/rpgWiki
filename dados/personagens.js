@@ -351,20 +351,13 @@
                 ficha: [['Lugar', 'Taverna Pé do Gigante, em Erebor']],
                 trechos: [noLivro('Formas e Cores', 6, 'capitulo-13-formas-e-cores-sessao-10')]
             }),
-        p('carlisle-de-surass', 'Carlisle de Surass', 'O assassino do porto', 'Antagonista', [REDENCAO],
-            'Matava por um trato com uma criatura: cada vida dava à filha surda um pouco de audição. Fingia luto por ela na taverna Casa do Bill.', {
-                reino: 'reino/surass', mencoes: ['Carlisle de Surass', '**Carlisle**, que bebe', '**Carlisle**, pai de Lis', '**O assassino é Carlisle'],
-                ficha: [['Família', ['Lis, filha', 'Esposa morta']], ['Marca', 'Uma runa triangular nas vítimas'], ['Destino', '✦ Desfez o trato, entregou-se e cumpre pena em Surass'], ['Não confundir com', 'Carlisle Al-Ghul, fundador da Liga das Sombras']],
-                trechos: [linha('Carlisle'), noLivro('O assassino de Surass', 6, 'capitulo-18-o-assassino-de-surass-sessao-20')],
-                relacoes: [gente('lis', 'Filha', 'Pai')]
-            }),
-        p('lis', 'Lis', 'A menina que voltou a ouvir por instantes', 'Coadjuvante', [REDENCAO],
-            'Filha surda de Carlisle de Surass. O pai a dava por morta em público, mas ela estava viva atrás de uma porta secreta da casa.', {
+        p('lis', 'Lis', 'A menina que voltou a ouvir por instantes', 'Coadjuvante', [SECULOS, REDENCAO],
+            'Filha surda de Carlisle Al-Ghul. O pai a dava por morta em público, mas ela estava viva atrás de uma porta secreta da casa.', {
                 reino: 'reino/surass', mencoes: ['**Lis**', 'Lis está viva', 'Lis é surda'],
-                ficha: [['Família', ['Carlisle, pai', 'Mãe morta']], ['Condição', 'Surda'], ['Destino', '✦ Vive com a gente da Casa do Bill e toca pela vibração da madeira']],
+                ficha: [['Família', ['Carlisle, pai', 'Mãe morta']], ['Condição', 'Surda'], ['Destino', '✦ Deixou Surass com o pai. A língua de mãos dos dois é a que a Liga das Sombras usa']],
                 trechos: [noLivro('O assassino de Surass', 6, 'capitulo-18-o-assassino-de-surass-sessao-20')]
             }),
-        p('sr-henry', 'Sr. Henry', 'O curandeiro que sumiu', 'Coadjuvante', [REDENCAO],
+        p('sr-henry', 'Sr. Henry', 'O curandeiro que sumiu', 'Coadjuvante', [SECULOS, REDENCAO],
             'Curandeiro querido em Surass. Desapareceu na época dos assassinatos do porto, e todos acharam que só tinha se mudado. ✦ Foi uma das vítimas.', {
                 oficio: 'Curandeiro', reino: 'reino/surass',
                 trechos: [noLivro('O assassino de Surass', 6, 'capitulo-18-o-assassino-de-surass-sessao-20')]
@@ -484,11 +477,12 @@
                 trechos: [noLivro('A traição descoberta', 2, 'capitulo-4-a-traicao-descoberta-913-ec'), noLivro('O sofrimento como âncora', 2, 'capitulo-6-o-sofrimento-como-ancora-870-ec')],
                 relacoes: [item('cristal-vermelho', 'Prisão', 'Essência presa nele'), grupo('bruxos')]
             }),
-        p('carlisle-al-ghul', 'Carlisle Al-Ghul', 'O fundador da Liga das Sombras', 'Coadjuvante', [SECULOS],
-            'Velho de capuz que fundou uma irmandade de ladrões definida pelo sigilo. A frase gravada na tumba virou o juramento da casa.', {
-                ficha: [['Fundação da Liga', 'Por volta de 1100 EC'], ['Lema', '"Nunca seja desonesto, mas saiba guardar seus segredos"'], ['Não confundir com', 'Carlisle de Surass']],
-                trechos: [noLivro('A Liga das Sombras', 3, 'capitulo-9-carlisle-al-ghul-e-a-liga-das-sombras-1100-ec')],
-                relacoes: [grupo('liga-das-sombras', 'Fundou', 'Fundador')]
+        p('carlisle-al-ghul', 'Carlisle Al-Ghul', 'O assassino do porto que fundou a Liga das Sombras', 'Antagonista', [SECULOS, REDENCAO],
+            'Em Surass, matava por um trato com uma criatura: cada vida dava à filha surda um pouco de audição. Já velho, fundou uma irmandade de ladrões definida pelo sigilo. Os heróis da Redenção o encontraram numa viagem no tempo.', {
+                reino: 'reino/surass', aliases: ['Carlisle', 'Carlisle de Surass'],
+                ficha: [['Família', ['Lis, filha', 'Esposa morta']], ['Marca', 'Uma runa triangular nas vítimas'], ['O trato', '✦ Desfeito por volta de 1070 EC. Pai e filha deixaram Surass'], ['Fundação da Liga', 'Por volta de 1100 EC'], ['Lema', '"Nunca seja desonesto, mas saiba guardar seus segredos"']],
+                trechos: [linha('Carlisle'), noLivro('O assassino de Surass', 6, 'capitulo-18-o-assassino-de-surass-sessao-20'), noLivro('A Liga das Sombras', 3, 'capitulo-9-carlisle-al-ghul-e-a-liga-das-sombras-1100-ec')],
+                relacoes: [gente('lis', 'Filha', 'Pai'), grupo('liga-das-sombras', 'Fundou', 'Fundador')]
             }),
         p('titania', 'Titânia', 'Senhora do plano feérico', 'Aliado', [SECULOS, GUERRA],
             'Aparece nos registros desde os primeiros pactos entre fadas e mortais. Durante a guerra, Khaleesi ficou a salvo ao lado dela e de Morgana.', {

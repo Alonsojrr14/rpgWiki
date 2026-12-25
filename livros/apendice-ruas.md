@@ -3494,7 +3494,7 @@ marcos da superfície estão no [apêndice dos reinos](apendice-reinos.md); os d
 - **Rua da Rampa**: A primeira depois da rampa dos pescadores. A Casa do Bill ocupa a esquina e metade do barulho.
 - **Viela do Ombro**: Tão estreita que dois estivadores só se cruzam de lado. É o melhor lugar do porto para um encontro por acaso.
 - **Cais Remendado**: Tábua nova, tábua velha, tábua faltando. Os moradores andam nele sem olhar, e os outros devagar.
-- **Travessa do Curandeiro**: Onde atendia o Sr. Henry, de quem todos gostavam e que sumiu. Os vizinhos ainda varrem a porta dele.
+- **Travessa do Curandeiro**: Onde atendia o Sr. Henry, de quem todos gostavam e que sumiu há quase sete séculos. Os vizinhos ainda varrem a porta dele, e já não sabem por quê.
 - **Beco da Quilha Morta**: Um casco velho serve de parede dos dois lados. As crianças moram na rua e brincam na proa.
 
 ### Talha · *Vila*

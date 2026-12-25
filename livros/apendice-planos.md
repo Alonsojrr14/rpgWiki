@@ -793,7 +793,7 @@ marcas de unha nas sebes e que os passos atrás dela pararam quando ela parou.
 **Quem vive lá.** **Súcubos** e **íncubos**, que tomam a força de quem se rende. **Rakshasas**, que caçam por
 gosto e conversam bem. E os **diabos camaleônicos**, que tomam a forma exata do que a vítima mais deseja.
 
-✦ Foi um destes que procurou **Carlisle**, em Surass. Um pai queria que a filha surda ouvisse, e a criatura
+✦ Foi um destes que procurou **Carlisle**, em Surass, muito antes de ele fundar a Liga das Sombras. Um pai queria que a filha surda ouvisse, e a criatura
 apareceu com a forma de uma solução. O trato era típico daqui: verdadeiro, por pouco tempo, e com o preço em
 outras pessoas. A runa triangular é a marca de caça dela.
 
@@ -2352,8 +2352,8 @@ visto numa feira de Aedros, fazendo a mesma pergunta sobre outra coisa.
 som do mundo ia para ela. O resto do continente ficou mudo: o mar, os sinos, o choro. Aprenderam a falar com
 as mãos, e era ela quem tapava os ouvidos.
 
-**O que mudou.** Em Surass, na nossa terra, um grupo achou a passagem embaixo da escada. Naquela, passaram
-pela casa, elogiaram a música e seguiram para outra pista. O pai pagou a última vida, e a criatura entregou o
+**O que mudou.** Na nossa terra, por volta de 1070 EC, um grupo vindo de outro tempo achou a passagem embaixo
+da escada, em Surass. Naquela, passaram pela casa, elogiaram a música e seguiram para outra pista. O pai pagou a última vida, e a criatura entregou o
 combinado, ao pé da letra.
 
 **Como se vivia.** Olhando. No primeiro ano foi pânico. No segundo, as crianças já inventavam piadas de mão
@@ -2366,7 +2366,9 @@ de todo mundo.
 **Quem era quem.** **Lis** ouvia cada porta, cada discussão, cada pedido feito baixinho em cada quarto do
 continente. Aprendeu a separar as vozes como quem separa grãos, e tentava ajudar: chegavam cartas a gente que
 nunca tinha contado nada a ninguém. **Carlisle** tocava para ela todas as noites. Ela nunca teve coragem de
-dizer que, no meio daquilo tudo, não conseguia achar a música dele.
+dizer que, no meio daquilo tudo, não conseguia achar a música dele. Nenhum dos dois envelheceu: o trato só acabaria
+quando um deles acabasse, e a criatura cuidou para que não. Lis foi menina por quase sete séculos, e a **Liga das
+Sombras** nunca existiu.
 
 **Como acabou.** Ela soube um dia antes, pelo som. Escreveu o aviso em todas as línguas que tinha escutado, e
 ninguém entendeu a tempo por que vinha de uma menina. No fim, quando tudo parou de fazer barulho de uma vez,
@@ -2379,7 +2381,7 @@ some. Quem encosta a mão sente a vibração de uma canção inteira, do outro l
 cumprir ao pé da letra é o jeito dele de rir.
 
 *Na mesa:* a parede devolve um som a quem souber pedir por sinais, e o grupo precisa ouvir uma voz perdida.
-Ou: em Surass, uma menina surda recebeu uma carta em que alguém lhe conta tudo o que há para ouvir, e avisa
+Ou: uma menina surda de Surass recebeu uma carta em que alguém lhe conta tudo o que há para ouvir, e avisa
 que não vale o preço.
 
 ### O Catorze de Junho

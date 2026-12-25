@@ -160,11 +160,11 @@
                 relacoes: [gente('shenzi', 'Quem os chamou', 'Aliados na traição')]
             }),
         criatura('Monstro', 'criatura-do-trato', 'Criatura do trato', 'Vidas em troca de som',
-            'Ofereceu a Carlisle, de Surass, magia para a filha surda ouvir por pouco tempo. O preço é uma vida de cada vez.', {
+            'Ofereceu a Carlisle Al-Ghul, em Surass, magia para a filha surda ouvir por pouco tempo. O preço é uma vida de cada vez.', {
                 mencoes: ['Criatura do trato'],
                 ficha: [['O trato', 'Cada vítima dá a Lis um pouco de audição'], ['Se for desfeito', 'Ela vem cobrar'], ['Identidade', '✦ Um diabo camaleônico de Venatus, o segundo inferno']],
                 trechos: [{ titulo: 'O assassino de Surass', doc: L6, secao: 'capitulo-18-o-assassino-de-surass-sessao-20' }],
-                relacoes: [gente('carlisle-de-surass', 'Quem fez o trato', 'Com quem fez o trato'), gente('lis', 'Quem recebe a audição', 'Origem da audição emprestada')]
+                relacoes: [gente('carlisle-al-ghul', 'Quem fez o trato', 'Com quem fez o trato'), gente('lis', 'Quem recebe a audição', 'Origem da audição emprestada')]
             }),
 
         criatura('Espírito', 'espantalho-da-colheita', 'Espantalho da Colheita', 'O espírito da colheita que azedou',

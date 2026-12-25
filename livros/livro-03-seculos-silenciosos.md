@@ -128,6 +128,12 @@ Chama-se **Carlisle Al-Ghul**, e a frase que deixa gravada na própria tumba vir
 > *"Nunca seja desonesto, mas saiba guardar seus segredos. Se cortarem minha cabeça, eu morrerei
 > com eles e caminhos serão revelados."*
 
+Ele vinha de Surass, e tinha um segredo desses. Uns trinta anos antes ✦, viúvo e pai de **Lis**, uma menina surda, aceitou
+o trato de uma criatura e matou gente do porto para que a filha ouvisse por alguns minutos. Quem descobriu foi um grupo
+vindo de outro tempo, os heróis da Redenção ([Livro VI, cap. 18](livro-06-era-da-redencao.md#capitulo-18-o-assassino-de-surass-sessao-20)).
+✦ A Liga nasceu do que ele aprendeu ali: *nunca seja desonesto* é de quem fingiu luto numa taverna, e proteger a família
+dos seus é a promessa de quem errou tentando proteger a dele.
+
 A **Liga das Sombras** treina crianças, cobra por trabalho e protege as famílias dos seus. Séculos
 depois, uma menina de onze anos chamada **Adalind Evans** entrará para a Liga por causa da mãe
 doente, e a neta do irmão gêmeo dela acabará liderando a organização.

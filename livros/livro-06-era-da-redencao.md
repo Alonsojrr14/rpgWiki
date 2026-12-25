@@ -241,6 +241,9 @@ Surass. Nas paredes, uma inscrição:
 
 ## Capítulo 18: O assassino de Surass · [*Sessão 20*](../arquivos%20de%20sessoes/Sessão%2020.docx)
 
+Esta sessão se passa **no passado**: o grupo viajou no tempo. ✦ É o porto de Surass por volta de 1070 EC, uns trinta
+anos antes da Liga das Sombras.
+
 De volta ao porto de Surass, a cidade está agitada por um assassinato. Na taverna **Casa do Bill**,
 todos conhecem **Carlisle**, que bebe sem parar desde a suposta morte da filha **Lis** e jura caçar os
 assassinos para honrá-la.
@@ -266,10 +269,15 @@ Se ele quiser desfazer o trato, a criatura vem cobrar.
 ✦ **A criatura** é um **diabo camaleônico** de [Venatus](apendice-planos.md#venatus), o segundo inferno, que toma a
 forma do que a pessoa mais deseja. A runa triangular é a marca de caça dele.
 
+**Quem ele é.** O pai de Lis é **Carlisle Al-Ghul**, o mesmo que, já velho, funda a
+[Liga das Sombras](livro-03-seculos-silenciosos.md#capitulo-9-carlisle-al-ghul-e-a-liga-das-sombras-1100-ec). O grupo já
+tinha lido a frase da estátua dele, na dungeon das moedas (cap. 6), quando o encontrou vivo e ainda sem capuz.
+
 ✦ **O que foi feito dos dois.** Carlisle desfez o trato, e a criatura veio cobrar. Levou a magia e não levou a menina.
-Ele se entregou ao Parlamento e cumpre pena em Surass. **Lis** voltou ao silêncio, vive com a gente da Casa do Bill e
-aprendeu a tocar pela vibração da madeira. Aos domingos ela toca, e deixam o pai ouvir do pátio da prisão.
-O **Sr. Henry** foi uma das vítimas.
+Pai e filha sumiram de Surass naquela semana. **Lis** voltou ao silêncio e cresceu, e a língua de mãos que os dois
+inventaram em casa é a que a Liga usa até hoje para falar sem som. O **Sr. Henry** foi uma das vítimas.
+
+✦ Como o grupo foi parar lá e como voltou devia estar nas sessões perdidas.
 
 > **Lacuna definitiva (L-11)**: as Sessões 12 a 19 se perderam, e o registro não existe mais. Este
 > capítulo vem da Sessão 20, e a sua posição exata na campanha não pôde ser confirmada.
@@ -371,7 +379,8 @@ continente. Aedros, visto por dentro, é um formigueiro. Ver o
   saquinho ao grupo, na Sessão 2 (cap. 2). ✦ Dentro havia **sal de leitura**:
   dissolvido em água do mar, faz aparecer a parte da profecia escrita para o povo do mar. Foi por faltar a água que
   Norki não conseguiu ler nada em casa.
-- **Resolvido, confirmado pelo mestre**: o **assassino de Surass** é **Carlisle** (cap. 18).
+- **Resolvido, confirmado pelo mestre**: o **assassino de Surass** é **Carlisle** (cap. 18), que é o próprio **Carlisle Al-Ghul**, fundador da
+  Liga das Sombras. O grupo o encontrou numa viagem no tempo.
 - **✦ resolvido**: **Lathliss e Lorian ficaram viajando.** Nenhum dos dois se fixou em reino, corte
   ou cargo ao fim da campanha, nem mesmo Lathliss na corte da mãe, em **Aurora**; os dois seguiram
   em estrada, e é assim que Lorian está disponível para reaparecer na Saga das Duplicatas.

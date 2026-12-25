@@ -176,7 +176,7 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 50 | Os três amores de Edward | **Desty, Arthur Heith e Khaleesi.** Dito por ele na Sessão final, pt 2. Ver *Interlúdio*, cap. 1. |
 | 51 | O melhor amigo que traiu o rei | **Edward.** Ver Livro IV, cap. 2. |
 | 52 | Quem é **Murcus** | **Líder do povo do mar**, aliada de Norki. Entregou o saquinho ao grupo na Sessão 2. Ver Livro VI, cap. 2. |
-| 53 | O assassino de Surass | **Carlisle**, pai de Lis. Matava por um trato com uma criatura, para que a filha surda pudesse ouvir por um curto período. **Lis está viva.** Ver Livro VI, cap. 18. |
+| 53 | O assassino de Surass | **Carlisle Al-Ghul**, pai de **Lis**, antes de fundar a Liga das Sombras. É uma pessoa só: o grupo da Redenção o encontrou numa **viagem no tempo**. Matava por um trato com uma criatura, para que a filha surda pudesse ouvir por um curto período. **Lis estava viva.** Ver Livro VI, cap. 18. |
 | 54 | Haubergeron hoje | **Reino fantasma.** Os acampamentos orcs não existem mais. O verbete do apêndice descreve o reino como era na Era da Redenção. As ruas, os marcos e as casas de comércio mostram quem ficou e quem voltou. |
 | 55 | Os orcs, o Parlamento e a guerra | ✦ É a versão que se conta em **Koryng**, não a causa real. O **Parlamento** continua sendo de 1652; antes dele havia em Surass um corpo político que virou o Parlamento, e o povo usa o nome atual para os dois. |
 | 56 | Grungs | Existem **indivíduos avulsos**, e **nenhuma população conhecida** nos 26 reinos. ✦ Vêm do **Plano da Água** (decisão 95). |
@@ -223,7 +223,7 @@ decisões abaixo. Todas podem ser trocadas por ele. Dentro do mundo, quase ningu
 | 87 | De que é feito o cristal de Edward | De **minério feérico**, fundido com o sangue dele e com a magia do sofrimento. | Regenera como o minério, que é casca de terra viva; e só a linhagem de Khaleesi abre a passagem, o que dá mais um motivo para ele a ter por perto. |
 | 88 | Endrick e Atreus Endrick | **Homenagem, não parentesco**: a balada dos barcos amarrados. | Quase ninguém sabe o nome verdadeiro do capitão. |
 | 89 | Quem é a rainha das fadas | A soberana **acima de Titânia e de Morgana**. O nome continua impronunciável, e a resposta é essa. | Khaleesi ficou *ao lado de* Titânia e Morgana, que são citadas à parte da mãe dela. |
-| 90 | A criatura do trato de Carlisle | Um **diabo camaleônico de Venatus**. Desfeito o trato, levou a magia e não levou Lis. Carlisle está preso em Surass, e **Lis** vive com a gente da Casa do Bill. O **Sr. Henry** foi vítima. | Venatus é o inferno das promessas que não se cumprem, e esse diabo vira o que a pessoa mais deseja. |
+| 90 | A criatura do trato de Carlisle | Um **diabo camaleônico de Venatus**. Desfeito o trato, levou a magia e não levou Lis. Pai e filha deixaram Surass, por volta de 1070 EC, e trinta anos depois ele fundou a Liga. O **Sr. Henry** foi vítima. | Venatus é o inferno das promessas que não se cumprem, e esse diabo vira o que a pessoa mais deseja. A Liga *protege as famílias dos seus*. |
 | 91 | O saquinho de Murcus | **Sal de leitura**: dissolvido em água do mar, mostra a parte da profecia do povo do mar. | Cada parte da profecia só a própria raça lê, e Norki não conseguiu ler nada em terra. |
 | 92 | Quando a maldição foi descoberta | Nos meses da **Ordem da Flor de Lis**, entre a volta de James e a reunião urgente. | É o único trecho em que os veteranos, Ezio e James convivem. |
 | 93 | O homem dos torneios | **Desmascarado em 1747**, vivo e sem força. Conta a história na taverna de Khrogan. | Cada vitória custava mais dose que a anterior. |
@@ -319,5 +319,5 @@ o que houve nas Sessões 12 a 19. São as decisões 18, 47 e 64.
 | **Rudy** | **Sexto protagonista** da Saga das Duplicatas. |
 | **Ushgar** | ✦ Aldeia agrícola do vale baixo de **Haubergeron**, onde fica a biblioteca de quarenta livros em que **Edward Talbot**, ainda estudioso de caravana, conversava com a órfã **Dalila Moira**. O nome é meu; o material só dizia "uma aldeia de Haubergeron". |
 | **Murcus** | Líder do **povo do mar**, aliada de Norki. Entregou ao grupo a pedra talhada e o saquinho na Sessão 2. |
-| **Carlisle** (de Surass) | Pai de **Lis** e autor dos assassinatos do porto, por um trato que dava audição à filha. Não confundir com **Carlisle Al-Ghul**, fundador da Liga das Sombras. |
+| **Carlisle** (Al-Ghul) | Pai de **Lis** e autor dos assassinatos do porto de Surass, por um trato que dava audição à filha. Já velho, fundou a **Liga das Sombras**. |
 | **A.A. Wolff** | Pseudônimo de **Alaster Crowley**, que é **Alasther**. Assina as biografias de Zoe Hurt e de Josh Rosfield. |

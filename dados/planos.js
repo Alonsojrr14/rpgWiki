@@ -225,7 +225,7 @@ Aedros.PLANOS = [
         ['a-terra-sem-coroa', 'Sem Coroa', 'A Terra sem Coroa', 'organizacao/parlamento', 'semcoroa'],
         ['a-terra-da-lua-cheia', 'Lua Cheia', 'A Terra da Lua Cheia', 'personagem/helinoor', 'luacheia'],
         ['a-terra-das-shinjus', 'Shinjus', 'A Terra das Shinjus', 'conceito/shinjus', 'shinjus'],
-        ['a-silenciosa', 'Silenciosa', 'A Silenciosa', 'personagem/carlisle-de-surass', 'silenciosa'],
+        ['a-silenciosa', 'Silenciosa', 'A Silenciosa', 'personagem/carlisle-al-ghul', 'silenciosa'],
         ['o-catorze-de-junho', 'Catorze de Junho', 'O Catorze de Junho', 'reino/vaxtz', 'festa'],
         ['a-carta-aberta', 'Carta Aberta', 'A Carta Aberta', 'personagem/zoe-hurt', 'carta'],
         ['a-terra-dos-lorians', 'Lorians', 'A Terra dos Lorians', 'personagem/lorian', 'lorians'],

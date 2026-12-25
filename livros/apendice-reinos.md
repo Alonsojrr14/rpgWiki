@@ -18705,13 +18705,15 @@ e vielas estreitas demais para carroça.
   ignoram.
   *Quem responde:* **Rulf Danner**, mestre de cais.
 - **Taverna Casa do Bill** *(Taverna, Especial)*: Taverna do porto de Surass, cheia a qualquer hora,
-  onde a party parou na Sessão 20 no dia em que a cidade estava agitada por um assassinato.
+  aberta no mesmo lugar há séculos. A party parou nela na Sessão 20, no passado, no dia em que a cidade
+  estava agitada por um assassinato.
   *Onde fica:* Primeira rua depois da rampa dos pescadores
-  *Quem responde:* **Bill**, o dono, que dá nome à casa, e **Malbrus**, que atende o balcão.
+  *Quem responde:* **Bill**, o dono, que dá nome à casa, e **Malbrus**, que atende o balcão. ✦ São nomes da
+    casa: quem herda a taverna herda também o de Bill, e quem fica no balcão é sempre Malbrus.
   *Oferta:* Cerveja 2 pp; peixe frito 3 pp; cama nos fundos 4 pp.
   *Reputação:* Casa de marinheiro e de estivador, barulhenta e sem cerimônia.
-  *Gancho:* **Carlisle** frequenta a casa e bebe constantemente. É o pai de Lis e o
-    assassino do porto (Livro VI, cap. 18), sem relação com Carlisle Al-Ghul, da Liga das Sombras.
+  *Gancho:* **Carlisle Al-Ghul** bebia aqui antes de fundar a Liga das Sombras. Era o pai de Lis e o
+    assassino do porto (Livro VI, cap. 18). ✦ A conta dele continua aberta, e alguém a paga todo ano.
 - **Argola de Terra** *(Marco histórico, Relevante)*: ✦ Argola de ferro do tempo do ancoradouro, por
   volta de 700 EC, gasta até virar quase arame. Está na parede de um armazém, a quarenta passos da
   água. O mar recuou ou a cidade avançou, conforme quem conta e quanto já bebeu.

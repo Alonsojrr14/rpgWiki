@@ -72,7 +72,7 @@ Aedros.SIMBOLOS = {
     'personagem/marco': 'lorc/domino-mask', 'personagem/maia': 'lorc/beer-stein', 'personagem/holkar': 'delapouite/rhinoceros-horn', 'personagem/holgar-korgul': 'delapouite/orc-head',
     'personagem/varok-dranosh': 'lorc/battle-axe', 'personagem/sauron': 'lorc/flying-flag', 'personagem/murcus': 'lorc/trident', 'personagem/thadeus-foster': 'delapouite/corn',
     'personagem/jader': 'lorc/seated-mouse', 'personagem/janna': 'delapouite/rat', 'personagem/shenzi': 'lorc/direwolf', 'personagem/banzai': 'lorc/wolf-howl',
-    'personagem/rubeo': 'delapouite/giant', 'personagem/carlisle-de-surass': 'lorc/bloody-stash', 'personagem/lis': 'lorc/ringing-bell', 'personagem/sr-henry': 'delapouite/medicines',
+    'personagem/rubeo': 'delapouite/giant', 'personagem/lis': 'lorc/ringing-bell', 'personagem/sr-henry': 'delapouite/medicines',
     'personagem/amber': 'delapouite/amber-mosquito', 'personagem/dromoka': 'delapouite/blindfold', 'personagem/elira': 'delapouite/dragon-shield', 'personagem/emma': 'lorc/robot-golem',
     'personagem/endrick': 'lorc/angel-wings', 'personagem/james': 'lorc/lyre', 'personagem/khrogan': 'delapouite/viking-head', 'personagem/alain': 'lorc/cloak-dagger',
     'personagem/rudy': 'delapouite/dice-six-faces-six', 'personagem/josh-rosfield': 'lorc/crystal-shine', 'personagem/clive-rosfield': 'lorc/burning-embers', 'personagem/elwin-rosfield': 'lorc/broken-shield',
