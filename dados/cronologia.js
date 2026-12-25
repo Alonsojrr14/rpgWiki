@@ -137,7 +137,7 @@ Aedros.CRONOLOGIA = [
             ["1736 a 1739 EC", "Revelações sobre faeria, profecias das raças, e ameaças ao equilíbrio mágico."],
             ["1736 a 1739 EC", "Batalha final contra Edward e ascensão de Marceline como deusa do multiverso."],
             ["1739 EC", "Os experimentos de Haubergeron, gente sequestrada que Edward juntou com partes de animais, monstros e outras raças, dispersam-se por Aedros. Muitos descem ao subterrâneo, e as vilas de baixo viram cidades."],
-            ["Depois de 1739 EC", "Ezio volta para casa, onde o pai é rei, e espalha a palavra de Laxus por Gawic. Depois vira rei e ergue um templo para ele."],
+            ["Depois de 1739 EC", "Ezio volta para casa, onde o pai é rei, e espalha a palavra de Laxus por Gawic. Com a ajuda dos fiéis, ergue um templo para ele. Só depois vira rei."],
         ]
     },
     {

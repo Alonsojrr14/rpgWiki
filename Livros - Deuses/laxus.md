@@ -30,9 +30,9 @@ Um mensageiro foi enviado através de um reino em guerra com uma proposta de paz
 
 Os mortais sabem: o ar que respiram é um empréstimo de Laxus. No fim da vida, o último suspiro volta para ele. Por isso em muitas culturas os que estão à beira da morte são levados para o alto, um monte, um terraço, para que a alma suba com mais facilidade. Laxus não julga os mortos; recebe o sopro de volta e o reintegra ao que sopra sobre o mundo. Funerais à beira-mar ou no topo de colinas honram ao mesmo tempo Kyrion ou Tyriër e o deus do ar que leva o último fôlego.
 
-### O rei que ergueu o que tinha sonhado
+### O templo que Ezio tinha sonhado
 
-**Ezio** conhecia Laxus de sonho. Era sempre o mesmo lugar: colunas, um tapete branco, uma escadaria curta e o deus no trono, com o queixo apoiado no punho. Numa dessas noites Laxus lhe jogou uma espada que vira adaga, disse que ela estava longe de ser a melhor que tinha e o acordou com um clarão. Quando Ezio voltou para **Gawic**, ainda sem ser rei, espalhou a palavra do deus pelo reino. Quando virou rei, ergueu um templo para ele. ✦ Copiou o lugar do sonho de memória, menos o trono: no alto da escadaria há um degrau vazio e um buraco no teto. Os devotos discutem se é humildade ou convite. Ezio diz que é só educação guardar o lugar de quem ainda não chegou.
+**Ezio** conhecia Laxus de sonho. Era sempre o mesmo lugar: colunas, um tapete branco, uma escadaria curta e o deus no trono, com o queixo apoiado no punho. Numa dessas noites Laxus lhe jogou uma espada que vira adaga, disse que ela estava longe de ser a melhor que tinha e o acordou com um clarão. Quando Ezio voltou para **Gawic**, ainda sem ser rei, espalhou a palavra do deus pelo reino e, com a ajuda dos fiéis, ergueu um templo para ele. A coroa só veio depois. ✦ Copiou o lugar do sonho de memória, menos o trono: no alto da escadaria há um degrau vazio e um buraco no teto. Os devotos discutem se é humildade ou convite. Ezio diz que é só educação guardar o lugar de quem ainda não chegou.
 
 ### A capital do continente
 

@@ -365,17 +365,18 @@ continente. Aedros, visto por dentro, é um formigueiro. Ver o
 
 **Ezio** voltou para casa sem ser rei: quem reinava em **Gawic** era o pai dele. Mesmo
 assim, já chegou espalhando pelo reino a palavra de **Laxus**, o deus que, durante a campanha, o visitava
-em sonho. A coroa veio depois, e já rei ele ergueu um templo para o deus. Foi num desses sonhos, na
+em sonho. Com a ajuda dos fiéis que foi juntando, ergueu um templo para o deus. A coroa só veio depois. Foi num desses sonhos, na
 [Sessão 6](../arquivos%20de%20sessoes/Sessão%206.docx), que Laxus lhe jogou a espada, com o queixo no
 punho e um elogio de má vontade: *"acho que está finalmente progredindo"*.
 
 ✦ O templo é a cópia do lugar do sonho, que Ezio já conhecia: colunas altas, um tapete branco, uma
-escadaria curta. Só o trono ficou de fora. O rei explicou aos pedreiros que o dono viria sentar quando
-quisesse, e mandou abrir a abóbada em cima do degrau, para não atrapalhar.
+escadaria curta. Só o trono ficou de fora. Ezio explicou aos fiéis que o dono viria sentar quando
+quisesse, e pediu para abrir a abóbada em cima do degrau, para não atrapalhar.
 
 ✦ Gawic não era terra de devoção, era terra de contrato, e Ezio não obrigou ninguém, nem antes nem
 depois da coroa. Contava a história a quem perguntasse e pagava a leitura do céu para as caravanas. Convenceu primeiro os
-carreteiros, que vivem de saber se vai chover, e eles levaram a palavra pelas estradas. O templo está
+carreteiros, que vivem de saber se vai chover. Eles levaram a palavra pelas estradas e trouxeram a pedra
+da obra na volta. O templo está
 no [apêndice dos reinos](apendice-reinos.md#gawic).
 
 **Mia**, que ele tinha adotado criança, já era adulta quando ele reinava. É nesse reinado que entra na

@@ -12093,8 +12093,8 @@ música da corte.
   *Jeito:* Escuta a sala inteira antes de dizer a primeira palavra.
   *O que faz:* Rei de Gawic e protagonista da Era da Redenção; foi da casa dele que saiu a
     convocação urgente que reuniu a Ordem da Flor de Lis, a primeira que ele classificou assim.
-    Criou **Mia** como filha. Espalhou a palavra de **Laxus** pelo reino e ergueu um templo para
-    ele.
+    Criou **Mia** como filha. Antes da coroa, espalhou a palavra de **Laxus** pelo reino e ergueu um
+    templo para ele com a ajuda dos fiéis.
   *Gancho:* Ele amaldiçoou **James** em duas partes e o feitiço se fechou sobre o autor também:
     conviveu anos com o homem sem saber o que tinha feito. ✦
 - **Anselmo Duer** *(Mestre de crédito)*
@@ -12145,13 +12145,14 @@ música da corte.
   *Quem responde:* ✦ **Sacerdote Ilmar Voss**, que já recusou repetir três acordos, e os três deram
     errado.
   *Oferta:* Testemunho sacerdotal de contrato 5 pp; cópia lacrada guardada no templo 2 po ao ano.
-- **Templo de Laxus** *(Templo, Especial)*: O templo que **Ezio** ergueu para **Laxus** depois de
-  voltar e ser coroado. ✦ É a cópia do lugar onde o deus o recebia em sonho: colunas altas, um
-  tapete branco e uma escadaria curta. No sonho havia um trono no fim. Aqui o rei mandou deixar o
-  degrau vazio, com a abóbada aberta em cima. Quando chove, chove no tapete.
+- **Templo de Laxus** *(Templo, Especial)*: O templo que **Ezio** ergueu para **Laxus** com a ajuda
+  dos fiéis, depois de voltar para casa e antes de ser rei. ✦ É a cópia do lugar onde o deus o
+  recebia em sonho: colunas altas, um tapete branco e uma escadaria curta. No sonho havia um trono
+  no fim. Aqui Ezio pediu que deixassem o degrau vazio, com a abóbada aberta em cima. Quando chove,
+  chove no tapete.
   *Onde fica:* Ladeira do Saldo
-  *Quem responde:* ✦ **Leitora do céu Íris Lentz**, que viu o rei chegar sozinho no primeiro
-    temporal e sentar no chão, entre os carregadores.
+  *Quem responde:* ✦ **Leitora do céu Íris Lentz**, que carregou pedra na obra e viu Ezio, no
+    primeiro temporal, sentar no chão entre os carregadores.
   *Oferta:* Leitura do céu antes de viagem 2 pp, de graça para quem carrega comida; pena consagrada
     5 pc; abrigo em noite de tempestade, cortesia.
   *Quando:* Sempre aberto. O rito é no começo do temporal, na hora que ele escolher
