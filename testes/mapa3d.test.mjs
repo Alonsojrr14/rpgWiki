@@ -49,10 +49,25 @@ test('mapa em 3D: povoado, vila e capital viram cidade com casas, ruas e lugares
     }
 });
 
+test('mapa em 3D: cada construção é um sólido fechado, virado para fora, e todo tipo de lugar tem a sua', () => {
+    const O = A.obras3D;
+    for (const nome of O.OBRAS) for (const feitio of ['barro', 'taipa', 'fundo']) {
+        const m = O.provar(nome, feitio), p = m.pos;
+        let volume = 0;
+        for (let i = 0; i < m.idx.length; i += 3) {
+            const [a, b, c] = [m.idx[i] * 3, m.idx[i + 1] * 3, m.idx[i + 2] * 3];
+            volume += (p[a] * (p[b + 1] * p[c + 2] - p[b + 2] * p[c + 1]) - p[a + 1] * (p[b] * p[c + 2] - p[b + 2] * p[c]) + p[a + 2] * (p[b] * p[c + 1] - p[b + 1] * p[c])) / 6;
+        }
+        assert.ok(volume > 10, `${nome} de ${feitio} está do avesso`);
+        assert.ok(m.idx.length / 3 < 2000 && p.every(Number.isFinite), `${nome} de ${feitio} pesada ou torta`);
+    }
+    for (const [tipo, obra] of [['Templo de Örm', 'templo'], ['Farol', 'farol'], ['Arena', 'arena'], ['Cemitério', 'cemiterio'], ['Estaleiro', 'estaleiro'], ['Fortificação', 'forte'], ['Mercado', 'mercado'], ['Mina', 'mina'], ['Banho', 'banho']]) assert.equal(O.deQue(tipo)[0], obra, tipo);
+});
+
 test('mapa em 3D: mora na seção Beta e não entra no mapa nem nos planos', () => {
     assert.match(ler('js/casca.js'), /\['Beta', \[\s*\['mapa-3d\.html'/);
     for (const p of ['mapa.html', 'planos.html']) assert.doesNotMatch(ler(p), /mapa3d|mapa-3d|tres\.js/, p);
-    for (const f of ['pagina-mapa-3d.js', 'mapa3d-cena.js', 'mapa3d-mundo.js', 'mapa3d-cidade.js', 'mapa3d-oficina.js']) for (const [, caminho] of ler(`js/${f}`).matchAll(/'((?:\.\.\/)?(?:assets|js|gerado|dados)\/[\w./-]+\.\w+)'/g)) assert.ok(existsSync(`${RAIZ}/${caminho.replace('../', '')}`), `${f}: ${caminho}`);
+    for (const f of ['pagina-mapa-3d.js', 'mapa3d-cena.js', 'mapa3d-mundo.js', 'mapa3d-cidade.js', 'mapa3d-oficina.js', 'mapa3d-obras.js']) for (const [, caminho] of ler(`js/${f}`).matchAll(/'((?:\.\.\/)?(?:assets|js|gerado|dados)\/[\w./-]+\.\w+)'/g)) assert.ok(existsSync(`${RAIZ}/${caminho.replace('../', '')}`), `${f}: ${caminho}`);
 });
 
 test('mapa em 3D: cabe no celular', () => {

@@ -3,11 +3,12 @@
 (function () {
     const A = window.Aedros, T = window.TRES;
     const { PI, sin, cos, sqrt } = Math;
-    const PAREDE = '#ead9b5', SOMBRA = '#cdb78c', TELHA = '#b8472e', ESCURA = '#8c321f', PEDRA = '#b9b3a4', MADEIRA = '#7a5230', OURO = '#e8b54a', LUZ = '#ffc56a';
+    const PAREDE = '#ead9b5', SOMBRA = '#cdb78c', TELHA = '#b0593c', ESCURA = '#8a4331', PEDRA = '#b9b3a4', MADEIRA = '#7a5230', OURO = '#e8b54a', LUZ = '#ffc56a';
 
     // luz: quanto a peça acende. Negativo só acende de noite, positivo brilha sempre.
     function obra() {
-        const partes = [], cor = new T.Color();
+        const partes = [], finas = [], cor = new T.Color();
+        let alvo = partes;
         const por = (g, c, x = 0, y = 0, z = 0, giro = 0, luz = 0) => {
             g = g.index ? g.toNonIndexed() : g;
             if (giro) g.rotateY(giro);
@@ -18,7 +19,7 @@
             g.deleteAttribute('uv');
             g.setAttribute('color', new T.BufferAttribute(cores, 3));
             g.setAttribute('luz', new T.BufferAttribute(luzes, 1));
-            partes.push(g);
+            alvo.push(g);
             return o;
         };
         // Telhado de duas águas: um prisma deitado.
@@ -32,18 +33,26 @@
         const girar = (x, z, a) => [x * cos(a) + z * sin(a), -x * sin(a) + z * cos(a)];
         const o = {
             por,
+            // O que só aparece de perto: porta, chaminé, ameia. De longe a peça é desenhada sem isso.
+            fino: faz => { alvo = finas; faz(); alvo = partes; return o; },
             caixa: (c, x, y, z, l, h, p, a = 0, luz = 0) => por(new T.BoxGeometry(l, h, p), c, x, y + h / 2, z, a, luz),
             cil: (c, x, y, z, r0, r1, h, n = 8, luz = 0) => por(new T.CylinderGeometry(r1, r0, h, n), c, x, y + h / 2, z, 0, luz),
             cone: (c, x, y, z, r, h, n = 8, a = 0, luz = 0) => por(new T.ConeGeometry(r, h, n), c, x, y + h / 2, z, a, luz),
             casa: (x, z, l, p, h, a = 0, telha = TELHA, parede = PAREDE, y = 0) => {
                 por(new T.BoxGeometry(l, h + .3, p), parede, x, y + h / 2 - .15, z, a);
                 por(cumeeira(l * 1.16, p * .62, p * 1.1), telha, x, y + h, z, a);
-                for (const s of [-1, 1]) { const [dx, dz] = girar(s * l * .2, p / 2 + .004, a); por(new T.PlaneGeometry(l * .2, h * .42), LUZ, x + dx, y + h * .52, z + dz, a, -1); }
-                return o;
+                const na = (u, w) => { const [dx, dz] = girar(u, w, a); return [x + dx, z + dz]; };
+                return o.fino(() => {
+                    for (const s of [-1, 1]) for (const f of [1, -1]) { const [u, w] = na(s * l * .3, f * (p / 2 + .004)); por(new T.PlaneGeometry(l * .13, h * .3), LUZ, u, y + h * .62, w, a + (f < 0 ? PI : 0), -1); }
+                    const [u, w] = na(0, p / 2 + .005), [cx, cz] = na(l * .24, -p * .12);
+                    por(new T.PlaneGeometry(l * .17, h * .6), '#4a2f1c', u, y + h * .3, w, a);
+                    por(new T.BoxGeometry(l * 1.04, h * .16, p * 1.05), PEDRA, x, y + h * .05, z, a);
+                    por(new T.BoxGeometry(l * .1, p * .42, l * .1), '#8d7f74', cx, y + h + p * .5, cz, a);
+                });
             },
-            torre: (x, z, r, h, telha = ESCURA, parede = SOMBRA, y = 0) => { o.cil(parede, x, y - .2, z, r, r * .92, h + .2, 8); o.cone(telha, x, y + h, z, r * 1.32, r * 2.2, 8); return o.caixa(LUZ, x, y + h * .72, z, r * .42, r * .6, r * 1.92, .4, -1); },
+            torre: (x, z, r, h, telha = ESCURA, parede = SOMBRA, y = 0) => { o.cil(parede, x, y - .2, z, r, r * .92, h + .2, 8); o.cone(telha, x, y + h, z, r * 1.32, r * 2.2, 8); return o.fino(() => o.cil(parede, x, y + h - r * .3, z, r * 1.0, r * 1.18, r * .3, 8).caixa(LUZ, x, y + h * .66, z, r * .3, r * .6, r * 1.95, .4, -1).caixa(LUZ, x, y + h * .4, z, r * 1.98, r * .5, r * .26, .4, -1)); },
             anel: (x, z, r, n, faz) => { for (let i = 0; i < n; i++) { const a = i / n * 2 * PI; faz(x + cos(a) * r, z + sin(a) * r, a, i); } return o; },
-            pronta: () => T.mergeGeometries(partes)
+            pronta: () => { const g = T.mergeGeometries([...partes, ...finas]); g.userData.grossa = partes.reduce((n, p) => n + p.attributes.position.count, 0); return g; }
         };
         return o;
     }
@@ -52,12 +61,12 @@
         capital() {
             const o = obra();
             o.anel(0, 0, .93, 9, (x, z, a, i) => { if (i !== 2) o.torre(x, z, .085, .34, TELHA, PAREDE); });
-            for (let i = 0; i < 9; i++) { const a = (i + .5) / 9 * 2 * PI, l = 2 * .93 * sin(PI / 9); o.caixa(PAREDE, cos(a) * .875, -.1, sin(a) * .875, .07, .32, l, -a); }
+            for (let i = 0; i < 9; i++) { const a = (i + .5) / 9 * 2 * PI, l = 2 * .93 * sin(PI / 9); o.caixa(PAREDE, cos(a) * .875, -.1, sin(a) * .875, .07, .32, l, -a).fino(() => { for (let k = -2; k <= 2; k++) o.caixa(PAREDE, cos(a) * .895 - sin(a) * k * l * .17, .2, sin(a) * .895 + cos(a) * k * l * .17, .035, .06, l * .09, -a); }); }
             o.caixa(SOMBRA, 0, 0, 0, .44, .34, .44).torre(0, 0, .15, .8, ESCURA, PAREDE);
             for (const [x, z] of [[-.22, -.22], [.22, -.22], [-.22, .22], [.22, .22]]) o.torre(x, z, .075, .5, ESCURA, PAREDE);
             o.cil(MADEIRA, 0, 1.1, 0, .012, .012, .34, 5).caixa(OURO, .1, 1.32, 0, .2, .11, .012);
             for (const [r, n, d] of [[.47, 9, .2], [.7, 15, 0]]) o.anel(0, 0, r, n, (x, z, a, i) => o.casa(x, z, .17, .13, .11 + (i % 3) * .03, -a + PI / 2 + d, i % 4 ? TELHA : ESCURA));
-            return o.pronta();
+            return o.fino(() => { for (const a of [.6, 2.4, 4.4]) o.casa(cos(a) * .58, sin(a) * .58, .1, .16, .2, -a, '#4d6076'); }).pronta();
         },
         cidade() {
             const o = obra().torre(0, 0, .13, .62).casa(.22, .05, .3, .2, .22, .3, ESCURA);
@@ -76,7 +85,7 @@
         },
         distrito() {
             const o = obra();
-            for (const [x, z, a, e] of [[-.4, -.1, 0, 1.1], [.12, .06, 0, 1.3], [.58, -.1, 0, 1], [-.3, .52, 0, 1], [.32, .56, 0, 1.1], [-.1, -.56, 0, 1], [.45, -.56, 0, .9]]) o.casa(x, z, .3 * e, .24 * e, .3 * e, a, x > 0 ? '#365676' : '#4a6f96');
+            for (const [x, z, a, e] of [[-.4, -.1, 0, 1.1], [.12, .06, 0, 1.3], [.58, -.1, 0, 1], [-.3, .52, 0, 1], [.32, .56, 0, 1.1], [-.1, -.56, 0, 1], [.45, -.56, 0, .9]]) o.casa(x, z, .3 * e, .24 * e, .3 * e, a, [ '#4d6076', TELHA, '#5d7085', ESCURA][Math.round(x * 10 + z * 10 + 40) % 4]);
             return o.pronta();
         },
         posto() {
@@ -155,8 +164,22 @@
         barco: () => obra().por(new T.CylinderGeometry(.34, .16, 1.5, 6, 1).rotateZ(PI / 2).scale(1, .6, .9), '#8a4f26', 0, .1, 0).caixa('#3a2614', .05, .1, 0, .05, 1.35, .05).por(new T.ConeGeometry(.52, 1, 3).scale(1, 1, .12).rotateY(PI / 2).rotateY(PI / 2), '#fff3d6', .12, .92, 0, 0, 0).pronta()
     };
 
+    // Ponte do mapa: tabuleiro, guarda-corpo e pilares ao longo do traçado.
+    const ponte = (trechos, cor = '#b9a98c', guarda = '#8d7f68') => {
+        const o = obra();
+        for (const p of trechos) for (let i = 1; i < p.length; i++) {
+            const [a, b] = [p[i - 1], p[i]], d = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(1, Math.round(d / 1.1)), giro = -Math.atan2(b[1] - a[1], b[0] - a[0]);
+            for (let k = 0; k < n; k++) {
+                const f = (k + .5) / n, x = a[0] + (b[0] - a[0]) * f, z = a[1] + (b[1] - a[1]) * f, l = d / n + .02;
+                o.caixa(cor, x, a[2] - .1, z, l, .14, .56, giro).caixa(guarda, x, a[2] - 1.4, z, .18, 1.32, .5, giro);
+                for (const s of [-1, 1]) o.caixa(guarda, x + sin(giro) * s * .27, a[2] + .02, z + cos(giro) * s * .27, l, .12, .06, giro);
+            }
+        }
+        return o.pronta();
+    };
+
     const feitas = new Map();
     const buscar = caderno => nome => { const k = nome; if (!feitas.has(k)) feitas.set(k, (caderno[nome] || caderno.aldeia || caderno.arvore)()); return feitas.get(k); };
     const distantes = new Map(), buscarLonge = nome => { if (!distantes.has(nome)) distantes.set(nome, LONGE[nome]()); return distantes.get(nome); };
-    A.PECAS_3D = { marca: buscar(MARCAS), mato: buscar(MATO), longe: nome => LONGE[nome] && buscarLonge(nome), andante: buscar(ANDANTES), marcas: Object.keys(MARCAS), matos: Object.keys(MATO), obra };
+    A.PECAS_3D = { marca: buscar(MARCAS), mato: buscar(MATO), longe: nome => LONGE[nome] && buscarLonge(nome), andante: buscar(ANDANTES), ponte, marcas: Object.keys(MARCAS), matos: Object.keys(MATO), obra };
 })();

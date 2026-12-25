@@ -89,7 +89,7 @@
                     vec3 c=texture2D(tChao,uv).rgb,acende=vec3(0.);
                     ${PINTURA[qual]}
                     c*=forma.z*(.78+.44*r3);
-                    ${planta ? 'vec4 pt=texture2D(tPlanta,(q-onde.xy)/onde.z*.5+.5);c=mix(c,pt.rgb*(.9+.2*r2),pt.a);acende*=1.-pt.a*.8;' : ''}
+                    ${planta ? 'vec4 pt=texture2D(tPlanta,(q-onde.xy)/onde.z*.5+.5);c=mix(c,pt.rgb*(.9+.2*r2),pt.a);acende*=max(0.,1.-pt.a*1.15);' : ''}
                     float es=texture2D(tEscolha,uv).a*escolha;c=mix(c,c*1.28+vec3(.05,.036,.012),es);
                     diffuseColor.rgb=c;`)
                     .replace('#include <normal_fragment_begin>', 'float faceDirection=1.;vec3 normal=normalize((viewMatrix*vec4(nM,0.)).xyz);vec3 nonPerturbedNormal=normal;')
@@ -169,8 +169,8 @@
                 vertexShader: `attribute vec3 lado;varying vec3 vP;varying vec2 vT;varying vec3 vM;uniform float larg,dist,longe;
                     void main(){float w=${agua ? 'length(lado.xy)' : 'larg*max(1.,dist*.0052)'};vec2 l=${agua ? 'lado.xy' : 'lado.xy*w'};vec3 p=position;p.xz+=l;vM=p;vT=vec2(lado.z,sign(dot(lado.xy,vec2(1.,.0137))));
                     vec4 m=viewMatrix*modelMatrix*vec4(p,1.);vP=m.xyz;m.xyz*=1.-min(.02,${agua ? '.0006' : '.0022+.35*w/max(1.,-m.z)'});gl_Position=projectionMatrix*m;}`,
-                fragmentShader: `varying vec3 vP;varying vec2 vT;varying vec3 vM;uniform vec3 cor,sol,ceu,nevoa;uniform vec2 traco;uniform float alfa,tempo,noite,pertoNevoa,longeNevoa,dist,longe,anda,acesa,larg;${RUIDO}
-                    void main(){float esc=max(1.,dist*.0052);vec3 c=cor;float a=alfa;
+                fragmentShader: `varying vec3 vP;varying vec2 vT;varying vec3 vM;uniform vec3 cor,sol,ceu,nevoa;uniform vec2 traco;uniform float alfa,tempo,noite,pertoNevoa,longeNevoa,dist,longe,anda,acesa,larg;uniform vec3 furos[${FUROS}];${RUIDO}
+                    void main(){${agua ? '' : `for(int i=0;i<${FUROS};i++)if(distance(vM.xz,furos[i].xy)<furos[i].z*.73)discard;`}float esc=max(1.,dist*.0052);vec3 c=cor;float a=alfa;
                     ${agua ? 'float f=rr(vec2(vM.x*2.2,vM.z*2.2)+tempo*.4)*.6+rr(vec2(vT.x*3.-tempo*1.6,vM.x*4.))*.4;c*=.82+.5*f;c*=ceu*.62+sol*.3;c+=sol*smoothstep(.76,.95,f)*.1;'
                         : 'if(traco.x>0.){float t=fract(vT.x/(traco.x*esc)-tempo*anda);float s=fwidth(vT.x/(traco.x*esc));a*=smoothstep(0.,s+.02,t)*smoothstep(traco.y+s,traco.y-.02,t);}c*=mix(mix(vec3(1.),ceu*.5+sol*.22,.75),vec3(1.),acesa);if(longe>0.)a*=smoothstep(longe,longe*.6,dist);'}
                     if(a<.02)discard;vec3 cor=c;${NEVOA}gl_FragColor=vec4(cor,a);${FIM}}`

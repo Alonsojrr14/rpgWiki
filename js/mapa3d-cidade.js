@@ -1,7 +1,7 @@
 // Uma localidade de perto no mapa em 3D. A planta vem pronta da oficina, e é a mesma do mapa: aqui ela vira chão pintado, casas, muros, cais e árvores.
 (function () {
     const A = window.Aedros, T = window.TRES, P = A.PECAS_3D, G = A.geometria;
-    const { PI, sin, cos, min, max, hypot, sqrt, atan2 } = Math;
+    const { PI, sin, cos, min, max, hypot, atan2 } = Math;
     const F = A.FORMA_3D, liso = F.liso;
 
     const TINTAS = {
@@ -11,20 +11,72 @@
         fundo: { solo: '#4a4048', quadra: '#564a52', via: '#8d7b69', praca: '#a08c74', agua: '#17606e', campo: ['#6d7a34', '#5a7a4a', '#7a6c34', '#4d6e5a'], sulco: '#1b151a55' }
     };
 
+    // Um material para a cidade toda. O quarto número da cor diz de que é a face (MATERIA, em js/mapa3d-obras.js), e o desenho
+    // de telha, bloco, viga, porta e veneziana é feito aqui: não pesa na malha, e some de longe antes de tremer.
+    const MATERIA = `
+        varying vec4 vC;varying vec2 vJ;uniform float noite;
+        float hh(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x*7.13);}
+        float caixa(vec2 p,vec2 c,vec2 m,float b){vec2 d=abs(p-c)-m;return smoothstep(b,-b,max(d.x,d.y));}
+        float fresta(float x,float l,float b){float f=abs(fract(x)-.5);return smoothstep(.5-l-b,.5-l+b,f);}`;
+    const PINTAR = `
+        diffuseColor.rgb=pow(vC.rgb,vec3(2.2));
+        float mat=floor(vC.a*255.+.5),acesa=0.,parede=0.,pm=max(max(fwidth(vJ.x),fwidth(vJ.y)),.0001);
+        vec3 cor=diffuseColor.rgb;
+        if(mat>.5&&mat<200.5){
+            parede=1.;float feitio=floor((mat-1.)/50.),marca=(mat-1.-feitio*50.)/50.,perto=1.-smoothstep(.12,.45,pm),meio=1.-smoothstep(.5,1.5,pm);
+            float alto=vJ.y<2.6?vJ.y/2.6:1.+(vJ.y-2.6)/3.;vec2 g=vec2(vJ.x/2.9,alto),c=floor(g),f=fract(g);float b=max(pm/2.9,.012);
+            float sorte=hh(c*1.7+marca*31.),porta=step(abs(c.y),.1)*step(sorte,.34),tem=step(.4,sorte)*step(0.,vJ.y)*(1.-porta);
+            vec2 m=feitio>1.5&&feitio<2.5?vec2(.1,.17):feitio>.5&&feitio<1.5?vec2(.12,.23):vec2(.135,.2);
+            float vao=caixa(f,vec2(.5,.52),m,b)*tem,moldura=caixa(f,vec2(.5,.52),m+vec2(.035,.045),b)*tem;
+            float folha=caixa(f,vec2(.5-m.x*1.62,.52),vec2(m.x*.5,m.y),b)+caixa(f,vec2(.5+m.x*1.62,.52),vec2(m.x*.5,m.y),b);
+            float vaoPorta=caixa(f,vec2(.5,.36),vec2(.17,.4),b)*porta,umbral=caixa(f,vec2(.5,.38),vec2(.22,.44),b)*porta;
+            vec3 pau=vec3(.115,.062,.032),pedra=vec3(.33,.3,.25);
+            cor*=.93+.14*hh(floor(vJ*1.3)+marca)*perto;
+            if(feitio<.5){
+                // Térreo de pedra e enxaimel em cima, em parte das casas.
+                vec2 q=vec2(vJ.x/1.05+floor(vJ.y/.52)*.5,vJ.y/.52);float junta=max(fresta(q.x,.04,pm),fresta(q.y,.07,pm*1.6))*perto;
+                float terreo=step(vJ.y,2.55);cor=mix(cor,pedra*(.82+.36*hh(floor(q))*perto+.1)*(1.-.35*junta),terreo*step(.3,marca));
+                float viga=max(smoothstep(.055+b,.055-b,min(f.x,1.-f.x)),smoothstep(.06+b,.06-b,min(f.y,1.-f.y)));
+                float diag=smoothstep(.05+b,.05-b,abs((hh(c+9.)>.5?f.x:1.-f.x)-f.y)*.7)*step(sorte,.4);
+                cor=mix(cor,pau,max(viga,diag)*(1.-terreo)*step(.42,marca)*meio);
+            }else if(feitio<1.5||feitio>2.5){
+                vec2 q=vec2(vJ.x/1.25+floor(vJ.y/.58)*.5,vJ.y/.58);
+                cor*=(.86+.26*hh(floor(q))*perto)*(1.-.34*max(fresta(q.x,.035,pm*.8),fresta(q.y,.06,pm*1.7))*perto);
+            }else cor=mix(cor,pau,caixa(vec2(fract(vJ.x/.97),f.y),vec2(.5,.9),vec2(.1,.045),b*3.)*step(.5,c.y+marca)*perto);
+            vec3 tinta=marca<.25?vec3(.07,.13,.12):marca<.5?vec3(.2,.05,.035):marca<.75?vec3(.05,.1,.19):vec3(.14,.08,.04);
+            cor=mix(cor,tinta,folha*tem*step(.62,hh(c*2.3+marca))*step(feitio,1.5)*meio);
+            cor=mix(cor,feitio<.5?pau:pedra*1.35,max(moldura,umbral)*meio);
+            float cruz=max(smoothstep(.012+b,.012-b,abs(f.x-.5)),smoothstep(.016+b,.016-b,abs(f.y-.54)))*perto;
+            acesa=vao*(1.-cruz)*meio*step(.45,hh(c*3.1+marca));
+            cor=mix(cor,mix(vec3(.022,.03,.042),pau,cruz),vao*meio);
+            cor=mix(cor,pau*1.5*(.75+.5*fresta(f.x*18.,.1,b*12.)),vaoPorta*meio);
+            cor=mix(cor,cor*.86,(1.-meio)*.9);acesa=mix(.13,acesa,meio);
+            cor*=mix(.58,1.,smoothstep(-.8,3.,vJ.y));
+        }else if(mat>200.5&&mat<203.5){
+            float fiada=mat<201.5?.46:mat<202.5?1.1:.62,larg=mat<201.5?.36:mat<202.5?.16:.62,perto=1.-smoothstep(.16,.6,pm),longe=1.-smoothstep(.6,2.4,pm);
+            float n=floor(vJ.y/fiada),u=vJ.x/larg+n*.5*step(202.5,mat),fy=fract(vJ.y/fiada);
+            cor*=1.+(hh(vec2(floor(u),n))-.5)*(mat>201.5&&mat<202.5?.3:.36)*perto;
+            cor*=1.+(hh(vec2(floor(vJ.x/2.3),floor(vJ.y/1.5)))-.5)*.16*longe;
+            cor*=mix(1.,mat<201.5?.72+.34*sin(fract(u)*3.1416):1.-.3*fresta(u,.05,pm),perto);
+            cor*=mix(1.,1.-(mat>201.5&&mat<202.5?.16:.4)*smoothstep(.3,0.,fy),1.-smoothstep(.2,.8,pm));
+            cor*=mix(.84,1.,smoothstep(0.,1.1,vJ.y));
+        }else if(mat>203.5&&mat<204.5)cor*=.94+.1*hh(floor(vJ/1.4))*(1.-smoothstep(.2,.8,pm));
+        else if(mat>204.5&&mat<205.5){float p=1.-smoothstep(.12,.5,pm);cor=mix(cor*.8,vec3(.17,.098,.052)*(.8+.4*hh(vec2(floor(vJ.x/.4),2.))),.72*p+.2)*(1.-.35*fresta(vJ.x/.4,.06,pm*2.5)*p);}
+        else if(mat>209.5&&mat<210.5){vec2 q=vec2(vJ.x/1.5+floor(vJ.y/.72)*.5,vJ.y/.72);float p=1.-smoothstep(.16,.6,pm);cor*=(1.+(hh(floor(q))-.5)*.3*p)*(1.-.36*max(fresta(q.x,.03,pm*.7),fresta(q.y,.05,pm*1.4))*p);cor*=mix(.72,1.,smoothstep(-1.,2.5,vJ.y));}
+        else if(mat>210.5&&mat<211.5){float p=1.-smoothstep(.1,.42,pm);cor*=(1.+(hh(vec2(floor(vJ.x/.38),1.))-.5)*.4*p)*(1.-.45*fresta(vJ.x/.38,.06,pm*2.6)*p);}
+        else if(mat>211.5&&mat<212.5)cor*=mix(1.,mix(1.,1.7,step(.5,fract(vJ.x/1.1))),.55*(1.-smoothstep(.3,1.,pm)));
+        // Vidro e fresta: escuros de dia, acesos de noite.
+        else if(mat>219.5&&mat<220.5)cor=mix(vec3(.05,.052,.06),cor,smoothstep(.05,.6,noite));
+        diffuseColor.rgb=cor;`;
     const daCasa = U => {
         const m = new T.MeshLambertMaterial();
         m.onBeforeCompile = s => {
             Object.assign(s.uniforms, { noite: U.noite });
             s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 cor;attribute vec2 jan;varying vec4 vC;varying vec2 vJ;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvC=cor;vJ=jan;');
-            s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>
-                varying vec4 vC;varying vec2 vJ;uniform float noite;float hh(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x*7.13);}`)
-                .replace('#include <color_fragment>', `
-                    diffuseColor.rgb=pow(vC.rgb,vec3(2.2));float acesa=0.,parede=step(.002,vC.a),marca=vC.a*61.;
-                    if(parede>.5){vec2 g=vec2(vJ.x/2.9+marca*3.,vJ.y/3.1),c=floor(g),f=fract(g);float px=max(fwidth(vJ.x)/2.9,fwidth(vJ.y)/3.1);
-                    vec2 d=abs(f-vec2(.5,.52))-vec2(.15,.2);float b=max(px,.02),j=smoothstep(b,-b,max(d.x,d.y))*step(0.,vJ.y)*step(.35,hh(c*1.7+marca));
-                    j=mix(j,.1,smoothstep(.35,1.1,px));acesa=j*mix(step(.5,hh(c*3.1+marca)),.35,smoothstep(.35,1.1,px));
-                    diffuseColor.rgb*=mix(1.,.24,j)*mix(.55,1.,smoothstep(-1.,5.,vJ.y));}`)
-                .replace('#include <emissivemap_fragment>', 'totalEmissiveRadiance+=vec3(1.,.55,.2)*acesa*smoothstep(.1,1.,noite)*3.6+parede*vec3(1.,.5,.18)*.1*noite*smoothstep(7.,0.,vJ.y);');
+            s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>${MATERIA}`).replace('#include <color_fragment>', PINTAR)
+                .replace('#include <emissivemap_fragment>', `float escuro=smoothstep(.1,1.,noite);
+                    totalEmissiveRadiance+=vec3(1.,.55,.2)*acesa*escuro*3.6+parede*vec3(1.,.5,.18)*.07*noite*smoothstep(7.,0.,vJ.y);
+                    if(mat>219.5)totalEmissiveRadiance+=diffuseColor.rgb*(mat>220.5?mix(1.6,3.,escuro):escuro*3.2);`);
         };
         return m;
     };
@@ -101,37 +153,20 @@
         function levantar(d, l) {
             const g = new T.Group(), Rp = l.r * 1.42, tex = pintar(d, l, Rp);
             chaoDaCidade(d, l, tex, g);
-            const casas = new T.BufferGeometry(), c = d.casas;
-            for (const [n, v, k, norma] of [['position', c.pos, 3], ['normal', c.nor, 4, true], ['cor', c.cor, 4, true]]) casas.setAttribute(n, new T.BufferAttribute(v, k, norma));
-            casas.setAttribute('jan', new T.BufferAttribute(Float32Array.from(c.jan, v => v / 16), 2));
-            casas.setIndex(new T.BufferAttribute(c.idx, 1));
-            const m = new T.Mesh(casas, material);
-            m.position.set(l.x - C.MX, l.h, l.y - C.MZ);
-            m.castShadow = m.receiveShadow = true;
-            g.add(m);
-
-            const o = P.obra(), PEDRA = d.baixo ? '#6f6470' : d.solo === 'areia' ? '#d9b27a' : '#aea798', PAU = '#7a5633';
-            let tem = false;
-            const trave = (cor, a, b, larg, y, h) => { tem = true; o.caixa(cor, (a[0] + b[0]) / 2, y, (a[1] + b[1]) / 2, hypot(b[0] - a[0], b[1] - a[1]) + larg * .5, h, larg, -atan2(b[1] - a[1], b[0] - a[0])); };
-            for (const linha of d.muros) for (let i = 1; i < linha.length; i++) trave(d.palicada ? PAU : PEDRA, linha[i - 1], linha[i], d.palicada ? 1.6 : 3.4, -2, d.palicada ? 6 : 10);
-            for (const [x, y] of d.torres) { tem = true; o.torre(x, y, 4.6, 13, '#6a4a3a', PEDRA); }
-            for (const p of d.portoes) for (const k of [-1, 1]) if (d.muros.length) { tem = true; o.torre(p.p[0] - sin(p.a) * 6.5 * k, p.p[1] + cos(p.a) * 6.5 * k, 4, 14, '#8c321f', PEDRA); }
-            for (const f of d.fortes) {
-                f.patio.forEach((q, i) => { trave(PEDRA, q, f.patio[(i + 1) % f.patio.length], 3.6, -2, 12); o.torre(q[0], q[1], 4.6, 17, '#8c321f', PEDRA); });
-                const meio = G.centro ? G.centro(f.torre) : f.torre.reduce((m, q) => [m[0] + q[0] / f.torre.length, m[1] + q[1] / f.torre.length], [0, 0]), lado = sqrt(Math.abs(G.area(f.torre))) * .8, giro = -atan2(f.torre[1][1] - f.torre[0][1], f.torre[1][0] - f.torre[0][0]);
-                o.caixa(PEDRA, meio[0], -1, meio[1], lado, 25, lado, giro).casa(meio[0], meio[1], lado * .9, lado * .9, .1, giro, '#8c321f', PEDRA, 24);
-                for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { const [u, v] = [a * lado / 2, b * lado / 2]; o.torre(meio[0] + u * cos(giro) + v * sin(giro), meio[1] - u * sin(giro) + v * cos(giro), lado * .13, 32, '#8c321f', PEDRA); }
-            }
+            const erguer = (c, x, h, y) => {
+                const casas = new T.BufferGeometry();
+                for (const [n, v, k, norma] of [['position', c.pos, 3], ['normal', c.nor, 4, true], ['cor', c.cor, 4, true]]) casas.setAttribute(n, new T.BufferAttribute(v, k, norma));
+                casas.setAttribute('jan', new T.BufferAttribute(Float32Array.from(c.jan, v => v / 64), 2));
+                casas.setIndex(new T.BufferAttribute(c.idx, 1));
+                const m = new T.Mesh(casas, material);
+                m.position.set(x - C.MX, h, y - C.MZ);
+                m.castShadow = m.receiveShadow = true;
+                g.add(m);
+            };
+            erguer(d.casas, l.x, l.h, l.y);
+            // Fora da cidade o lugar pisa no chão do mapa. Se cair na água, fica só o alfinete.
+            for (const o of d.soltas) { const x = l.x + o.p[0] * d.s, y = l.y + o.p[1] * d.s, h = C.alturaEm(x, y); if (d.baixo || h > .02) erguer(o.malha, x, h, y); }
             const adiante = (p, a, c) => [p[0] + cos(a) * c, p[1] + sin(a) * c];
-            for (const p of d.piers) trave(PAU, p.p, adiante(p.p, p.a, p.c), p.larg, -.8, 1.4);
-            for (const p of d.pontes) { const a = adiante(p.p, p.a, -p.c / 2), b = adiante(p.p, p.a, p.c / 2); trave('#b08a5a', a, b, p.larg, -.2, 1.2); }
-            if (tem) {
-                const obra = new T.Mesh(o.pronta(), C.daPeca);
-                obra.position.copy(m.position);
-                obra.scale.setScalar(d.s);
-                obra.castShadow = obra.receiveShadow = true;
-                g.add(obra);
-            }
             const barcos = d.piers.map(p => { const q = adiante(p.p, p.a, p.c * .7); return { x: l.x + (q[0] - sin(p.a) * 6) * d.s, y: l.y + (q[1] + cos(p.a) * 6) * d.s, h: l.h - 1.6 * d.s, t: 7 * d.s, giro: -p.a }; });
             if (barcos.length) C.repetir(P.andante('barco'), barcos, { pai: g });
             const arvores = d.arvores.filter(a => hypot(a[0], a[1]) * d.s < l.r * 1.3).map(([x, y, r], i) => ({ x: l.x + x * d.s, y: l.y + y * d.s, t: r * d.s * 1.9, giro: i * 2.4, h: 0 }));

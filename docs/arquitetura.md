@@ -218,7 +218,8 @@ Plano novo pede seção no apêndice e linha em `PLANOS`; terra perdida nova tro
 
 - `js/mapa3d-forma.js` calcula as alturas: a costa e os rios vêm de `dados/`, e as montanhas são as mesmas da pintura, uma por uma. Rio sempre desce, e porto fica no nível do mar.
 - `js/mapa3d-oficina.js` roda num Web Worker: faz o relevo e a planta de cada localidade, com `js/planta.js`.
-- `js/mapa3d-cena.js` tem chão, mar, luz, câmera e gestos; `js/mapa3d-mundo.js` põe as matas, estradas, túneis, marcas e a Ilha da Lua; `js/mapa3d-pecas.js` tem as peças; `js/mapa3d-cidade.js` ergue a cidade de perto; `js/pagina-mapa-3d.js` cuida de letreiros, painel, busca e endereço.
+- `js/mapa3d-cena.js` tem chão, mar, luz, câmera e gestos; `js/mapa3d-mundo.js` põe as matas, estradas, túneis, marcas e a Ilha da Lua; `js/mapa3d-pecas.js` tem as miniaturas vistas de longe; `js/mapa3d-cidade.js` ergue a cidade de perto; `js/pagina-mapa-3d.js` cuida de letreiros, painel, busca e endereço.
+- `js/mapa3d-obras.js` ergue as construções de perto, dentro da oficina: a casa comum de cada região (enxaimel, palha, pedra, taipa, mundo de baixo), o que cada tipo de lugar tem de seu (`TIPOS`: templo, forja, farol, arena...), muralha, castelo, praça e cais. O número da `MATERIA` em cada face diz ao material de `js/mapa3d-cidade.js` se ele desenha telha, bloco, viga ou janela. Tipo de lugar novo cai na loja comum até ganhar linha em `TIPOS`.
 - `assets/tres/tres.js` é a Three.js (licença MIT) só com o que a página usa. O comando para refazer está em `ferramentas/tres.mjs`.
 - Mudou a pintura do mapa (serra, mata, costa)? Refaça `assets/mapa/3d/` e `gerado/relevo-3d.js` com `python ferramentas/mapa/relevo3d.py cima PASTA`, `baixo PASTA` e `gravar PASTA`. Mudou só texto, estrada ou localidade, não precisa.
 

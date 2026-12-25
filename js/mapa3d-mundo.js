@@ -48,6 +48,11 @@
         });
 
         // ---------- marcas dos lugares
+        const marcas = new Set();
+        C.passos.push(() => {
+            const perto = C.U.dist.value < (leve ? 260 : 420);
+            for (const g of marcas) { const n = perto ? Infinity : g.userData.grossa; if (g.drawRange.count !== n) g.setDrawRange(0, n); }
+        });
         const TOM_DA_NEVE = new T.Color('#dfe9f2');
         function marcar(lista, pai, tom) {
             const porTipo = new Map();
@@ -56,6 +61,7 @@
                 ls.forEach(l => { l.t = l.r; l.giro = ((l.x * 7 + l.y * 3) % 5 - 2.5) * .1; });
                 const I = C.repetir(P.marca(tipo), ls, { material: C.daMarca, pai, tom });
                 I.frustumCulled = false;
+                marcas.add(I.geometry);
                 ls.forEach((l, i) => { l.sumir = some => { C.postar(I, i, l.x - C.MX, l.h, l.y - C.MZ, l.giro, some ? 0 : l.t); I.instanceMatrix.needsUpdate = true; }; });
             }
         }
@@ -82,7 +88,16 @@
         function calcar(s, pai, { terra, barco, longe = 0 }) {
             const h = (x, y) => max(0, C.alturaEm(x, y));
             pai.add(C.fita(s.canal, { cor: '#3a8296', larg: .55, longe, ordem: 1 }, h, .04), C.fita(s.terra, { ...terra, longe, ordem: 2 }, h, .06), C.fita(s.barco, { ...barco, longe, ordem: 2 }, h, .06));
-            pai.add(C.fita(s.ponte, { cor: '#2a1a0b', larg: .95, longe, ordem: 3 }, h, 0), C.fita(s.ponte, { cor: '#d8ae6c', larg: .6, longe, ordem: 4 }, h, .03));
+            // De longe a ponte é a mesma linha da estrada, mais clara; de perto aparece a obra.
+            pai.add(C.fita(s.ponte, { cor: '#dcc39a', larg: .34, longe, ordem: 4 }, h, .06));
+            porPonte(s.ponte, pai);
+        }
+
+        function porPonte(trechos, pai, cor, guarda) {
+            if (!trechos.length) return;
+            const m = new T.Mesh(P.ponte(trechos.map(p => p.map(q => [q[0] - C.MX, q[1] - C.MZ, q[2]])), cor, guarda), C.daPeca);
+            m.castShadow = m.receiveShadow = true;
+            pai.add(m);
         }
 
         // O traçado de uma divisa, só onde há terra.
@@ -191,7 +206,7 @@
                 for (const q of denso(linha, .6)) if (altura(...q) < -.7) vao.push([q[0], q[1], .02]); else { if (vao.length > 2) pontes.push(vao); vao = []; }
             }
             camadas.tuneis.add(C.fita(seca, { cor: '#ffc263', larg: .2, traco: [1.4, .5], acesa: .8, ordem: 3 }, chaoOuPonte, .12), C.fita(molhada, { cor: '#b9f4ff', larg: .22, traco: [2.2, .6], anda: .3, acesa: .8, ordem: 3 }, chaoOuPonte, .1));
-            C.embaixo.add(C.fita(pontes, { cor: '#1c120a', larg: 1.1, ordem: 1 }, chaoOuPonte, 0), C.fita(pontes, { cor: '#c79a62', larg: .74, ordem: 2 }, chaoOuPonte, .04));
+            porPonte(pontes, C.embaixo, '#a8835a', '#6b4e34');
             return antes && m;
         }
 
