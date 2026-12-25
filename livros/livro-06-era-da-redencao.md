@@ -1,7 +1,7 @@
 # Livro VI: A Era da Redenção
 
 **Período:** 1736 a 1739 EC · **Capítulos:** 20
-**Protagonistas:** Lorian, Marceline, **Ezio** (rei de Gawic), Helinoor, **Lathliss** (draconato de
+**Protagonistas:** Lorian, Marceline, **Ezio** (que depois seria rei de Gawic), Helinoor, **Lathliss** (draconato de
 Aurora, filho da rainha **Dromoka**), Garruck
 **Fontes:** `arquivos de sessoes/`, Sessões 1 a 11, Sessão 20, Sessão final pt 1 e pt 2, e a
 [Quest da criança](../arquivos%20de%20sessoes/Quest%20da%20criança.docx), aventura avulsa desta campanha
@@ -13,7 +13,8 @@ capital.
 > original**: o resumo para ler, o arquivo bruto para quem quiser a mesa inteira.
 
 > **Atenção a dois nomes parecidos:** **Ez / Ezequiel** é o rei de Surass, herdeiro da linhagem Heith
-> (Livro V). **Ezio** é um dos protagonistas desta campanha e rei de Gawic. São pessoas diferentes.
+> (Livro V). **Ezio** é um dos protagonistas desta campanha e vira rei de Gawic
+> depois dela. São pessoas diferentes.
 
 ---
 
@@ -359,6 +360,22 @@ primeira onda foram virando, com os anos, um verdadeiro
 **espelho do mundo superior**: cidades, lagos, florestas, e caminhos que ligam por baixo os reinos do
 continente. Aedros, visto por dentro, é um formigueiro. Ver o
 [Apêndice: O Mundo de Baixo](apendice-mundo-de-baixo.md).
+
+### Ezio volta para casa
+
+**Ezio** voltou, virou rei de **Gawic** e levou com ele a palavra de **Laxus**. Espalhou-a pelo reino e
+ergueu um templo para o deus que, durante a campanha, o visitava em sonho. Foi num desses sonhos, na
+[Sessão 6](../arquivos%20de%20sessoes/Sessão%206.docx), que Laxus lhe jogou a espada, com o queixo no
+punho e um elogio de má vontade: *"acho que está finalmente progredindo"*.
+
+✦ O templo é a cópia do lugar do sonho, que Ezio já conhecia: colunas altas, um tapete branco, uma
+escadaria curta. Só o trono ficou de fora. O rei explicou aos pedreiros que o dono viria sentar quando
+quisesse, e mandou abrir a abóbada em cima do degrau, para não atrapalhar.
+
+✦ Gawic não era terra de devoção, era terra de contrato, e Ezio não obrigou ninguém. Contava a
+história a quem perguntasse e pagava a leitura do céu para as caravanas. Convenceu primeiro os
+carreteiros, que vivem de saber se vai chover, e eles levaram a palavra pelas estradas. O templo está
+no [apêndice dos reinos](apendice-reinos.md#gawic).
 
 ---
 

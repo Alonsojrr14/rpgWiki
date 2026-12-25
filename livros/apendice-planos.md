@@ -1249,7 +1249,7 @@ cartas de Edward há uma que ele nunca mandou.
 ✦ Aqui **Ezio** perdoou **James**. Sem a maldição, Dalila cresceu com o pai, e nada a levou a ascender. Sem
 Desty não há mundo: foi a primeira a cair, e caiu a partir de uma casa feliz.
 
-**O que mudou.** O rei de **Gawic** soube da gravidez de **Mia**, mandou chamar o bardo e passou a noite
+**O que mudou.** Em **Gawic**, **Ezio** soube da gravidez de **Mia**, mandou chamar o bardo e passou a noite
 inteira com a mão erguida para lançar o feitiço. De manhã, **James** perguntou se podia tocar alguma coisa
 enquanto esperava. Ezio baixou a mão, pediu uma música e nunca mais falou no assunto, a não ser para reclamar
 do preço do berço.

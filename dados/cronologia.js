@@ -137,13 +137,14 @@ Aedros.CRONOLOGIA = [
             ["1736 a 1739 EC", "Revelações sobre faeria, profecias das raças, e ameaças ao equilíbrio mágico."],
             ["1736 a 1739 EC", "Batalha final contra Edward e ascensão de Marceline como deusa do multiverso."],
             ["1739 EC", "Os experimentos de Haubergeron, gente sequestrada que Edward juntou com partes de animais, monstros e outras raças, dispersam-se por Aedros. Muitos descem ao subterrâneo, e as vilas de baixo viram cidades."],
+            ["Depois de 1739 EC", "Ezio volta, vira rei de Gawic, espalha a palavra de Laxus pelo reino e ergue um templo para ele."],
         ]
     },
     {
         title: '🌑 Saga das Duplicatas (1746 EC)',
         livro: 'livros/livro-07-saga-das-duplicatas.md',
         events: [
-            ["Antes de 1740", "Mia, filha adotiva de Ezio, engravida de James, o bardo que tocava para o rei de vez em quando. Ezio soube de tudo e amaldiçoou James em duas partes: ser teleportado de lugar em lugar, sem criar raiz, e esquecer a relação e a filha. É por isso que ele não sabe que é pai de Dalila até ela mesma contar."],
+            ["Antes de 1740", "Mia, filha adotiva de Ezio, engravida de James, o bardo que tocava para ele de vez em quando. Ezio soube de tudo e amaldiçoou James em duas partes: ser teleportado de lugar em lugar, sem criar raiz, e esquecer a relação e a filha. É por isso que ele não sabe que é pai de Dalila até ela mesma contar."],
             ["1746 EC", "Nem Ezio sabia da maldição: o feitiço se fechou sobre o autor junto com a vítima, e o rei conviveu anos com James sem reconhecer nele o pai da neta que criou. Quem descobre são os personagens da Era da Redenção, junto com James e o resto do grupo, todos ao mesmo tempo."],
             ["Fora do tempo", "Mia criou Dalila sozinha achando que o bardo a tinha abandonado, e levou essa mágoa errada para dentro da própria divindade: o domínio de Örm é o fim, não o destino, e deusa do fim não enxerga intenção nem fio. Ela descobre a maldição junto com todo mundo, no mesmo instante que James."],
             ["1746 EC", "Protagonistas: Emma (constructo de Marceline), Endrick (paladino de Ezio), James (bardo, pai de Dalila/Desty com Mia/Örm), Khrogan (bárbaro), Alain (ladino/bardo) e Rudy, o sexto."],

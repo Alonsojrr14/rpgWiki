@@ -12048,14 +12048,16 @@ séria, inclusive os sobrinhos.
 
 Reino agrícola que virou reino de comércio. É o reino de Ezio.
 
-**Governo.** Rei **Ezio**, protagonista da Era da Redenção, o mesmo que treinou **Endrick** e adotou **Mia**. Não
-confundir com **Ezequiel (Ez)**, rei de Surass.
+**Governo.** Rei **Ezio**, protagonista da Era da Redenção, coroado depois que voltou da campanha. É o mesmo que
+treinou **Endrick** e adotou **Mia**. Não confundir com **Ezequiel (Ez)**, rei de Surass.
 
 **Economia.** Escoa o que os vizinhos plantam: praças de negócio, armazéns e crédito. Quem quer vender grão longe
 passa por Gawic.
 
-**Gente e costume.** ✦ Gente de intermediação, que se orgulha de nunca ter precisado de exército para influenciar os
-vizinhos.
+**Gente e costume.** ✦ Gente de intermediação, que se orgulha de nunca ter precisado de exército para influenciar
+os vizinhos. **Ezio** espalhou por aqui a palavra de **Laxus**, e a capital tem um templo dele. ✦ O costume pegou
+pela estrada: carreteiro prende uma pena no toldo antes de sair, armazém novo ganha um moinho de vento no telhado,
+e em noite de temporal deixa-se uma janela aberta, para o deus ver a casa.
 
 **Território**
 
@@ -12076,8 +12078,8 @@ vizinho.
 **Arquitetura.** Sobrados de tijolo com armazém térreo e escritório em cima, ruas largas o bastante
 para carroça dupla.
 
-**Relação com o reino.** É a sede: a Casa de Ezio, a Praça dos Armazéns e a Câmara de Crédito ficam
-aqui.
+**Relação com o reino.** É a sede: a Casa de Ezio, a Praça dos Armazéns, a Câmara de Crédito e o
+Templo de Laxus ficam aqui.
 
 **Gente daqui.** Rei **Ezio**; **Anselmo Duer**, mestre de crédito; **Corvo Lentz**, mestre de
 música da corte.
@@ -12091,7 +12093,8 @@ música da corte.
   *Jeito:* Escuta a sala inteira antes de dizer a primeira palavra.
   *O que faz:* Rei de Gawic e protagonista da Era da Redenção; foi da casa dele que saiu a
     convocação urgente que reuniu a Ordem da Flor de Lis, a primeira que ele classificou assim.
-    Criou **Mia** como filha.
+    Criou **Mia** como filha. Espalhou a palavra de **Laxus** pelo reino e ergueu um templo para
+    ele.
   *Gancho:* Ele amaldiçoou **James** em duas partes e o feitiço se fechou sobre o autor também:
     conviveu anos com o homem sem saber o que tinha feito. ✦
 - **Anselmo Duer** *(Mestre de crédito)*
@@ -12142,6 +12145,18 @@ música da corte.
   *Quem responde:* ✦ **Sacerdote Ilmar Voss**, que já recusou repetir três acordos, e os três deram
     errado.
   *Oferta:* Testemunho sacerdotal de contrato 5 pp; cópia lacrada guardada no templo 2 po ao ano.
+- **Templo de Laxus** *(Templo, Especial)*: O templo que **Ezio** ergueu para **Laxus** depois de
+  voltar e ser coroado. ✦ É a cópia do lugar onde o deus o recebia em sonho: colunas altas, um
+  tapete branco e uma escadaria curta. No sonho havia um trono no fim. Aqui o rei mandou deixar o
+  degrau vazio, com a abóbada aberta em cima. Quando chove, chove no tapete.
+  *Onde fica:* Ladeira do Saldo
+  *Quem responde:* ✦ **Leitora do céu Íris Lentz**, que viu o rei chegar sozinho no primeiro
+    temporal e sentar no chão, entre os carregadores.
+  *Oferta:* Leitura do céu antes de viagem 2 pp, de graça para quem carrega comida; pena consagrada
+    5 pc; abrigo em noite de tempestade, cortesia.
+  *Quando:* Sempre aberto. O rito é no começo do temporal, na hora que ele escolher
+  *Gancho:* Um raio caiu no degrau vazio e deixou na pedra a marca de alguém sentado, com o queixo
+    apoiado no punho.
 - **Estábulos da Estrada Larga** *(Estábulo, Comum)*: ✦ O maior estábulo do eixo agrícola, porque
   tudo que os vizinhos plantam passa por aqui. Troca-se animal cansado por animal descansado sem que
   a carga precise ser mexida, e essa é a razão de as caravanas escolherem Gawic mesmo dando volta.

@@ -228,11 +228,11 @@
                 relacoes: [deus('desty', 'Mãe', 'Filha'), deus('bessemer', 'Irmã gêmea', 'Irmã gêmea'), deus('orm', 'Avó, a quem chama de vovó', 'Neta'), gente('james', 'Avô', 'Neta'), gente('emma', 'Criação', 'Criadora'), gente('emily', 'Tentou salvar', 'Quem tentou salvá-la'), gente('josh-rosfield', 'Salvou, transformando em cristal', 'Quem o salvou'), item('shinju-da-hydra', 'Replicou a magia', 'Replicou sua magia'), grupo('culto-de-marceline', 'Culto', 'Deusa cultuada')]
             }),
         p('ezio', 'Ezio', 'O rei de Gawic', 'Protagonista', [REDENCAO, SAGA],
-            'Protagonista da Era da Redenção. Adotou Mia e amaldiçoou James por engravidá-la, num feitiço que apagou da memória dele o próprio ato.', {
+            'Protagonista da Era da Redenção. Depois da campanha voltou, virou rei de Gawic, espalhou a palavra de Laxus pelo reino e ergueu um templo para ele. Adotou Mia e amaldiçoou James por engravidá-la, num feitiço que apagou da memória dele o próprio ato.', {
                 oficio: 'Rei', reino: 'reino/gawic',
-                ficha: [['Família', 'Mia, filha adotiva'], ['Arma', 'A espada de Laxus, que muda de adaga para espada'], ['Não confundir com', 'Ezequiel, o Ez, rei de Surass']],
-                trechos: [linha('Ezio'), noLivro('A maldição de Ezio', 7, 'por-que-ele-nao-sabia-a-maldicao-de-ezio')],
-                relacoes: [deus('orm', 'Filha adotiva', 'Pai adotivo'), deus('laxus', 'Deu-lhe uma espada', 'Recebeu uma espada dele'), gente('endrick', 'Paladino e aprendiz', 'Rei e mestre'), gente('james', 'Amaldiçoou', 'Quem o amaldiçoou'), grupo('ordem-da-flor-de-lis', 'Convocou com urgência', 'Rei que a convocou')]
+                ficha: [['Família', 'Mia, filha adotiva'], ['Coroa', 'Virou rei depois que voltou da campanha da Redenção'], ['Fé', 'Laxus, a quem ergueu um templo em Gawic'], ['Arma', 'A espada de Laxus, que muda de adaga para espada'], ['Não confundir com', 'Ezequiel, o Ez, rei de Surass']],
+                trechos: [linha('Ezio'), noLivro('Ezio volta para casa', 6, 'ezio-volta-para-casa'), noLivro('A maldição de Ezio', 7, 'por-que-ele-nao-sabia-a-maldicao-de-ezio')],
+                relacoes: [deus('orm', 'Filha adotiva', 'Pai adotivo'), deus('laxus', 'Deu-lhe uma espada; é o deus que ele segue', 'Levou o culto a Gawic e ergueu um templo'), gente('endrick', 'Paladino e aprendiz', 'Rei e mestre'), gente('james', 'Amaldiçoou', 'Quem o amaldiçoou'), grupo('ordem-da-flor-de-lis', 'Convocou com urgência', 'Rei que a convocou')]
             }),
         p('helinoor', 'Helinoor', 'A campeã de Solaris', 'Protagonista', [REDENCAO, SAGA],
             'Paladina criada em Rysengard e portadora original da Chastiefol. Virou lobisomem sem saber e foi curada por Solaris no litoral.', {
@@ -398,7 +398,7 @@
                 relacoes: [item('chastiefol', 'Lança', 'Portador na Saga das Duplicatas')]
             }),
         p('james', 'James', 'O bardo que não sabia que era pai', 'Protagonista', [SAGA],
-            'Tocava para Ezio de vez em quando e assim conheceu Mia. A maldição do rei o fez esquecer a relação e a filha, Dalila, que é Desty antes de ascender.', {
+            'Tocava para Ezio de vez em quando e assim conheceu Mia. A maldição de Ezio o fez esquecer a relação e a filha, Dalila, que é Desty antes de ascender.', {
                 oficio: 'Bardo',
                 ficha: [['Família', ['Dalila, filha com Mia', 'Marceline e Bessemer, netas']], ['Maldição', 'Ser teleportado de lugar em lugar e esquecer que amou e teve uma filha']],
                 trechos: [linha('James'), noLivro('James, Desty e Dalila', 7, 'capitulo-9-james-desty-e-dalila')],
