@@ -32,7 +32,7 @@ Os mortais sabem: o ar que respiram é um empréstimo de Laxus. No fim da vida, 
 
 ### O rei que ergueu o que tinha sonhado
 
-**Ezio** conhecia Laxus de sonho. Era sempre o mesmo lugar: colunas, um tapete branco, uma escadaria curta e o deus no trono, com o queixo apoiado no punho. Numa dessas noites Laxus lhe jogou uma espada que vira adaga, disse que ela estava longe de ser a melhor que tinha e o acordou com um clarão. Quando Ezio voltou e virou rei de **Gawic**, espalhou a palavra do deus pelo reino e ergueu um templo para ele. ✦ Copiou o lugar do sonho de memória, menos o trono: no alto da escadaria há um degrau vazio e um buraco no teto. Os devotos discutem se é humildade ou convite. Ezio diz que é só educação guardar o lugar de quem ainda não chegou.
+**Ezio** conhecia Laxus de sonho. Era sempre o mesmo lugar: colunas, um tapete branco, uma escadaria curta e o deus no trono, com o queixo apoiado no punho. Numa dessas noites Laxus lhe jogou uma espada que vira adaga, disse que ela estava longe de ser a melhor que tinha e o acordou com um clarão. Quando Ezio voltou para **Gawic**, ainda sem ser rei, espalhou a palavra do deus pelo reino. Quando virou rei, ergueu um templo para ele. ✦ Copiou o lugar do sonho de memória, menos o trono: no alto da escadaria há um degrau vazio e um buraco no teto. Os devotos discutem se é humildade ou convite. Ezio diz que é só educação guardar o lugar de quem ainda não chegou.
 
 ### A capital do continente
 
@@ -46,7 +46,7 @@ A shinju **lendária** de Laxus é o **Dragão**: voo, sopro destruidor, escudo 
 
 ## Culto, lugares e seguidores
 
-Navegantes, pilotos de naus, camponeses que dependem da chuva e da seca, e todos os que leem o tempo invocam Laxus. Em **Gawic**, o culto chegou pela mão do rei **Ezio**. Em Lasthope e em reinos portuários há templos com torres altas e altares ao ar livre, onde se queimam ervas cuja fumaça sobe "para o deus". Oferendas comuns: penas de pássaros migratórios, pequenos moinhos de vento, e em tempestades, deixar uma janela aberta para que Laxus "entre e veja a casa". Os camponeses temem a tempestade que pode destruir a colheita, mas também sabem que sem a chuva de Laxus não há crescimento; por isso honram-no com respeito e um pouco de medo.
+Navegantes, pilotos de naus, camponeses que dependem da chuva e da seca, e todos os que leem o tempo invocam Laxus. Em **Gawic**, o culto chegou pela mão de **Ezio**, antes mesmo de ele ser rei. Em Lasthope e em reinos portuários há templos com torres altas e altares ao ar livre, onde se queimam ervas cuja fumaça sobe "para o deus". Oferendas comuns: penas de pássaros migratórios, pequenos moinhos de vento, e em tempestades, deixar uma janela aberta para que Laxus "entre e veja a casa". Os camponeses temem a tempestade que pode destruir a colheita, mas também sabem que sem a chuva de Laxus não há crescimento; por isso honram-no com respeito e um pouco de medo.
 
 ---
 
