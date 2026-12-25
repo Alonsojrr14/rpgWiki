@@ -26,8 +26,8 @@ nasce também a **magia do sofrimento**. **Kaila** conta como Viajante, apesar d
 a essência de Ananya), **Roxo** (mente), **Azul** (necromancia), **Cinza** (água), **Preto** (vida).
 Todos **existem**; o Cinza e o Preto nunca entraram em cena, o que é diferente de não existir.
 
-**Coração de Bessemer**: o cristal que Edward colocou na filha recém-nascida no Ponto de Fuga.
-É **o mesmo cristal** que ele carregava no peito na batalha de 1652, arrancado por Aurora e cravado
+**Coração de Bessemer**: o cristal **roxo** que Edward criou e colocou na filha recém-nascida no Ponto
+de Fuga. Não é um dos cinco de Montehara. É **o mesmo cristal** que ele carregava no peito na batalha de 1652, arrancado por Aurora e cravado
 no peito de Olivia.
 
 **Filactéria**: colocada por Edward no coração de Marceline recém-nascida. É o que a manteve viva e,
@@ -88,7 +88,7 @@ que existiu. Enquanto existiram viagem no tempo e multiverso, as duas versões d
 Cinco gerações ligam o trono de Surass a duas deusas do panteão, e a uma terceira na geração
 seguinte.
 
-- **Arthur Heith**, rei de Surass, com **a princesa das fadas**
+- **Arthur Heith**, rei de Surass, com **a rainha das fadas**
   - **Khaleesi**, com uma **pessoa desconhecida** (mistério intencional)
     - **Arthur II**, que segue a linha do trono
       - **Ezequiel (Ez)**
@@ -153,7 +153,7 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 28 | Ordem do panteão · posição de Örm | A ordem é de **manifestação**, não de existência: Desty, Tyriër, Laxus, Kyrion, Solaris, Serenity, Rowan, Bessemer, Wisz, Lecas, Pahrs e **Örm em 12º**, a última. **Elrond/Verus** fica fora da contagem. |
 | 29 | Quem é Edward | ✦ **Segundo filho do rei de Eilimoor**, o que explica Eilimoor entrar na guerra do lado dele. Ver Livro IV, cap. 12. |
 | 30 | Talewdbardot × Edward príncipe | **Mesma pessoa, fases diferentes.** O estudioso da caravana de Surass, que conheceu Dalila mortal em Haubergeron, é o mesmo Edward Talbot aprendiz de Merlin. |
-| 31 | O cristal do peito de Edward | ✦ **Fragmento do Cristal Vermelho**, negociado com os anões de Doherimm. Regenera e dói: é a dor que ancora o feitiço, e é ela que o enlouquece. Vira o **Coração de Bessemer**. |
+| 31 | O cristal do peito de Edward | É **roxo** e foi **criado pelo próprio Edward**. Ele usou um só: regenera quem o carrega e depois vira o **Coração de Bessemer**. Não é um dos cinco cristais de Montehara. |
 | 32 | Origem das duplicatas | **Evento Fundador (−913 EC)**, como contrapeso à imortalidade de Sebastian e Ananya. O projeto de Marceline (1740) usa o mecanismo, não o cria. |
 | 33 | Cristal Preto e Cristal Cinza | **Existem.** Nunca entraram em cena. |
 | 34 | Maldição dos Viajantes | Foram **condenados a nunca mais se reunir**. As técnicas de passageiros são a contramedida deliberada contra isso, não um efeito colateral. **Kaila conta como Viajante.** |
@@ -184,6 +184,8 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 59 | Por que Merlin apagou a guerra | Para esconder **o objetivo** dela. |
 | 60 | Os experimentos de Haubergeron | Obra de **Edward**, com gente **sequestrada**: partes de animais, monstros e outras raças juntadas para fazer os **seres perfeitos**, por alquimia misturada com magia e ciência. Saíam quase sempre criaturas feias. Cerca de **40% da população** de Aedros estava concentrada em Haubergeron, alvo direto deles. Emigraram e se dispersaram depois de 1739 EC. ⚠️ Não foi dito se **Varok Dranosh** participava nem se o povo de **Janna** veio de lá. |
 | 61 | O mundo de baixo | O subterrâneo de Aedros é **um formigueiro** e um **espelho do mundo superior**: cidades, lagos, florestas e caminhos que ligam os reinos. Quem o povoou foram os **experimentos de Edward** e os descendentes, que nasciam estranhos: acharam que não seriam aceitos em cima. Desceram em **duas ondas**: depois de **1652 EC** (as pequenas vilas) e depois de **1739 EC** (a leva grande, que as tornou cidades). Ver [Apêndice: O Mundo de Baixo](apendice-mundo-de-baixo.md). ✦ As populações do apêndice contam só a superfície. |
+| 62 | Onde fica Surass | Na **costa leste**, como no mapa. |
+| 63 | Moon Island no mapa | É a ilha em forma de **lua crescente**, no canto noroeste, fora dos 26 reinos. |
 
 ---
 
@@ -231,7 +233,7 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 |------|---|
 | **Edward Talbot** | Príncipe, mago e alquimista; aprendiz de Merlin, pai de criação de Norki, pai das gêmeas com Dalila/Desty. Opera sob o anagrama **Talewdbardot**. Antes de tudo isso foi um **jovem estudioso** que conhecia Dalila quando ela ainda era mortal, em Haubergeron. Era o **melhor amigo de Arthur Heith**, e foi quem o traiu. Antagonista das duas guerras. |
 | **Merlin** | Mago mestre; mestre de Edward e de Alasther. Sacrifica-se com *Wish* para apagar a memória do mundo. |
-| **Khaleesi** | Filha de Arthur Heith com a princesa das fadas; motivo da Guerra Esquecida; mãe de **Arthur II** e de **Mia**, com pai desconhecido. Avó de Desty, bisavó das gêmeas. |
+| **Khaleesi** | Filha de Arthur Heith com a rainha das fadas; motivo da Guerra Esquecida; mãe de **Arthur II** e de **Mia**, com pai desconhecido. Avó de Desty, bisavó das gêmeas. |
 | **Ezequiel (Ez)** | Rei de Surass durante a Era da Redenção; filho de Arthur II e Diana. |
 | **Ezio** | Rei de Gawic; protagonista da Era da Redenção; treina Endrick e adota Mia. É ele quem **amaldiçoa James** ao descobrir a gravidez da filha adotiva: teleporte perpétuo e esquecimento. **Não sabia disso**: o feitiço apagou o próprio ato dele também, e ele só descobre junto com todo mundo. |
 | **Marceline Abadeer** | Filha de Dalila/Desty e Edward, irmã gêmea de Bessemer, neta de Mia/Örm e de James, bisneta de Khaleesi. Deusa do Multiverso; criadora de Emma. Viva. |

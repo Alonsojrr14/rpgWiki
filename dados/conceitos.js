@@ -1,0 +1,24 @@
+(function () {
+    const G = 'livros/glossario.md';
+    const c = (id, nome, tema, epiteto, resumo, termo, extra = {}) =>
+        ({ id, nome, tema, epiteto, resumo, etiquetas: [tema], trechos: [{ titulo: 'No glossário', doc: G, termo }], ...extra });
+
+    Aedros.registrar('conceito', [
+        c('era-comum', 'Era Comum', 'O mundo', 'O calendário do continente', 'O ano zero é a formação de Montehara e o nascimento dos cristais. O presente vem depois de 1746 EC.', 'EC (Era Comum)', { mencoes: ['Era Comum'] }),
+        c('moon-island', 'Moon Island', 'O mundo', 'A ilha onde Sebastian foi preso', 'Ilha em forma de lua crescente, no canto noroeste do mapa e fora dos 26 reinos. Kaila prendeu Sebastian ali em 913 antes da Era Comum.', '', {
+            aliases: ['Ilha da Lua'],
+            ficha: [['Onde fica', '[Canto noroeste do mapa](mapa.html?lugar=moon-island)'], ['Quem foi preso nela', 'Sebastian'], ['Condição', 'Lá ele não pode morrer nem sair'], ['Em aberto', 'Se ele ainda está na ilha']],
+            trechos: [{ titulo: 'A traição descoberta', doc: 'livros/livro-02-viajantes-e-cristais.md', secao: 'capitulo-4-a-traicao-descoberta-913-ec' }],
+            relacoes: [{ com: 'personagem/sebastian', como: 'Prisioneiro', inverso: 'Prisão' }, { com: 'personagem/kaila', como: 'Quem a fez de prisão', inverso: 'Onde prendeu Sebastian' }]
+        }),
+        c('ponto-de-fuga', 'Ponto de Fuga', 'Tempo e destino', 'O lugar sem tempo nem espaço', 'Onde as gêmeas nasceram, onde a Saga das Duplicatas terminou e onde se escreve no Livro do Destino.', 'Ponto de Fuga'),
+        c('paradoxo-do-ponto-de-fuga', 'Paradoxo do Ponto de Fuga', 'Tempo e destino', 'Nascer fora do tempo', 'Quem nasce fora do tempo pode existir antes de ter nascido. É por isso que Bessemer forja na criação do mundo.', 'Paradoxo do Ponto de Fuga'),
+        c('duplicatas', 'Duplicatas', 'Tempo e destino', 'O contrapeso do universo', 'Um mecanismo de equilíbrio nascido da imortalidade de Sebastian e Ananya: os mesmos rostos reaparecem ao longo dos séculos.', 'Duplicatas', { mencoes: ['Duplicatas', 'duplicatas'] }),
+        c('coexistencia', 'Coexistência de versões', 'Tempo e destino', 'Encontrar a si mesmo', 'Enquanto houve viagem no tempo e Multiverso, a mesma pessoa podia ocupar a mesma cena que outra versão de si.', 'Coexistência de versões'),
+        c('multiverso', 'Multiverso', 'Tempo e destino', 'O que deixou de existir', 'Existiu até o fim da Saga das Duplicatas. Os protagonistas reescreveram o destino e a realidade passou a ser única.', 'Multiverso'),
+        c('shinjus', 'Shinjus', 'Magia', 'Poderes ligados à profecia', 'São 58, entre primárias, secundárias e lendárias, mais um bloco pré-histórico e o Unicórnio.', 'Shinjus', { mencoes: ['Shinjus', 'shinjus'] }),
+        c('cristais-de-montehara', 'Cristais de Montehara', 'Magia', 'Cinco cristais do ano zero', 'Vermelho, Roxo, Azul, Cinza e Preto nasceram com a montanha. Os dois últimos nunca entraram em cena.', 'Cristais de Montehara'),
+        c('filacteria', 'Filactéria', 'Magia', 'O que mantém Marceline viva', 'Edward a colocou no coração da filha recém-nascida. Séculos de história depois, compõe o Núcleo Arcano de Emma.', 'Filactéria', { aliases: ['filactéria'] }),
+        c('ascensao', 'Ascensão', 'Deuses e ascensão', 'De mortal a divindade', 'Quem ascende troca de nome, e o nome mortal sai de circulação.', 'Ascensão', { mencoes: ['Ascensão'] })
+    ]);
+})();

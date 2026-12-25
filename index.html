@@ -2,64 +2,58 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RPG - Portal</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aedros | Enciclopédia do continente</title>
+    <meta name="description" content="A enciclopédia de Aedros: mapa, reinos, personagens, deuses, criaturas, itens e a história do continente.">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="preload" href="assets/fontes/almendra.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/inicio.css">
+    <script src="js/nucleo.js"></script>
+    <script src="dados/simbolos.js"></script>
 </head>
-<body>
-    <nav class="navbar">
-        <div class="navbar-content">
-            <span class="navbar-title">Portal do RPG</span>
-            <button class="navbar-hamburger" id="navbar-hamburger" aria-label="Abrir menu">☰</button>
-            <div class="navbar-links" id="navbar-links">
-                <a class="navbar-link" href="index.html">Início</a>
-                <a class="navbar-link" href="deuses.html">⚡ Panteão</a>
-                <a class="navbar-link" href="locais.html">📍 Locais</a>
-                <a class="navbar-link" href="acervo.html">📚 Acervo</a>
-                <a class="navbar-link" href="livros.html">📖 Livros</a>
-                <a class="navbar-link" href="livros.html?doc=LORE.md">📜 Lore</a>
+<body data-pagina="inicio">
+    <main>
+        <section class="heroi">
+            <div class="heroi-arte" aria-hidden="true"></div>
+            <div class="heroi-texto">
+                <h1>Aedros</h1>
+                <p>Vinte e seis reinos, um mundo inteiro cavado por baixo deles, treze deuses e uma guerra que quase ninguém lembra.</p>
+                <div class="acoes"><a class="botao forte" href="mapa.html">Explorar o mapa</a><button class="botao" type="button" id="abre-busca">Buscar um nome</button></div>
             </div>
+        </section>
+        <section class="faixa">
+            <h2>Os vinte e seis reinos</h2>
+            <ul class="reinos-inicio" id="reinos"></ul>
+        </section>
+        <section class="faixa">
+            <h2>O que há na enciclopédia</h2>
+            <ul class="portas" id="portas"></ul>
+        </section>
+        <a class="descida" href="mapa.html?nivel=subterraneo">
+            <span><b>Embaixo de tudo isso</b>Depois da guerra, os experimentos de Edward desceram. O que eram vilas virou um espelho do mundo de cima, com cidades, lagos e florestas sem sol.</span><span class="botao">Descer ao subterrâneo</span>
+        </a>
+        <section class="faixa">
+            <h2>Por onde começar a ler</h2>
+            <ul class="trilhas">
+                <li><h3>Em meia hora</h3><p>O essencial para entender o mundo.</p><p class="passos"><a href="livros.html?doc=livros%2Flivro-01-o-nada-e-o-panteao.md">O Nada e o Panteão</a>, <a href="livros.html?doc=livros%2Flivro-04-guerra-esquecida.md">A Guerra Esquecida</a> e <a href="livros.html?doc=livros%2Flivro-05-reinado-perdido.md">O Reinado Perdido</a></p></li>
+                <li><h3>Para entender a Emma</h3><p>Da criação das gêmeas ao constructo.</p><p class="passos"><a href="livros.html?doc=livros%2Finterludio-gemeas-do-ponto-de-fuga.md">As Gêmeas do Ponto de Fuga</a>, <a href="acervo.html">o Diário de Marceline</a> e <a href="livros.html?doc=livros%2Flivro-07-saga-das-duplicatas.md">A Saga das Duplicatas</a></p></li>
+                <li><h3>Para entrar na mesa</h3><p>As duas campanhas já jogadas.</p><p class="passos"><a href="livros.html?doc=livros%2Flivro-06-era-da-redencao.md">A Era da Redenção</a> e <a href="livros.html?doc=livros%2Flivro-07-saga-das-duplicatas.md">A Saga das Duplicatas</a></p></li>
+            </ul>
+        </section>
+        <div class="faixa pe-inicio">
+            <section><h2>Verbete do dia</h2><div id="do-dia"></div></section>
+            <section id="vistos" hidden><h2>Vistos há pouco</h2><ul class="lacos"></ul></section>
         </div>
-    </nav>
-    <div class="home-container">
-        <p class="home-desc">Bem-vindo ao portal! Aqui você encontra informações sobre o mundo, personagens, deuses, história e muito mais.</p>
-        <div class="mapa-container">
-            <h2>Mapa do Continente (Aedros):</h2>
-        <img src="assets/images/map.jpg" alt="Mapa do Continente" class="mapa-img" id="mapaImg" style="width:100%;max-width:700px;border-radius:16px;box-shadow:0 4px 24px #0005;margin:32px auto 0 auto;display:block;cursor:zoom-in;">
-    </div>
-    </div>
-    <!-- Modal de Zoom do Mapa -->
-    <div id="modalZoom" style="display:none;position:fixed;z-index:2000;top:0;left:0;width:100vw;height:100vh;background:rgba(24,24,37,0.92);align-items:center;justify-content:center;">
-        <img src="assets/images/map.jpg" alt="Mapa do Continente" style="max-width:96vw;max-height:92vh;border-radius:18px;box-shadow:0 8px 32px #000b;display:block;">
-        <button id="closeZoom" style="position:absolute;top:24px;right:38px;font-size:2.2rem;background:none;border:none;color:#ffd580;cursor:pointer;z-index:2100;">&times;</button>
-    </div>
-    <footer class="home-footer">&copy; 2024 ZeroByte • Portal desenvolvido para organização e consulta rápida do RPG</footer>
-    <script>
-    // Script para menu hamburguer responsivo
-    const hamburger = document.getElementById('navbar-hamburger');
-    const links = document.getElementById('navbar-links');
-    hamburger.onclick = () => {
-        links.classList.toggle('open');
-    };
-    // Fecha o menu ao clicar em um link (mobile)
-    document.querySelectorAll('.navbar-link').forEach(link => {
-        link.addEventListener('click', () => {
-            links.classList.remove('open');
-        });
-    });
-    </script>
-    <script>
-    // Zoom do mapa
-    const mapaImg = document.getElementById('mapaImg');
-    const modalZoom = document.getElementById('modalZoom');
-    const closeZoom = document.getElementById('closeZoom');
-    mapaImg.onclick = () => { modalZoom.style.display = 'flex'; };
-    closeZoom.onclick = () => { modalZoom.style.display = 'none'; };
-    modalZoom.onclick = (e) => { if (e.target === modalZoom) modalZoom.style.display = 'none'; };
-    document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape') modalZoom.style.display = 'none';
-    });
-    </script>
+    </main>
+    <script src="js/markdown.js"></script>
+    <script src="js/procura.js"></script>
+    <script src="dados/documentos.js"></script>
+    <script src="gerado/indice.js"></script>
+    <script src="js/casca.js"></script>
+    <script src="js/catalogo.js"></script>
+    <script src="dados/cronologia.js"></script>
+    <script src="js/pagina-inicio.js"></script>
 </body>
 </html>

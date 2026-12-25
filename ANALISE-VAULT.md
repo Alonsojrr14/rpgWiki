@@ -169,8 +169,8 @@ escrita, nem minha nem de ninguém, até o mestre querer:
 - ~~Quem são os **três amores** de Edward.~~ **Respondido: Desty, Arthur e Khaleesi.**
 
 **Respondido:** o que aconteceu com Edward entre a biblioteca e a colina está no Livro IV, cap. 12:
-✦ segundo filho do rei de Eilimoor, aprendiz de Merlin, e um fragmento do Cristal Vermelho comprado
-em Doherimm que o regenera e o faz sofrer sem parar.
+✦ segundo filho do rei de Eilimoor e aprendiz de Merlin. O cristal do peito é roxo, foi criado por ele
+mesmo e o regenera.
 
 ---
 

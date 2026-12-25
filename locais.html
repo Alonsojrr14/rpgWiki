@@ -2,56 +2,28 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Locais do RPG</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reinos e lugares | Aedros</title>
+    <meta name="description" content="Os 26 reinos de Aedros, suas cidades, vilas, lugares, habitantes e rotas.">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="preload" href="assets/fontes/almendra.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/locais.css">
+    <script src="js/nucleo.js"></script>
+    <script src="dados/simbolos.js"></script>
 </head>
-<body>
-    <nav class="navbar">
-        <div class="navbar-content">
-            <span class="navbar-title">Portal do RPG</span>
-            <button class="navbar-hamburger" id="navbar-hamburger" aria-label="Abrir menu">☰</button>
-            <div class="navbar-links" id="navbar-links">
-                <a class="navbar-link" href="index.html">Início</a>
-                <a class="navbar-link" href="deuses.html">⚡ Panteão</a>
-                <a class="navbar-link" href="locais.html">📍 Locais</a>
-                <a class="navbar-link" href="acervo.html">📚 Acervo</a>
-                <a class="navbar-link" href="livros.html">📖 Livros</a>
-                <a class="navbar-link" href="livros.html?doc=LORE.md">📜 Lore</a>
-            </div>
-        </div>
-    </nav>
-
-    <div class="locais-page-container">
-        <header class="locais-header">
-            <h1>Os 26 reinos de Aedros</h1>
-            <p class="locais-intro">
-                Escolha um reino à esquerda ou busque direto por um lugar, um ofício ou uma pessoa.
-                Todo lugar do continente, cidade, vila, praça, loja, mina ou marco, mora dentro do reino a que pertence.
-                A mesma coisa em texto está no <a href="livros.html?doc=livros%2Fapendice-reinos.md">Apêndice: Os Reinos de Aedros</a>,
-                e o que existe embaixo deles, no <a href="livros.html?doc=livros%2Fapendice-mundo-de-baixo.md">Apêndice: O Mundo de Baixo</a>,
-                e todos os reinos estão marcados no <a href="index.html">mapa do continente</a>.
-            </p>
-        </header>
-
-        <div class="locais-barra">
-            <label class="campo">
-                <span class="campo-rotulo">Reino</span>
-                <select id="seletor-reino" class="locais-select"></select>
-            </label>
-            <label class="campo campo-cresce">
-                <span class="campo-rotulo">Buscar</span>
-                <input type="search" id="busca-lugar" class="locais-busca"
-                       placeholder="lugar, ofício, pessoa, vila…" autocomplete="off">
-            </label>
-            <span class="locais-contagem" id="locais-contagem"></span>
-        </div>
-
-        <main class="locais-pagina" id="locais-detalhe" tabindex="-1"></main>
-    </div>
-
-    <footer class="home-footer">&copy; 2024 ZeroByte • Portal desenvolvido para organização e consulta rápida do RPG</footer>
-    <script src="locais.js"></script>
+<body data-pagina="locais">
+    <main></main>
+    <script src="js/markdown.js"></script>
+    <script src="js/procura.js"></script>
+    <script src="dados/documentos.js"></script>
+    <script src="gerado/indice.js"></script>
+    <script src="js/casca.js"></script>
+    <script src="js/catalogo.js"></script>
+    <script src="js/mapa-desenhos.js"></script>
+    <script src="js/territorio.js"></script>
+    <script src="js/ligadas.js"></script>
+    <script src="js/pagina-locais.js"></script>
 </body>
 </html>

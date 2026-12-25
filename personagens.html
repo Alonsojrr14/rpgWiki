@@ -2,95 +2,28 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personagens do RPG</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Personagens | Aedros</title>
+    <meta name="description" content="Heróis, reis, bruxos e vilões da história de Aedros, por era, papel, raça e reino.">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="preload" href="assets/fontes/almendra.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <script src="js/nucleo.js"></script>
+    <script src="dados/simbolos.js"></script>
 </head>
-<body>
-    <nav class="navbar">
-        <div class="navbar-content">
-            <span class="navbar-title">Portal do RPG</span>
-            <button class="navbar-hamburger" id="navbar-hamburger" aria-label="Abrir menu">☰</button>
-            <div class="navbar-links" id="navbar-links">
-                <a class="navbar-link" href="index.html">Início</a>
-                <a class="navbar-link" href="deuses.html">⚡ Panteão</a>
-                <a class="navbar-link" href="locais.html">📍 Locais</a>
-                <a class="navbar-link" href="acervo.html">📚 Acervo</a>
-                <a class="navbar-link" href="livros.html">📖 Livros</a>
-                <a class="navbar-link" href="livros.html?doc=LORE.md">📜 Lore</a>
-            </div>
-        </div>
-    </nav>
-    <div class="personagens-page-container">
-        <h1>Personagens do RPG</h1>
-        <h2>Guerreiros da Guerra Esquecida (1652 EC)</h2>
-        <p class="personagens-intro">Foram <strong>onze</strong> os que atenderam ao chamado do rei Arthur; os que sobreviveram à batalha final foram os únicos a manter a memória do que aconteceu. Detalhes em <code>Personagens - Guerreiros da guerra esquecida/</code>, em <a href="livros.html?doc=LORE.md">LORE.md</a> e no <a href="livros.html?doc=livros%2Flivro-04-guerra-esquecida.md">Livro IV</a>.</p>
-        <div class="personagens-grid">
-            <div class="personagem-card">
-                <strong>Zoe Hurt</strong>
-                <div class="personagem-info">Psiônica · 18 anos<br>Órfã da guerra, criada pela avó com o irmão Zenon. Ligada à coruja Aysha. Entra na jornada no lugar da avó doente.</div>
-            </div>
-            <div class="personagem-card">
-                <strong>Adalind Evans (Evans)</strong>
-                <div class="personagem-info">Ladra / Arco e flecha<br>Prefere ser chamada Evans. Liga dos 18 anos. Especialista em destreza e persuasão. Morre na batalha final.</div>
-            </div>
-            <div class="personagem-card">
-                <strong>Aurora Astrid</strong>
-                <div class="personagem-info">Guerreira rúnica · 18 anos<br>Família de monges; monta Ajax. Cicatriz e passado com a soldada rúnica. Arranca o cristal de Edward.</div>
-            </div>
-            <div class="personagem-card">
-                <strong>Norki Teiko</strong>
-                <div class="personagem-info">Meio-elfo · Alquimista<br>Guia da alquimia do velho viajante. Gorila mecânico; foi como filho para Edward. Ferida necrótica (pernas paralisadas).</div>
-            </div>
-            <div class="personagem-card">
-                <strong>Olivia</strong>
-                <div class="personagem-info">Maga · 17 anos<br>Família de magos, muito reservada. Incinerada na batalha; revivida pelo cristal. Recebe o grimório de Merlin.</div>
-            </div>
-            <div class="personagem-card">
-                <strong>Timonthe Norha</strong>
-                <div class="personagem-info">Druida<br>Criado pelos Anhangás na floresta; cabelos e olhos roxo/lilás. Luta como urso. Dono da taverna Espadas e Javalis.</div>
-            </div>
-        </div>
-
-        <h2>Os outros cinco dos onze</h2>
-        <p class="personagens-intro">Não têm ficha própria: o que se sabe deles é o que a narrativa da batalha final registra.</p>
-        <div class="personagens-grid">
-            <div class="personagem-card">
-                <strong>Melinda</strong>
-                <div class="personagem-info">Guerreira de duas espadas<br>Luta ao lado de Timonthe na batalha final, onde morre pela mão de Edward.</div>
-            </div>
-            <div class="personagem-card">
-                <strong>Ishtar</strong>
-                <div class="personagem-info">Curandeira<br>Tenta, sem sucesso, fechar a ferida necrótica de Norki. É a última dos onze a cair.</div>
-            </div>
-            <div class="personagem-card">
-                <strong>Hendrick</strong>
-                <div class="personagem-info">Comandante de campo<br>Organiza quem socorre quem. Sobrevive e, na Era da Redenção, conta a história inteira ao novo grupo.</div>
-            </div>
-            <div class="personagem-card">
-                <strong>Alasther</strong>
-                <div class="personagem-info">Discípulo de Merlin<br>O aprendiz novo. Sobrevive à batalha e depois ajuda a organizar os registros das shinjus na biblioteca de Surass.</div>
-            </div>
-            <div class="personagem-card">
-                <strong>Merlin</strong>
-                <div class="personagem-info">Mago mestre<br>O mais poderoso do continente e antigo mestre de Edward. Executa Edward e se sacrifica com <em>Wish</em> para apagar a memória do mundo.</div>
-            </div>
-        </div>
-    </div>
-    <footer class="home-footer">&copy; 2024 ZeroByte • Portal desenvolvido para organização e consulta rápida do RPG</footer>
-    <script>
-    // Script para menu hamburguer responsivo
-    const hamburger = document.getElementById('navbar-hamburger');
-    const links = document.getElementById('navbar-links');
-    hamburger.onclick = () => {
-        links.classList.toggle('open');
-    };
-    document.querySelectorAll('.navbar-link').forEach(link => {
-        link.addEventListener('click', () => {
-            links.classList.remove('open');
-        });
-    });
-    </script>
+<body data-pagina="personagens">
+    <main>
+        <header class="abertura"><h1>Personagens</h1><p>Quem fez a história de Aedros, do triângulo que criou a imortalidade aos seis da Saga das Duplicatas. Foram <strong>onze</strong> os que atenderam ao chamado do rei Arthur na Guerra Esquecida, e os que sobreviveram à colina guardaram a memória que o mundo perdeu.</p></header>
+        <div id="catalogo"></div>
+    </main>
+    <script src="js/markdown.js"></script>
+    <script src="js/procura.js"></script>
+    <script src="dados/documentos.js"></script>
+    <script src="gerado/indice.js"></script>
+    <script src="js/casca.js"></script>
+    <script src="js/catalogo.js"></script>
+    <script src="dados/personagens.js"></script>
+    <script src="js/pagina-personagens.js"></script>
 </body>
 </html>

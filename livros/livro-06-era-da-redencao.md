@@ -170,8 +170,15 @@ atravessa a cidade lotada. O rei **Thadeus Foster** recebe o grupo.
 Na floresta a caminho de Montehara, passos apressados nos arbustos: um gnoll cheio de cicatrizes e
 feridas abertas salta na frente do grupo e desmaia.
 
-É **Shenzi**, e ele precisa de ajuda para libertar o irmão, prisioneiro de **Varok Dranosh**, o rei
-orc de **Haubergeron**.
+É **Shenzi**. Ele conta que caça tesouros com o irmão **Banzai**, de quem uma armadilha o separou, para
+comprar a liberdade do outro irmão, **Ed**, prisioneiro de **Varok Dranosh**, o rei orc de
+**Haubergeron**.
+
+O grupo entra na caverna com ele. Banzai é encontrado morto, cheio de dardos, e Shenzi fica com a
+shinju do corpo e com o que havia no baú. Mais tarde ele reaparece com dois diabretes e um cão e conta
+a verdade: o outro gnoll nem era irmão dele, e o que ele queria eram as shinjus. Agora quer as do
+grupo. É derrotado, e pede a Lathliss e Lorian que, se acharem o irmão, digam que ele pede desculpas
+por não ter conseguido salvá-lo.
 
 ## Capítulo 12: Montehara e o reino sob a montanha · [*Sessão 9*](../arquivos%20de%20sessoes/Sessão%209.docx)
 

@@ -15,7 +15,7 @@ Documento único com a lore do mundo: deuses, história, eras, personagens e ace
 Cinco gerações ligam o trono de Surass ao panteão. É a chave que amarra quase todo o resto deste
 documento.
 
-- **Arthur Heith**, rei de Surass, com **a princesa das fadas**
+- **Arthur Heith**, rei de Surass, com **a rainha das fadas**
   - **Khaleesi**, com uma **pessoa desconhecida** (mistério intencional)
     - **Arthur II**, que segue a linha do trono
       - **Ezequiel (Ez)**
@@ -115,7 +115,7 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 
 - A **gestação de Desty** foi complicada. **Edward** sabia que **seus três amores** iam morrer; por isso buscou poder, mas o poder **o enlouqueceu**.
 - O **parto** de Desty ocorreu no **Ponto de Fuga** (lugar onde não existe tempo nem espaço). **Marceline** e **Bessemer** nasceram **doentes**.
-- Edward negociou com os anões de Doherimm um **fragmento do Cristal Vermelho**, que o regenerava e o fazia sofrer sem parar, e é esse cristal, mais tarde apelidado de **Coração de Bessemer**, que ele colocou na filha Bessemer. ✦ Em **Marceline**, ele colocou uma **filactéria** no coração. Assim as duas sobreviveram.
+- Edward criou um **cristal roxo**, que carregava no peito e o regenerava, e é esse cristal, mais tarde apelidado de **Coração de Bessemer**, que ele colocou na filha Bessemer. ✦ Em **Marceline**, ele colocou uma **filactéria** no coração. Assim as duas sobreviveram.
 - O poder que Edward procurara **o consumiu**. **Desty** decidiu **separar as irmãs** e **escondê-las de Edward**.
 
 ---
@@ -257,7 +257,7 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 - Escolta com **Norki**, que revela ligação com Edward e ativa criações antigas (gorila mecânico, hipogrifos).
 - Revelações sobre a **lança de Solaris (Chastiefol)** e vínculo com Helinoor; profecia decifrada com pistas sobre as **shinjus**.
 - Mina em **Koryng** (vila do reino de Surass, onde fica uma das entradas da sede da Ordem da Flor de Lis): orcs do grupo de **Varok Dranosh** escravizando crianças, das quais sete voltaram; cartas enigmáticas de **"Z"**, que é **Zoe Hurt**, a psiônica dos onze da Guerra Esquecida.
-- **Adalind Evans II** revela ser neta da guerreira **Ada**.
+- **Adalind Evans II** revela ser neta de **Adam**, irmão gêmeo da guerreira **Ada**.
 - **Zoe** reaparece e auxilia com chave mágica e instruções enigmáticas. É ela quem assina **"Z"**: as cartas de Koryng e a carta que se apaga cinco segundos depois de lida são dela. ✦ A carta que se apaga é psiônica, não mágica: Zoe não escreve o papel, planta a mensagem na cabeça de quem lê, e o papel some porque nunca teve nada escrito.
 - Dungeon das moedas com coruja mágica; artefatos raros.
 - **Växtz**: Festival da Colheita; rei **Thadeus Foster**.
@@ -265,7 +265,7 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 - **1738 EC**: Entrada em **Montehara**; reino secreto dos anões; visão de Tyriër para Garruck; aliança; novas shinjus.
 - Jornada ao reino anão de **Garruck** em Montehara; segredos sobre as Shinjus.
 - Desaparecimento de crianças; confronto com homens-rato em base subterrânea.
-- **Shenzi** (gnoll) pede ajuda para libertar o irmão, prisioneiro de **Varok Dranosh** (Rei Orc de Haubergeron).
+- **Shenzi** (gnoll) pede ajuda para libertar o irmão **Ed**, prisioneiro de **Varok Dranosh** (Rei Orc de Haubergeron). Na caverna ele fica com a shinju, abandona o outro gnoll e ataca o grupo para tomar as shinjus.
 - Conquista da shinju de urso.
 - **Timonthe** junta-se ao grupo após partida de Formas e Cores em taverna de Erebor.
 - **1738 a 1739 EC**: Aventura em **Erebor**. **Holgar Korgul** (irmão gêmeo) se opõe a Haubergeron. Batalha contra Helinoor transformada em lobisomem. Batalha aérea contra o **Diabo dos Espinhos**.
@@ -341,14 +341,14 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 - **Por que desceram**: quando os experimentos emigraram de Haubergeron, muitos acharam que não seriam aceitos pela população. Os descendentes também nasciam estranhos. Foram viver no subterrâneo.
 - **Duas ondas**: a primeira desceu depois de **1652 EC**, com a horda de Edward derrotada, e fundou pequenas vilas. A segunda, em massa, veio depois de **1739 EC**. Com os anos, as vilas viraram cidades, verdadeiros **espelhos do mundo superior**.
 - **O que existe lá**: tudo o que existe em cima. Cidades, lagos, florestas, e caminhos subterrâneos que ligam os reinos do continente.
-- ✦ **As nove cidades**: Primeira Descida, Avesso, Maré Cega, Seara Escura, Contrapeso, Raiz Funda, Malho Surdo, Fumaça Mansa e Céu de Dentro. Ver [Apêndice: O Mundo de Baixo](livros/apendice-mundo-de-baixo.md).
+- ✦ **As vinte e seis cidades**: cada reino tem a sua embaixo, de Primeira Descida (sob Haubergeron) a Avesso (sob Lasthope), a maior. Das vilas, só algumas têm espelho. Ver [Apêndice: O Mundo de Baixo](livros/apendice-mundo-de-baixo.md).
 
 ---
 
 ## 14. Acervo: Livros do Universo
 
 ### Diário de Marceline
-- **Autora**: Desconhecida (formato de diário). **Cronologia**: entradas de 1740 (01/01 a 20/10).
+- **Autora**: **Marceline** (formato de diário). **Cronologia**: entradas de 1740 (01/01 a 20/10).
 - **Origem**: Marceline foi a **Deusa do Multiverso** (hoje **viva**; o Multiverso **não existe mais**). Filha de **Desty** e **Edward**; irmã gêmea de Bessemer.
 - **Sinopse**: Marceline enfrenta um vazio existencial e trabalha na replicação da magia da **Shinju da Hydra** (duplicatas para substituí-la no multiverso). É abordada por aventureiros por causa de **Emily**, jovem **elfa druida** condenada a uma **eternidade de sofrimento** por uma maldição sem cura. Marceline observa Emily, encontra-se com ela **junto a uma árvore** e compartilha a própria infância solitária; decide salvar a elfa. As tentativas de **transferir a alma** de Emily para um corpo artificial falham (encantamento instável, protótipos que se desintegram). Ela muda de estratégia: em vez de transferência direta, cria um **constructo com núcleo mágico** imbuído de **fragmentos da energia vital** de Emily. No dia **11/10/1740**, no ritual na oficina, **Örm** (a quem Marceline chama **vovó**: avó) **tenta intervir**; há batalha entre as magias, e Marceline mantém o feitiço. No **12/10**, o processo termina: o ser resultante tem vida e consciência, mas **não é Emily**: as memórias foram corrompidas. O constructo é batizado **Projeto M01 (Emma)** e mostra aptidão para habilidades druídicas. Marceline deixa Emma viver e se desenvolver, na esperança de que um dia encontre sentido e talvez lembre de Emily.
 - **Citação (20/10)**: *"Mesmo quando nossos planos falham, há sempre espaço para novas possibilidades. Emma é um lembrete de que, mesmo em face de nossas maiores adversidades, a vida pode encontrar uma maneira de persistir e crescer."*
@@ -361,7 +361,7 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 - **Citação**: *"O que está escondido nem sempre escolheu isso, muitas vezes está apenas esperando ser encontrado para mostrar o caminho que foi perdido."*
 
 ### Josh Rosfield
-- **Autor**: Alaster Crowley (não identificado no modal).
+- **Autor**: Alaster Crowley.
 - **Sinopse**: Josh Rosfield, mago e segundo filho do rei de **Rosalith** (cidade de Montehara, no passado), vê a cidade ruir após o ataque mágico do **próprio irmão**, o filho mais velho, que mata o pai deles e some depois do ataque. Parte em segredo pelo plano material em busca de justiça, respostas e restauração de Rosalith.
 - **Temas**: Herança, dever e honra; luto e reconstrução; magia ancestral; traição e justiça; jornada do herói em mundo fragmentado.
 

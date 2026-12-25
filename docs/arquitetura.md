@@ -1,0 +1,134 @@
+# Como a wiki funciona
+
+Site estático, sem framework e sem dependência. O navegador lê os arquivos como estão.
+
+## Pastas
+
+| Pasta | O que tem | Quem escreve |
+|-------|-----------|--------------|
+| `livros/`, `Livros - Deuses/`, `LORE.md` | Os textos | Você |
+| `locais.js` | Reinos, localidades, lugares, habitantes e rotas | Você |
+| `dados/` | Verbetes, linha do tempo, lista de documentos, mapa | Você |
+| `gerado/` | Índice de busca, citações, dados do mapa por reino e o mundo de baixo | `ferramentas/gerar.mjs`, nunca à mão |
+| `assets/mapa/`, `assets/simbolos/` | O mapa pintado, as vistas de cada reino e os símbolos | `ferramentas/mapa/` e `ferramentas/simbolos.mjs` |
+| `js/`, `css/` | Código e estilos | |
+| `ferramentas/`, `testes/` | Gerador, verificador e testes (Node, sem instalar nada) | |
+
+## Depois de mudar qualquer texto ou dado
+
+```
+node ferramentas/gerar.mjs
+node --test testes/*.test.mjs
+```
+
+O primeiro refaz o índice e as citações. O segundo falha se houver link quebrado, relação com verbete que
+não existe, nome repetido, travessão, arquivo gerado velho ou `id` duplicado.
+
+Para ver no navegador: `python -m http.server` na raiz e abrir `http://localhost:8000`.
+
+## Verbetes
+
+Cada arquivo de `dados/` chama `Aedros.registrar(tipo, [ ... ])`. Tipos: `personagem`, `deus`,
+`organizacao`, `item`, `criatura`, `conceito`. O endereço é `verbete.html?id=tipo/id`.
+
+| Campo | Obrigatório | Para que serve |
+|-------|-------------|----------------|
+| `id` | sim | Letras minúsculas, números e hífen. Não mude depois de publicado. |
+| `nome`, `epiteto`, `resumo` | sim | Epíteto: uma linha curta. Resumo: uma ou duas frases, até 220 letras. |
+| `aliases` | não | Outros nomes. Viram link e entram na busca. Não podem repetir nome de outro verbete. |
+| `mencoes` | não | Troca a lista de nomes procurados nos textos, quando o nome é palavra comum. |
+| `etiquetas` | não | Assuntos do verbete. |
+| `ficha` | não | Pares `[rótulo, valor]`, livres. Valor pode ser lista. Aceita negrito. |
+| `trechos` | não | Texto trazido do livro: `{ titulo, doc, secao }`, `{ titulo, doc, termo }` ou só `{ titulo, doc }`. |
+| `texto` | não | Markdown, só para o que não existe em nenhum livro. |
+| `relacoes` | não | `{ com: 'personagem/merlin', como: 'Mestre', inverso: 'Aprendiz' }`: o outro é o mestre deste. Declare de um lado só; o outro lado aparece sozinho. |
+| `retrato` | não | Caminho da imagem. Sem ela, aparece o símbolo do verbete. |
+| `reino` | não | `reino/surass`. Põe a vista do reino no alto do verbete e o verbete na página do reino. |
+
+- `secao` é o `id` do título no Markdown (texto em minúsculas, sem acento, com hífen).
+- `termo` pega o parágrafo que começa com `**Termo**` ou a linha de tabela cuja primeira célula é `**Termo**`.
+- Arquivo sem extensão, de texto puro, leva `simples: true` no trecho.
+
+`dados/cronologia.js` guarda as eras: `title`, `livro` (arquivo e seção do livro que conta a era) e `events`,
+pares `[data, texto]`. O endereço de um acontecimento é a posição dele na era, então acrescente no lugar
+certo sabendo que os seguintes mudam de número. `dados/acervo.js` lista os livros que existem dentro do
+mundo; o texto de cada um vem do Livro VIII.
+
+## Símbolos
+
+`dados/simbolos.js` diz qual desenho do [game-icons.net](https://game-icons.net) (CC BY 3.0) cada verbete e
+cada reino usa, no formato `autor/desenho`. Verbete novo precisa de uma linha ali. Depois rode
+`node ferramentas/simbolos.mjs`: ele baixa o que falta, apaga o que sobrou e refaz `assets/simbolos/CREDITOS.md`.
+O crédito no rodapé é exigência da licença.
+
+## Mapa
+
+| Arquivo | O que tem |
+|---------|-----------|
+| `dados/mapa.js` | Contorno do continente, lugares fora dos reinos e por quais reinos passa cada túnel |
+| `dados/territorios.js` | Fronteira de cada reino, ponto e divisa de cada localidade |
+| `dados/tuneis.js` | Traçado dos túneis |
+| `assets/mapa/superficie.webp`, `subsolo.webp` | Os dois mapas pintados. Os `-p` são a versão leve, trocada pela grande ao aproximar |
+| `assets/mapa/fronteiras.webp` | A faixa de cor que acompanha as fronteiras |
+| `assets/mapa/reinos/` | Vista de cada reino, por cima e por baixo |
+
+Quando uma localidade muda de nome, entra ou sai de `locais.js`, refaça na pasta `ferramentas/mapa`, nesta ordem
+(precisa de Python com numpy, scipy, contourpy e Pillow; leva uns seis minutos):
+
+```
+python territorios.py
+python fronteiras.py
+python pintar.py superficie 4
+python pintar.py subsolo 4
+python recortes.py
+```
+
+A posição de cada localidade sai do texto de `regiao`. Serras, rios e lagos estão nas listas do começo de
+`pintar.py`. As fronteiras, as divisas e o que não estava no mapa original foram inventados.
+
+As cidades de baixo são lidas de `livros/apendice-mundo-de-baixo.md`: título `### Nome · sob Reino`, os campos em
+negrito e a linha `**Vilas.**`. Túnel novo entra em `caminhosDeBaixo`, em `dados/mapa.js`, e no apêndice.
+
+Linha do tempo, livros em que aparece, menções nos reinos e "Leia também" são calculados pelo gerador a
+partir do nome e dos aliases.
+
+## Código
+
+Scripts clássicos no objeto global `Aedros`, na ordem: `nucleo.js` (no `<head>`), `markdown.js`,
+`procura.js`, `dados/documentos.js`, `gerado/indice.js`, `casca.js` (cabeçalho, menu, busca, rodapé) e
+o script da página. `ferramentas/carregar.mjs` carrega os mesmos arquivos no Node.
+
+| Função | Uso |
+|--------|-----|
+| `A.esc`, `A.slug`, `A.semAcento`, `A.plural` | Texto |
+| `A.emblema(v)`, `A.cartao(v)`, `A.capa({ ... })` | Medalhão ou brasão, carta e cabeçalho com paisagem |
+| `A.simbolo(nome)`, `A.simboloDe(chave)`, `A.icone(nome)` | Desenhos soltos |
+| `A.vista(reino, embaixo)` | Imagem do reino |
+| `A.url(chave)`, `A.urlDoc(arquivo, secao)`, `A.link(chave, rotulo)` | Endereços |
+| `A.ligarNomes(html, chaveAtual)` | Liga a primeira menção de cada verbete |
+| `A.ligarNegritos(html, chaveAtual)` | Liga só nomes em negrito, para texto longo |
+| `A.linhaMd(texto)`, `A.markdown(texto, arquivo)` | Markdown |
+| `A.catalogo({ alvo, itens, filtros, grupo, cartao, rotulo })` | Página de índice com filtros |
+| `A.secoesLigadas(chave)` | Relações, linha do tempo, livros, reinos e "Leia também" de um verbete |
+| `A.territorio(REINOS)` | Reinos, localidades, lugares e gente em lista, com as chaves dos endereços |
+| `A.subterraneo(md, reinos, caminhos)` | Cidades, vilas e túneis do apêndice, usado pelo gerador |
+| `A.desenho(nome)`, `A.desenhoDoTipo(tipo)` | Casinha, castelo, ruína: os desenhos de localidade do mapa |
+| `A.trilha([[nome, url], [nome]])` | Caminho de navegação |
+| `A.procurar(texto, { tipos, limite })` | Busca |
+| `A.visitar(titulo, url, tipo)` | Vistos há pouco |
+
+## Estilo
+
+O site é escuro sempre. As cores, fontes e espaços são variáveis em `css/base.css`; use as variáveis.
+Títulos em Almendra, marca e nomes no mapa em Metamorphous, texto em Literata, interface em Alegreya Sans. Cada tipo de verbete tem sua cor por `data-tipo`. Peças comuns ficam em
+`css/componentes.css`; o que é de uma página só fica no arquivo dela.
+
+## Endereços
+
+| Página | Parâmetros |
+|--------|------------|
+| `verbete.html` | `?id=tipo/id` |
+| `locais.html` | `?reino=surass`, mais `&em=` (localidade), `&ver=` (lugar ou pessoa), `&aba=gente\|estradas\|saidas\|ganchos`, ou `?q=` para buscar em tudo. O antigo `#Surass` ainda abre. |
+| `mapa.html` | `?reino=`, com `&em=` para a localidade, ou `?lugar=` (fora dos reinos). `?nivel=subterraneo`, com `&cidade=`. `&camadas=rotas.original.sem-fronteiras`. O antigo `camadas=baixo` abre o subterrâneo. |
+| `timeline.html` | `?q=`, `#era` e `#era-n` |
+| `livros.html` | `?doc=caminho/do/arquivo.md#secao` |

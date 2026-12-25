@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mapa de Aedros</title>
+    <meta name="description" content="Mapa interativo do continente de Aedros: 26 reinos, rotas e o mundo de baixo.">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="preload" href="assets/fontes/almendra.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/mapa.css">
+    <script src="js/nucleo.js"></script>
+    <script src="dados/simbolos.js"></script>
+</head>
+<body data-pagina="mapa">
+    <main>
+        <h1 class="so-leitor">Mapa de Aedros</h1>
+        <div class="mundo" id="mundo" data-nivel="superficie">
+            <div id="mapa" tabindex="0" role="application" aria-label="Mapa. Setas andam, mais e menos aproximam, zero mostra tudo."></div>
+            <div class="nivel" role="group" aria-label="Nível do mapa">
+                <button type="button" data-nivel="superficie" aria-pressed="true">Superfície</button>
+                <button type="button" data-nivel="subterraneo" aria-pressed="false">Subterrâneo</button>
+            </div>
+            <details class="mapa-opcoes">
+                <summary>Camadas e filtros</summary>
+                <form onsubmit="return false">
+                    <fieldset class="mapa-camadas"><legend>Mostrar</legend>
+                        <label><input type="checkbox" value="fronteiras" checked>Fronteiras</label>
+                        <label><input type="checkbox" value="rotas">Rotas entre reinos</label>
+                        <label data-so="superficie"><input type="checkbox" value="original">Mapa original</label>
+                    </fieldset>
+                    <label class="campo">Eixo<select id="filtro-eixo"><option value="">Todos</option></select></label>
+                    <label class="campo">Deus cultuado<select id="filtro-deus"><option value="">Todos</option></select></label>
+                </form>
+            </details>
+            <div class="mapa-zoom" role="group" aria-label="Aproximação"><button type="button" data-zoom="mais" aria-label="Aproximar">+</button><button type="button" data-zoom="menos" aria-label="Afastar">−</button><button type="button" data-zoom="tudo" aria-label="Ver o mapa inteiro">⤢</button></div>
+            <div class="lado">
+                <div class="mapa-procura"><label class="so-leitor" for="mapa-busca">Achar no mapa</label><input type="search" id="mapa-busca" autocomplete="off" placeholder="Achar cidade, taverna, pessoa…"><ul class="mapa-achados" id="mapa-achados" hidden></ul></div>
+                <aside class="painel" id="painel" tabindex="-1" aria-label="Detalhes do lugar escolhido"></aside>
+            </div>
+        </div>
+    </main>
+    <script src="js/markdown.js"></script>
+    <script src="js/procura.js"></script>
+    <script src="dados/documentos.js"></script>
+    <script src="gerado/indice.js"></script>
+    <script src="js/casca.js"></script>
+    <script src="js/catalogo.js"></script>
+    <script src="dados/mapa.js"></script>
+    <script src="js/mapa-desenhos.js"></script>
+    <script src="js/pagina-mapa.js"></script>
+</body>
+</html>

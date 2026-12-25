@@ -2,3 +2,4 @@
 campanha-nova-geracao/
 
 .DS_Store
+__pycache__/

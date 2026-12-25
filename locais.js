@@ -195,7 +195,7 @@ const REINOS = [
         { nome: 'Salão do Machado', tipo: 'Corte', nivel: 'Importante', onde: 'Ao redor da Pedra do Machado', desc: 'Corte de **Varok Dranosh**. Não há trono: há um círculo de terra batida onde o rei fica de pé, e quem quiser falar entra no círculo. Quem entra sem ser chamado sai desafiando.', dono: 'Rei **Varok Dranosh**.', reputacao: 'Três capitães já contam os próprios dias.', gancho: 'A linhagem de Varok não tem herdeiro declarado, e a regra de sucessão é a força.' },
         { nome: 'A Biblioteca de Ushgar', tipo: 'Instituição', nivel: 'Especial', em: 'Ushgar', onde: 'Aldeia agrícola do vale baixo, a dois dias da capital', desc: '✦ Uma sala com quarenta livros, mantida por uma família que não sabe por que os antepassados começaram. É onde **Edward Talbot**, ainda estudioso de caravana, conversava com uma órfã chamada **Dalila Moira**. Nenhum dos dois sabia o que ia sair dali, e o continente inteiro saiu dali.', dono: '✦ Uma família de agricultores que revezam a guarda dos livros.', reputacao: 'Ninguém em Haubergeron liga para o lugar. Fora de Haubergeron, quem sabe da história trataria a sala como relicário.', segredo: '✦ Um dos quarenta livros tem anotações de margem numa letra que também aparece em documentos de Eilimoor de 1650.' },
         { nome: 'O Ferro dos Poços', tipo: 'Mercado', nivel: 'Relevante', onde: 'Junto aos Poços de trabalho', desc: 'Onde o minério extraído com trabalho forçado é vendido bruto, barato e sem pergunta. Os compradores de Ambare chegam de véu no rosto e não descem da carroça.', reputacao: 'É o ponto exato onde a política de Haubergeron vira problema dos vizinhos.', gancho: 'Um comprador de Ambare quer minério mais barato e não quer saber de onde vem.', dono: '✦ **Negociante Ozka Vril**, orc de voz baixa que fecha em qualquer moeda e nunca diz de qual poço veio o lote.' },
-        { nome: 'A Fossa de Shenzi', tipo: 'Cativeiro', nivel: 'Importante', onde: 'Nível mais fundo dos Poços', desc: 'Setor dos prisioneiros de longa pena. Foi de um deles, irmão do gnoll **Shenzi**, que a party se envolveu com o reino. ✦ Os presos organizam o próprio turno de descanso, e os guardas fingem não ver, porque preso descansado cava mais.', gancho: 'Tirar alguém dali é possível. Tirar alguém dali sem que os outros percebam, não. ✦', dono: '✦ **Ruk**, irmão do gnoll **Shenzi**, que voltou por vontade própria depois de ser libertado e hoje organiza o turno de descanso dos presos.' },
+        { nome: 'A Fossa de Shenzi', tipo: 'Cativeiro', nivel: 'Importante', onde: 'Nível mais fundo dos Poços', desc: 'Setor dos prisioneiros de longa pena. Foi de um deles, irmão do gnoll **Shenzi**, que a party se envolveu com o reino. ✦ Os presos organizam o próprio turno de descanso, e os guardas fingem não ver, porque preso descansado cava mais.', gancho: 'Tirar alguém dali é possível. Tirar alguém dali sem que os outros percebam, não. ✦', dono: '✦ **Ed**, irmão do gnoll **Shenzi**, que voltou por vontade própria depois de ser libertado e hoje organiza o turno de descanso dos presos.' },
         { nome: 'Casa de Korgul', tipo: 'Marco', nivel: 'Relevante', onde: 'Encosta oposta à corte, do outro lado do vale', desc: '✦ A casa de **Holgar Korgul**, que fazia oposição declarada a Varok e não escondia de ninguém. Continua de pé, vazia, sem ser tomada. Tomar a casa de um opositor morto seria admitir que ele importava.', rumor: 'Alguém acende fogo lá dentro em noite de inverno, e o fogo apaga antes do amanhecer. ✦', dono: '✦ **Ghurza Uln**, a taverneira do Bebedouro, que mantém a casa varrida e acende o fogo nas noites de inverno sem admitir isso a ninguém.' },
         { nome: 'Bebedouro dos Clãs', tipo: 'Taverna', nivel: 'Comum', onde: 'Terreno neutro entre as encostas', desc: '✦ Barracão comprido de teto baixo onde clãs rivais bebem sem se matar, por um acordo velho: dentro do bebedouro ninguém tem clã. Quem quebra a regra é jogado para fora pelos dois lados ao mesmo tempo.', dono: '✦ **Ghurza Uln**, orc velha e enorme, que já expulsou dois reis.', oferta: 'Cerveja forte 2 pp; carne de caça no espeto 1 po; briga arbitrada no pátio, aposta mínima 5 pp.' },
         { nome: 'Feira de Ushgar', tipo: 'Mercado', nivel: 'Relevante', em: 'Ushgar', zona: 'Núcleo', desc: '✦ A única feira mista do reino: orc, meio-orc e humano de fazenda no mesmo pátio, discutindo preço de cevada. É onde os compradores de Ambare param antes de subir, e onde se ouve tudo o que acontece na capital com dois dias de atraso e nenhuma censura.', dono: '✦ **Anciã Morna Belk**, que abre a feira e cobra a taxa de banca.', oferta: 'Cevada, raiz, carneiro, lã e cerveja de fazenda; mantimento para viagem 1 po.' },
@@ -204,10 +204,10 @@ const REINOS = [
         { nome: 'Veio Grivnak', tipo: 'Mina', nivel: 'Importante', em: 'Grivnak', zona: 'Arredores', distancia: 'Vinte minutos de subida, acima das casas', desc: '✦ O veio que sustenta o reino inteiro, trabalhado pelo clã que perdeu a coroa. Grivnak extrai bem e é mal paga, e a diferença entre o que sai daqui e o que a capital recebe por isso é a mágoa mais bem documentada de Haubergeron.', dono: '✦ **Chefe Ogra Grivnak**, que controla as bocas e já recusou duas vezes o convite para virar capitã de poço.', gancho: 'Se Grivnak parar de extrair por um mês, Ambare vai comprar de Rysengard e não volta. Ogra sabe disso e ainda não usou. ✦' },
         { nome: 'Casa do Canto Derrotado', tipo: 'Local histórico', nivel: 'Relevante', em: 'Grivnak', zona: 'Núcleo', desc: '✦ Salão comprido onde o clã canta a própria derrota uma vez por ano, em voz alta, para não deixar ninguém confortável. O canto tem cento e doze versos e nomeia todos os mortos da disputa pela coroa, inclusive os do outro lado.', dono: '✦ **Cantadeira Vlask Grivnak**, cega, que sabe os cento e doze versos e ensina três por ano a cada aprendiz.' },
         { nome: 'Bocas Frias', tipo: 'Mina abandonada', nivel: 'Comum', em: 'Grivnak', zona: 'Arredores', distancia: 'Uma hora subindo, acima do veio ativo', desc: '✦ Galerias esgotadas há gerações, hoje usadas como despensa fria e abrigo de tempestade. Não há nada perigoso ali além do óbvio: teto velho, escora podre e escuro suficiente para se perder.', dono: '✦ **Vlask Grivnak**, a cantadeira, que guarda a entrada porque enxerga tão bem lá dentro quanto qualquer um.' },
-        { nome: 'Campo dos Soltos', tipo: 'Acampamento', nivel: 'Relevante', em: 'Haubergeron', zona: 'Arredores', distancia: 'Uma hora dos Poços, na descida', desc: '✦ Onde ficam os prisioneiros que cumpriram pena e não têm para onde ir, porque quase ninguém volta de Haubergeron. Vivem de biscate no minério e são contratados por diária, sem nome e sem registro.', dono: '✦ **Ruk**, o irmão de **Shenzi**, que voltou por vontade própria e organiza o campo: divide a diária, arranja comida e escreve as cartas de quem não sabe escrever.', gancho: 'Ruk tem uma lista de todos que passaram pelo campo em nove anos, com o reino de origem de cada um. É a única prova documental do que Haubergeron faz. ✦' },
+        { nome: 'Campo dos Soltos', tipo: 'Acampamento', nivel: 'Relevante', em: 'Haubergeron', zona: 'Arredores', distancia: 'Uma hora dos Poços, na descida', desc: '✦ Onde ficam os prisioneiros que cumpriram pena e não têm para onde ir, porque quase ninguém volta de Haubergeron. Vivem de biscate no minério e são contratados por diária, sem nome e sem registro.', dono: '✦ **Ed**, o irmão de **Shenzi**, que voltou por vontade própria e organiza o campo: divide a diária, arranja comida e escreve as cartas de quem não sabe escrever.', gancho: 'Ed tem uma lista de todos que passaram pelo campo em nove anos, com o reino de origem de cada um. É a única prova documental do que Haubergeron faz. ✦' },
         { nome: 'Forja do Clã Korgul', tipo: 'Ferraria', nivel: 'Relevante', em: 'Korgulvar', zona: 'Núcleo', desc: '✦ Ferraria de clã que arma a própria vila e vende o excedente sem passar pela corte. Faz machado pesado, cota de placas e a lâmina larga que o clã usa, e recusa encomenda de qualquer capitão de poço.', dono: '✦ **Ferreira de clã Marga Korgul**, sobrinha de Holgar, que forja e não fala de política, o que já é uma posição política.', oferta: 'Machado de clã 25 po; cota de placas 120 po; conserto, cortesia para quem é da vila.' },
         { nome: 'Cercados de Javali', tipo: 'Recurso', nivel: 'Comum', em: 'Korgulvar', zona: 'Arredores', distancia: 'Meia hora encosta abaixo', desc: '✦ Criação de javali em cercado de estaca grossa, que abastece o Bebedouro dos Clãs e metade das mesas do reino. Javali de Korgulvar é maior e mais bravo, e a vila diz que é por causa do pasto.', dono: '✦ **Criador Vurk Korgul**, irmão da ferreira, que perde um cercado por ano para os próprios animais.' },
-        { nome: 'Trilha da Comida', tipo: 'Local clandestino', nivel: 'Relevante', em: 'Korgulvar', zona: 'Arredores', distancia: 'Duas horas, contornando os Poços', desc: '✦ Uma vereda que sai de Korgulvar e chega ao Campo dos Soltos sem passar por posto nenhum. Por ela desce comida uma vez por semana, e todo mundo na vila sabe e ninguém diz.', dono: '✦ **Marga Korgul**, que organiza a entrega e nunca vai pessoalmente.', segredo: '✦ **Ruk**, do Campo dos Soltos, sabe de onde vem a comida e não escreveu isso na lista dele.' },
+        { nome: 'Trilha da Comida', tipo: 'Local clandestino', nivel: 'Relevante', em: 'Korgulvar', zona: 'Arredores', distancia: 'Duas horas, contornando os Poços', desc: '✦ Uma vereda que sai de Korgulvar e chega ao Campo dos Soltos sem passar por posto nenhum. Por ela desce comida uma vez por semana, e todo mundo na vila sabe e ninguém diz.', dono: '✦ **Marga Korgul**, que organiza a entrega e nunca vai pessoalmente.', segredo: '✦ **Ed**, do Campo dos Soltos, sabe de onde vem a comida e não escreveu isso na lista dele.' },
         { nome: 'Pontão do Vau', tipo: 'Ponte', nivel: 'Importante', em: 'Vau de Pedra', zona: 'Núcleo', desc: '✦ Pedras grandes assentadas na parte rasa do rio, formando uma travessia que dá pé em qualquer época menos na cheia. Não é ponte, é vau melhorado, e é por onde entra todo comprador estrangeiro do reino.', dono: '✦ **Vaudeira Osla Belk**, filha da anciã de Ushgar, que cobra a travessia e desarma quem chega, inclusive guarda de poço.', oferta: 'Travessia de carroça 5 pp; de pessoa, cortesia; guarda de armas durante a estadia, obrigatória e gratuita.' },
         { nome: 'Casa de Pouso do Vau', tipo: 'Estalagem', nivel: 'Relevante', em: 'Vau de Pedra', zona: 'Núcleo', desc: '✦ A única casa de pouso de Haubergeron onde um forasteiro dorme sem precisar dormir de olho aberto, e isso é resultado direto da regra de desarmamento. Comerciantes de Ambare param aqui em vez de subir à capital.', dono: '✦ **Osla Belk**, que administra as duas coisas e não separa uma da outra.', oferta: 'Cama 5 pp; refeição 4 pp; guarda de carga 1 po por noite.' },
         { nome: 'Ferrador do Vau', tipo: 'Ofício', nivel: 'Comum', em: 'Vau de Pedra', zona: 'Núcleo', desc: '✦ Toda caravana que atravessa o vau precisa referrar, porque a pedra molhada come casco. É um negócio garantido, e o ferrador da aldeia é o único artesão de Haubergeron que trabalha exclusivamente para estrangeiro.', dono: '✦ **Ferrador Gruk**, meio-orc, que aprendeu o ofício em Ambare e cobra em moeda de Ambare.', oferta: 'Ferradura 5 pp; jogo completo 2 po; conserto de arreio 1 pp.' },
@@ -484,11 +484,11 @@ const REINOS = [
         { nome: 'Mönch', tipo: 'Vila', regiao: 'Centro da cadeia, sob o mosteiro', populacao: '~250', fundacao: 'Cresceu em torno da ordem de silêncio.', economia: 'Adega, depósito, cópia de documentos e o diário.', cultura: 'Silêncio como ofício. Fala-se pouco e escreve-se muito.', arquitetura: 'Mosteiro de pedra escura no alto, casas modestas na saia da montanha.', relacao: 'Guarda o registro escrito de toda a cadeia.', mesa: 'Cresceu em torno de uma ordem de silêncio devota de Serenity, que mantém um diário de montanha com seiscentos anos, uma linha por dia, sem falhas. As últimas quarenta linhas estão em branco, e os monges não explicam. ✦', gente: '**Irmão Prior Aldo Sem**.', npcs: [{ nome: 'Aldo Sem', papel: 'Irmão Prior da ordem de silêncio', aparencia: 'Sessenta e sete anos, alto e ereto, cabeça raspada como manda a ordem, hábito cinza de lã grossa sobre sandálias de couro, olhos claros e uma tabuinha de cera pendurada ao pescoço em que ele escreve as respostas.', traco: 'Responde por escrito e nunca em voz alta, inclusive a rei.', sobre: 'Preside a ordem devota de Serenity que mantém o diário de montanha com seiscentos anos, uma linha por dia, sem falhas.', gancho: 'As últimas quarenta linhas estão em branco, e ele não explica nem por escrito.' }] },
         { nome: 'Kailash', tipo: 'Vila', regiao: 'Sopé da montanha proibida, sul da cadeia', populacao: '~500', fundacao: 'Formou-se para atender peregrinos, e nunca teve outra função.', economia: 'Peregrinação: abrigo, guia, provisão e o negócio de sandálias.', cultura: 'O cume é proibido por Tyriër. A vila inteira organiza a vida em torno de não subir.', arquitetura: 'Alojamentos compridos de peregrino e casas atrás deles.', relacao: 'Recebe gente do continente inteiro, mais que qualquer outra vila da cadeia.', mesa: 'O cume é proibido, e a proibição é de Tyriër, não de rei nenhum. A vila vive de peregrinação: sobe-se até a metade, dá-se a volta na montanha em sete dias e desce-se sem pisar no alto. Os três que tentaram o topo desceram sem lembrar do que viram. ✦', gente: '**Sadi Kal**, guia de peregrinos.', npcs: [{ nome: 'Sadi Kal', papel: 'Guia de peregrinos', aparencia: 'Cinquenta e oito anos, magro e de pernas finas e duríssimas, pele escura queimada de altitude, cabelo preto grisalho curto, sandália de sola tripla trocada a cada volta e um cordão de trezentas e onze contas ao pescoço.', traco: 'Acrescenta uma conta ao cordão ao fim de cada volta, e não fala durante a última légua.', sobre: 'Já deu a volta na montanha trezentas e onze vezes e nunca subiu ao alto, porque a proibição é de Tyriër e não de rei nenhum.', gancho: 'Os três que tentaram o topo desceram sem lembrar do que viram, e ele guiou os três.' }] },
         { nome: 'Erebor', tipo: 'Vila', regiao: 'Vale central, encruzilhada das trilhas', populacao: '~900', fundacao: 'Nasceu no cruzamento das trilhas, onde todo mundo parava para beber.', economia: 'Onze tavernas, hospedagem e notícia.', cultura: 'É onde a cadeia se informa. Notícia de ataque de lobo chegava aqui antes de qualquer corte.', arquitetura: 'Ruas estreitas e tortas, construções de madeira sobre base de pedra.', relacao: 'É o centro social do reino, sem ser o político.', mesa: 'A das tavernas: onde Timonthe entrou no grupo, onde Holgar Korgul se apoiava e para onde Sauron mandou a mensagem urgente. Foi lá que corriam as notícias dos ataques de lobos, e que Helinoor virou lobisomem sem saber.', gente: '**Rubeo**, do Pé do Gigante; **Ferra Oldim**, do Cabo de Lobo.', npcs: [{ nome: 'Rubeo', papel: 'Dono da Taverna Pé do Gigante', aparencia: 'Homem grande e barulhento na casa dos cinquenta, barba ruiva cerrada, avental de taverna que mal fecha, mãos capazes de segurar quatro canecos e uma voz que encerra briga sem precisar sair de trás do balcão.', traco: 'Arbitra as apostas da casa e não permite que se discuta o resultado.', sobre: 'Toca a maior taverna de Erebor, onde a aposta e o jogo de lógica correm sempre, e onde a notícia da cadeia chega antes de chegar a qualquer corte.', gancho: 'Foi aqui que **Timonthe** entrou no grupo e que **Sauron** mandou a mensagem urgente; Rubeo guardou o recado antes de entregá-lo.' }, { nome: 'Ferra Oldim', papel: 'Taverneira do Cabo de Lobo', aparencia: 'Quarenta e sete anos, baixa e de braços grossos, cabelo castanho preso com um prego de madeira, avental de couro, e caixas de tabuletas velhas empilhadas atrás dela, cada uma com o ano escrito a carvão.', traco: 'Lê o nome de quem chega em voz alta, como se conferisse uma lista.', sobre: 'Guarda as tabuletas antigas da Cruz das Trilhas, os recados que viajantes pregaram no poste ao longo de duzentos anos.', gancho: 'Uma tabuleta de quarenta anos atrás traz um nome que hoje anda vivo pela cadeia.' }] },
-        { nome: 'Doherimm', tipo: 'Cidade', regiao: 'Dentro da montanha central', populacao: '~4.000 anões', fundacao: 'Fundada por volta de 300 EC, primeira das forjas.', economia: 'Forja, lapidação de cristal e engaste.', cultura: 'Culto a Bessemer no formato original: bigorna, chama acesa e a recusa de forjar arma antes de ferramenta.', arquitetura: 'Galerias escalonadas com fachadas talhadas na rocha viva.', relacao: 'Reino anão dentro do reino, com rei próprio, aliado dos de cima.', mesa: 'Fundada por volta de 300 EC, primeira das forjas e sede do reino anão de **Garruck**. O culto a Bessemer nasceu ali no formato que sobreviveu: uma bigorna, uma chama que não se deixa apagar, e a recusa de forjar arma antes de ferramenta. É também onde se negocia fragmento de cristal: foi de um anão de Doherimm que **Edward** comprou o pedaço de Vermelho que acabou no peito dele. ✦', gente: 'Rei **Garruck**; **Bruni Hakk**, mestra-lapidária.', npcs: [{ nome: 'Garruck', papel: 'Rei do reino anão escondido', aparencia: '✦ Anão de idade que ele não diz, tronco enorme e mãos desproporcionais, barba castanha grisalha trançada em duas partes e presa por anéis de ferro, avental de forja por cima da roupa de audiência e uma bigorna no meio do salão em vez de trono.', traco: 'Continua martelando enquanto ouve, e só para quando decidiu.', sobre: 'Reina sobre a primeira das forjas e sobre o culto a Bessemer no formato que sobreviveu: ferramenta antes de arma, e uma chama que não se deixa apagar.', gancho: 'Foi de um anão dele que **Edward** comprou o fragmento de Vermelho, e Garruck sabe qual anão foi.' }] },
+        { nome: 'Doherimm', tipo: 'Cidade', regiao: 'Dentro da montanha central', populacao: '~4.000 anões', fundacao: 'Fundada por volta de 300 EC, primeira das forjas.', economia: 'Forja, lapidação de cristal e engaste.', cultura: 'Culto a Bessemer no formato original: bigorna, chama acesa e a recusa de forjar arma antes de ferramenta.', arquitetura: 'Galerias escalonadas com fachadas talhadas na rocha viva.', relacao: 'Reino anão dentro do reino, com rei próprio, aliado dos de cima.', mesa: 'Fundada por volta de 300 EC, primeira das forjas e sede do reino anão de **Garruck**. O culto a Bessemer nasceu ali no formato que sobreviveu: uma bigorna, uma chama que não se deixa apagar, e a recusa de forjar arma antes de ferramenta. É também onde se negocia fragmento de cristal. ✦', gente: 'Rei **Garruck**; **Bruni Hakk**, mestra-lapidária.', npcs: [{ nome: 'Garruck', papel: 'Rei do reino anão escondido', aparencia: '✦ Anão de idade que ele não diz, tronco enorme e mãos desproporcionais, barba castanha grisalha trançada em duas partes e presa por anéis de ferro, avental de forja por cima da roupa de audiência e uma bigorna no meio do salão em vez de trono.', traco: 'Continua martelando enquanto ouve, e só para quando decidiu.', sobre: 'Reina sobre a primeira das forjas e sobre o culto a Bessemer no formato que sobreviveu: ferramenta antes de arma, e uma chama que não se deixa apagar.', gancho: '✦ Um anão dele vendeu um fragmento de cristal por fora da Mesa, e Garruck sabe qual foi.' }] },
         { nome: 'Rosalith', tipo: 'Cidade perdida', regiao: 'Vale alto a oeste, hoje só ruínas', populacao: '~0, e cerca de 40 vivendo nas bordas', fundacao: 'Existiu até o ataque mágico do filho mais velho do rei, irmão de Josh Rosfield.', economia: 'Nenhuma. Há catadores de pedra e de metal nas bordas.', cultura: 'Ninguém dorme dentro das ruínas, e quem tenta desiste na primeira noite.', arquitetura: 'Ruínas de uma cidade de pedra lavrada, com muralha e torres ainda de pé em trechos, arrasada por dentro e não por cerco; catadores acampam nas bordas.', relacao: 'É a ferida aberta do reino, e a corte de Montehara evita o assunto.', mesa: 'Existiu no passado. Caiu por dentro: o ataque mágico que a derrubou e matou o rei foi obra do próprio filho mais velho, irmão de **Josh Rosfield**, atrás de poder. Ele não desapareceu no ataque, desapareceu depois dele. Não está no presente.', gente: '**Catador Velho Rosf**, que diz ser parente distante da casa real e não prova nada.', npcs: [{ nome: 'Velho Rosf', papel: 'Catador', aparencia: 'Setenta e poucos anos, esquelético, barba branca emaranhada, casaco de nobre em farrapos que ele jura ser de família e um anel de latão grande demais para o dedo.', traco: 'Fala da cidade no presente, como se ainda estivesse habitada.', sobre: 'Cata pedra e metal nas bordas das ruínas e diz ser parente distante da casa real, sem provar nada.', gancho: 'Ele afirma ter visto o irmão de Josh vivo, adulto, entrando nas ruínas. Ninguém acreditou.' }] },
         { nome: 'Pedra Fendida', tipo: 'Vila', regiao: 'Passagem entre Matterhorn e Erebor', populacao: '~380', fundacao: '✦ Cresceu numa fenda natural que serve de atalho entre duas vilas.', economia: 'Pedágio de passagem, estalagem e conserto de arreio de mula.', cultura: 'Vila espremida entre duas paredes de rocha, onde o sol entra três horas por dia.', arquitetura: 'Casas encaixadas numa fenda de rocha, uma de cada lado, com uma passarela coberta ligando os dois lados por cima da passagem.', relacao: 'Encurta em um dia a volta da cadeia.', gente: '✦ **Pedagista Ilva Barn**, prima da corte de Matterhorn.', npcs: [{ nome: 'Ilva Barn', papel: 'Pedagista', aparencia: 'Trinta e seis anos, baixa e larga, cabelo preto trançado com a fita azul da face norte, casaco de lã grosso e uma caixa de moedas presa ao corpo por correia cruzada.', traco: 'Cobra de todo mundo e nunca do mesmo jeito, conforme a cara do freguês.', sobre: 'Controla o atalho que liga duas vilas e conhece todo tropeiro da cadeia pelo nome do animal.', gancho: 'Ela deixa passar de graça quem vem descendo do Kailash, e não explica por quê.' }] },
         { nome: 'Ferro de Doherimm', tipo: 'Distrito anão', regiao: 'Segundo nível da cidade anã', populacao: '~1.100 anões', fundacao: '✦ Distrito de forja pesada, separado da sala do trono.', economia: 'Fundição, laminação e a fabricação de ferramenta de mineração.', cultura: 'Anões que consideram o rei bom ferreiro e péssimo administrador, e dizem isso na cara dele.', arquitetura: 'Salões abobadados de pedra lavrada com forjas em nichos laterais, chaminés talhadas na rocha viva e portas de pedra que giram sobre eixo.', relacao: 'Faz a ferramenta com que Montehara escava.', gente: '✦ **Mestre de forja Durin Hakk**, primo da lapidária.', npcs: [{ nome: 'Durin Hakk', papel: 'Mestre de forja', aparencia: 'Anão de cento e doze anos, barba ruiva grisalha trançada em três partes, braços enormes, avental de couro tacheado e um martelo de forja apoiado no ombro mesmo quando discute com o rei.', traco: 'Discorda do rei em público e forja para ele em silêncio.', sobre: 'Comanda as sete fornalhas do segundo nível e fornece ferramenta a Montehara e a Rysengard.', gancho: 'Ele recebeu encomenda de ferramenta de escavação com medida que não serve para mineração nenhuma.' }] },
-        { nome: 'Cava de Cristal', tipo: 'Aldeia', regiao: 'Galeria de cristal, terceiro nível anão', populacao: '~200 anões', fundacao: '✦ Aldeia dos que trabalham exclusivamente o cristal.', economia: 'Extração cuidadosa, lapidação e o transporte para a Mesa dos Cristais.', cultura: 'Trabalham trinta centímetros por estação e acham que isso é pressa.', arquitetura: 'Galerias polidas onde a rocha reflete a luz das lamparinas, com oficinas de lapidação em câmaras isoladas por cortina de feltro.', relacao: 'É de onde sai tudo que a Mesa negocia.', gente: '**Mestra-lapidária Bruni Hakk**, com uma runa tatuada em cada dedo.', npcs: [{ nome: 'Bruni Hakk', papel: 'Mestra-lapidária', aparencia: 'Anã de noventa e oito anos, baixa e larga, uma runa tatuada em cada dedo, cabelo preto trançado em coroa, lente de lapidação num olho só e avental de feltro para abafar vibração.', traco: 'Silenciosa, exigente, e reconhece de vista qualquer lasca que saiu daqui.', sobre: 'Corta e engasta fragmento de cristal, e é a autoridade final sobre qualidade na Mesa dos Cristais.', gancho: 'Ela sabe exatamente qual anão vendeu o fragmento de Vermelho a Edward Talbot, e o nome está vivo.' }] },
+        { nome: 'Cava de Cristal', tipo: 'Aldeia', regiao: 'Galeria de cristal, terceiro nível anão', populacao: '~200 anões', fundacao: '✦ Aldeia dos que trabalham exclusivamente o cristal.', economia: 'Extração cuidadosa, lapidação e o transporte para a Mesa dos Cristais.', cultura: 'Trabalham trinta centímetros por estação e acham que isso é pressa.', arquitetura: 'Galerias polidas onde a rocha reflete a luz das lamparinas, com oficinas de lapidação em câmaras isoladas por cortina de feltro.', relacao: 'É de onde sai tudo que a Mesa negocia.', gente: '**Mestra-lapidária Bruni Hakk**, com uma runa tatuada em cada dedo.', npcs: [{ nome: 'Bruni Hakk', papel: 'Mestra-lapidária', aparencia: 'Anã de noventa e oito anos, baixa e larga, uma runa tatuada em cada dedo, cabelo preto trançado em coroa, lente de lapidação num olho só e avental de feltro para abafar vibração.', traco: 'Silenciosa, exigente, e reconhece de vista qualquer lasca que saiu daqui.', sobre: 'Corta e engasta fragmento de cristal, e é a autoridade final sobre qualidade na Mesa dos Cristais.', gancho: '✦ Ela reconheceu na mão de um forasteiro um fragmento que nunca passou pela Mesa, e sabe que anão o cortou.' }] },
         { nome: 'Vento Cortado', tipo: 'Aldeia', regiao: 'Colo entre Denali e Eiger', populacao: '~90', fundacao: '✦ Assentamento no ponto mais ventoso da cadeia, mantido por abrigo obrigatório.', economia: 'Abrigo de travessia, resgate leve e a criação de cão de montanha.', cultura: 'Noventa pessoas num lugar onde o vento derruba adulto de pé.', arquitetura: 'Cabanas de pedra e turfa quase enterradas no colo da montanha, com entradas em cotovelo para o vento não entrar direto.', relacao: 'É o trecho que fecha primeiro e abre por último na Volta da Cadeia.', gente: '✦ **Abrigadeira Rutte Fjall, a Moça**, sobrinha da anciã de Denali.', npcs: [{ nome: 'Rutte Fjall, a Moça', papel: 'Abrigadeira', aparencia: 'Trinta e quatro anos, alta e ossuda, rosto marcado de frieira, cabelo louro escuro sob capuz duplo, casaco de pele de cabra e uma corda de resgate enrolada na cintura.', traco: 'Grita para ser ouvida acima do vento e fala baixo demais quando entra em casa.', sobre: 'Mantém o abrigo do colo abastecido e resgata quem fica preso no trecho pior da Volta da Cadeia.', gancho: 'Ela encontrou equipamento de escalada moderno num abrigo que estava fechado havia dois invernos.' }] },
         { nome: 'Ninho de Corvo', tipo: 'Posto', regiao: 'Pico entre Mönch e Kailash', populacao: '~25', fundacao: '✦ Posto de observação usado para avisar sobre tempestade.', economia: 'Vigia meteorológica e sinal de fumaça entre as vilas.', cultura: 'Vinte e cinco pessoas que passam a vida olhando o céu e sinalizando.', arquitetura: 'Uma plataforma de pedra no pico com abrigo de dois cômodos, mastro de fumaça e um muro baixo em ferradura do lado do vento.', relacao: 'Avisa a cadeia inteira de tempestade com meia jornada de antecedência.', gente: '✦ **Vigia Aldo Sem, o Novo**, sobrinho do prior de Mönch.', npcs: [{ nome: 'Aldo Sem, o Novo', papel: 'Vigia', aparencia: 'Vinte e seis anos, magro, cabeça raspada como manda a ordem, hábito curto sobre calça de lã, olhos claros muito atentos e uma tabuinha de sinais pendurada no cinto.', traco: 'Fez voto de silêncio parcial: fala só o necessário, e o necessário é pouco.', sobre: 'Observa o céu e envia os sinais de fumaça que avisam a cadeia sobre tempestade.', gancho: 'Ele registrou uma coluna de fumaça vinda de Rosalith, onde não deveria haver fogo.' }] },
         { nome: 'Quebra-Gelo', tipo: 'Vila', regiao: 'Base da geleira norte', populacao: '~300', fundacao: '✦ Fundada por gente que corta e transporta gelo da geleira.', economia: 'Corte de gelo, transporte isolado em serragem e abastecimento de Elbrus.', cultura: 'Vila fria que vende frio, e acha graça nisso.', arquitetura: 'Galpões de serragem enormes, com blocos de gelo empilhados dentro, e casas de madeira com porão frio ligado direto aos galpões.', relacao: 'Fornece o gelo que conserva a comida de metade da cadeia.', gente: '✦ **Cortador de gelo Ivar Vellin**, primo de Oda, das termas.', npcs: [{ nome: 'Ivar Vellin', papel: 'Cortador de gelo', aparencia: 'Quarenta e um anos, enorme, peito largo, barba escura com cristais de gelo, camisa aberta no frio por bravata e um serrote de gelo de dentes largos amarrado às costas.', traco: 'Trabalha de camisa aberta no frio e diz que agasalho é para quem para de se mexer.', sobre: 'Corta e transporta gelo da geleira, abastecendo as vilas e as termas de Elbrus.', gancho: 'Ele achou uma coisa congelada dentro de um bloco e vendeu o bloco antes de olhar direito.' }] },
@@ -503,7 +503,7 @@ const REINOS = [
         { nome: 'Portão de Doherimm', tipo: 'Passagem', liga: 'A superfície da cadeia à cidade anã', desc: '✦ Abre uma vez por dia, ao meio-dia, e quem chega depois espera até o dia seguinte no Salão da Cerveja Funda. A regra não tem exceção registrada, nem para rei de fora.', perigo: 'Nenhum, desde que se respeite o horário. Insistir no portão fechado é a pior educação possível em Montehara.' }
     ],
     lugares: [
-        { nome: 'Mesa dos Cristais', tipo: 'Mercado', nivel: 'Importante', onde: 'Sopé da montanha central, à vista de todas as vilas', desc: '✦ A regra mais antiga do reino é que cristal não se explora, cristal se negocia, e é aqui que se negocia. Não se vende cristal inteiro: vende-se fragmento, lasca e pó, com o comprador dizendo em voz alta para que serve. Mentir na mesa é o único crime que as sete cortes punem juntas.', dono: '✦ Conselho rotativo com um representante por vila, mais um anão de Doherimm com poder de veto.', oferta: 'Pó de cristal 5 po a medida; lasca menor 40 po; fragmento com uso declarado, 200 po para cima e com aprovação do veto.', reputacao: 'É a razão de nenhum exército ter marchado sobre Montehara: quem toma a montanha à força perde o direito de negociar.', gancho: 'Foi nesta mesa que **Edward Talbot** comprou o fragmento de Vermelho que acabou no peito dele. O registro daquela venda existe, e diz o uso que ele declarou. ✦' },
+        { nome: 'Mesa dos Cristais', tipo: 'Mercado', nivel: 'Importante', onde: 'Sopé da montanha central, à vista de todas as vilas', desc: '✦ A regra mais antiga do reino é que cristal não se explora, cristal se negocia, e é aqui que se negocia. Não se vende cristal inteiro: vende-se fragmento, lasca e pó, com o comprador dizendo em voz alta para que serve. Mentir na mesa é o único crime que as sete cortes punem juntas.', dono: '✦ Conselho rotativo com um representante por vila, mais um anão de Doherimm com poder de veto.', oferta: 'Pó de cristal 5 po a medida; lasca menor 40 po; fragmento com uso declarado, 200 po para cima e com aprovação do veto.', reputacao: 'É a razão de nenhum exército ter marchado sobre Montehara: quem toma a montanha à força perde o direito de negociar.', gancho: 'Toda venda feita aqui tem registro, com o uso declarado em voz alta. Falta uma página, e ninguém admite ter notado. ✦' },
         { nome: 'Templo do Vale Fechado', tipo: 'Templo de Tyriër', nivel: 'Relevante', onde: 'Dentro do vale que leva o nome da deusa', desc: '✦ Não tem teto nem parede: é o vale inteiro, com um caminho de pedra que dá a volta e volta ao começo. Os druidas de Montehara não pregam, apenas caminham com quem chega. Foi um templo assim que deu a **Garruck** a visão de Tyriër em 1738.', dono: '✦ **Druida Ilvana Sopé**, que fala pouco e anda muito.', oferta: 'Caminhada guiada, cortesia; interpretação de visão, sem preço fixo, paga-se em trabalho no vale.' },
         { nome: 'Forja do Rei sob a Pedra', tipo: 'Forja', nivel: 'Importante', em: 'Doherimm', onde: 'Sala do trono, que é a mesma sala da bigorna', desc: '✦ Em Doherimm o rei forja. **Garruck** mantém a bigorna no meio do salão de audiências, e quem vem pedir alguma coisa fala enquanto ele bate. O culto a Bessemer nasceu aqui no formato que sobreviveu: uma bigorna, uma chama que não se apaga, e a recusa de forjar arma antes de ferramenta.', dono: 'Rei **Garruck**, do reino anão escondido.', oferta: 'Encomenda real, sem preço em moeda: paga-se com serviço ou com material raro trazido de fora.', reputacao: 'Aliança dos anões com o grupo da Era da Redenção nasceu aqui, junto com novas shinjus.' },
         { nome: 'Casa das Lascas', tipo: 'Loja mágica', nivel: 'Especial', em: 'Doherimm', onde: 'Galeria funda, três níveis abaixo da forja', desc: '✦ Onde os anões guardam e cortam o que vem dos veios de cristal. Corte de cristal é ofício, não magia: erra-se uma vez e o fragmento inteiro perde o valor. As paredes são forradas de feltro para abafar vibração, e ninguém fala alto lá dentro.', dono: '✦ **Mestra-lapidária Bruni Hakk**, que tem uma runa tatuada em cada dedo e não explica nenhuma.', oferta: 'Corte de fragmento trazido pelo cliente 50 po; engaste em arma ou joia 80 po; avaliação de cristal 5 po.', segredo: '✦ Bruni reconhece de vista o corte de qualquer lasca que saiu daqui, e sabe exatamente qual anão vendeu a Edward.' },
@@ -944,7 +944,7 @@ const REINOS = [
     economia: 'Cresceu por volta de 700 EC de um ancoradouro favorecido por Kyrion. Depois da guerra a economia despencou; com o **minério do plano feérico** revelado por Khaleesi, voltou a ser potência exportadora.',
     povo: 'Foi de Surass o rei **Arthur Heith**, pai de **Khaleesi** com a rainha das fadas, o segredo que causou a Guerra Esquecida. Depois do feitiço de Merlin, o reino reconstruiu a própria história sem saber o que tinha perdido.',
     assentamentos: [
-        { nome: 'Surass', tipo: 'Capital', regiao: 'Enseada de águas calmas na costa oeste', populacao: '~24.000', fundacao: 'Ancoradouro de pescadores por volta de 700 EC; virou entreposto, depois reino, depois potência.', economia: 'Porto, comércio marítimo, minério de Koryng e o crédito que vem com tudo isso.', cultura: 'Cidade de chegada: metade da população veio de navio, e o Parlamento governa desde 1652.', arquitetura: 'Pedra clara e telha vermelha subindo a encosta a partir das docas; quanto mais alto, mais antigo o dinheiro.', relacao: 'Sede do reino e do Parlamento; a Praça central é o coração.', gente: 'Rei **Ezequiel**; **Timonthe**, da Espadas e Javalis; **Aurora Astrid**, armeira; **Norki**, alquimista.', npcs: [{ nome: 'Ezequiel', papel: 'Rei de Surass', aparencia: '✦ Homem na casa dos trinta e poucos, alto e de porte de quem foi treinado para a coroa, cabelo castanho escuro preso atrás, barba curta bem aparada, casaco azul-escuro com o brasão da casa e um jeito de olhar para a porta durante audiências longas.', traco: 'Recompensa antes de perguntar o preço, e depois quer saber o preço.', sobre: 'Rei de Surass na Era da Redenção, filho de Arthur II e Diana, sobrinho de Örm; é a ele que o grupo entrega tudo ao voltar, e é dele a recompensa.', gancho: 'Uma criança apareceu na corte dele com uma carta, e o que estava escrito nela mudou a rota do grupo.' }, { nome: 'Timonthe', papel: 'Dono da Espadas e Javalis', aparencia: 'Um metro e oitenta, barriga de cerveja e bigode de encanador; casaco puído de couro sobre camisa que já foi branca e um pano de balcão jogado no ombro esquerdo.', traco: 'Arbitra as apostas de lógica da casa e nunca aposta nas próprias.', sobre: 'Um dos onze da Guerra Esquecida; hoje toca a taverna Espadas e Javalis na capital, onde Norki costuma estar.', gancho: 'Foi numa taverna que ele entrou para um grupo pela primeira vez, e ele repara em quem chega sozinho.' }, { nome: 'Aurora Astrid', papel: 'Armeira', aparencia: 'Guerreira rúnica dos onze, hoje na meia-idade; cicatriz atravessando o rosto desde os dezoito anos, cabelo louro escuro preso em trança curta, roupa de oficina sobre braços marcados de runa e o cavalo **Ajax** no estábulo dos fundos.', traco: 'Testa a lâmina no próprio antebraço, de raspão, antes de vender.', sobre: 'Foi ela quem arrancou o cristal do peito de **Edward**; depois da guerra abriu casa de armas em Surass e vende para quem sabe segurar.', gancho: 'Ela reconhece uma runa que anda aparecendo em armas novas e não diz de onde a conhece.' }, { nome: 'Norki', papel: 'Alquimista', aparencia: 'Meio-elfo de traços finos e olhar cansado, pernas paralisadas pela ferida necrótica que **Ishtar** não conseguiu fechar; cabelo claro preso atrás, cadeira de rodas de madeira e ferro construída por ele mesmo e luvas de trabalho manchadas de reagente.', traco: 'Trabalha de costas para a porta e responde sem se virar.', sobre: 'Alquimista formado pelo *Guia do conhecimento da alquimia* de um velho viajante; foi criado como filho por **Edward** e escolheu o outro lado. Costuma estar na Espadas e Javalis.', gancho: 'A ferida não fecha, e ele parou de procurar quem a feche.' }] },
+        { nome: 'Surass', tipo: 'Capital', regiao: 'Enseada de águas calmas na costa leste', populacao: '~24.000', fundacao: 'Ancoradouro de pescadores por volta de 700 EC; virou entreposto, depois reino, depois potência.', economia: 'Porto, comércio marítimo, minério de Koryng e o crédito que vem com tudo isso.', cultura: 'Cidade de chegada: metade da população veio de navio, e o Parlamento governa desde 1652.', arquitetura: 'Pedra clara e telha vermelha subindo a encosta a partir das docas; quanto mais alto, mais antigo o dinheiro.', relacao: 'Sede do reino e do Parlamento; a Praça central é o coração.', gente: 'Rei **Ezequiel**; **Timonthe**, da Espadas e Javalis; **Aurora Astrid**, armeira; **Norki**, alquimista.', npcs: [{ nome: 'Ezequiel', papel: 'Rei de Surass', aparencia: '✦ Homem na casa dos trinta e poucos, alto e de porte de quem foi treinado para a coroa, cabelo castanho escuro preso atrás, barba curta bem aparada, casaco azul-escuro com o brasão da casa e um jeito de olhar para a porta durante audiências longas.', traco: 'Recompensa antes de perguntar o preço, e depois quer saber o preço.', sobre: 'Rei de Surass na Era da Redenção, filho de Arthur II e Diana, sobrinho de Örm; é a ele que o grupo entrega tudo ao voltar, e é dele a recompensa.', gancho: 'Uma criança apareceu na corte dele com uma carta, e o que estava escrito nela mudou a rota do grupo.' }, { nome: 'Timonthe', papel: 'Dono da Espadas e Javalis', aparencia: 'Um metro e oitenta, barriga de cerveja e bigode de encanador; casaco puído de couro sobre camisa que já foi branca e um pano de balcão jogado no ombro esquerdo.', traco: 'Arbitra as apostas de lógica da casa e nunca aposta nas próprias.', sobre: 'Um dos onze da Guerra Esquecida; hoje toca a taverna Espadas e Javalis na capital, onde Norki costuma estar.', gancho: 'Foi numa taverna que ele entrou para um grupo pela primeira vez, e ele repara em quem chega sozinho.' }, { nome: 'Aurora Astrid', papel: 'Armeira', aparencia: 'Guerreira rúnica dos onze, hoje na meia-idade; cicatriz na sobrancelha, cabelo castanho, cacheado e curto, roupa de oficina sobre braços marcados de runa e o cavalo **Ajax** no estábulo dos fundos.', traco: 'Testa a lâmina no próprio antebraço, de raspão, antes de vender.', sobre: 'Foi ela quem arrancou o cristal do peito de **Edward**; depois da guerra abriu casa de armas em Surass e vende para quem sabe segurar.', gancho: 'Ela reconhece uma runa que anda aparecendo em armas novas e não diz de onde a conhece.' }, { nome: 'Norki', papel: 'Alquimista', aparencia: 'Meio-elfo de traços finos e olhar cansado, pernas paralisadas pela ferida necrótica que **Ishtar** não conseguiu fechar; cabelo claro preso atrás, cadeira de rodas de madeira e ferro construída por ele mesmo e luvas de trabalho manchadas de reagente.', traco: 'Trabalha de costas para a porta e responde sem se virar.', sobre: 'Alquimista formado pelo *Guia do conhecimento da alquimia* de um velho viajante; foi criado como filho por **Edward** e escolheu o outro lado. Costuma estar na Espadas e Javalis.', gancho: 'A ferida não fecha, e ele parou de procurar quem a feche.' }] },
         { nome: 'Koryng', tipo: 'Vila', regiao: 'Base do Monte Koryng, na serra a nordeste, dois dias da capital', populacao: '~800', fundacao: 'Vila mineira antiga, aberta quando acharam o veio da encosta.', economia: 'Minério, hoje sob vigilância do Parlamento.', cultura: 'Nenhuma porta tem tranca, cadeado ou mecanismo, e isso tem motivo. ✦ Depois do sumiço das crianças a vila se trancou, o forasteiro deixou de parar e a economia quebrou. O Parlamento de Surass deu a escolha: ou a vila era extinta e os moradores iam para a capital, ou mudava o modo de viver. Koryng fez o contrário de se trancar, porque a tranca que barra o perigo barra também o que os de fora trazem. Da ocupação orc ficou a outra regra: ninguém dorme sozinho num quarto, nem pagando a mais.', arquitetura: 'Uma rua só, encaixada entre o sopé da montanha e o carreiro da mina, casas de madeira dos dois lados e a casa de pouso no meio. A vila inteira cabe na face sul do monte.', relacao: 'Abastece as forjas da capital, e a montanha em cuja base ela foi construída guarda uma das entradas da Ordem da Flor de Lis.', mesa: 'Onde a party encontrou orcs escravizando crianças e as cartas de **"Z"**, que são de **Zoe Hurt**, e onde fica uma das entradas para a sede da Ordem da Flor de Lis.', gente: '**Ferrina Bosc**, da casa de pouso; **Duarte Sil**, feitor de mina.', npcs: [{ nome: 'Ferrina Bosc', papel: 'Dona da casa de pouso', aparencia: 'Cinquenta e cinco anos, seca e de olhar direto, cabelo grisalho cortado curto, cicatriz de corda no pescoço que ela não cobre, avental de estalagem e uma barra de ferro atrás da porta que todo mundo sabe que está lá.', traco: 'Não fecha a porta da casa de pouso, nem à noite, nem no inverno.', sobre: 'Sobreviveu à ocupação orc de Koryng e ficou; hoje a vila recorre a ela para tudo, inclusive para o que o feitor de mina devia resolver.', gancho: 'Foi na casa dela que as cartas de **"Z"** ficaram guardadas antes de serem achadas.' }, { nome: 'Wilma Bosc', papel: 'Dona da taverna A Cesta', aparencia: 'Trinta e oito anos, baixa e de braços fortes, cabelo castanho preso num nó no alto com um lápis de conta, avental de taverna sobre vestido de trabalho, e uma cesta de vime pendurada atrás do balcão que ela nunca usa e nunca tira dali. As mãos são bem cuidadas demais para quem toca taverna. ✦', traco: 'Dá fruta de graça a toda criança que entra, e faz isso desde o dia das sete que voltaram.', sobre: 'Filha de Ferrina e ✦ uma das sete crianças que voltaram da mina. Deu uma cesta de frutas ao grupo que as resgatou e prometeu que dali em diante nenhuma criança precisaria trabalhar para comer. ✦ O grupo voltou depois para devolver a cesta, que é a que está pendurada atrás do balcão, e o apelido virou o nome da casa.', gancho: 'Ela nunca conseguiu lembrar o nome antigo da própria taverna, e isso a incomoda mais do que ela admite. ✦ Sabe por onde se sobe a montanha, e essa informação tem preço.' }] },
         { nome: 'Marfim', tipo: 'Cidade secundária', regiao: 'Costa norte, um dia de navegação', populacao: '~4.000', fundacao: '✦ Segunda enseada aproveitável do reino, ocupada quando o porto da capital passou a viver lotado.', economia: '✦ Pesca de larga escala, estaleiro de reparo e o desvio de carga quando Surass congestiona.', cultura: '✦ Cidade que se considera injustiçada: faz metade do trabalho e recebe um quinto da atenção. Rivalidade esportiva e comercial permanente com a capital.', arquitetura: 'Casas caiadas de branco viradas para o mar, com um paredão de pedra que protege a enseada.', relacao: '✦ Alívio do porto principal, e a primeira parada de quem não quer entrar na fila da capital.', gente: '✦ **Capitã do porto Ilma Vasque**, que já foi contramestre de navio de imigrantes; **Mestre de rede Corvo Sim**, dono da maior frota de pesca do reino.', npcs: [{ nome: 'Corvo Sim', papel: 'Mestre de rede', aparencia: 'Quarenta e seis anos, magro e nodoso, pele escura de sol, cabelo preto preso num rabo curto, mãos cortadas de linha em todos os dedos e uma agulha de remendo de rede espetada na gola.', traco: 'Remenda rede enquanto negocia e não olha para cima nenhuma vez.', sobre: 'Dono da maior frota de pesca do reino, decide quantos barcos saem e, portanto, o preço do peixe em três reinos.', gancho: 'Dois dos barcos dele saem à noite e voltam com a rede seca.' }] },
         { nome: 'Pedra Franca', tipo: 'Vila', regiao: 'Interior, na estrada da fronteira de Eilimoor', populacao: '~450', fundacao: '✦ Fundada como posto de guarda depois de 1652 e transformada em vila pelos próprios guardas, que trouxeram família.', economia: '✦ Pedreira de calcário, hospedagem de estrada e a guarnição.', cultura: '✦ Vila de gente de farda e de gente de pedra, que se casaram entre si por três gerações. Todo mundo ali tem parente do outro lado da fronteira e ninguém comenta.', arquitetura: 'Casario compacto em torno de um pátio de armas que hoje serve de feira.', relacao: '✦ É a última coisa de Surass antes do Campo de Ninguém, e faz a guarda que o reino não admite fazer.', gente: '✦ **Sargento Bruna Aumont**, que tem o mesmo sobrenome do guarda-campo de Eilimoor e prefere não falar disso.', npcs: [{ nome: 'Cabo Tomé Val', papel: 'Cabo da guarnição', aparencia: 'Trinta e um anos, atarracado e de rosto redondo, cabelo preto rente, cota de couro tacheada mal ajustada, capa vermelha desbotada e um caderno de passagem que ele preenche com letra de criança.', traco: 'Anota placa, nome e carga de cada carroça e lê tudo de volta em voz alta.', sobre: 'Primo da mestra serradora de Val do Cedro, registra quem sobe e desce a estrada da pedreira sob ordem do Parlamento.', gancho: 'Ele registrou três carroças que a sargento mandou não registrar, e guardou a folha.' }] },
@@ -962,7 +962,7 @@ const REINOS = [
         { nome: 'Koryng de Cima', tipo: 'Aldeia', regiao: 'Serra acima de Koryng', populacao: '~120', fundacao: '✦ Assentamento de mineiros que abriram frente nova acima da vila principal.', economia: 'Extração em frente nova e lenha para escora.', cultura: 'Gente que não estava em Koryng na época da ocupação orc e é tratada com desconfiança por isso.', arquitetura: 'Casas de pedra e tábua na encosta acima da mina, com pilhas de escora de madeira empilhadas em toda esquina.', relacao: 'Divide com Koryng o veio da serra.', gente: '**Feitor Duarte Sil**, nomeado pelo Parlamento.', npcs: [{ nome: 'Duarte Sil', papel: 'Feitor de mina', aparencia: 'Trinta e oito anos, careca precoce, sobrancelha grossa, casaco de couro do Parlamento com o brasão desgastado de propósito, para não parecer autoridade.', traco: 'Conta os mineiros na entrada e na saída, um por um, em voz alta, e anota em pergaminho. ✦ Conta por hábito até quando só ouve alguém passar.', sobre: 'Administra as duas frentes de Koryng em nome do Parlamento.', gancho: 'As duas contagens bateram todos os dias em seis anos, exceto em três, e ele guardou essas três datas.' }] },
         { nome: 'Marfim Novo', tipo: 'Distrito', regiao: 'Extensão norte de Marfim', populacao: '~800', fundacao: '✦ Bairro erguido quando Marfim cresceu além do paredão.', economia: 'Estaleiro de reparo, salga de peixe e comércio de aparelho de pesca.', cultura: 'Bairro novo e barulhento que se acha o futuro do reino, e talvez esteja certo.', arquitetura: 'Rampas de reparo de pedra abertas para a enseada, galpões de salga de teto baixo e casas de tábua construídas depressa e todas iguais.', relacao: 'Absorve o crescimento que a capital não comporta.', gente: '**Capitã do porto Ilma Vasque**.', npcs: [{ nome: 'Ilma Vasque', papel: 'Capitã do porto', aparencia: 'Quarenta e cinco anos, alta, ombros largos, cabelo preto grisalho preso num rabo, tatuagem de rota costeira no antebraço esquerdo e um sotaque que ninguém identifica.', traco: 'Direta ao ponto da grosseria, e generosa quando ninguém está olhando.', sobre: 'Administra o segundo porto do reino e conhece metade dos capitães do eixo pelo nome.', gancho: 'Ela veio num navio de imigrantes em 1736, no mesmo comboio que trouxe a passageira que acordou gritando.' }] },
         { nome: 'Ilhota do Farol', tipo: 'Aldeia', regiao: 'Ilhota na boca da enseada de Marfim', populacao: '~40', fundacao: '✦ Ocupada pelas famílias que revezam o farol.', economia: 'Farol, refino de óleo de peixe e pesca de linha.', cultura: 'Quarenta pessoas em turnos de quinze dias, com a lista de espera mais longa do reino.', arquitetura: 'Um farol de pedra tronco-cônico e três construções encostadas na base, ligadas a ele por muro coberto para se atravessar na tempestade.', relacao: 'Guia a cabotagem entre a capital e o norte.', gente: '**Faroleira Nel Vasque**, sobrinha da capitã do porto.', npcs: [{ nome: 'Nel Vasque', papel: 'Faroleira', aparencia: 'Vinte e seis anos, pálida de quem dorme de dia, cabelo louro sujo preso com um pedaço de linha de pesca, olheiras fundas e um caderno sempre no bolso.', traco: 'Fala pouco com gente e muito sozinha, e admite isso sem constrangimento.', sobre: 'Mantém o farol aceso e está no terceiro turno seguido por vontade própria.', gancho: 'Registrou luz respondendo do mar aberto em três noites diferentes, e a rendeira de Rede Alta viu o mesmo.' }] },
-        { nome: 'Ponte Real', tipo: 'Aldeia', regiao: 'Rio a leste, na Estrada Real', populacao: '~230', fundacao: '✦ Aldeia em torno da ponte que a Estrada Real atravessa.', economia: 'Pedágio, ferraria de estrada e hospedagem de comboio.', cultura: 'Aldeia que viu passar exército em 1650 e comboio de queijo desde então.', arquitetura: 'Uma ponte de pedra de cinco arcos, casa de pedágio numa cabeceira e um arruado de ferraria e hospedagem ao longo da estrada.', relacao: 'É o ponto obrigatório entre a capital e a fronteira.', gente: '**Sargento Bruna Aumont**, de Pedra Franca.', npcs: [{ nome: 'Bruna Aumont', papel: 'Sargento e pontoneira', aparencia: 'Quarenta e dois anos, cabelo castanho preso, uniforme sempre impecável, uma cicatriz fina no queixo que ela diz ter sido queda de cavalo.', traco: 'Cumprimenta pelo posto e nunca pelo nome, inclusive parentes.', sobre: 'Comanda a guarnição de Pedra Franca e o pedágio da Ponte Real.', gancho: 'Tem o mesmo sobrenome do guarda-campo de Eilimoor e prefere não falar disso.' }] },
+        { nome: 'Ponte Real', tipo: 'Aldeia', regiao: 'Rio a oeste, na Estrada Real', populacao: '~230', fundacao: '✦ Aldeia em torno da ponte que a Estrada Real atravessa.', economia: 'Pedágio, ferraria de estrada e hospedagem de comboio.', cultura: 'Aldeia que viu passar exército em 1650 e comboio de queijo desde então.', arquitetura: 'Uma ponte de pedra de cinco arcos, casa de pedágio numa cabeceira e um arruado de ferraria e hospedagem ao longo da estrada.', relacao: 'É o ponto obrigatório entre a capital e a fronteira.', gente: '**Sargento Bruna Aumont**, de Pedra Franca.', npcs: [{ nome: 'Bruna Aumont', papel: 'Sargento e pontoneira', aparencia: 'Quarenta e dois anos, cabelo castanho preso, uniforme sempre impecável, uma cicatriz fina no queixo que ela diz ter sido queda de cavalo.', traco: 'Cumprimenta pelo posto e nunca pelo nome, inclusive parentes.', sobre: 'Comanda a guarnição de Pedra Franca e o pedágio da Ponte Real.', gancho: 'Tem o mesmo sobrenome do guarda-campo de Eilimoor e prefere não falar disso.' }] },
         { nome: 'Angra Funda', tipo: 'Aldeia', regiao: 'Costa sul, além de Angra Torta', populacao: '~90', fundacao: '✦ Última ocupação da costa sul, numa enseada que só dá para bote pequeno.', economia: 'Pesca de linha, marisco e salvamento de carga à deriva.', cultura: 'Noventa pessoas na parte mais isolada da costa do reino.', arquitetura: 'Casas de pedra em socalcos sobre uma angra estreita, com rampas de barco talhadas na rocha e paióis de carga recolhida do mar nos fundos.', relacao: 'É onde vem parar o que o mar leva da capital.', gente: '✦ **Mariscadeira Dona Peixe**, que responde pelas duas angras.', npcs: [{ nome: 'Dona Peixe', papel: 'Mariscadeira', aparencia: 'Sessenta e sete anos, curvada, mãos deformadas de artrite e de maré fria, lenço na cabeça e um remo curto que usa como bengala e como argumento.', traco: 'Arbitra disputa batendo o remo no chão uma vez, e não há segunda.', sobre: 'Divide as lajes de marisco entre as famílias e responde pelas duas angras.', gancho: 'Guarda uma caixa lacrada que o mar trouxe há dois anos e não abriu, porque ninguém veio reclamar.' }] }
     ],
     rotas: [
@@ -1261,7 +1261,7 @@ const REINOS = [
     resumo: 'O reino dos torneios, e da aposta em cima deles.',
     governo: '✦ Juízes de arena, escolhidos entre competidores aposentados e proibidos de apostar pelo resto da vida.',
     economia: 'O circuito de competições atrai gente de todo o continente; hospedagem, arena e aposta sustentam o reino.',
-    povo: 'Foi aqui que **Khrogan** ouviu falar do homem que vencia todos os torneios sem nunca ter demonstrado capacidade física antes, pista que ficou sem desfecho.',
+    povo: 'É o reino do homem que vencia todos os torneios sem nunca ter demonstrado capacidade física antes. **Khrogan** soube dele pelos fregueses da própria taverna, em Lasthope, e o segredo era que ele se dopava.',
     assentamentos: [
         { nome: 'Persoutéz', tipo: 'Cidade principal', regiao: 'Planície costeira, cidade construída em volta da arena', populacao: '~13.000', fundacao: 'Cresceu literalmente em anéis em torno do circuito de torneios.', economia: 'Arena, apostas, crédito e a alquimia que circula por baixo.', cultura: 'Paga-se, luta-se, registra-se. É a instituição mais igualitária do continente, e ninguém ali chama isso de virtude.', arquitetura: 'Anéis concêntricos: arena no meio, apostas em volta, moradia depois, e quanto mais longe do centro, mais barato.', relacao: 'É a sede, e a Arena Maior é o motivo de tudo.', gente: '**Corvo Danz**, mestre de arena; **Ilma Ost**, banqueira das apostas; **Vex Aluar**, boticária do Fôlego.', npcs: [{ nome: 'Corvo Danz', papel: 'Mestre de arena', aparencia: 'Quarenta e nove anos, alto e magro, roupa preta de corte teatral, cabelo escuro puxado para trás com óleo, uma cicatriz limpa cruzando o queixo e luvas que ele não tira nem para comer.', traco: 'Apresenta o combatente com nome, apelido e defeito, sempre nessa ordem.', sobre: 'Comanda a arena que sustenta a economia do reino e decide quem luta, contra quem e em que noite, o que move mais dinheiro que a luta em si.', gancho: 'Ele marcou uma luta para daqui a três meses e ainda não anunciou os dois nomes.' }, { nome: 'Ilma Ost', papel: 'Banqueira das apostas', aparencia: 'Quarenta e quatro anos, baixa e larga, cabelo ruivo escuro preso com dois grampos de latão, vestido escuro de bolsos internos, um ábaco de contas de osso na mesa e o hábito de contar moeda com a mão esquerda enquanto escreve com a direita.', traco: 'Repete a aposta em voz alta antes de aceitar, palavra por palavra.', sobre: 'Fecha e paga as apostas da arena, e por isso é ela, não o mestre de arena, quem sabe primeiro quando uma luta está combinada.', gancho: 'Ela vem recusando apostas altas em um combatente específico, e não diz qual é o problema.' }] },
         { nome: 'Recinto', tipo: 'Vila', regiao: 'Interior, meio dia a oeste', populacao: '~700', fundacao: '✦ Nasceu como criadouro e centro de treino para os torneios, longe da cidade para que ninguém visse o método.', economia: '✦ Treinamento de lutadores, criação de cavalo de arena e a fabricação de equipamento de prática.', cultura: '✦ Vila inteira em função do corpo: come-se cedo, dorme-se cedo e mede-se tudo. Beber ali é mal visto de um jeito quase religioso.', arquitetura: 'Alojamentos compridos em volta de pátios de areia, sem nenhuma construção que sirva de plateia.', relacao: '✦ Fornece à arena metade dos lutadores registrados, e é onde os patronos escondem os favoritos antes da temporada.', gente: '✦ **Treinadora Sela Renk**, irmã do mestre do Pátio dos Treinos Abertos, com quem não se fala há doze anos; **Cavalariço Ubal**, que cria cavalo para as provas montadas.', npcs: [{ nome: 'Sela Renk', papel: 'Treinadora de lutadores', aparencia: 'Quarenta e sete anos, musculosa e de nariz visivelmente quebrado mais de uma vez, cabelo castanho curto, faixas nas mãos que ela enrola todo dia mesmo sem treinar e um bastão de correção que ela usa nas costelas dos alunos.', traco: 'Não diz o nome do irmão em voz alta há doze anos.', sobre: 'Treina os lutadores que sobem à arena e cria os cavalos usados nas provas montadas, junto com o cavalariço.', gancho: 'O irmão dela, do Pátio dos Treinos Abertos, mandou um aluno se inscrever com o sobrenome dela.' }, { nome: 'Cavalariço Ubal', papel: 'Criador de cavalo de arena', aparencia: 'Cinquenta e nove anos, magro e de pernas arqueadas, pele escura, cabelo grisalho preso num rabo curto, colete de couro sem camisa por baixo e um cabresto que ele carrega no ombro como cachecol.', traco: 'Fala com o cavalo antes de falar com o dono, sem exceção.', sobre: 'Cria os cavalos das provas montadas de Persoutéz e decide qual animal aguenta qual prova.', gancho: 'Ele se recusou a entregar um cavalo para uma prova marcada, e a prova continua marcada.' }] },
@@ -2025,8 +2025,6 @@ const REINOS = [
 }
 ];
 
-/* ---------- render ---------- */
-
 // Ligações entre reinos: rotas que atravessam fronteira.
 const LIGACOES = [
     { nome: 'Descida do Bruto', tipo: 'Estrada de carga', duracao: '3 dias', carga: 'Minério bruto desce; ferramenta pronta sobe.', desc: 'A artéria do eixo do minério. Trenó no inverno, carroça no verão, e é ela que mantém as Sete Bocas acesas.', perigo: 'Avalanche em dois trechos marcados com estaca vermelha.', pontas: [{ reino: 'Rysengard', local: 'Rysengard' }, { reino: 'Ambare', local: 'Minério Parado' }] },
@@ -2049,327 +2047,10 @@ const LIGACOES = [
     { nome: 'Sexta Estrada', tipo: 'Estrada principal', duracao: '7 dias até a borda do deserto', carga: 'Pouco comércio e muita gente sem dinheiro.', desc: 'A menos movimentada das seis estradas que partem do Cruzamento, e por isso a mais barata de percorrer. Termina no calor.', perigo: 'Baixo perto da capital, e cresce conforme o verde acaba.', pontas: [{ reino: 'Lasthope', local: 'Fim de Estrada' }, { reino: 'Waddis', local: 'Waddis' }] },
     { nome: 'Estrada do Norte', tipo: 'Estrada militar', duracao: '7 dias, com três postos', carga: 'Remessa dos reinos do eixo: comida, arma e turnos de três meses.', desc: 'A estrada que a fortaleza existe para guardar. É ao longo dela que as caravanas sumiam, duas gerações atrás, e é por ela que Argus come.', perigo: 'Baixo hoje, e ninguém sabe dizer se é porque a fortaleza funciona ou porque o que fazia caravana sumir parou por conta própria.', pontas: [{ reino: 'Argus', local: 'Posto Um' }, { reino: 'Chammonix', local: 'Chammonix' }] },
     { nome: 'Trenó do Registro', tipo: 'Linha regular', duracao: '2 dias', carga: 'Suprimento na ida, registro de céu na volta.', desc: 'Sai de Aurora a cada quinze dias rumo ao posto mais setentrional habitado. É a fonte dos dados mais valiosos que o Colégio de Lasthope recebe.', perigo: 'Alto no inverno profundo: já houve trenó com trinta dias de atraso, e o registro chegou intacto.', pontas: [{ reino: 'Aurora', local: 'Aurora' }, { reino: 'Chammonix', local: 'Alto Refúgio' }] },
-    { nome: 'Estrada dos Cristais', tipo: 'Estrada de montanha', duracao: '4 dias', carga: 'Lasca e fragmento de cristal; sobe ferramenta e barra.', desc: 'Liga a Mesa dos Cristais aos compradores do norte. Nada sai da montanha sem o veto anão de Doherimm, e foi por esta estrada que um fragmento de Vermelho chegou ao peito de Edward Talbot.', perigo: 'Moderado, e o risco real é comercial: cristal mal declarado é confiscado na Mesa.', pontas: [{ reino: 'Montehara', local: 'Doherimm' }, { reino: 'Ambare', local: 'Ambare' }] },
+    { nome: 'Estrada dos Cristais', tipo: 'Estrada de montanha', duracao: '4 dias', carga: 'Lasca e fragmento de cristal; sobe ferramenta e barra.', desc: 'Liga a Mesa dos Cristais aos compradores do norte. Nada sai da montanha sem passar pelo veto anão de Doherimm.', perigo: 'Moderado, e o risco real é comercial: cristal mal declarado é confiscado na Mesa.', pontas: [{ reino: 'Montehara', local: 'Doherimm' }, { reino: 'Ambare', local: 'Ambare' }] },
     { nome: 'Rio de Dentro', tipo: 'Via fluvial', duracao: '5 dias até as corredeiras', carga: 'Madeira, resina e gente que não quer usar estrada.', desc: 'A única porta de Kahayopan para o interior do continente, navegável por canoa escavada até onde a corredeira obriga a carregar o barco por terra.', perigo: 'Moderado: corredeira no quarto dia e mata fechada onde a canoa passa raspando.', pontas: [{ reino: 'Kahayopan', local: 'Boca de Rio' }, { reino: 'Montehara', local: 'Kailash' }] },
     { nome: 'Estrada dos Frascos', tipo: 'Estrada secundária', duracao: '4 dias', carga: 'Preparados de alquimia que ninguém declara.', desc: 'Mal conservada e pouco vigiada, e ninguém tem pressa em melhorá-la. Termina numa aldeia de horta e dois galpões grandes demais.', perigo: 'Baixo, e não por acaso: quem usa essa estrada tem interesse em que nada aconteça nela.', pontas: [{ reino: 'Persoutéz', local: 'Fim de Rota' }, { reino: 'Växtz', local: 'Ervanário' }] },
     { nome: 'Caminho do Brejo Longo', tipo: 'Trilha e estrada', duracao: '6 dias', carga: 'Erva medicinal, tintura e encomenda de boticário.', desc: 'Sai do brejo de Ervanário nas costas de alguém, porque não passa carroça, e chega aos boticários dos portos. É a razão de erva de Växtz custar o que custa.', perigo: 'Moderado: sair do passadiço no brejo é perder a bota, e às vezes mais que a bota.', pontas: [{ reino: 'Växtz', local: 'Ervanário' }, { reino: 'Kahayopan', local: 'Ilha da Quarentena' }] },
     { nome: 'Estrada da Madeira Feérica', tipo: 'Estrada de carga', duracao: '1 dia', carga: 'Madeira cuja origem ninguém declarava antes de 1652.', desc: 'Liga o vale de corte às docas da capital, com um posto do Parlamento no meio criado depois da guerra. Toda carga é registrada por talhão, e o Talhão Sete continua interditado sem que nenhum documento explique por quê.', perigo: 'Baixo. O posto atrasa mais do que qualquer bandido atrasaria.', pontas: [{ reino: 'Surass', local: 'Val do Cedro' }, { reino: 'Agnath', local: 'Alqueive' }] },
     { nome: 'As Seis Estradas', tipo: 'Rede de estradas', duracao: 'de 4 a 12 dias, conforme o eixo', carga: 'Tudo, e é esse o ponto.', desc: 'Seis estradas partindo do Cruzamento das Seis Estradas, uma por eixo, com estábulos idênticos em cada saída para que ninguém tenha vantagem por chegar de um lado. As distâncias de Aedros se contam a partir da pedra do metro zero.', perigo: 'Baixo nas seis primeiras léguas, que são patrulhadas. Depois disso, o perigo é o do reino de destino.', pontas: [{ reino: 'Lasthope', local: 'Lasthope' }, { reino: 'Gawic', local: 'Gawic' }, { reino: 'Zigwa', local: 'Zigwa' }, { reino: 'Thalassa', local: 'Thalassa' }, { reino: 'Montehara', local: 'Erebor' }, { reino: 'Ambare', local: 'Ambare' }] }
 ];
-
-function fmt(txt) {
-    return txt.replace(/&/g, '&amp;').replace(/</g, '&lt;')
-              .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-              .replace(/\*([^*]+)\*/g, '<em>$1</em>');
-}
-
-const LINHAS_LUGAR = [
-    ['onde', 'Onde fica'],
-    ['distancia', 'Distância'],
-    ['dono', 'Quem responde'],
-    ['oferta', 'Oferta'],
-    ['precos', 'Preços'],
-    ['reputacao', 'Reputação'],
-    ['rumor', 'Dizem que'],
-    ['gancho', 'Gancho'],
-    ['segredo', 'Segredo']
-];
-
-const FICHA_ASS = [
-    ['regiao', 'Região'],
-    ['populacao', 'População'],
-    ['fundacao', 'Origem'],
-    ['economia', 'Economia'],
-    ['cultura', 'Cultura'],
-    ['arquitetura', 'Arquitetura'],
-    ['relacao', 'Relação com o reino'],
-    ['mesa', 'Nas sessões'],
-    ['gente', 'Gente daqui']
-];
-
-const estado = { reino: 0, aba: null, busca: '' };
-
-const assentamentosDe = r => r.assentamentos || [];
-const sede = r => assentamentosDe(r)[0] || { nome: r.nome };
-const lugaresDe = (r, nome) => r.lugares.filter(l => (l.em || sede(r).nome) === nome);
-const rotasDe = (r, nome) => (r.rotas || []).filter(t => t.liga.includes(nome));
-const paradasDe = (r, rota) => assentamentosDe(r).filter(a => rota.liga.includes(a.nome));
-
-const slug = txt => 'x-' + txt.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
-                              .replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-
-function textoBusca(r, l) {
-    return [r.nome, r.eixo, l.nome, l.tipo, l.em, l.dono, l.desc, l.oferta, l.onde]
-        .filter(Boolean).join(' ').toLowerCase();
-}
-const casa = (r, l) => !estado.busca || textoBusca(r, l).includes(estado.busca);
-const casaNpc = n => !estado.busca ||
-    [n.nome, n.papel, n.aparencia, n.traco, n.sobre].filter(Boolean).join(' ').toLowerCase().includes(estado.busca);
-const achadosDe = r => r.lugares.filter(l => casa(r, l)).length;
-const npcsDe = (r, nome) => ((assentamentosDe(r).find(a => a.nome === nome) || {}).npcs) || [];
-const achadosNpc = (r, nome) => npcsDe(r, nome).filter(casaNpc).length;
-
-function lugarHtml(l) {
-    const selo = l.nivel ? `<span class="lugar-nivel nivel-${l.nivel.toLowerCase()}">${l.nivel}</span>` : '';
-    const linhas = LINHAS_LUGAR.filter(([c]) => l[c]).map(([c, rotulo]) =>
-        `<div class="lugar-linha"><span class="lugar-rotulo">${rotulo}</span><span>${fmt(l[c])}</span></div>`).join('');
-    return `<article class="lugar-card${l.nivel ? ' tem-' + l.nivel.toLowerCase() : ''}">
-        <header class="lugar-cab">
-            <h4>${l.nome}</h4>
-            <span class="lugar-tipo">${l.tipo}</span>
-            ${selo}
-        </header>
-        <p class="lugar-desc">${fmt(l.desc)}</p>
-        ${linhas ? `<div class="lugar-fichas">${linhas}</div>` : ''}
-    </article>`;
-}
-
-function rotaHtml(r, rota) {
-    const paradas = paradasDe(r, rota);
-    const trilho = paradas.length
-        ? `<div class="rota-trilho">${paradas.map(a =>
-            `<button class="rota-parada" data-aba="${a.nome}" type="button">${a.nome}</button>`).join('<span class="rota-traco"></span>')}</div>`
-        : '';
-    return `<article class="rota-card">
-        <header class="rota-cab"><h4>${rota.nome}</h4><span class="lugar-tipo">${rota.tipo}</span></header>
-        ${trilho}
-        <p class="rota-liga"><span class="lugar-rotulo">Liga</span>${fmt(rota.liga)}</p>
-        <p class="lugar-desc">${fmt(rota.desc)}</p>
-        ${rota.perigo ? `<div class="lugar-linha"><span class="lugar-rotulo">Perigo</span><span>${fmt(rota.perigo)}</span></div>` : ''}
-    </article>`;
-}
-
-const totalNpcs = r => assentamentosDe(r).reduce((x, a) => x + ((a.npcs || []).length), 0);
-const ligacoesDe = r => LIGACOES.filter(l => l.pontas.some(p => p.reino === r.nome));
-
-function ligacaoHtml(r, l) {
-    const trilho = l.pontas.map(p => {
-        const aqui = p.reino === r.nome;
-        return `<button class="rota-parada ponta${aqui ? ' ponta-aqui' : ''}"
-                        data-ir-reino="${p.reino}" data-ir-local="${p.local}" type="button">
-            <span class="ponta-reino">${p.reino}</span>
-            <span class="ponta-local">${p.local}</span>
-        </button>`;
-    }).join('<span class="rota-traco"></span>');
-    const linha = (rot, val) => val ? `<div class="lugar-linha"><span class="lugar-rotulo">${rot}</span><span>${fmt(val)}</span></div>` : '';
-    return `<article class="rota-card rota-externa">
-        <header class="rota-cab"><h4>${l.nome}</h4><span class="lugar-tipo">${l.tipo}</span></header>
-        <div class="rota-trilho">${trilho}</div>
-        <p class="lugar-desc">${fmt(l.desc)}</p>
-        <div class="lugar-fichas">
-            ${linha('Viagem', l.duracao)}
-            ${linha('O que circula', l.carga)}
-            ${linha('Perigo', l.perigo)}
-        </div>
-    </article>`;
-}
-
-function npcHtml(n) {
-    return `<article class="npc-card">
-        <header class="npc-cab">
-            <h4>${n.nome}</h4>
-            <span class="npc-papel">${n.papel}</span>
-        </header>
-        ${n.aparencia ? `<p class="npc-aparencia">${fmt(n.aparencia)}</p>` : ''}
-        ${n.traco ? `<p class="npc-traco">${fmt(n.traco)}</p>` : ''}
-        ${n.sobre ? `<p class="lugar-desc">${fmt(n.sobre)}</p>` : ''}
-        ${n.gancho ? `<div class="lugar-linha"><span class="lugar-rotulo">Gancho</span><span>${fmt(n.gancho)}</span></div>` : ''}
-    </article>`;
-}
-
-
-function secaoAssentamento(r, a) {
-    const lugares = lugaresDe(r, a.nome).filter(l => casa(r, l));
-    const nucleo = lugares.filter(l => (l.zona || 'Núcleo') === 'Núcleo');
-    const arredores = lugares.filter(l => l.zona === 'Arredores');
-    const ficha = FICHA_ASS.filter(([c]) => a[c]).map(([c, rotulo]) =>
-        `<div><dt>${rotulo}</dt><dd>${fmt(a[c])}</dd></div>`).join('');
-    const rotas = rotasDe(r, a.nome);
-    const grupo = (titulo, lista) => lista.length ? `
-        <h3 class="zona-titulo">${titulo}<span class="detalhe-secao-contagem">${lista.length}</span></h3>
-        <div class="lugares-grid">${lista.map(lugarHtml).join('')}</div>` : '';
-    const npcs = (a.npcs || []).filter(casaNpc);
-    const blocoNpcs = npcs.length ? `
-        <h3 class="zona-titulo">Gente<span class="detalhe-secao-contagem">${npcs.length}</span></h3>
-        <div class="lugares-grid">${npcs.map(npcHtml).join('')}</div>` : '';
-
-    if (estado.busca && !lugares.length && !npcs.length) return '';
-
-    return `<section class="ass-secao" id="${slug(a.nome)}">
-        <header class="ass-cab">
-            <span class="ass-tipo">${a.tipo}</span>
-            <h2>${a.nome}</h2>
-            ${a.regiao ? `<p class="ass-regiao-linha">${fmt(a.regiao)}</p>` : ''}
-        </header>
-        <dl class="detalhe-identidade">${ficha}</dl>
-        ${blocoNpcs}
-        ${grupo('No núcleo', nucleo)}
-        ${grupo('Arredores', arredores)}
-        ${rotas.length ? `<h3 class="zona-titulo">Como se chega<span class="detalhe-secao-contagem">${rotas.length}</span></h3>
-            <div class="rotas-lista">${rotas.map(t => rotaHtml(r, t)).join('')}</div>` : ''}
-    </section>`;
-}
-
-function paginaReino(r) {
-    const assentamentos = assentamentosDe(r);
-    const temRotas = (r.rotas || []).length > 0;
-
-    // aba padrão: a sede, ou a primeira com resultado quando há busca
-    const disponiveis = assentamentos.filter(a => !estado.busca
-        || lugaresDe(r, a.nome).some(l => casa(r, l)) || (a.npcs || []).some(casaNpc));
-    const ESPECIAIS = ['__rotas', '__fora', '__gente', '__ganchos'];
-    if (!estado.aba || !(assentamentos.some(a => a.nome === estado.aba) || ESPECIAIS.includes(estado.aba))) {
-        estado.aba = (disponiveis[0] || assentamentos[0] || {}).nome || '__rotas';
-    }
-    if (estado.busca && disponiveis.length && !disponiveis.some(a => a.nome === estado.aba)
-        && !ESPECIAIS.includes(estado.aba)) {
-        estado.aba = disponiveis[0].nome;
-    }
-
-    const chip = (valor, titulo, sub, extra = '') =>
-        `<button class="indice-chip${estado.aba === valor ? ' ativo' : ''}${extra}" data-aba="${valor}" type="button">
-            ${titulo}<span>${sub}</span>
-        </button>`;
-
-    const indice = assentamentos.map(a => {
-        const n = lugaresDe(r, a.nome).filter(l => casa(r, l)).length + achadosNpc(r, a.nome);
-        const apagado = estado.busca && !n ? ' sem-resultado' : '';
-        return chip(a.nome, a.nome, estado.busca ? `${n} achados` : a.tipo, apagado);
-    }).join('') +
-    (temRotas ? chip('__rotas', 'Estradas', `${r.rotas.length} internas`, ' indice-rotas') : '') +
-    (ligacoesDe(r).length ? chip('__fora', 'Saídas', `${ligacoesDe(r).length} para fora`, ' indice-rotas indice-fora') : '') +
-    (totalNpcs(r) ? chip('__gente', 'Gente', `${totalNpcs(r)} pessoas`, ' indice-rotas indice-gente') : '') +
-    chip('__ganchos', 'Ganchos', `${r.ganchos.length} em aberto`, ' indice-rotas');
-
-    let conteudo;
-    if (estado.aba === '__rotas') {
-        conteudo = `<section class="ass-secao">
-            <header class="ass-cab"><span class="ass-tipo">Território</span><h2>Estradas e rotas</h2></header>
-            <div class="rotas-lista">${r.rotas.map(t => rotaHtml(r, t)).join('')}</div>
-        </section>`;
-    } else if (estado.aba === '__fora') {
-        const ligs = ligacoesDe(r);
-        conteudo = `<section class="ass-secao">
-            <header class="ass-cab">
-                <span class="ass-tipo">Fronteiras</span>
-                <h2>Saídas de ${r.nome}</h2>
-                <p class="ass-regiao-linha">Rotas que atravessam a fronteira. Clique na ponta do outro reino para ir até lá.</p>
-            </header>
-            <div class="rotas-lista">${ligs.map(l => ligacaoHtml(r, l)).join('')}</div>
-        </section>`;
-    } else if (estado.aba === '__gente') {
-        const blocos = assentamentos.map(a => (a.npcs || []).filter(casaNpc))
-            .map((npcs, i) => npcs.length ? `
-            <h3 class="zona-titulo">${assentamentos[i].nome}<span class="detalhe-secao-contagem">${npcs.length}</span></h3>
-            <div class="lugares-grid">${npcs.map(npcHtml).join('')}</div>` : '').join('');
-        conteudo = `<section class="ass-secao">
-            <header class="ass-cab"><span class="ass-tipo">Quem vive aqui</span><h2>Gente de ${r.nome}</h2></header>
-            ${blocos}
-        </section>`;
-    } else if (estado.aba === '__ganchos') {
-        conteudo = `<section class="ass-secao">
-            <header class="ass-cab"><span class="ass-tipo">Em aberto</span><h2>Ganchos</h2></header>
-            <ul class="reino-ganchos">${r.ganchos.map(g => `<li>${fmt(g)}</li>`).join('')}</ul>
-        </section>`;
-    } else {
-        const a = assentamentos.find(x => x.nome === estado.aba);
-        conteudo = a ? secaoAssentamento(r, a) ||
-            `<div class="detalhe-vazio">Nada em <strong>${a.nome}</strong> corresponde à busca.</div>`
-            : `<section class="ass-secao"><div class="lugares-grid">${r.lugares.filter(l => casa(r, l)).map(lugarHtml).join('')}</div></section>`;
-    }
-
-    return `
-        <header class="reino-cab">
-            <div class="detalhe-eixo">${r.eixo}</div>
-            <h1>${r.nome}</h1>
-            <p class="detalhe-resumo">${fmt(r.resumo)}</p>
-            <dl class="detalhe-identidade">
-                <div><dt>Divindades</dt><dd>${fmt(r.deuses)}</dd></div>
-                <div><dt>Governo</dt><dd>${fmt(r.governo)}</dd></div>
-                <div><dt>Economia</dt><dd>${fmt(r.economia)}</dd></div>
-                <div><dt>Gente e costume</dt><dd>${fmt(r.povo)}</dd></div>
-            </dl>
-            <nav class="indice-territorio">${indice}</nav>
-        </header>
-        ${conteudo}`;
-}
-
-function render() {
-    const r = REINOS[estado.reino];
-    const pagina = document.getElementById('locais-detalhe');
-    pagina.innerHTML = paginaReino(r);
-
-    const total = REINOS.reduce((x, k) => x + k.lugares.length, 0);
-    const assent = REINOS.reduce((x, k) => x + assentamentosDe(k).length, 0);
-    const gente = REINOS.reduce((x, k) => x + totalNpcs(k), 0);
-    const achados = REINOS.reduce((x, k) => x + achadosDe(k), 0);
-    const achadosGente = REINOS.reduce((x, k) =>
-        x + assentamentosDe(k).reduce((y, a) => y + (a.npcs || []).filter(casaNpc).length, 0), 0);
-    document.getElementById('locais-contagem').textContent = estado.busca
-        ? `${achados} de ${total} lugares · ${achadosGente} de ${gente} pessoas`
-        : `${total} lugares · ${assent} localidades · ${gente} pessoas · ${REINOS.length} reinos`;
-    location.hash = encodeURIComponent(r.nome);
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-    const alfabetica = REINOS.map((r, i) => ({ nome: r.nome, i }))
-        .sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
-
-    const seletor = document.getElementById('seletor-reino');
-    seletor.innerHTML = alfabetica.map(o => `<option value="${o.i}">${o.nome}</option>`).join('');
-
-    const alvo = decodeURIComponent(location.hash.slice(1).split('/')[0]);
-    const inicial = REINOS.findIndex(k => k.nome === alvo);
-    if (inicial >= 0) estado.reino = inicial;
-    seletor.value = String(estado.reino);
-
-    seletor.addEventListener('change', () => {
-        estado.reino = +seletor.value;
-        estado.aba = null;
-        render();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-
-    document.getElementById('locais-detalhe').addEventListener('click', e => {
-        const externo = e.target.closest('[data-ir-reino]');
-        if (externo) {
-            const i = REINOS.findIndex(k => k.nome === externo.dataset.irReino);
-            if (i >= 0) {
-                estado.reino = i;
-                estado.aba = externo.dataset.irLocal;
-                document.getElementById('seletor-reino').value = String(i);
-                render();
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            }
-            return;
-        }
-        const alvo = e.target.closest('[data-aba]');
-        if (!alvo) return;
-        estado.aba = alvo.dataset.aba;
-        render();
-        document.querySelector('.ass-secao, .detalhe-vazio')
-            ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-
-    const busca = document.getElementById('busca-lugar');
-    busca.addEventListener('input', () => {
-        estado.busca = busca.value.trim().toLowerCase();
-        if (estado.busca && !achadosDe(REINOS[estado.reino])) {
-            const achou = REINOS.findIndex(k => achadosDe(k) > 0);
-            if (achou >= 0) { estado.reino = achou; estado.aba = null; seletor.value = String(achou); }
-        }
-        render();
-    });
-    busca.addEventListener('keydown', e => {
-        if (e.key === 'Escape') { busca.value = ''; estado.busca = ''; render(); }
-    });
-
-    render();
-
-    const hamburger = document.getElementById('navbar-hamburger');
-    const links = document.getElementById('navbar-links');
-    hamburger.onclick = () => links.classList.toggle('open');
-    document.querySelectorAll('.navbar-link').forEach(link => {
-        link.addEventListener('click', () => links.classList.remove('open'));
-    });
-});

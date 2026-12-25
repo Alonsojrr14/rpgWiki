@@ -2,57 +2,28 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Panteão dos Deuses</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Panteão | Aedros</title>
+    <meta name="description" content="Os treze deuses de Aedros, seus domínios e seus livros.">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="preload" href="assets/fontes/almendra.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <script src="js/nucleo.js"></script>
+    <script src="dados/simbolos.js"></script>
 </head>
-<body>
-    <nav class="navbar">
-        <div class="navbar-content">
-            <span class="navbar-title">Portal do RPG</span>
-            <button class="navbar-hamburger" id="navbar-hamburger" aria-label="Abrir menu">☰</button>
-            <div class="navbar-links" id="navbar-links">
-                <a class="navbar-link" href="index.html">Início</a>
-                <a class="navbar-link" href="deuses.html">⚡ Panteão</a>
-                <a class="navbar-link" href="locais.html">📍 Locais</a>
-                <a class="navbar-link" href="acervo.html">📚 Acervo</a>
-                <a class="navbar-link" href="livros.html">📖 Livros</a>
-                <a class="navbar-link" href="livros.html?doc=LORE.md">📜 Lore</a>
-            </div>
-        </div>
-    </nav>
-    <div class="deuses-page-container">
-        <h1>Panteão dos Deuses</h1>
-        <div class="deuses-grid">
-            <div class="deus-card"><strong>Lecas</strong><br><span class="deus-domain">Justiça, Ordem, Equilíbrio</span></div>
-            <div class="deus-card"><strong>Desty</strong><br><span class="deus-domain">Destino, tempo e profecias<br><em>Dalila, antes da ascensão</em></span></div>
-            <div class="deus-card"><strong>Tyriër</strong><br><span class="deus-domain">Terra, natureza, animais, florestas, montanhas</span></div>
-            <div class="deus-card"><strong>Laxus</strong><br><span class="deus-domain">Céus, raios, tempestades, ar</span></div>
-            <div class="deus-card"><strong>Kyrion</strong><br><span class="deus-domain">Mares, oceanos, águas</span></div>
-            <div class="deus-card"><strong>Solaris</strong><br><span class="deus-domain">Sol, luz, dia, conquista</span></div>
-            <div class="deus-card"><strong>Serenity</strong><br><span class="deus-domain">Lua, noite, escuridão, segredos</span></div>
-            <div class="deus-card"><strong>Rowan</strong><br><span class="deus-domain">Guerra, destruição</span></div>
-            <div class="deus-card"><strong>Bessemer</strong><br><span class="deus-domain">Forja, armas</span></div>
-            <div class="deus-card"><strong>Wisz</strong><br><span class="deus-domain">Sabedoria, estratégia, Tática</span></div>
-            <div class="deus-card"><strong>Pahrs</strong><br><span class="deus-domain">Festa, vinho, amor</span></div>
-            <div class="deus-card"><strong>Örm</strong><br><span class="deus-domain">Submundo, fogo, mortos<br><em>Mia, antes da ascensão</em></span></div>
-            <div class="deus-card"><strong>Elrond</strong><br><span class="deus-domain">Mensageiro, verdade, contratos (novo deus pós-Multiverso)</span></div>
-        </div>
-    </div>
-    <footer class="home-footer">&copy; 2024 ZeroByte • Portal desenvolvido para organização e consulta rápida do RPG</footer>
-    <script>
-    // Script para menu hamburguer responsivo
-    const hamburger = document.getElementById('navbar-hamburger');
-    const links = document.getElementById('navbar-links');
-    hamburger.onclick = () => {
-        links.classList.toggle('open');
-    };
-    document.querySelectorAll('.navbar-link').forEach(link => {
-        link.addEventListener('click', () => {
-            links.classList.remove('open');
-        });
-    });
-    </script>
+<body data-pagina="deuses">
+    <main>
+        <header class="abertura"><h1>Panteão</h1><p>Treze divindades criaram o continente e ainda respondem por ele. Quem ascende troca de nome: Mia virou Örm, Dalila virou Desty.</p></header>
+        <div id="catalogo"></div>
+    </main>
+    <script src="js/markdown.js"></script>
+    <script src="js/procura.js"></script>
+    <script src="dados/documentos.js"></script>
+    <script src="gerado/indice.js"></script>
+    <script src="js/casca.js"></script>
+    <script src="js/catalogo.js"></script>
+    <script src="dados/deuses.js"></script>
+    <script src="js/pagina-deuses.js"></script>
 </body>
 </html>

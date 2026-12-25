@@ -1,0 +1,53 @@
+(function (raiz) {
+    const A = raiz.Aedros;
+
+    A.territorio = reinos => {
+        const saida = [];
+        for (const r of reinos) {
+            const rs = A.slug(r.nome);
+            saida.push({ chave: `reino/${rs}`, tipo: 'reino', reg: r, reino: r });
+            const assentamentos = r.assentamentos || [];
+            const sede = (assentamentos[0] || r).nome;
+            for (const a of assentamentos) {
+                const as = A.slug(a.nome);
+                const usados = new Map();
+                const unico = nome => {
+                    const s = A.slug(nome);
+                    const n = usados.get(s) || 0;
+                    usados.set(s, n + 1);
+                    return n ? `${s}-${n + 1}` : s;
+                };
+                saida.push({ chave: `local/${rs}/${as}`, tipo: 'local', reg: a, reino: r });
+                for (const l of r.lugares || []) {
+                    if ((l.em || sede) === a.nome) saida.push({ chave: `lugar/${rs}/${as}/${unico(l.nome)}`, tipo: 'lugar', reg: l, reino: r, local: a });
+                }
+                for (const n of a.npcs || []) saida.push({ chave: `gente/${rs}/${as}/${unico(n.nome)}`, tipo: 'gente', reg: n, reino: r, local: a });
+            }
+        }
+        return saida;
+    };
+
+    A.subterraneo = (md, reinos, caminhos) => {
+        const corrido = txt => txt.replace(/\s+/g, ' ').trim();
+        const cidades = md.split(/^(?=### )/m).map(bloco => {
+            const [, nome, reino] = bloco.match(/^### (.+?) · \*sob (.+?)\*/) || [];
+            if (!nome) return null;
+            const texto = bloco.split(/^---$/m)[0];
+            const partes = Object.fromEntries([...texto.matchAll(/^\*\*(População|Origem|Economia|Costume|O lugar|Entrada|Vilas?)\.\*\* ([\s\S]*?)\n\n/gm)].map(m => [m[1], corrido(m[2])]));
+            const dono = reinos.find(r => r.nome === reino);
+            const vilas = [...(partes.Vilas || partes.Vila || '').matchAll(/\*\*(.+?)\*\*, sob (.+?): (.+?)\.(?= \*\*|$)/g)].map(m => ({
+                chave: `baixo/${A.slug(m[1])}`, nome: m[1], sob: m[2], local: A.slug(m[2]), texto: `${m[3][0].toUpperCase()}${m[3].slice(1)}.`,
+                existe: Boolean(dono && dono.assentamentos.some(a => a.nome === m[2]))
+            }));
+            const [, gente, papel, resto] = texto.match(/^- \*\*(.+?)\*\* \*\((.+?)\)\*\n([\s\S]*)/m);
+            const traco = rotulo => corrido((resto.match(new RegExp(`\\*${rotulo}:\\* ([\\s\\S]*?)(?=\\n  \\*|\\n*$)`)) || [])[1] || '');
+            return {
+                chave: `baixo/${A.slug(nome)}`, nome, sob: reino, reino: A.slug(reino), secao: A.ancora(`${nome} · sob ${reino}`),
+                populacao: partes.População, origem: partes.Origem, economia: partes.Economia, costume: partes.Costume, lugar: partes['O lugar'], entrada: partes.Entrada, vilas,
+                gente: { nome: gente, papel, aparencia: traco('Aparência'), traco: traco('Jeito'), sobre: traco('O que faz'), gancho: traco('Gancho') }
+            };
+        }).filter(Boolean);
+        const relatos = new Map([...md.matchAll(/^- \*\*(.+?)\*\*: ([\s\S]*?)(?=\n- |\n\n)/gm)].map(m => [m[1], corrido(m[2])]));
+        return { cidades, caminhos: caminhos.map(c => ({ ...c, texto: relatos.get(c.nome) || '' })) };
+    };
+})(typeof window !== 'undefined' ? window : globalThis);

@@ -2,39 +2,25 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Livros | RPG</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Livros | Aedros</title>
+    <meta name="description" content="Os livros de Aedros: a história do continente em ordem.">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="preload" href="assets/fontes/almendra.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/livros.css">
+    <script src="js/nucleo.js"></script>
+    <script src="dados/simbolos.js"></script>
 </head>
-<body>
-    <nav class="navbar">
-        <div class="navbar-content">
-            <span class="navbar-title">Portal do RPG</span>
-            <button class="navbar-hamburger" id="navbar-hamburger" aria-label="Abrir menu">☰</button>
-            <div class="navbar-links" id="navbar-links">
-                <a class="navbar-link" href="index.html">Início</a>
-                <a class="navbar-link" href="deuses.html">⚡ Panteão</a>
-                <a class="navbar-link" href="locais.html">📍 Locais</a>
-                <a class="navbar-link" href="acervo.html">📚 Acervo</a>
-                <a class="navbar-link" href="livros.html">📖 Livros</a>
-                <a class="navbar-link" href="livros.html?doc=LORE.md">📜 Lore</a>
-            </div>
-        </div>
-    </nav>
-
-    <div class="livros-page-container">
-        <button class="livros-menu-toggle" id="livros-menu-toggle">📚 Escolher livro</button>
-
-        <aside class="livros-sidebar" id="livros-sidebar">
-            <nav id="livros-nav"></nav>
-            <div id="livros-toc"></div>
-        </aside>
-
-        <main class="livros-content" id="livros-content"></main>
-    </div>
-
-    <footer class="home-footer">&copy; 2024 ZeroByte • Portal desenvolvido para organização e consulta rápida do RPG</footer>
-    <script src="livros.js"></script>
+<body data-pagina="livros">
+    <main></main>
+    <script src="js/markdown.js"></script>
+    <script src="js/procura.js"></script>
+    <script src="dados/documentos.js"></script>
+    <script src="gerado/indice.js"></script>
+    <script src="js/casca.js"></script>
+    <script src="js/catalogo.js"></script>
+    <script src="js/pagina-livros.js"></script>
 </body>
 </html>

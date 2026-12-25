@@ -2055,7 +2055,7 @@ Bebedouro.
   deles, irmão do gnoll **Shenzi**, que a party se envolveu com o reino. ✦ Os presos organizam o
   próprio turno de descanso, e os guardas fingem não ver, porque preso descansado cava mais.
   *Onde fica:* Nível mais fundo dos Poços
-  *Quem responde:* ✦ **Ruk**, irmão do gnoll **Shenzi**, que voltou por vontade própria depois de
+  *Quem responde:* ✦ **Ed**, irmão do gnoll **Shenzi**, que voltou por vontade própria depois de
     ser libertado e hoje organiza o turno de descanso dos presos.
   *Gancho:* Tirar alguém dali é possível. Tirar alguém dali sem que os outros percebam, não. ✦
 - **Casa de Korgul** *(Marco, Relevante)*: ✦ A casa de **Holgar Korgul**, que fazia oposição
@@ -2080,9 +2080,9 @@ Bebedouro.
   não têm para onde ir, porque quase ninguém volta de Haubergeron. Vivem de biscate no minério e são
   contratados por diária, sem nome e sem registro.
   *Distância:* Uma hora dos Poços, na descida
-  *Quem responde:* ✦ **Ruk**, o irmão de **Shenzi**, que voltou por vontade própria e organiza o
+  *Quem responde:* ✦ **Ed**, o irmão de **Shenzi**, que voltou por vontade própria e organiza o
     campo: divide a diária, arranja comida e escreve as cartas de quem não sabe escrever.
-  *Gancho:* Ruk tem uma lista de todos que passaram pelo campo em nove anos, com o reino de origem
+  *Gancho:* Ed tem uma lista de todos que passaram pelo campo em nove anos, com o reino de origem
     de cada um. É a única prova documental do que Haubergeron faz. ✦
 
 #### Ushgar · *Vila*
@@ -2271,7 +2271,7 @@ Korgul**, sobrinha de Holgar, que forja e não fala de política.
   mundo na vila sabe e ninguém diz.
   *Distância:* Duas horas, contornando os Poços
   *Quem responde:* ✦ **Marga Korgul**, que organiza a entrega e nunca vai pessoalmente.
-  *Segredo:* ✦ **Ruk**, do Campo dos Soltos, sabe de onde vem a comida e não escreveu isso na lista
+  *Segredo:* ✦ **Ed**, do Campo dos Soltos, sabe de onde vem a comida e não escreveu isso na lista
     dele.
 
 #### Vau de Pedra · *Aldeia*
@@ -5939,8 +5939,8 @@ casamento, e por isso o casal passa a primeira noite na face que nenhum dos dois
     cima e com aprovação do veto.
   *Reputação:* É a razão de nenhum exército ter marchado sobre Montehara: quem toma a montanha à
     força perde o direito de negociar.
-  *Gancho:* Foi nesta mesa que **Edward Talbot** comprou o fragmento de Vermelho que acabou no peito
-    dele. O registro daquela venda existe, e diz o uso que ele declarou. ✦
+  *Gancho:* Toda venda feita aqui tem registro, com o uso declarado em voz alta. Falta uma página, e
+    ninguém admite ter notado. ✦
 - **Templo do Vale Fechado** *(Templo de Tyriër, Relevante)*: ✦ Não tem teto nem parede: é o vale
   inteiro, com um caminho de pedra que dá a volta e volta ao começo. Os druidas de Montehara não
   pregam, apenas caminham com quem chega. Foi um templo assim que deu a **Garruck** a visão de
@@ -6368,8 +6368,7 @@ antes de ferramenta.
 **Nas sessões.** Fundada por volta de 300 EC, primeira das forjas e sede do reino anão de
 **Garruck**. O culto a Bessemer nasceu ali no formato que sobreviveu: uma bigorna, uma chama que não
 se deixa apagar, e a recusa de forjar arma antes de ferramenta. É também onde se negocia fragmento
-de cristal: foi de um anão de Doherimm que **Edward** comprou o pedaço de Vermelho que acabou no
-peito dele. ✦
+de cristal. ✦
 
 **Gente daqui.** Rei **Garruck**; **Bruni Hakk**, mestra-lapidária.
 
@@ -6382,8 +6381,8 @@ peito dele. ✦
   *Jeito:* Continua martelando enquanto ouve, e só para quando decidiu.
   *O que faz:* Reina sobre a primeira das forjas e sobre o culto a Bessemer no formato que
     sobreviveu: ferramenta antes de arma, e uma chama que não se deixa apagar.
-  *Gancho:* Foi de um anão dele que **Edward** comprou o fragmento de Vermelho, e Garruck sabe qual
-    anão foi.
+  *Gancho:* ✦ Um anão dele vendeu um fragmento de cristal por fora da Mesa, e Garruck sabe qual
+    foi.
 
 **Núcleo**
 
@@ -6567,8 +6566,8 @@ lapidação em câmaras isoladas por cortina de feltro.
   *Jeito:* Silenciosa, exigente, e reconhece de vista qualquer lasca que saiu daqui.
   *O que faz:* Corta e engasta fragmento de cristal, e é a autoridade final sobre qualidade na Mesa
     dos Cristais.
-  *Gancho:* Ela sabe exatamente qual anão vendeu o fragmento de Vermelho a Edward Talbot, e o nome
-    está vivo.
+  *Gancho:* ✦ Ela reconheceu na mão de um forasteiro um fragmento que nunca passou pela Mesa, e sabe
+    que anão o cortou.
 
 **Núcleo**
 
@@ -11638,7 +11637,7 @@ saber o que tinha perdido.
 
 #### Surass · *Capital*
 
-**Região.** Enseada de águas calmas na costa oeste
+**Região.** Enseada de águas calmas na costa leste
 
 **População.** ~24.000
 
@@ -11678,9 +11677,8 @@ alto, mais antigo o dinheiro.
   *Gancho:* Foi numa taverna que ele entrou para um grupo pela primeira vez, e ele repara em quem
     chega sozinho.
 - **Aurora Astrid** *(Armeira)*
-  *Aparência:* Guerreira rúnica dos onze, hoje na meia-idade; cicatriz atravessando o rosto desde os
-    dezoito anos, cabelo louro escuro preso em trança curta, roupa de oficina sobre braços marcados
-    de runa e o cavalo **Ajax** no estábulo dos fundos.
+  *Aparência:* Guerreira rúnica dos onze, hoje na meia-idade; cicatriz na sobrancelha, cabelo
+    castanho, cacheado e curto, roupa de oficina sobre braços marcados de runa e o cavalo **Ajax** no estábulo dos fundos.
   *Jeito:* Testa a lâmina no próprio antebraço, de raspão, antes de vender.
   *O que faz:* Foi ela quem arrancou o cristal do peito de **Edward**; depois da guerra abriu casa
     de armas em Surass e vende para quem sabe segurar.
@@ -12620,7 +12618,7 @@ ele por muro coberto para se atravessar na tempestade.
 
 #### Ponte Real · *Aldeia*
 
-**Região.** Rio a leste, na Estrada Real
+**Região.** Rio a oeste, na Estrada Real
 
 **População.** ~230
 
@@ -15477,8 +15475,9 @@ vida.
 **Economia.** O circuito de competições atrai gente de todo o continente; hospedagem, arena e aposta sustentam o
 reino.
 
-**Gente e costume.** Foi aqui que **Khrogan** ouviu falar do homem que vencia todos os torneios sem nunca ter demonstrado
-capacidade física antes, pista que ficou sem desfecho.
+**Gente e costume.** É o reino do homem que vencia todos os torneios sem nunca ter demonstrado capacidade física antes.
+**Khrogan** soube dele pelos fregueses da própria taverna, em Lasthope, e o segredo era que ele se
+dopava.
 
 **Território**
 
@@ -24855,7 +24854,7 @@ Onde o reino não foi dito em mesa, fica marcado, é decisão sua, não invenç�
 | **Fyzer** | Vila agrícola que vive, na prática, do comércio alimentício. | **Växtz** |
 | **Hollowfield** | Vilarejo de milharais, sempre em entardecer; cenário de "Ecos no Milharal". | **Ager** ✦ |
 | **Garganta do Diabo** | Cratera de profundidade desconhecida ao sul (~500 EC); não colonizada. | Marco geográfico, sem reino. |
-| **Moon Island** | Ilha-prisão onde **Sebastian** foi trancado em −913 EC. | Ilha; fora do território dos reinos. |
+| **Moon Island** | Ilha-prisão onde **Sebastian** foi trancado em −913 EC. | Ilha em forma de lua crescente, no canto noroeste do mapa; fora do território dos reinos. |
 | Plano feérico | Corte de **Titânia** e **Morgana**; onde Khaleesi ficou a salvo e de onde vem o minério de Surass. | Outro plano. |
 | Ponto de Fuga · plano de Caronte | Lugares fora do tempo e do espaço. | Outros planos. |
 
@@ -25158,8 +25157,8 @@ intacto.
 
 **Montehara** (Doherimm) ⟷ **Ambare** (Ambare)
 
-Liga a Mesa dos Cristais aos compradores do norte. Nada sai da montanha sem o veto anão de Doherimm,
-e foi por esta estrada que um fragmento de Vermelho chegou ao peito de Edward Talbot.
+Liga a Mesa dos Cristais aos compradores do norte. Nada sai da montanha sem passar pelo veto
+anão de Doherimm.
 
 **O que circula:** Lasca e fragmento de cristal; sobe ferramenta e barra.
 

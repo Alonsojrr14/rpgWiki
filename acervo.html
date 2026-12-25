@@ -2,204 +2,29 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Acervo & Biblioteca</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Acervo | Aedros</title>
+    <meta name="description" content="Livros que existem dentro do mundo de Aedros.">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="preload" href="assets/fontes/almendra.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/livros.css">
+    <script src="js/nucleo.js"></script>
+    <script src="dados/simbolos.js"></script>
 </head>
-<body>
-    <nav class="navbar">
-        <div class="navbar-content">
-            <span class="navbar-title">Portal do RPG</span>
-            <button class="navbar-hamburger" id="navbar-hamburger" aria-label="Abrir menu">☰</button>
-            <div class="navbar-links" id="navbar-links">
-                <a class="navbar-link" href="index.html">Início</a>
-                <a class="navbar-link" href="deuses.html">⚡ Panteão</a>
-                <a class="navbar-link" href="locais.html">📍 Locais</a>
-                <a class="navbar-link" href="acervo.html">📚 Acervo</a>
-                <a class="navbar-link" href="livros.html">📖 Livros</a>
-                <a class="navbar-link" href="livros.html?doc=LORE.md">📜 Lore</a>
-            </div>
-        </div>
-    </nav>
-    <div class="acervo-page-container">
-        <h1>Acervo & Biblioteca</h1>
-        <h2>Livros do Universo</h2>
-        <div class="acervo-grid">
-            <button class="acervo-card" id="marcelineBtn" type="button">
-                <strong>Diário de Marceline</strong>
-                <div class="acervo-info">Por Marceline</div>
-            </button>
-            <button class="acervo-card" id="zoeHurtBtn" type="button">
-                <strong>Zoe Hurt</strong>
-                <div class="acervo-info">A.A. Wolff</div>
-            </button>
-            <button class="acervo-card" id="joshRosfieldBtn" type="button">
-                <strong>Josh Rosfield</strong>
-                <div class="acervo-info">Alaster Crowley</div>
-            </button>
-            <button class="acervo-card" id="emmaBtn" type="button">
-                <strong>Guia do Usuário: Manual do Projeto M01</strong>
-                <div class="acervo-info">Marceline Abadeer</div>
-            </button>
-            <button class="acervo-card" id="testeBtn" type="button">
-                <strong>Lorem ipsum dolor sit amet</strong>
-                <div class="acervo-info">Lorem ipsum dolor sit amet</div>
-            </button>
-            <button class="acervo-card" id="testeBtn" type="button">
-                <strong>Lorem ipsum dolor sit amet</strong>
-                <div class="acervo-info">Lorem ipsum dolor sit amet</div>
-            </button>
-            <button class="acervo-card" id="testeBtn" type="button">
-                <strong>Lorem ipsum dolor sit amet</strong>
-                <div class="acervo-info">Lorem ipsum dolor sit amet</div>
-            </button>
-            <button class="acervo-card" id="testeBtn" type="button">
-                <strong>Lorem ipsum dolor sit amet</strong>
-                <div class="acervo-info">Lorem ipsum dolor sit amet</div>
-            </button>
-            <button class="acervo-card" id="testeBtn" type="button">
-                <strong>Lorem ipsum dolor sit amet</strong>
-                <div class="acervo-info">Lorem ipsum dolor sit amet</div>
-            </button>
-            <!-- Livro exemplo anterior -->
-
-
-        </div>
-    </div>
-    <!-- Modal do livro Zoe Hurt -->
-    <div class="modal-bg" id="modal-zoe" tabindex="-1">
-        <div class="modal" style="max-width: 540px;">
-            <button class="modal-close" id="close-zoe" title="Fechar">×</button>
-            <div class="modal-title">Zoe Hurt</div>
-            <div class="modal-events">
-                <div class="modal-event"><b>Autor:</b> A.A. Wolff</div>
-                <div class="modal-event"><b>Sinopse:</b> Zoe Hurt, jovem psiônica de 18 anos, vive com a avó e o irmão Zenon após perder os pais na guerra. Treinada desde pequena para se defender, Zoe tem uma ligação profunda com a natureza e com sua coruja Aysha. Quando a avó adoece, Zoe assume o dever de servir ao reino, enfrentando o peso de uma dívida antiga e desafios de poder, família e autodescoberta.</div>
-                <div class="modal-event"><b>Temas:</b> Herança psíquica, amor familiar, sacrifício, crescimento pessoal, opressão social, conexão com a natureza.</div>
-                <div class="modal-event"><b>Citação:</b><br><em>"O que está escondido nem sempre escolheu isso, muitas vezes está apenas esperando ser encontrado para mostrar o caminho que foi perdido, olhe com atenção e irá encontrar o que não procura."</em><br>,  A.A. Wolff, o Pai perdido</div>
-                <div class="modal-event" style="text-align:center; margin-top:18px;">
-                    <a href="assets/books/zoeHurt.pdf" download class="download-btn">📥 Baixar PDF do Livro</a>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Modal do Diário de Marceline -->
-    <div class="modal-bg" id="modal-marceline" tabindex="-1">
-        <div class="modal" style="max-width: 540px;">
-            <button class="modal-close" id="close-marceline" title="Fechar">×</button>
-            <div class="modal-title">Diário de Marceline</div>
-            <div class="modal-events">
-                <div class="modal-event"><b>Autora:</b> Desconhecida (formato de diário)</div>
-                <div class="modal-event"><b>Origem:</b> Marceline foi a Deusa do Multiverso (hoje viva; o Multiverso não existe mais). Filha de Desty e Edward.</div>
-                <div class="modal-event"><b>Cronologia:</b> Entradas de 1740 (jan a out).</div>
-                <div class="modal-event"><b>Sinopse:</b> Marceline trabalha na Shinju da Hydra (duplicatas de si). Aventureiros pedem ajuda para <b>Emily</b>, elfa druida condenada a sofrimento eterno. Marceline encontra Emily junto a uma árvore, compartilha sua infância solitária e decide salvá-la. Tentativas de transferir a alma falham; ela cria um constructo com núcleo mágico e fragmentos da energia vital de Emily. No ritual (11/10), <b>Örm (vovó)</b> tenta intervir, batalha de magias; Marceline mantém o feitiço. O resultado (12/10) é <b>Emma</b>: vida e consciência próprias, memórias de Emily corrompidas; Emma mostra habilidades druídicas. Marceline aceita o novo começo.</div>
-                <div class="modal-event"><b>Temas:</b> Solidão divina e introspecção, fragilidade da alma, limites da magia, empatia, transformação pela dor, criação, fracasso, novos começos, aceitação do que se perde e acolhimento do que nasce no lugar.</div>
-                <div class="modal-event"><b>Citação:</b><br><em>"Mesmo quando nossos planos falham, há sempre espaço para novas possibilidades. Emma é um lembrete de que, mesmo em face de nossas maiores adversidades, a vida pode encontrar uma maneira de persistir e crescer."</em></div>
-                <div class="modal-event" style="text-align:center; margin-top:18px;">
-                    <a href="assets/books/diarioDeMarceline.pdf" download class="download-btn">📥 Baixar PDF do Livro</a>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Modal do livro Josh Rosfield -->
-    <div class="modal-bg" id="modal-josh" tabindex="-1">
-        <div class="modal" style="max-width: 540px;">
-            <button class="modal-close" id="close-josh" title="Fechar">×</button>
-            <div class="modal-title">Josh Rosfield</div>
-            <div class="modal-events">
-                <div class="modal-event"><b>Autor:</b> Não identificado</div>
-                <div class="modal-event"><b>Sinopse:</b> Josh Rosfield, <b>mago</b> e segundo filho do rei de Rosalith, cidade de Montehara, no passado, vê sua cidade ruir após um ataque mágico devastador que mata seu pai e faz seu irmão desaparecer. Carregado pelo dever e pela dor, Josh parte em segredo em uma jornada pelo plano material, buscando justiça, respostas sobre a tragédia e a restauração de Rosalith.</div>
-                <div class="modal-event"><b>No mundo:</b> Josh foi <b>companheiro de viagem</b> do grupo, e é o mesmo Josh que Marceline salvou transformando-o no cristal que hoje Emma carrega no peito.</div>
-                <div class="modal-event"><b>Temas:</b> Herança, dever e honra; Luto e reconstrução pessoal; Magia ancestral e mistérios arcanos; Traição e justiça; Jornada do herói em mundo fragmentado.</div>
-                <div class="modal-event"><b>Citação:</b><br><em>"Pronto para proteger seu irmão a qualquer custo."</em></div>
-                <div class="modal-event" style="text-align:center; margin-top:18px;">
-                    <a href="assets/books/joshRosfield.pdf" download class="download-btn">📥 Baixar PDF do Livro</a>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Modal do Guia do Usuário: Manual do Projeto M01 -->
-    <div class="modal-bg" id="modal-emma" tabindex="-1">
-        <div class="modal" style="max-width: 540px;">
-            <button class="modal-close" id="close-emma" title="Fechar">×</button>
-            <div class="modal-title">Guia do Usuário: Manual do Projeto M01</div>
-            <div class="modal-events">
-                <div class="modal-event"><b>Autora:</b> Marceline Abadeer</div>
-                <div class="modal-event"><b>Origem da criadora:</b> Marceline foi a Deusa do Multiverso (hoje viva; não existe mais Multiverso). Filha de Desty e Edward.</div>
-                <div class="modal-event">
-                    <b>Sinopse:</b>
-                    Manual do constructo M01 (Emma): 1,75 m, 70 kg; liga mágica com essência de vida. Fonte de energia: Núcleo Arcano com quartzo do terceiro inferno e <b>filactéria do coração de Marceline</b>. Comandos em Comum, Élfico e Druídico. Modo <b>"Fúria da mamãe"</b>: ao ouvir "EMMA, SOCORRO" (voz amigável), entra em combate; pode absorver a espingarda criada por Marceline. Recarga: luz solar e energia natural; emergência "Aetherius Replens". Lubrificação a cada 6 meses. Contato com Marceline: meditação mágica, portais arcanos ou chave do plano.
-                </div>
-                <div class="modal-event">
-                    <b>Temas:</b>
-                    <ul style="margin-top: 8px; margin-bottom: 8px;">
-                        <li>Tecnologia mágica e consciência</li>
-                        <li>Identidade artificial e legado espiritual</li>
-                        <li>A fusão entre artefato e ser</li>
-                        <li>Assistência mágica como propósito</li>
-                    </ul>
-                </div>
-                <div class="modal-event"><b>Citação:</b><br><em>"Fúria da mamãe", Quando a criação se ergue para proteger sua origem.</em></div>
-                <div class="modal-event" style="text-align:center; margin-top:18px;">
-                    <a href="assets/books/EM01.pdf" download class="download-btn">📥 Baixar PDF do Manual</a>
-                </div>
-            </div>
-        </div>
-    </div>
-    <footer class="home-footer">&copy; 2024 ZeroByte • Portal desenvolvido para organização e consulta rápida do RPG</footer>
-    <script>
-    // Script para menu hamburguer responsivo
-    const hamburger = document.getElementById('navbar-hamburger');
-    const links = document.getElementById('navbar-links');
-    hamburger.onclick = () => {
-        links.classList.toggle('open');
-    };
-    document.querySelectorAll('.navbar-link').forEach(link => {
-        link.addEventListener('click', () => {
-            links.classList.remove('open');
-        });
-    });
-    // Modal Zoe Hurt
-    const zoeBtn = document.getElementById('zoeHurtBtn');
-    const zoeModal = document.getElementById('modal-zoe');
-    const closeZoe = document.getElementById('close-zoe');
-    zoeBtn.onclick = () => { zoeModal.classList.add('active'); zoeModal.focus(); };
-    closeZoe.onclick = () => zoeModal.classList.remove('active');
-    zoeModal.addEventListener('click', (e) => { if (e.target === zoeModal) zoeModal.classList.remove('active'); });
-    document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape') zoeModal.classList.remove('active');
-    });
-    // Modal Diário de Marceline
-    const marcelineBtn = document.getElementById('marcelineBtn');
-    const marcelineModal = document.getElementById('modal-marceline');
-    const closeMarceline = document.getElementById('close-marceline');
-    marcelineBtn.onclick = () => { marcelineModal.classList.add('active'); marcelineModal.focus(); };
-    closeMarceline.onclick = () => marcelineModal.classList.remove('active');
-    marcelineModal.addEventListener('click', (e) => { if (e.target === marcelineModal) marcelineModal.classList.remove('active'); });
-    document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape') marcelineModal.classList.remove('active');
-    });
-    // Modal Josh Rosfield
-    const joshBtn = document.getElementById('joshRosfieldBtn');
-    const joshModal = document.getElementById('modal-josh');
-    const closeJosh = document.getElementById('close-josh');
-    joshBtn.onclick = () => { joshModal.classList.add('active'); joshModal.focus(); };
-    closeJosh.onclick = () => joshModal.classList.remove('active');
-    joshModal.addEventListener('click', (e) => { if (e.target === joshModal) joshModal.classList.remove('active'); });
-    document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape') joshModal.classList.remove('active');
-    });
-    // Modal EM01
-    const emmaBtn = document.getElementById('emmaBtn');
-    const emmaModal = document.getElementById('modal-emma');
-    const closeEmma = document.getElementById('close-emma');
-    emmaBtn.onclick = () => { emmaModal.classList.add('active'); emmaModal.focus(); };
-    closeEmma.onclick = () => emmaModal.classList.remove('active');
-    emmaModal.addEventListener('click', (e) => { if (e.target === emmaModal) emmaModal.classList.remove('active'); });
-    document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape') emmaModal.classList.remove('active');
-    });
-
-    </script>
+<body data-pagina="acervo">
+    <main>
+        <header class="abertura"><h1>Acervo</h1><p>Livros que existem dentro do mundo, escritos por gente de lá. É o que alguém de Aedros acharia numa biblioteca.</p></header>
+        <div class="obras" id="obras"></div>
+    </main>
+    <script src="js/markdown.js"></script>
+    <script src="js/procura.js"></script>
+    <script src="dados/documentos.js"></script>
+    <script src="gerado/indice.js"></script>
+    <script src="js/casca.js"></script>
+    <script src="js/catalogo.js"></script>
+    <script src="dados/acervo.js"></script>
+    <script src="js/pagina-acervo.js"></script>
 </body>
 </html>

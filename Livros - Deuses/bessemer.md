@@ -30,7 +30,7 @@ Bessemer não julga o uso do que é forjado. O arado que fende a terra e a espad
 
 ### O Coração de Bessemer
 
-O cristal que Edward colocou no peito da filha doente no Ponto de Fuga tornou-se conhecido como **Coração de Bessemer**. Não se sabe se o cristal veio do forjo divino ou de outro plano; o que importa é que Bessemer sobreviveu por causa dele e que, como divindade, ela reina sobre o que foi temperado, inclusive o próprio coração de pedra que a manteve viva. Alguns ferreiros invocam "o Coração de Bessemer" quando trabalham metais difíceis, pedindo que a resistência da deusa inspire o metal.
+O cristal que Edward colocou no peito da filha doente no Ponto de Fuga tornou-se conhecido como **Coração de Bessemer**. É um cristal roxo, criado pelo próprio Edward, e o mesmo que ele carregava no peito na batalha de 1652. Bessemer sobreviveu por causa dele e que, como divindade, ela reina sobre o que foi temperado, inclusive o próprio coração de pedra que a manteve viva. Alguns ferreiros invocam "o Coração de Bessemer" quando trabalham metais difíceis, pedindo que a resistência da deusa inspire o metal.
 
 ### O corpo e Olivia
 

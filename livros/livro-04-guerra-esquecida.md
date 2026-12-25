@@ -55,7 +55,7 @@ Arthur reúne os grupos que até então trabalhavam separados. São **onze guerr
 | **Olivia** | Maga, 17 anos. Família de magos, treino desde cedo. Reservada a ponto de ninguém saber onde mora, quem é sua família ou por que entrou nesta guerra. |
 | **Timonthe Norha** | Druida. Criado pelos **Anhangás** depois de fugir do próprio pai aos 7 anos. Cabelos e olhos roxos por causa de uvas mágicas. Herdou os poderes do líder do bando. |
 | **Melinda** | Guerreira de duas espadas. Luta ao lado de Timonthe na batalha final. |
-| **Ishtar** | Curandeira do grupo. É ela quem tenta, e não consegue, fechar a ferida de Norki. |
+| **Ishtar** | Alquimista e curandeira do grupo. É ela quem tenta, e não consegue, fechar a ferida de Norki. |
 | **Hendrick** | Comandante de fato no campo: é quem organiza quem socorre quem. |
 | **Alasther** | Discípulo de Merlin, o aprendiz novo. |
 | **Merlin** | Mago mestre, o mais poderoso do continente, e antigo mestre de **Edward**. |
@@ -165,22 +165,17 @@ pública da guerra, e é por isso que os registros de 1650 a 1652 no Salão das 
 datados, assinados e vazios. Não foi o *Wish* de Merlin que esvaziou aquelas atas: alguém as
 esvaziou antes, à mão.
 
-✦ **O cristal.** Edward soube que seus três amores iam morrer e foi procurar poder onde há poder de
-verdade neste mundo: **Montehara**. Não roubou o Cristal Vermelho, ninguém rouba o Cristal Vermelho.
-Negociou com os anões de **Doherimm** um **fragmento** dele, pela regra que vale na montanha desde o
-primeiro capítulo dos Séculos Silenciosos: cristal não se explora, cristal se negocia. O que Edward
-não entendeu na hora é o que o fragmento faz.
+**O cristal.** Edward soube que seus três amores iam morrer e foi procurar poder para impedir isso. O
+poder que ele carregava no peito, ele mesmo fez: um **cristal roxo**. É ele quem diz, na Sessão final:
+*"Quando eu criei o seu coração e o de Bessemer."* Não é um dos cinco cristais de Montehara, nem o que
+leva o nome de Roxo.
 
-O Vermelho é o cristal da imortalidade **e do sofrimento**, e os dois não são domínios separados: a
-dor é o que ancora o feitiço. Cravado no peito, o fragmento o regenera de qualquer ferida, e cobra
-em dor contínua, sem descanso, sem fim. **O poder que enlouqueceu Edward não é uma metáfora: é uma
-pedra que dói.** Ele passou anos sendo consertado por um objeto que não parava de machucá-lo, e o
-homem que aparece na colina de 1652 é o resultado.
+Cravado no peito, o cristal o regenera de qualquer ferida, e é por isso que ele parece impossível de
+matar na colina de 1652. ⚠️ De que ele fez o cristal, o material não diz.
 
-Isso fecha o círculo do material: **Aurora** arranca esse fragmento do peito dele e o crava no peito
-de **Olivia**, e é o mesmo fragmento que, fora do tempo, Edward coloca no peito de uma filha
-recém-nascida, onde ele passa a se chamar **Coração de Bessemer**. A pedra que o destruiu é a pedra
-que salvou a filha dele.
+Isso fecha o círculo do material: **Aurora** arranca esse cristal do peito dele e o crava no peito de
+**Olivia**, e é o mesmo cristal que, fora do tempo, Edward coloca no peito de uma filha recém-nascida,
+onde ele passa a se chamar **Coração de Bessemer**. O que o mantinha de pé é o que salvou a filha dele.
 
 **Os experimentos de Haubergeron.** Foi em Haubergeron que Edward tentou fazer os **seres perfeitos**.
 Usava gente sequestrada, e juntava aos corpos partes de animais, de monstros e de outras raças. O

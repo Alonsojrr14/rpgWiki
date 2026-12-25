@@ -1,0 +1,35 @@
+.tempo { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: var(--e5) var(--e7); align-items: start; }
+.eras-menu { position: sticky; top: calc(var(--topo) + 1.25rem); padding: .8rem; font-family: var(--ui); background: #0b1319b3; border: 1px solid var(--linha); border-radius: 10px; }
+.eras-menu ul { list-style: none; margin: 0; padding: 0; }
+.eras-menu a { display: block; padding: .5rem .7rem; color: var(--tinta); text-decoration: none; line-height: 1.3; border-radius: 4px; }
+.eras-menu a:hover { background: var(--vinco); }
+.eras-menu a[aria-current] { background: linear-gradient(90deg, #eab75433, transparent); box-shadow: inset 3px 0 var(--ouro); color: var(--ouro-claro); font-weight: 700; }
+.era { margin-bottom: var(--e7); }
+.era > header { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1.2rem; margin-bottom: var(--e5); padding-bottom: .5rem; border-bottom: 1px solid var(--moldura); }
+.era > header h2 { font-size: clamp(1.9rem, 1.5rem + 1.2vw, 2.6rem); }
+.era > header a { font: 400 1.06rem/1.3 var(--ui); }
+.era ol { list-style: none; margin: 0; padding: 0; max-width: 56rem; }
+.era li { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 0 2.4rem; position: relative; }
+.era li::before { content: ''; position: absolute; left: 10.2rem; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: linear-gradient(var(--moldura), #7b623655); }
+.era li::after { content: ''; position: absolute; left: calc(10.2rem - 6px); top: .6rem; width: 12px; height: 12px; background: var(--papel); border: 2px solid var(--ouro); transform: rotate(45deg); }
+.era li p { margin: 0 0 .8rem; padding: .1rem 0 .5rem; }
+.era li:hover::after { background: var(--ouro); box-shadow: 0 0 14px var(--ouro); }
+.quando { text-align: right; font: 700 1.25rem/1.5 var(--titulo); color: var(--ouro); text-decoration: none; }
+.quando:hover { color: var(--ouro-claro); text-decoration: underline; text-decoration-thickness: 1px; }
+.quando.repete { opacity: 0; }
+.quando.repete:focus-visible, li:hover > .quando.repete { opacity: .7; }
+.era li:target::after { background: var(--ouro-claro); box-shadow: 0 0 18px var(--ouro); }
+.era li:target p { padding: .7rem 1rem; background: #eab75421; border: 1px solid var(--moldura); border-radius: 8px; }
+@media (max-width: 68rem) {
+    .tempo { grid-template-columns: minmax(0, 1fr); }
+    .eras-menu { position: static; min-width: 0; padding: .5rem; }
+    .eras-menu ul { display: flex; gap: .3rem; overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--moldura) transparent; }
+    .eras-menu a { white-space: nowrap; }
+}
+@media (max-width: 42rem) {
+    .era li { grid-template-columns: minmax(0, 1fr); padding-left: 1.7rem; }
+    .era li::before { left: .4rem; }
+    .era li::after { left: calc(.4rem - 6px); }
+    .quando { text-align: left; }
+    .quando.repete { display: none; }
+}

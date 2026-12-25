@@ -52,12 +52,14 @@ concebida. É por isso que Desty pôde ver o futuro de uma filha que ainda não 
 Para que as duas sobrevivessem, Edward improvisou com o que tinha, e o que ele tinha era o poder que
 o estava consumindo:
 
-- em **Bessemer**, colocou um **cristal**, que a partir dali se chamaria **Coração de Bessemer**.
+- em **Bessemer**, colocou um **cristal roxo** que ele mesmo criou, e que a partir dali se chamaria **Coração de Bessemer**.
   É o mesmo cristal que ele carregaria no próprio peito na batalha final, o que Aurora arranca e
   crava no peito de Olivia;
 - em **Marceline**, colocou uma **filactéria** no coração.
 
-A imortalidade do coração não é milagre nem bênção: é **uma dobra no caminho da morte**. Örm e Desty, avó e mãe, criaram o coração quando as gêmeas nasceram.
+A imortalidade do coração não é milagre nem bênção: é **uma dobra no caminho da morte**. Quem criou os
+dois corações foi Edward, e é ele quem diz isso na Sessão final. ⚠️ Outra fala da mesma sessão dá o
+crédito a Örm e a Desty, avó e mãe.
 
 Essa mesma filactéria, muito depois, será o **Núcleo Arcano** de um constructo chamado Emma.
 

@@ -26,7 +26,7 @@ Diz-se que as chamas das velas nos túmulos são um modo de falar com Örm e que
 
 ### Marceline e a vovó
 
-**Marceline**, a que foi Deusa do Multiverso e filha de Desty e Edward, chama Örm de **vovó**. O laço de família atravessa o panteão, não se sabe se por sangue ou por aliança antiga; o que importa é que a deusa da morte e do ciclo é, para Marceline, uma figura familiar. Esse vínculo não torna Örm parcial; torna-a presente na história das gêmeas e no que veio depois.
+**Marceline**, a que foi Deusa do Multiverso e filha de Desty e Edward, chama Örm de **vovó**. O laço é de sangue: Örm foi **Mia**, mãe de Desty. A deusa da morte e do ciclo é, para Marceline, a avó de verdade. Esse vínculo não torna Örm parcial; torna-a presente na história das gêmeas e no que veio depois.
 
 ### O ritual de Emily e Emma (1740)
 

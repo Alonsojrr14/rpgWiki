@@ -1,0 +1,37 @@
+.heroi { position: relative; margin: calc(-1 * var(--e6)) calc(50% - 50vw) 0; min-height: min(46rem, calc(100vh - var(--topo) - 3rem)); display: grid; align-items: end; padding: var(--e7) calc(50vw - 50%) var(--e8); overflow: hidden; isolation: isolate; }
+.heroi-arte { position: absolute; inset: 0; z-index: -1; background: url('../assets/mapa/superficie.webp') 62% 44% / max(150vw, 110rem) auto; animation: vagar 90s ease-in-out infinite alternate; }
+.heroi::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(#0d151b66, transparent 30%, transparent 45%, var(--papel) 99%), radial-gradient(60rem 38rem at 12% 88%, #0a1116f2, #0a111699 45%, transparent 72%); }
+@keyframes vagar { from { background-position: 62% 44%; } to { background-position: 40% 62%; } }
+.heroi h1 { font: 400 clamp(4.6rem, 2.4rem + 10vw, 10rem)/.95 var(--marca); text-shadow: 0 3px 0 #0009, 0 0 60px #eab75466; }
+.heroi p { font-size: clamp(1.15rem, 1rem + .6vw, 1.4rem); line-height: 1.55; max-width: 36rem; margin: var(--e3) 0 var(--e5); text-shadow: 0 1px 4px #000; }
+.acoes { display: flex; flex-wrap: wrap; gap: var(--e3); }
+.faixa { margin-bottom: var(--e8); }
+.faixa h2 { display: flex; align-items: center; gap: 1.2rem; margin-bottom: var(--e5); }
+.faixa h2::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, var(--moldura), transparent); }
+.reinos-inicio { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12.5rem), 1fr)); gap: .9rem; list-style: none; margin: 0; padding: 0; }
+.reinos-inicio li { position: relative; display: flex; align-items: end; gap: .7rem; height: 8.2rem; padding: .7rem .8rem; background: center / cover; border: 1px solid var(--moldura); border-radius: 8px; overflow: hidden; isolation: isolate; box-shadow: var(--sombra); transition: transform .16s ease-out, border-color .16s; }
+.reinos-inicio li::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(transparent 15%, #0a1116e6 92%); }
+.reinos-inicio li:hover { transform: translateY(-3px); border-color: var(--ouro); }
+.reinos-inicio a { align-self: end; font: 700 1.4rem/1.15 var(--titulo); color: #fff1d2; text-decoration: none; text-shadow: 0 2px 4px #000; padding-bottom: .3rem; }
+.reinos-inicio a::after { content: ''; position: absolute; inset: 0; }
+.reinos-inicio .brasao { --t: 2.6rem; }
+.portas { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); gap: 1.2rem; list-style: none; margin: 0; padding: 0; }
+.descida { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; margin: 0 calc(50% - 50vw) var(--e8); padding: clamp(4rem, 9vw, 7.5rem) calc(50vw - 50%); color: var(--tinta); text-decoration: none; background: url('../assets/mapa/subsolo.webp') 46% 40% / max(150vw, 100rem) auto; isolation: isolate; border-block: 1px solid var(--moldura); }
+.descida::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #0a0c14f2 10%, #0a0c1499 55%, #0a0c1455); }
+.descida span:first-child { max-width: 38rem; font-size: 1.15rem; line-height: 1.6; text-shadow: 0 1px 4px #000; }
+.descida b { display: block; font: 700 clamp(2rem, 1.5rem + 1.8vw, 3rem)/1.1 var(--titulo); color: #cdb4ff; margin-bottom: .6rem; }
+.descida:hover .botao { border-color: var(--ouro); }
+.trilhas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.2rem; list-style: none; margin: 0; padding: 0; }
+.trilhas li { padding: 1.4rem 1.4rem 1.2rem; background: linear-gradient(#1c2c37, #121c24); border: 1px solid var(--linha); border-radius: 10px; }
+.trilhas p { margin: .4rem 0 0; color: var(--tinta-2); font-size: 1rem; }
+.trilhas .passos { font: 400 1.12rem/1.6 var(--ui); }
+.pe-inicio { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--e6) var(--e7); margin-bottom: var(--e6); }
+.pe-inicio .cartoes { grid-template-columns: minmax(0, 24rem); }
+@media (max-width: 42rem) {
+    .reinos-inicio, .portas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; }
+    .reinos-inicio li { height: 6.6rem; padding: .5rem; gap: .5rem; }
+    .reinos-inicio a { font-size: 1.12rem; }
+    .reinos-inicio .brasao { --t: 2rem; }
+    .portas .resumo { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .heroi-arte { animation: none; } }

@@ -1,0 +1,36 @@
+"""Recorta de assets/mapa a vista de cada reino, por cima e por baixo, para cabeçalhos e cartões."""
+import json
+import sys
+
+from PIL import Image
+
+from base import ALTURA, LARGURA, RAIZ
+
+L, A = 1280, 480
+PASTA = RAIZ / 'assets/mapa/reinos'
+
+
+def principal(nivel):
+    texto = (RAIZ / 'dados/territorios.js').read_text(encoding='utf8')
+    T = json.loads(texto[texto.index('{'):texto.rindex(';')])
+    mapa = Image.open(RAIZ / f'assets/mapa/{nivel}.webp').convert('RGB')
+    e = mapa.width / LARGURA
+    PASTA.mkdir(parents=True, exist_ok=True)
+    total = 0
+    for slug, r in T['reinos'].items():
+        x0, y0, x1, y1 = r['caixa']
+        cx, cy = next(iter(r['locais'].values()))[:2]
+        cx, cy = (cx * 2 + (x0 + x1) / 2) / 3, (cy * 2 + (y0 + y1) / 2) / 3
+        w = min(max((x1 - x0) * 1.15, 210), 300)
+        h = w * A / L
+        x = min(max(cx - w / 2, 0), LARGURA - w)
+        y = min(max(cy - h / 2, 0), ALTURA - h)
+        destino = PASTA / f"{slug}{'-baixo' if nivel == 'subsolo' else ''}.webp"
+        mapa.crop([int(v * e) for v in (x, y, x + w, y + h)]).resize((L, A), Image.LANCZOS).save(destino, quality=74, method=4)
+        total += destino.stat().st_size
+    print(nivel, len(T['reinos']), 'recortes,', total // 1024, 'KB')
+
+
+if __name__ == '__main__':
+    for n in sys.argv[1:] or ['superficie', 'subsolo']:
+        principal(n)

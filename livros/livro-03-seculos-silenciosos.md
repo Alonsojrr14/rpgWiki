@@ -46,7 +46,7 @@ neste capítulo. Ninguém sabia para onde davam.
 
 ## Capítulo 4: Os portos e a fundação de Surass (~700 EC) ✦
 
-**Kyrion** favorece uma enseada de águas calmas na costa oeste, e sobre ela cresce um ancoradouro de
+**Kyrion** favorece uma enseada de águas calmas na costa leste, e sobre ela cresce um ancoradouro de
 pescadores que vira entreposto, o entreposto vira cidade e a cidade vira reino: **Surass**.
 
 Nasce com a vocação que a definirá por mil anos, **porto e nada mais**. Rica o bastante para
@@ -130,7 +130,7 @@ Chama-se **Carlisle Al-Ghul**, e a frase que deixa gravada na própria tumba vir
 
 A **Liga das Sombras** treina crianças, cobra por trabalho e protege as famílias dos seus. Séculos
 depois, uma menina de onze anos chamada **Adalind Evans** entrará para a Liga por causa da mãe
-doente, e o neto do irmão gêmeo dela acabará liderando a organização.
+doente, e a neta do irmão gêmeo dela acabará liderando a organização.
 
 A tumba do fundador continua lá, com armas espalhadas pelo chão, esperando cinco moedas estranhas.
 
