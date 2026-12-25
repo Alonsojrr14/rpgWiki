@@ -176,6 +176,19 @@ A forma da ilha segue a fase real da lua, calculada em `js/lua.js`. O painel del
 `dados/lua.js`. Na lua nova a ilha e o nome somem do mapa, mas a busca e o endereço continuam abrindo o painel.
 `ferramentas/mapa/lua.py` pinta o mar sem a ilha e o chão dela inteira.
 
+## Mapa dos planos
+
+`planos.html` mostra a roda dos planos nas duas eras. O texto de cada plano mora só em `livros/apendice-planos.md`: o painel
+lê a seção pelo título, e os parágrafos que começam com `**Na Era do Multiverso.**` e `**Hoje.**` ganham destaque conforme a era.
+
+| Arquivo | O que tem |
+|---------|-----------|
+| `dados/planos.js` | Medidas do desenho (`DESENHO_DOS_PLANOS`, em JSON puro, lido também pelo pintor) e a lista de planos (`PLANOS`): título no apêndice, nome no mapa, nome completo, verbete ligado e, nas terras perdidas, o desenho |
+| `ferramentas/mapa/planos.py` | Pinta `assets/planos/`. Pede numpy e Pillow. Dá para pintar só uma parte: `python ferramentas/mapa/planos.py roda`, `mundos` ou `aedros` |
+
+Plano novo pede seção no apêndice e linha em `PLANOS`; terra perdida nova troca um `outra` de `mundos` pelo desenho dela.
+`testes/planos.test.mjs` acusa o que faltar.
+
 ## Citações
 
 Linha do tempo, livros em que aparece, menções nos reinos e "Leia também" são calculados pelo gerador a
@@ -221,6 +234,7 @@ Títulos em Almendra, marca e nomes no mapa em Metamorphous, texto em Literata, 
 | `verbete.html` | `?id=tipo/id` |
 | `locais.html` | `?reino=surass`, mais `&em=` (localidade), `&ver=` (lugar ou pessoa), `&aba=gente\|estradas\|saidas\|ganchos`, ou `?q=` para buscar em tudo. O antigo `#Surass` ainda abre. |
 | `mapa.html` | `?reino=`, com `&em=` para a localidade, ou `?lugar=` (fora dos reinos). `?nivel=subterraneo`, com `&cidade=`. `?relevo=`, `?caminho=` e `?entrada=` (com `nivel=subterraneo` para vê-la de baixo). `&ruas=sim` abre a planta da localidade, e `&ver=` um lugar dela. `&lua=` (`nova`, `cheia`, `quarto-minguante`...) escolhe a fase em `?lugar=moon-island`. `&camadas=rotas.original.sem-fronteiras.sem-relevo.sem-entradas`. O antigo `camadas=baixo` abre o subterrâneo. |
+| `planos.html` | `?plano=` (`id` do título no apêndice) e `?era=multiverso`. |
 | `timeline.html` | `?q=`, `#era` e `#era-n` |
 | `ler.html` | `?livro=` (título do Acervo em minúsculas, com hífen) e `#p3` para a página |
 | `livros.html` | `?doc=caminho/do/arquivo.md#secao` |

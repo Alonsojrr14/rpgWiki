@@ -16,6 +16,7 @@
             ['timeline.html', 'timeline', 'tipo/era', 'Linha do tempo'],
             ['livros.html', 'livros', 'tipo/livro', 'Livros de Aedros'],
             ['livros.html?doc=LORE.md', 'lore', 'tipo/documento', 'LORE completo'],
+            ['planos.html', 'planos', 'conceito/multiverso', 'Mapa dos planos'],
             ['conceitos.html', 'conceitos', 'tipo/conceito', 'Conceitos']
         ]],
         ['Arquivo', [

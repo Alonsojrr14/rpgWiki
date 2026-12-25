@@ -1,0 +1,43 @@
+body[data-pagina='planos'] { display: flex; flex-direction: column; background: #04070a; }
+body[data-pagina='planos'] .pagina { flex: 1; max-width: none; width: 100%; margin: 0; padding: 0; }
+body[data-pagina='planos'] .mundo { background: #04070b; }
+body[data-pagina='planos'] .mundo::after { display: none; }
+body[data-pagina='planos'] .nivel button { padding: 0 .5rem; white-space: nowrap; }
+.nivel button[data-era='multiverso'][aria-pressed='true'] { color: #fff; background: linear-gradient(#8a63d6, #55379b); }
+
+#roda { position: absolute; inset: 0; overflow: hidden; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; outline: none; }
+#roda:focus-visible { box-shadow: inset 0 0 0 3px var(--ouro); }
+#roda.arrastando, #roda.arrastando * { cursor: grabbing; }
+#roda svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#roda image { pointer-events: none; }
+.p-era { transition: opacity 1.1s ease; }
+.mundo[data-era='unica'] .p-era[data-de='multiverso'], .mundo[data-era='multiverso'] .p-era[data-de='unica'] { opacity: 0; pointer-events: none; }
+.mundo[data-era='unica'] .p-era[data-de='multiverso'] *, .mundo[data-era='multiverso'] .p-era[data-de='unica'] * { pointer-events: none; }
+
+.p-alvo { fill: transparent; stroke: transparent; stroke-width: 2.5; vector-effect: non-scaling-stroke; cursor: pointer; pointer-events: all; transition: stroke .15s, fill .15s; }
+.p-alvo:hover { stroke: #ffe3a0b0; fill: #ffe9b412; }
+.p-alvo.ativo { stroke: #ffdc94; stroke-width: 3.5; }
+.p-alvo.p-fio { fill: none; stroke-width: 26; vector-effect: none; pointer-events: stroke; stroke-linecap: round; }
+.p-alvo.p-fio:hover, .p-alvo.p-fio.ativo { fill: none; stroke: #bff6ff55; }
+
+.p-nome { font: 400 calc(var(--f) * 1px)/1 var(--marca); fill: #ffedc6; stroke: #05070bd9; stroke-width: calc(var(--f) * .26px); stroke-linejoin: round; paint-order: stroke; text-anchor: middle; pointer-events: none; }
+.p-nome.grande { font-size: calc(var(--f) * 1.3px); }
+.p-nome.menor { font-size: calc(var(--f) * .8px); fill: #d9d0ba; }
+.p-nome.esq { text-anchor: start; }
+.p-nome.dir { text-anchor: end; }
+#roda:not(.perto) .p-perto, #roda:not(.junto) .p-junto { display: none; }
+
+.capa-plano { height: 9.5rem; margin: .6rem -1.25rem 0; background-color: #05080c; background-repeat: no-repeat; -webkit-mask: linear-gradient(#000 60%, transparent); mask: linear-gradient(#000 60%, transparent); }
+.capa-plano + h2 { position: relative; margin-top: -1.9rem; text-shadow: 0 2px 5px #000, 0 0 12px #000; }
+.painel .texto-plano { margin-top: .7rem; }
+.texto-plano .de-uma-era { padding-left: .9rem; border-left: 3px solid var(--linha); color: var(--tinta-2); }
+.texto-plano .de-uma-era.agora { border-color: var(--ouro); color: var(--tinta); }
+.painel .lista-planos { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; list-style: none; margin: 0; padding: 0; }
+.painel .lista-planos button { min-height: 2.4rem; width: 100%; font-weight: 700; line-height: 1.2; }
+.painel .acoes .botao { text-align: center; }
+
+@media (max-width: 62rem) {
+    #roda { position: relative; inset: auto; height: 72vh; height: 72dvh; background: #04070b; }
+    body[data-pagina='planos'] .mapa-zoom { top: calc(72vh - 9.6rem); top: calc(72dvh - 9.6rem); }
+}
+@media (prefers-reduced-motion: reduce) { .p-era { transition: none; } }

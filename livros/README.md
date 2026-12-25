@@ -30,6 +30,8 @@ Complementos:
   cidades, as 50 vilas, os caminhos, o relevo e as entradas.
 - **[Apêndice: Mares, Serras e Matas](apendice-relevo.md)**: o relevo da superfície, nome por nome, e
   como se atravessa cada um.
+- **[Apêndice: Os Planos](apendice-planos.md)**: a regra do Multiverso, os planos um por um, os nove
+  infernos e as terras perdidas. O desenho está no [mapa dos planos](../planos.html).
 - **[Apêndice: Compêndio das Shinjus](apendice-shinjus.md)**: as 58 shinjus e suas regras de mesa,
   por categoria.
 - **[Apêndice: As Formas da Chastiefol](apendice-chastiefol.md)**: as nove formas da lança de Solaris e as

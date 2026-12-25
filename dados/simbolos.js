@@ -23,6 +23,7 @@ Aedros.SIMBOLOS = {
     'criatura/goblins': 'delapouite/goblin-head', 'criatura/gigantes-da-montanha': 'delapouite/giant', 'criatura/sereias': 'delapouite/mermaid',
     'conceito/era-comum': 'delapouite/calendar', 'conceito/moon-island': 'delapouite/island', 'conceito/ponto-de-fuga': 'lorc/portal', 'conceito/paradoxo-do-ponto-de-fuga': 'various-artists/infinity',
     'conceito/duplicatas': 'lorc/mirror-mirror', 'conceito/coexistencia': 'delapouite/yin-yang', 'conceito/multiverso': 'lorc/ringed-planet', 'conceito/shinjus': 'lorc/paw-print',
+    'conceito/plano-feerico': 'delapouite/fairy-wings', 'conceito/plano-de-caronte': 'delapouite/canoe', 'conceito/nove-infernos': 'lorc/imp',
     'conceito/cristais-de-montehara': 'lorc/crystal-cluster', 'conceito/filacteria': 'delapouite/locked-heart', 'conceito/ascensao': 'lorc/angel-wings',
     'item/cristal-vermelho': 'lorc/crystal-growth', 'item/cristal-roxo': 'lorc/crystal-shine', 'item/cristal-azul': 'lorc/crystal-bars', 'item/cristal-cinza': 'lorc/floating-crystal',
     'item/cristal-preto': 'lorc/rough-wound', 'item/coracao-de-bessemer': 'lorc/crystal-eye', 'item/cristal-de-josh': 'lorc/frozen-orb', 'item/minerio-feerico': 'faithtoken/ore',

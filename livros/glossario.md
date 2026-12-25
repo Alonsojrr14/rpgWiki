@@ -61,7 +61,8 @@ Hydra para criar cópias de si mesma, é o primeiro uso deliberado desse mecanis
 Dá nome à última campanha.
 
 **Multiverso**: existiu até o encerramento da Saga das Duplicatas. Os protagonistas reescreveram o
-destino no Ponto de Fuga e, no estado final, **não existe mais Multiverso**.
+destino no Ponto de Fuga e, no estado final, **não existe mais Multiverso**. Eram vários planos materiais
+que não conversavam entre si; os outros planos eram os mesmos para todos. Ver [Os Planos](apendice-planos.md).
 
 **Parlamento**: órgão criado em 1652 para administrar Surass enquanto Khaleesi não tinha idade.
 Tornou-se permanente; criou Arthur II.
@@ -197,6 +198,7 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 72 | Gente com dois cargos em Aurora | ✦ **Sivert Aal** são dois, pai e filho: o pai no Abrigo do Meio, o filho em Vigília Norte. **Tyra Lund** chefia os dois postos do norte, e quem guarda o arquivo é a irmã, **Asta Lund**. **Brita Fell** cuida das estufas de Noite Longa, e a irmã, **Embla Fell**, das doze de Meia-Noite. |
 | 73 | Santa Espiga e o Altar sem Teto | O **Altar sem Teto** fica na cidade de Ager. ✦ Santa Espiga nasceu em volta de um altar irmão dele, no fim da Vereda dos Romeiros. |
 | 74 | As formas da Chastiefol | A lança tem **nove formas** na ficha de mesa, transcritas em [apendice-chastiefol.md](apendice-chastiefol.md). ✦ *Forma* e *configuração* são a mesma coisa, e a **décima** é a **Fusão Espiritual**, que Endrick destravou. |
+| 75 | Os planos e o Multiverso | Regra do mestre: havia **vários planos materiais**, que **não conversavam entre si**; os **outros planos eram os mesmos para todos**. Com a Realidade Única ficou **um só plano material**, e os outros continuam. ✦ O resto do desenho está em [apendice-planos.md](apendice-planos.md) e no [mapa dos planos](../planos.html). |
 
 ---
 

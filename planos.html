@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mapa dos planos | Aedros</title>
+    <meta name="description" content="O que existe além de Aedros: os planos, as moradas dos deuses, os nove infernos e as terras que o fim do Multiverso levou.">
+    <meta name="theme-color" content="#0a1116">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/icone.png">
+    <link rel="preload" href="assets/fontes/almendra.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/mapa.css">
+    <link rel="stylesheet" href="css/planos.css">
+    <script src="js/nucleo.js"></script>
+    <script src="dados/simbolos.js"></script>
+</head>
+<body data-pagina="planos">
+    <main>
+        <h1 class="so-leitor">Mapa dos planos</h1>
+        <div class="mundo" id="mundo" data-era="unica">
+            <div id="roda" tabindex="0" role="application" aria-label="Mapa dos planos. Setas andam, mais e menos aproximam, zero mostra tudo. A lista ao lado tem os mesmos planos."></div>
+            <div class="nivel" role="group" aria-label="Era">
+                <button type="button" data-era="multiverso" aria-pressed="false">Multiverso</button>
+                <button type="button" data-era="unica" aria-pressed="true">Realidade Única</button>
+            </div>
+            <div class="mapa-zoom" role="group" aria-label="Aproximação"><button type="button" data-zoom="mais" aria-label="Aproximar"></button><button type="button" data-zoom="menos" aria-label="Afastar"></button><button type="button" data-zoom="tudo" aria-label="Ver tudo"></button></div>
+            <div class="lado"><aside class="painel" id="painel" tabindex="-1" aria-label="Detalhes do plano escolhido"></aside></div>
+        </div>
+    </main>
+    <script src="js/markdown.js"></script>
+    <script src="js/procura.js"></script>
+    <script src="dados/documentos.js"></script>
+    <script src="gerado/indice.js"></script>
+    <script src="js/controles.js"></script>
+    <script src="js/casca.js"></script>
+    <script src="dados/planos.js"></script>
+    <script src="js/gestos.js"></script>
+    <script src="js/pagina-planos.js"></script>
+</body>
+</html>

@@ -1,5 +1,6 @@
 (function () {
     const G = 'livros/glossario.md';
+    const PLANOS = 'livros/apendice-planos.md';
     const c = (id, nome, tema, epiteto, resumo, termo, extra = {}) =>
         ({ id, nome, tema, epiteto, resumo, etiquetas: [tema], trechos: [{ titulo: 'No glossário', doc: G, termo }], ...extra });
 
@@ -15,7 +16,19 @@
         c('paradoxo-do-ponto-de-fuga', 'Paradoxo do Ponto de Fuga', 'Tempo e destino', 'Nascer fora do tempo', 'Quem nasce fora do tempo pode existir antes de ter nascido. É por isso que Bessemer forja na criação do mundo.', 'Paradoxo do Ponto de Fuga'),
         c('duplicatas', 'Duplicatas', 'Tempo e destino', 'O contrapeso do universo', 'Um mecanismo de equilíbrio nascido da imortalidade de Sebastian e Ananya: os mesmos rostos reaparecem ao longo dos séculos.', 'Duplicatas', { mencoes: ['Duplicatas', 'duplicatas'] }),
         c('coexistencia', 'Coexistência de versões', 'Tempo e destino', 'Encontrar a si mesmo', 'Enquanto houve viagem no tempo e Multiverso, a mesma pessoa podia ocupar a mesma cena que outra versão de si.', 'Coexistência de versões'),
-        c('multiverso', 'Multiverso', 'Tempo e destino', 'O que deixou de existir', 'Existiu até o fim da Saga das Duplicatas. Os protagonistas reescreveram o destino e a realidade passou a ser única.', 'Multiverso'),
+        c('multiverso', 'Multiverso', 'Tempo e destino', 'O que deixou de existir', 'Existiu até o fim da Saga das Duplicatas. Os protagonistas reescreveram o destino e a realidade passou a ser única.', 'Multiverso', {
+            ficha: [['Planos materiais', 'Eram muitos e não conversavam entre si. Hoje há um só'], ['Os outros planos', 'Os mesmos para todos os mundos, e continuam'], ['No mapa', '[Era do Multiverso](planos.html?era=multiverso) e [Realidade Única](planos.html)']],
+            trechos: [{ titulo: 'Como era', doc: PLANOS, secao: 'como-era-a-era-do-multiverso' }, { titulo: 'Como é', doc: PLANOS, secao: 'como-e-a-realidade-unica' }]
+        }),
+        c('plano-feerico', 'Plano Feérico', 'O mundo', 'O espelho vivo de Aedros', 'A terra de Titânia e Morgana, onde Khaleesi ficou a salvo e de onde vem o minério feérico. Era o mesmo para todos os mundos.', '', {
+            aliases: ['plano feérico'], ficha: [['No mapa', '[Mapa dos planos](planos.html?plano=plano-feerico)']], trechos: [{ titulo: 'O plano', doc: PLANOS, secao: 'plano-feerico' }]
+        }),
+        c('plano-de-caronte', 'Plano de Caronte', 'O mundo', 'Do outro lado da morte', 'Um altar, celas ocupadas e uma parede que só se abre com música. É anterior à Saga das Duplicatas e continua aberto.', '', {
+            aliases: ['plano de Caronte'], ficha: [['No mapa', '[Mapa dos planos](planos.html?plano=plano-de-caronte)'], ['Pista', 'Siga a maré']], trechos: [{ titulo: 'O plano', doc: PLANOS, secao: 'plano-de-caronte' }, { titulo: 'Na Saga', doc: 'livros/livro-07-saga-das-duplicatas.md', secao: 'capitulo-13-o-plano-de-caronte' }]
+        }),
+        c('nove-infernos', 'Nove Infernos', 'O mundo', 'As camadas embaixo do submundo', 'Os 9 Infernos de Talewdbardot, no domínio de Örm: de Pyrrhos, a guerra, até Finis, onde a alma deixa de ser alguém.', '', {
+            aliases: ['nove infernos', '9 Infernos'], ficha: [['No mapa', '[Mapa dos planos](planos.html?plano=pyrrhos)'], ['Camadas', ['Pyrrhos', 'Venatus', 'Mendacium', 'Inferna', 'Fornacium', 'Glaciara', 'Ferrovia', 'Frigus', 'Finis']], ['Em aberto', 'Por que levam o nome de Edward']], trechos: [{ titulo: 'Os nove', doc: PLANOS, secao: 'os-nove-infernos' }]
+        }),
         c('shinjus', 'Shinjus', 'Magia', 'Poderes ligados à profecia', 'São 58, entre primárias, secundárias e lendárias, mais um bloco pré-histórico e o Unicórnio.', 'Shinjus', { mencoes: ['Shinjus', 'shinjus'] }),
         c('cristais-de-montehara', 'Cristais de Montehara', 'Magia', 'Cinco cristais do ano zero', 'Vermelho, Roxo, Azul, Cinza e Preto nasceram com a montanha. Os dois últimos nunca entraram em cena.', 'Cristais de Montehara'),
         c('filacteria', 'Filactéria', 'Magia', 'O que mantém Marceline viva', 'Edward a colocou no coração da filha recém-nascida. Séculos de história depois, compõe o Núcleo Arcano de Emma.', 'Filactéria', { aliases: ['filactéria'] }),
