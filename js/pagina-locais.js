@@ -51,12 +51,12 @@
         const paradas = r.assentamentos.filter(a => rota.liga.includes(a.nome));
         return `<article class="rota"><header><h4>${A.esc(rota.nome)}</h4><p>${A.esc(rota.tipo)}</p></header>
             ${paradas.length > 1 ? `<p class="trilho">${paradas.map(a => linkLocal(r, a.nome)).join('')}</p>` : ''}
-            <p>${fmt(rota.desc)}</p>${comRotulo([['liga', 'Liga'], ['perigo', 'Perigo']], rota)}</article>`;
+            <p>${fmt(rota.desc)}</p>${comRotulo([['liga', 'Liga'], ['agua', 'Na água'], ['perigo', 'Perigo']], { ...rota, agua: A.TRAVESSIAS[`${slugReino(r)}/${rota.nome}`] })}</article>`;
     }
     function saidaHtml(l) {
         return `<article class="rota"><header><h4>${A.esc(l.nome)}</h4><p>${A.esc(l.tipo)}</p></header>
             <p class="trilho">${l.pontas.map(p => `<span><small>${A.esc(p.reino)}</small>${linkLocal(REINOS.find(r => r.nome === p.reino), p.local)}</span>`).join('')}</p>
-            <p>${fmt(l.desc)}</p>${comRotulo([['duracao', 'Viagem'], ['carga', 'O que circula'], ['perigo', 'Perigo']], l)}</article>`;
+            <p>${fmt(l.desc)}</p>${comRotulo([['duracao', 'Viagem'], ['agua', 'Na água'], ['carga', 'O que circula'], ['perigo', 'Perigo']], { ...l, agua: A.TRAVESSIAS[l.nome] })}</article>`;
     }
 
     function menuDoReino(r, atual) {

@@ -95,11 +95,13 @@
     // Tamanho de cada lugar no mapa, em unidades: bem maior que o real, como nos mapas antigos.
     const espaco = (planta, folga) => min(1.1 + 1.9 * max(0, min(1, (planta.L - 190) / 1300)), folga * .46);
 
-    A.telaDaPlanta = ({ tela, camada, camera, chao, escolher, topo, vizinhos, ligacoes, lua }) => {
+    A.telaDaPlanta = ({ tela, camada, camera, chao, escolher, topo, vizinhos, ligacoes, tracado, lua }) => {
         const daTela = tela.getContext('2d');
         let x = daTela;
         const SOBRA = 260;
+        const BARCO = A.VIAGEM.superficie.find(m => m.id === 'barco').simbolo;
         const feitas = new Map();
+        let epoca = 0;
         let planta = null, f = null, foco = null, ativo = null, rota = null, filtro = null, botoes = [], medidas = new Map(), area = null, c0 = null, aVista = null;
 
         const vista = { get k() { return foco ? c0.e * foco.s : 1; } };
@@ -162,6 +164,7 @@
             if (it.ilha) nova.arvores = nova.arvores.filter(t => chao.naTerra(noMundo(it, t.p || t)));
             it.f = preparar(nova, it);
             feitas.set(chave, it);
+            if (it.riacho || it.costa) epoca++;
             if (feitas.size > 40) feitas.delete([...feitas.values()].filter(o => o !== foco && o !== it).sort((a, b) => a.visto - b.visto)[0].chave);
             return it;
         }
@@ -198,11 +201,11 @@
             for (const it of lista) it.visto = performance.now();
             const perto = lista.map(it => [it.xy, (it.U * .98) ** 2]);
             const cima = nivel === 'superficie', comCosta = lista.filter(it => it.costa);
-            const cortes = cima ? [...chao.leitos, ...comCosta.map(it => it.costa.mar), ...[...feitas.values()].filter(it => it.riacho).map(it => it.riacho)] : [];
+            const riachos = [...feitas.values()].filter(it => it.riacho).map(it => it.riacho), cortes = cima ? [...chao.leitos, ...comCosta.map(it => it.costa.mar), ...riachos] : [];
             aVista = chao.recortar([c[0] - 3, c[1] - 3, c[2] + 3, c[3] + 3], e, cortes, comCosta.map(it => it.costa.cabo));
             chao.pintar(x, c, e, nivel, { lua: lua(), vista: aVista, chaos: () => { for (const it of lista) chaoDe(it, nivel); }, livre: p => !perto.some(([o, r]) => (p[0] - o[0]) ** 2 + (p[1] - o[1]) ** 2 < r) });
             mundo();
-            estradasDoMundo(c, lista, nivel);
+            const barcos = estradasDoMundo(c, lista, nivel, { rios: [...chao.leitos, ...riachos], mares: comCosta.map(it => it.costa.mar), cabos: comCosta.map(it => it.costa.cabo) });
             for (const it of lista) comPlanta(it, () => {
                 const px = noLugar(it, d);
                 if (it.planta.casas.length < 500 || parado && px / medir.dpr < 2 * FOLHA * it.planta.L / LADO) { terreno(px, it); construcoes(px, it); return; }
@@ -214,6 +217,7 @@
                 if (rota) riscarRota(px);
                 if (parado) escrever(d);
             }
+            if (parado) avisarBarcos(barcos, d, nivel === 'subterraneo');
             acompanhar();
             return lista;
         }
@@ -251,41 +255,152 @@
             x.arc(...it.xy, it.U * 1.15, 0, PI * 2);
             x.fill();
         }
-        // Estradas entre um lugar e outro: saem da ponta da estrada de um e chegam à do outro.
-        function estradasDoMundo(c, lista, nivel) {
-            const px = 1 / c0.e, pares = new Map(), porChave = new Map(lista.map(it => [it.chave, it]));
-            const por = (a, b) => { const id = a.chave < b.chave ? `${a.chave}|${b.chave}` : `${b.chave}|${a.chave}`; if (!pares.has(id)) pares.set(id, [a, b]); };
-            for (const [a, b] of ligacoes(c)) por(a, b);
-            for (const it of lista) for (const s of it.planta.saidas) if (!s.barco) por(it, { chave: s.chave, xy: vizinhos(s.chave) });
-            const ponta = (a, b) => {
-                const it = porChave.get(a.chave);
-                if (!it) return null;
-                const rumo = G.rumo(a.xy, b.xy), saidas = it.planta.saidas.filter(s => !s.barco);
-                const s = saidas.find(o => o.chave === b.chave) || saidas.filter(o => G.abertura(o.a, rumo) < 1).sort((m, n) => G.abertura(m.a, rumo) - G.abertura(n.a, rumo))[0];
-                return s && { p: noMundo(it, s.fim.p), a: s.fim.a };
-            };
-            const linhas = new Path2D();
-            for (const [a, b] of pares.values()) {
-                if (!a.xy || !b.xy) continue;
-                const de = ponta(a, b) || { p: a.xy, a: G.rumo(a.xy, b.xy) }, ate = ponta(b, a) || { p: b.xy, a: G.rumo(b.xy, a.xy) };
-                if (max(de.p[0], ate.p[0]) < c[0] - 3 || min(de.p[0], ate.p[0]) > c[2] + 3 || max(de.p[1], ate.p[1]) < c[1] - 3 || min(de.p[1], ate.p[1]) > c[3] + 3) continue;
-                const m = G.dist(de.p, ate.p) * .3, torto = (G.sorte(a.chave + b.chave)() - .5) * .5;
-                const [q, w] = [G.polar(m, de.a + torto, de.p), G.polar(m, ate.a + torto, ate.p)];
-                linhas.moveTo(...de.p);
-                linhas.bezierCurveTo(...q, ...w, ...ate.p);
+        // A ponta da estrada na cidade desenhada: o portão, ou o cais quando dali já se sai de barco.
+        function ponta(a, b, partes) {
+            const it = feitas.get(a.chave);
+            if (!it) return { p: a.xy, a: G.rumo(a.xy, b.xy) };
+            const agua = partes?.find(t => t.letra === 'b'), barcos = it.planta.saidas.filter(s => s.barco);
+            if (agua && barcos.length && G.dist(agua.p[0], a.xy) < max(3, it.U * 1.8)) { const s = barcos.find(o => o.chave === b.chave) || barcos[0]; return { it, p: noMundo(it, s.p), a: s.a, cais: agua.p[0] }; }
+            const comeco = partes?.flatMap(t => t.p).find(q => G.dist(q, a.xy) > 4) || b.xy, rumo = G.rumo(a.xy, comeco), saidas = it.planta.saidas.filter(s => !s.barco);
+            const s = saidas.find(o => o.chave === b.chave) || saidas.filter(o => G.abertura(o.a, rumo) < 1).sort((m, n) => G.abertura(m.a, rumo) - G.abertura(n.a, rumo))[0];
+            return s ? { it, p: noMundo(it, s.fim.p), a: s.fim.a } : { p: a.xy, a: rumo };
+        }
+        const arco = (de, ate, n) => {
+            const m = G.dist(de.p, ate.p) * .3, q = G.polar(m, de.a, de.p), w = G.polar(m, ate.a, ate.p);
+            return Array.from({ length: n + 1 }, (_, i) => { const u = i / n, v = 1 - u; return [0, 1].map(k => v * v * v * de.p[k] + 3 * v * v * u * q[k] + 3 * v * u * u * w[k] + u * u * u * ate.p[k]); });
+        };
+        // O traçado do mapa vai de centro a centro. Aqui ele começa e acaba no portão de cada cidade.
+        function emendar(linha, de, xy) {
+            if (!de.it) return linha;
+            const raio = G.dist(de.p, xy) + de.it.U * .5;
+            let i = linha.findIndex(p => G.dist(p, xy) > raio);
+            if (de.cais) i = max(i, linha.reduce((m, p, k) => G.dist(p, de.cais) < G.dist(linha[m], de.cais) ? k : m, 0) + 5);
+            if (i < 0 || i > linha.length - 2) return null;
+            if (de.cais && de.it.ilha) {
+                // O barco dá a volta na ilha, em vez de passar por cima dela.
+                const longe = de.it.U * 4, [ini, fim] = [G.rumo(xy, de.p), G.rumo(xy, linha[i])], giro = Math.atan2(Math.sin(fim - ini), Math.cos(fim - ini)), n = max(2, round(abs(giro) * 5));
+                return [de.p, ...Array.from({ length: n }, (_, k) => { const a = ini + giro * (k + .5) / n; return G.polar(max(G.dist(de.p, xy) * .9, chao.margemDaIlha(xy, a, longe)), a, xy); }), ...linha.slice(i)];
+            }
+            return [...arco(de, { p: linha[i], a: G.rumo(linha[i + 1], linha[i]) }, 12), ...linha.slice(i + 1)];
+        }
+        let _mudo;
+        const rioMudo = () => _mudo ||= A.linhasDoTunel('O Rio Mudo').map(l => ({ eixo: l.map(p => [...p, 2]), caixa: [0, 1].map(k => min(...l.map(p => p[k]))).concat([0, 1].map(k => max(...l.map(p => p[k])))) }));
+        // Antes de calcular o caminho, vê se ele passa pela tela: no primeiro quadro de uma cidade são dezenas.
+        const _passagens = new Map();
+        function porPerto(a, b, grupo, c) {
+            const id = `${a.chave}|${b.chave}|${grupo}`;
+            if (!_passagens.has(id)) {
+                const p = [a.xy, b.xy, ...(tracado(a.chave, b.chave, grupo) || []).flatMap(t => t.p)], folga = 6 + G.dist(a.xy, b.xy) * .3, lado = (qual, k) => qual(...p.map(q => q[k]));
+                _passagens.set(id, [lado(min, 0) - folga, lado(min, 1) - folga, lado(max, 0) + folga, lado(max, 1) + folga]);
+            }
+            const f = _passagens.get(id);
+            return f[0] < c[2] && f[2] > c[0] && f[1] < c[3] && f[3] > c[1];
+        }
+        const _caminhos = new Map();
+        function caminhoEntre(a, b, grupo, nivel, aguas) {
+            const cima = nivel === 'superficie', id = `${nivel}|${a.chave}|${b.chave}|${grupo}`, feito = tracado(a.chave, b.chave, grupo);
+            const de = ponta(a, b, feito), ate = ponta(b, a, feito && tracado(b.chave, a.chave, grupo)), marca = `${epoca}|${de.p}|${ate.p}`;
+            if (_caminhos.get(id)?.marca === marca) return _caminhos.get(id);
+            let linha = null;
+            if (feito) {
+                const cheia = feito.flatMap((t, i) => i ? t.p.slice(1) : t.p).flatMap((p, i, l) => { const o = l[i - 1], n = i ? max(1, round(G.dist(o, p))) : 1; return Array.from({ length: n }, (_, k) => i ? G.entre(o, p, (k + 1) / n) : p); });
+                linha = emendar(G.suavizar(cheia, 1), de, a.xy);
+                linha = linha && emendar(linha.reverse(), ate, b.xy)?.reverse();
+            }
+            if (!linha) { const torto = feito ? 0 : (G.sorte(a.chave + b.chave)() - .5) * .5; linha = arco({ p: de.p, a: de.a + torto }, { p: ate.p, a: ate.a + torto }, 24); }
+            const jeito = feito && (feito.find(t => 'bc'.includes(t.letra))?.letra || 'p');
+            if (cima) linha = G.suavizar(chao.pelaMargem(linha.flatMap((p, i, l) => { if (!i) return [p]; const n = max(1, Math.ceil(G.dist(l[i - 1], p) / .25)); return Array.from({ length: n }, (_, k) => G.entre(l[i - 1], p, (k + 1) / n)); }), aguas.rios), 1);
+            else if (jeito !== 'b') linha = chao.pelaMargem(A.contornarLagos(linha), rioMudo());
+            const partes = jeito === 'c' ? [{ letra: 'c', p: linha }] : cima ? chao.repartir(linha, { jeito, ...aguas }) : jeito === 'b' ? [{ letra: 'b', p: linha }] : A.partirEmbaixo(linha);
+            // A distância do barco é a do mapa grande, e não a do desenho de perto, que dá a volta na ilha.
+            const deBarco = l => l.filter(t => 'bc'.includes(t.letra)).reduce((s, t) => s + G.comprimento(t.p), 0), escala = feito && deBarco(feito) ? deBarco(feito) / (deBarco(partes) || 1) : 1;
+            const pronto = { marca, partes, escala, caixa: [0, 1].map(k => min(...linha.map(p => p[k]))).concat([0, 1].map(k => max(...linha.map(p => p[k])))) };
+            _caminhos.set(id, pronto);
+            return pronto;
+        }
+        const veleiro = new Image();
+        veleiro.src = `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="-13 -17 26 26"><g stroke="#1d130a" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" fill="none">${A.DESENHOS.barco}</g></svg>`)}`;
+
+        // Estradas entre um lugar e outro. Rio se cruza por ponte; no mar, a estrada vira linha de barco, de cais a cais.
+        function estradasDoMundo(c, lista, nivel, aguas) {
+            const px = 1 / c0.e, pares = new Map();
+            const por = (a, b, grupo) => { const id = `${[a.chave, b.chave].sort().join('|')}|${grupo}`; if (!pares.has(id) && a.xy && b.xy) pares.set(id, a.chave < b.chave ? [a, b, grupo] : [b, a, grupo]); };
+            for (const [a, b, grupo] of ligacoes(c)) por(a, b, grupo);
+            for (const it of lista) for (const s of it.planta.saidas) por(it, { chave: s.chave, xy: vizinhos(s.chave) }, 'terra');
+            const terra = new Path2D(), agua = new Path2D(), canal = new Path2D(), pontes = [], cais = [], barcos = [];
+            const riscar = (onde, p) => p.forEach((q, i) => i ? onde.lineTo(...q) : onde.moveTo(...q));
+            for (const [a, b, grupo] of pares.values()) {
+                if (!porPerto(a, b, grupo, c)) continue;
+                const { partes, caixa, escala } = caminhoEntre(a, b, grupo, nivel, aguas);
+                if (caixa[0] > c[2] || caixa[2] < c[0] || caixa[1] > c[3] || caixa[3] < c[1]) continue;
+                partes.forEach(({ letra, p }, i) => {
+                    if (letra === 't') return riscar(terra, p);
+                    const [ini, fim] = [G.rumo(p[1], p[0]), G.rumo(p[p.length - 2], p[p.length - 1])];
+                    if (letra === 'p') return pontes.push([G.polar(min(.4, 12 * px), ini, p[0]), ...p, G.polar(min(.4, 12 * px), fim, p[p.length - 1])]);
+                    if (letra === 'c') riscar(canal, p);
+                    riscar(agua, p);
+                    barcos.push({ p, c: G.comprimento(p), escala });
+                    if (i) cais.push([p[0], ini]);
+                    if (i < partes.length - 1) cais.push([p[p.length - 1], fim]);
+                });
             }
             const cor = PAPEIS[nivel === 'superficie' ? 'cima' : 'baixo'];
+            const traco = (forma, tinta, larg, tracejado = []) => { x.strokeStyle = tinta; x.lineWidth = larg; x.setLineDash(tracejado); x.stroke(forma); };
             x.save();
-            if (nivel === 'superficie') x.clip(aVista.dentro, 'evenodd');
-            x.strokeStyle = cor.margem;
+            x.lineCap = 'butt';
+            traco(canal, '#2f5f6c', max(10 * px, .1));
+            traco(canal, '#5f9fb0', max(8 * px, .085));
+            traco(agua, '#0d334680', 4.6 * px, [12 * px, 8 * px]);
+            traco(agua, '#f2fbff', 2.3 * px, [12 * px, 8 * px]);
+            x.lineCap = 'round';
             x.globalAlpha = .7;
-            x.lineWidth = max(3.2 * px, .026);
-            x.stroke(linhas);
+            traco(terra, cor.margem, max(3.2 * px, .026));
             x.globalAlpha = 1;
-            x.strokeStyle = cor.via;
-            x.lineWidth = max(1.7 * px, .02);
-            x.stroke(linhas);
+            traco(terra, cor.via, max(1.7 * px, .02));
+            x.lineCap = 'butt';
+            const madeira = (forma, larg) => { traco(forma, '#2a1a0b', larg + 2.4 * px); traco(forma, '#d9b478', larg); traco(forma, '#6b472299', larg, [max(1 * px, larg * .1), max(2.8 * px, larg * .42)]); };
+            const larg = max(6 * px, .034);
+            for (const p of pontes) {
+                const forma = new Path2D();
+                riscar(forma, p);
+                if (G.comprimento(p) > 40 * px) traco(forma, '#4a3018', larg * 1.6, [larg * .35, larg * 2.4]);
+                madeira(forma, larg);
+            }
+            // Cais onde se troca a estrada pelo barco. Dentro da cidade ele já está desenhado na planta.
+            for (const [p, a] of cais) {
+                if (lista.some(it => G.dist(it.xy, p) < it.U * 1.1 && it.planta.piers.length)) continue;
+                const forma = new Path2D(), l = min(.9, 40 * px);
+                riscar(forma, [G.polar(l * .45, a, p), G.polar(-l * .55, a, p)]);
+                madeira(forma, larg * .9);
+            }
             x.restore();
+            return barcos;
+        }
+        // Um veleiro no meio do que aparece da travessia, com a distância e o tempo.
+        function avisarBarcos(barcos, d, embaixo) {
+            if (!barcos.length || !veleiro.complete) return;
+            const daTela = p => [(p[0] - c0.x0) * c0.e, (p[1] - c0.y0) * c0.e], livre = [area.esquerda + 30, area.topo + 30, area.r.width - 40, area.alto - 30], postos = [];
+            x.setTransform(d, 0, 0, d, SOBRA * d, SOBRA * d);
+            x.textAlign = 'center';
+            x.textBaseline = 'alphabetic';
+            x.lineJoin = 'round';
+            for (const p of barcos.sort((a, b) => b.c - a.c)) {
+                const vistos = p.p.map(daTela).filter(q => q[0] > livre[0] && q[0] < livre[2] && q[1] > livre[1] && q[1] < livre[3]);
+                if (p.c * c0.e < 46 || vistos.length < 2 || G.comprimento(vistos) < 46) continue;
+                const { p: [a, b] } = G.noComprimento(vistos, G.comprimento(vistos) / 2), nome = A.travessia(p.c * p.escala * A.VIAGEM.kmPorUnidade, embaixo);
+                x.font = '700 13.5px "Alegreya Sans", sans-serif';
+                const meia = x.measureText(nome).width / 2 + 4, cabe = !postos.some(o => abs(o[0] - a) < o[2] + meia && abs(o[1] - b) < 44);
+                if (postos.some(o => abs(o[0] - a) < 60 && abs(o[1] - b) < 40)) continue;
+                x.drawImage(veleiro, a - 17, b - 24, 34, 34);
+                postos.push([a, b, cabe ? meia : 18]);
+                if (!cabe) continue;
+                x.strokeStyle = '#0b2430d9';
+                x.lineWidth = 3.4;
+                x.strokeText(nome, a, b + 23);
+                x.fillStyle = '#eefaff';
+                x.fillText(nome, a, b + 23);
+            }
+            x.textAlign = 'start';
         }
         const naRocha = it => { const l = chao.liso(it.nivel); return l ? `rgb(${chao.corEm(l.terra, it.xy).map((v, i) => round(v * .6 + [44, 49, 54][i] * .4))})` : null; };
         function terreno(px, it) {
@@ -620,7 +735,7 @@
             const lista = [...planta.pinos.map(p => ({ pino: p, p: p.p })), ...planta.saidas.map(s => ({ saida: s, p: s.p }))];
             camada.innerHTML = lista.map((b, i) => b.pino
                 ? `<button type="button" class="p-pino sumido" data-i="${i}" data-cat="${b.pino.cat}" aria-label="${A.esc(`${b.pino.nome}, ${b.pino.tipo}`)}"><i>${A.simbolo(A.simboloDoServico(b.pino.tipo))}</i><b>${A.esc(b.pino.nome)}</b></button>`
-                : `<button type="button" class="p-pino saida sumido" data-i="${i}" aria-label="${A.esc(`Ir para ${b.saida.nome}`)}"><b>${b.saida.barco ? 'Barco para' : 'Para'} ${A.esc(b.saida.nome)}</b>${seta(b.saida.a)}</button>`).join('');
+                : `<button type="button" class="p-pino saida sumido" data-i="${i}" aria-label="${A.esc(`Ir para ${b.saida.nome}${b.saida.barco || b.saida.agua ? ', de barco' : ''}`)}">${b.saida.barco || b.saida.agua ? A.simbolo(BARCO) : ''}<b>${b.saida.barco ? 'Barco para' : 'Para'} ${A.esc(b.saida.nome)}</b>${seta(b.saida.a)}</button>`).join('');
             botoes = lista.map((b, i) => ({ ...b, el: camada.children[i] }));
             for (const b of botoes) b.largura = (b.saida ? b.el : b.el.lastElementChild).offsetWidth;
             camada._k = null;

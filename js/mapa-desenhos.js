@@ -24,6 +24,7 @@
         passagem: `<path fill="${PEDRA}" d="M-9 7V-6H9V7H4.4V1.6a4.4 4.4 0 0 0-8.8 0V7z"/>`,
         baixo: `<path fill="#3b2a3c" d="M-15 8C-15-6-8-14 0-14S15-6 15 8z"/><path fill="#ffb347" stroke="#ffe0a0" stroke-width=".8" d="M-9.5 8C-9.5-2-5-7.5 0-7.5S9.5-2 9.5 8z"/><g stroke-width=".7">${casa(-7, 8, 5, 3.6, '#5a2c45')}${casa(2, 8, 5, 3.6, '#5a2c45')}${casa(-2.6, 8, 5.2, 5, '#7a3550')}</g>`,
         toca: `<path fill="#3b2a3c" d="M-9 6C-9-3-5-8 0-8S9-3 9 6z"/><path fill="#ffb347" stroke="#ffe0a0" stroke-width=".7" d="M-4.6 6C-4.6 0-2.4-3 0-3S4.6 0 4.6 6z"/>`,
+        barco: `<path stroke="#3a2614" stroke-width="1.4" d="M0 2V-13"/><path fill="#fff3d6" d="M1.2-12C7-9 8.4-4 7.6-.4H1.2z"/><path fill="#e9cf9a" d="M-1.2-9.5C-5-7-6.4-3.6-6-.4h4.8z"/><path fill="#8a4f26" d="M-9.4 1.4H9.8C9 5 6.6 7 3.6 7h-7.4C-6.8 7-8.8 5-9.4 1.4z"/>`,
         boca: `<ellipse cx="0" cy="3" rx="8.4" ry="5" fill="${PEDRA}"/><ellipse cx="0" cy="2" rx="5.8" ry="3.1" fill="#0b0810"/><path stroke="#e2a94f" stroke-width="1.5" d="M-2.3 4V-9M2.3 4V-9M-2.3-6.4h4.6M-2.3-3.2h4.6M-2.3 0h4.6"/>`
     };
 

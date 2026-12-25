@@ -151,10 +151,23 @@ export function gerar(A = carregar()) {
             eixo: r.eixo,
             deuses: semMarca(r.deuses).split(',').map(d => d.trim()),
             locais: Object.fromEntries(r.assentamentos.map(a => [A.slug(a.nome), [a.tipo, semMarca(a.fundacao || a.regiao), ...[a.regiao, a.populacao, a.economia, a.cultura].map(semMarca)]])),
-            estradas: (r.rotas || []).map(t => [t.nome, paradas(r, t), /marítim|fluvial|barc/i.test(t.tipo)]).filter(([, l]) => l.length > 1)
+            estradas: (r.rotas || []).map(t => [t.nome, paradas(r, t), /marítim|fluvial|barc|rota costeira/i.test(t.tipo)]).filter(([, l]) => l.length > 1)
         }])),
-        rotas: A.LIGACOES.map(l => ({ nome: l.nome, tipo: l.tipo, pontas: l.pontas.map(p => [A.slug(p.reino), p.reino]) }))
+        rotas: A.LIGACOES.map(l => ({ nome: l.nome, tipo: l.tipo, agua: /^[^,]*? de barco/.test(l.duracao.replace(/ (a pé|de carroça|de carruagem|de trenó).*/, '')), pontas: l.pontas.map(p => [A.slug(p.reino), p.reino, A.slug(p.local)]) }))
     };
+
+    // O que cada estrada tem de água: quantas pontes, e quanto se vai de barco. É o aviso da página dos reinos.
+    const NUMERO = ['', 'uma ponte', 'duas pontes', 'três pontes', 'quatro pontes', 'cinco pontes', 'seis pontes'];
+    const naAgua = trechos => {
+        const p = trechos.filter(Boolean).flat(), pontes = p.filter(t => t.letra === 'p').length, barco = p.filter(t => 'bc'.includes(t.letra)).reduce((s, t) => s + A.comprimentoDe(t.p), 0);
+        const texto = [NUMERO[pontes] ?? `${pontes} pontes`, barco > 1 && `barco por ${A.distancia(barco)}`].filter(Boolean).join(' e ');
+        return texto && texto[0].toUpperCase() + texto.slice(1);
+    };
+    const pares = l => l.slice(1).map((p, i) => [l[i], p]);
+    const travessias = Object.fromEntries([
+        ...Object.entries(mapaReinos.reinos).flatMap(([rs, r]) => r.estradas.map(([nome, l, agua]) => [`${rs}/${nome}`, naAgua(pares(l).map(([a, b]) => A.estradaEntre(`${rs}/${a}`, `${rs}/${b}`, agua ? 'mar' : 'terra')))])),
+        ...mapaReinos.rotas.map(({ nome, pontas }) => { const l = pontas.map(p => p[0]); return [nome, naAgua(l.slice(1).map(p => A.estrada('rotas', `${A.slug(nome)}:${l[0]}|${p}`)))]; })
+    ].filter(([, texto]) => texto));
 
     return {
         conflitos, principal, locais, embaixo, ligacoes: lig,
@@ -162,6 +175,7 @@ export function gerar(A = carregar()) {
             'gerado/indice.js': emJs('indice', principal),
             'gerado/indice-locais.js': emJs('indiceLocais', locais),
             'gerado/mapa-reinos.js': emJs('MAPA_REINOS', mapaReinos),
+            'gerado/travessias.js': emJs('TRAVESSIAS', travessias),
             'gerado/subterraneo.js': emJs('SUBTERRANEO', { ...embaixo, descritos: undefined }),
             ...Object.fromEntries(Object.entries(ruas).map(([rs, v]) => [`gerado/ruas/${rs}.js`, `(Aedros.PLANTA_DE ||= {})['${rs}'] = ${JSON.stringify(v)};\n`])),
             'livros/apendice-ruas.md': livroDasRuas(A, ruas),

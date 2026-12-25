@@ -5,6 +5,8 @@ import { gerar } from './gerar.mjs';
 const A = carregar();
 const chao = A.chao();
 const { embaixo, arquivos } = gerar(A);
+const { reinos } = JSON.parse(arquivos['gerado/mapa-reinos.js'].replace(/^[^{]*/, '').replace(/;\s*$/, ''));
+const nomeDe = new Map();
 for (const r of A.REINOS) {
     const texto = arquivos[`gerado/ruas/${A.slug(r.nome)}.js`];
     (A.PLANTA_DE ||= {})[A.slug(r.nome)] = JSON.parse(texto.slice(texto.indexOf('] = ') + 4, texto.lastIndexOf(';')));
@@ -17,10 +19,10 @@ export const localidades = [
     ...embaixo.cidades.flatMap(c => [c, ...c.vilas].map(v => ({ chave: v.chave, rs: c.reino, id: v.chave.split('/')[1], nome: v.nome, onde: 'baixo', xy: ponto(c.reino, v.local || A.slug(A.REINOS.find(r => A.slug(r.nome) === c.reino).assentamentos[0].nome)), baixo: true })))
 ];
 
+const deBaixo = localidades.filter(l => l.baixo).map(l => [l.chave, l.xy]);
+for (const l of localidades) nomeDe.set(l.chave, l.nome);
 export function contexto(l) {
-    const saidas = localidades.filter(o => o !== l && Boolean(o.baixo) === Boolean(l.baixo))
-        .map(o => ({ chave: o.chave, nome: o.nome, xy: o.xy, d: Math.hypot(o.xy[0] - l.xy[0], o.xy[1] - l.xy[1]), rumo: Math.atan2(o.xy[1] - l.xy[1], o.xy[0] - l.xy[0]) })).sort((a, b) => a.d - b.d).slice(0, 7);
-    if (!l.baixo) A.viagensDeCima(chao, l.xy, saidas.map(s => s.xy), 'pe').forEach((v, i) => { saidas[i].agua = /barco/.test(v.como); });
+    const saidas = (l.baixo ? A.saidasDeBaixo(embaixo, deBaixo, l.chave) : A.saidasDeCima(reinos, l.chave)).map(s => ({ ...s, nome: nomeDe.get(s.chave) }));
     const doReino = A.PLANTA_DE[l.rs];
     return A.contextoDaPlanta({ ...doReino[l.onde][l.id], nomes: doReino.nomes, chave: l.chave }, { chao, xy: l.xy, saidas, baixo: Boolean(l.baixo), capital: Boolean(l.capital), aguas: l.baixo ? aguas : [] });
 }

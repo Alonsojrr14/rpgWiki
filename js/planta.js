@@ -677,7 +677,7 @@
             const p = linha.length ? linha.reduce((m, q) => G.dist(q, [0, 0]) > G.dist(m, [0, 0]) ? q : m) : G.polar(R * 1.15, g.a);
             const inteira = v && G.dist(v.linha[0], [0, 0]) > G.dist(v.linha[v.linha.length - 1], [0, 0]) ? [...v.linha].reverse() : v?.linha;
             const fim = inteira ? { p: inteira[inteira.length - 1], a: G.rumo(inteira[max(0, inteira.length - 3)], inteira[inteira.length - 1]) } : { p, a: g.saida.rumo };
-            return { nome: g.saida.nome, chave: g.saida.chave, tempo: g.saida.tempo, p, a: g.saida.rumo, fim };
+            return { nome: g.saida.nome, chave: g.saida.chave, tempo: g.saida.tempo, agua: g.saida.agua, p, a: g.saida.rumo, fim };
         });
         if (!piers.length) return;
         const giro = s => Math.sin(s.rumo - ctx.mar);

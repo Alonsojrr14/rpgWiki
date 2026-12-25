@@ -89,6 +89,8 @@ Sinal novo que as letras do site não tenham precisa entrar ali, senão cada apa
 | `dados/territorios.js` | Fronteira de cada reino, ponto e divisa de cada localidade |
 | `dados/rios.js` | O leito dos rios da superfície, com a largura, saído das mesmas listas que `pintar.py` usa. É o que mantém o rio nítido de perto |
 | `dados/tuneis.js` | Traçado dos túneis |
+| `dados/estradas.js` | Traçado das estradas e rotas da superfície, em pedaços: `t` é terra, `p` é ponte, `b` é barco e `c` é canal, a via fluvial que a pintura não mostra |
+| `dados/fundos.js` | Contorno dos lagos e dos vãos de baixo, como `subsolo.py` os pinta |
 | `assets/mapa/superficie.webp`, `subsolo.webp` | Os dois mapas pintados. Os `-p` são a versão leve, trocada pela grande ao aproximar |
 | `assets/mapa/fronteiras.webp` | A faixa de cor que acompanha as fronteiras |
 | `assets/mapa/reinos/` | Vista de cada reino, por cima e por baixo |
@@ -105,7 +107,9 @@ python rios.py
 python lua.py
 python chao.py 1
 python subsolo.py 4
+python subsolo.py fundos
 python recortes.py
+node estradas.mjs
 ```
 
 Localidade nova ganha posição pelo texto de `regiao`, ou por `POSTOS`, no começo de `territorios.py`, quando ocupa ilha
@@ -133,6 +137,25 @@ apêndices repetem esses números, e um teste acusa se diferirem.
 
 Estradas, rotas entre reinos e o campo `regiao` também dizem o tempo por escrito, sempre com o jeito de ir ("onze dias de
 carroça", "um dia de barco"). `testes/tempos.test.mjs` recalcula cada um e acusa o que não bater com o mapa.
+
+### Estrada, ponte e barco
+
+Nenhuma estrada passa por cima da água sem aviso. `ferramentas/mapa/estradas.mjs` traça cada uma sobre o contorno do
+mapa e a divide em pedaços, e quem decide é o tempo de viagem que o texto já diz:
+
+| Quando | O que acontece |
+|---|---|
+| A viagem é a pé e há rio no caminho | Ponte |
+| A viagem é a pé e há mar ou lago no caminho | A estrada dá a volta. Se a volta for grande demais, ponte no ponto mais estreito |
+| A viagem inclui barco | Estrada até a margem, travessia tracejada em branco com um veleiro, estrada de novo |
+| `duracao` da rota começa por "de barco", ou o `tipo` da estrada é marítimo, fluvial ou costeiro | Navega o quanto der |
+
+O mapa grande e a visão de perto leem o mesmo arquivo. De perto, `caminhoEntre`, em `js/planta-tela.js`, emenda o traçado
+no portão ou no cais da cidade, e `js/chao-perto.js` afasta a estrada do leito do rio e refaz a divisão sobre a costa
+detalhada. Embaixo, a estrada segue o túnel, contorna os lagos e cruza vão e rio por ponte; só o Rio Mudo se navega.
+O gerador resume pontes e travessias em `gerado/travessias.js`, que a página dos reinos mostra em "Na água".
+Mudou estrada, rota ou posição de localidade, rode `node ferramentas/mapa/estradas.mjs` (perto de um minuto) e depois o
+gerador. `testes/estradas.test.mjs` acusa estrada na água, barco em terra e rota cujo texto e traçado discordam.
 
 ## Ruas
 

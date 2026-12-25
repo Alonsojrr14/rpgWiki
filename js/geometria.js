@@ -67,6 +67,48 @@
         return { p: linha[0], a: 0 };
     };
 
+    // Curvas do traçado viram linhas quebradas, para poder cortar pela janela.
+    G.desdobrar = d => {
+        return d.split('M').slice(1).map(t => {
+            const p = [];
+            for (const [, tipo, numeros] of `L${t}`.matchAll(/([LC])([^LCZ]*)/g)) {
+                const n = (numeros.match(/-?\d+(?:\.\d+)?/g) || []).map(Number), pares = [];
+                for (let i = 0; i + 1 < n.length; i += 2) pares.push([n[i], n[i + 1]]);
+                if (tipo === 'L') { p.push(...pares); continue; }
+                for (let i = 0; i + 2 < pares.length; i += 3) {
+                    const [a, b, c, z] = [p[p.length - 1], pares[i], pares[i + 1], pares[i + 2]];
+                    for (const u of [.34, .67, 1]) { const v = 1 - u; p.push([0, 1].map(k => v * v * v * a[k] + 3 * v * v * u * b[k] + 3 * v * u * u * c[k] + u * u * u * z[k])); }
+                }
+            }
+            const xs = p.map(q => q[0]), ys = p.map(q => q[1]);
+            return { p, caixa: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)] };
+        });
+    };
+
+    // Parte um caminho onde ele muda de chão. oQue(ponto) diz o nome do chão; a emenda é achada por aproximação.
+    G.repartir = (linha, oQue, passo) => {
+        const partes = [];
+        let antes = null, tipo = null;
+        const andar = p => {
+            const t = oQue(p);
+            if (!antes) partes.push({ tipo: t, p: [p] });
+            else if (t === tipo) partes[partes.length - 1].p.push(p);
+            else {
+                let [a, z] = [antes, p];
+                for (let n = 0; n < 7; n++) { const m = G.entre(a, z, .5); if (oQue(m) === tipo) a = m; else z = m; }
+                partes[partes.length - 1].p.push(z);
+                partes.push({ tipo: t, p: [z, p] });
+            }
+            antes = p;
+            tipo = t;
+        };
+        linha.forEach((p, i) => {
+            if (i) { const n = Math.ceil(G.dist(linha[i - 1], p) / passo); for (let k = 1; k < n; k++) andar(G.entre(linha[i - 1], p, k / n)); }
+            andar(p);
+        });
+        return partes;
+    };
+
     G.cortar = (p, a, b, folga = 0) => {
         const nx = -(b[1] - a[1]), ny = b[0] - a[0], n = Math.hypot(nx, ny) || 1;
         const lado = q => ((q[0] - a[0]) * nx + (q[1] - a[1]) * ny) / n - folga;

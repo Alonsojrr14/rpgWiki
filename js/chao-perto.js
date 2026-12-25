@@ -17,28 +17,10 @@
     };
     const PEDACO = 4, MOITA = 96;
 
-    // Curvas do traçado viram linhas quebradas, para poder cortar pela janela.
-    function desdobrar(d) {
-        return d.split('M').slice(1).map(t => {
-            const p = [];
-            for (const [, tipo, numeros] of `L${t}`.matchAll(/([LC])([^LCZ]*)/g)) {
-                const n = (numeros.match(/-?\d+(?:\.\d+)?/g) || []).map(Number), pares = [];
-                for (let i = 0; i + 1 < n.length; i += 2) pares.push([n[i], n[i + 1]]);
-                if (tipo === 'L') { p.push(...pares); continue; }
-                for (let i = 0; i + 2 < pares.length; i += 3) {
-                    const [a, b, c, z] = [p[p.length - 1], pares[i], pares[i + 1], pares[i + 2]];
-                    for (const u of [.34, .67, 1]) { const v = 1 - u; p.push([0, 1].map(k => v * v * v * a[k] + 3 * v * v * u * b[k] + 3 * v * u * u * c[k] + u * u * u * z[k])); }
-                }
-            }
-            const xs = p.map(q => q[0]), ys = p.map(q => q[1]);
-            return { p, caixa: [min(...xs), min(...ys), max(...xs), max(...ys)] };
-        });
-    }
-
     // O chão visto de perto: as cores vêm do mapa pintado, já sem o borrão da costa, e o contorno é desenhado na hora.
     A.chaoDePerto = ({ largura, altura, costa, chao, imagem, lugares }) => {
         const terra = new Path2D(costa);
-        const aneis = desdobrar(costa);
+        const aneis = G.desdobrar(costa);
         // Quanto mais perto, mais recorte: cada trecho reto ganha reentrâncias, sempre as mesmas no mesmo lugar.
         const acaso = (a, b) => { const v = Math.sin(a[0] * 127.1 + a[1] * 311.7 + b[0] * 74.7 + b[1] * 269.5) * 43758.5453; return v - floor(v) - .5; };
         function denteado(a, z, passo, saida) {
@@ -66,6 +48,8 @@
             }
             return { p, fixo };
         }
+        const _formas = new WeakMap();
+        const formaDe = k => { if (!_formas.has(k)) { const f = new Path2D(); fechar(f, detalhar(k, .3).p); _formas.set(k, f); } return _formas.get(k); };
         const fechar = (forma, p) => { p.forEach((q, i) => i ? forma.lineTo(...q) : forma.moveTo(...q)); forma.closePath(); };
 
         // Só o que está à vista: o continente inteiro tem milhares de pontos e pesaria a cada quadro.
@@ -142,7 +126,7 @@
         // Pontos com largura viram as duas margens, da foz à nascente e de volta.
         function leito(pontos) {
             const margem = lado => pontos.map((p, i) => { const a = G.rumo(pontos[max(0, i - 1)], pontos[min(pontos.length - 1, i + 1)]) + lado * PI / 2; return G.polar(p[2] / 2, a, p); });
-            return recorte([{ p: margem(-1).reverse() }, { p: margem(1) }]);
+            return { ...recorte([{ p: margem(-1).reverse() }, { p: margem(1) }]), eixo: pontos };
         }
         const rios = A.RIOS.map(r => desviar(r)), leitos = rios.map(leito);
         const aguas = [...rios.flat(), ...aneis.flatMap(a => a.p)];
@@ -236,6 +220,8 @@
             }
         }
 
+        // No meio da terra firme nem é preciso olhar o contorno.
+        const longeDaCosta = ([x, y]) => { const i = floor(x / chao.celula), j = floor(y / chao.celula); for (let b = -1; b < 2; b++) for (let a = -1; a < 2; a++) if (!chao.casas[(j + b) * chao.largura + i + a]) return false; return true; };
         const tipoEm = (x, y) => chao.tipos[chao.casas[floor(y / chao.celula) * chao.largura + floor(x / chao.celula)]] || 'agua';
         // Cada moita é um carimbo pronto: sai barato até com o mapa em movimento.
         const _moitas = new Map();
@@ -300,6 +286,45 @@
             mar(x, c, nivel) { const l = liso(nivel); if (l) estampar(x, (l.mar || l.terra).tela, c, 512, 384); },
             solo(x, c, nivel) { const l = liso(nivel); if (l) estampar(x, l.terra.tela, c, 512, 384); },
             recortar,
+            // Estrada não corre por dentro do rio: vai pela margem e cruza de uma vez só, de frente.
+            pelaMargem(linha, rios) {
+                const b = caixaDe(linha);
+                for (const { caixa, eixo } of rios) {
+                    if (!eixo || !cruza(caixa, b, 1)) continue;
+                    const perto = linha.map(p => { const k = G.naLinha(p, eixo), i = max(1, k.i), a = eixo[i - 1], z = eixo[i]; return { ...k, folga: eixo[i][2] / 2 + .22, a: G.rumo(a, z), lado: (z[0] - a[0]) * (p[1] - a[1]) - (z[1] - a[1]) * (p[0] - a[0]) < 0 ? -1 : 1 }; });
+                    for (let i = 0; i < linha.length; i++) {
+                        if (perto[i].d > perto[i].folga) continue;
+                        let j = i;
+                        while (j + 1 < linha.length && perto[j + 1].d <= perto[j + 1].folga) j++;
+                        const [entra, sai] = [perto[max(0, i - 1)].lado, perto[min(linha.length - 1, j + 1)].lado], meio = (i + j) / 2;
+                        for (let k = i; k <= j; k++) {
+                            const { q, a, folga } = perto[k], jeito = min(1, k / 3, (linha.length - 1 - k) / 3);
+                            linha[k] = G.entre(linha[k], G.polar(folga, a + PI / 2 * (k <= meio ? entra : sai), q), jeito);
+                        }
+                        i = j;
+                    }
+                }
+                return linha;
+            },
+            // Até onde vai a terra de uma ilha, olhando do meio dela.
+            margemDaIlha(xy, rumo, longe) {
+                let ultima = 0;
+                for (let r = .1; r < longe; r += .1) { if (this.naTerra(G.polar(r, rumo, xy))) ultima = r; else if (r - ultima > 1.5) break; }
+                return ultima + .45;
+            },
+            // Parte uma estrada onde ela encontra água: ponte (p) no rio, ponte ou barco (b) no mar. "jeito" é a da estrada
+            // já traçada em dados/estradas.js; sem ela, só vão estreito ganha ponte.
+            repartir(linha, { jeito, rios: cortes, mares, cabos }) {
+                const b = caixaDe(linha), perto = l => l.filter(k => cruza(k.caixa, b)).map(k => ({ c: k.caixa, f: formaDe(k) })), [r, m, t] = [cortes, mares, cabos].map(perto);
+                const dentroDe = (l, p) => l.some(({ c, f }) => p[0] >= c[0] && p[0] <= c[2] && p[1] >= c[1] && p[1] <= c[3] && em(f, p));
+                const oQue = p => dentroDe(m, p) || !(longeDaCosta(p) || dentroDe(t, p) || em(terra, p, 'evenodd')) ? 'mar' : dentroDe(r, p) ? 'rio' : 'terra';
+                const partes = [], cru = G.repartir(linha, oQue, .15).map(q => ({ ...q, c: G.comprimento(q.p) })), temMar = cru.some(q => q.tipo === 'mar' && q.c > .4);
+                for (const q of cru) {
+                    const barco = jeito ? jeito === 'b' : q.c > 2.4, letra = q.tipo === 'terra' ? 't' : q.tipo === 'rio' ? jeito === 'b' && !temMar ? 'b' : 'p' : barco ? 'b' : 'p', u = partes[partes.length - 1];
+                    if (u && (u.letra === letra || q.c < .12)) u.p.push(...q.p.slice(1)); else partes.push({ letra, p: [...q.p] });
+                }
+                return partes;
+            },
             pintar(x, c, e, nivel, { livre, lua, vista, chaos }) {
                 const px = 1 / e, cima = nivel === 'superficie';
                 // A pintura some aos poucos: longe ela dá o detalhe, de perto só borraria.

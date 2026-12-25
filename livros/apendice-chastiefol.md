@@ -53,10 +53,14 @@ carrega.
 
 A Chastiefol vira uma **entidade à escolha do portador**. Depois de escolhida, não dá para mudar.
 
+✦ O Guardião dura **10 minutos**. Acaba antes se o portador cair inconsciente, ou quando ele chama a lança de
+volta à forma um.
+
 Ela flutua ao redor do portador, a até **6 metros**, para protegê-lo. O portador indica quantas criaturas
 quiser, entre as que consegue ver, para não serem afetadas. As outras têm o deslocamento **reduzido à
 metade** na área. Quando uma delas entra na área pela primeira vez no turno, ou começa o turno ali, faz
-uma salvaguarda de **Sabedoria**: sofre **3d8 de dano radiante** se falhar, ou metade se passar.
+uma salvaguarda de **Sabedoria** ✦ contra a **CD da Chastiefol**: sofre **3d8 de dano radiante** se falhar, ou
+metade se passar.
 
 ### Forma três: Fossilização
 
@@ -74,8 +78,8 @@ um.
 
 O portador arremessa a Chastiefol ao céu, e ela vira um **pequeno sol**.
 
-Com uma ação, o sol lança um **cone de 6 metros**. Quem estiver nele faz uma salvaguarda contra a CD da
-Chastiefol:
+Com uma ação, o sol lança um **cone de 6 metros**. Quem estiver nele faz uma salvaguarda de ✦ **Constituição**
+contra a CD da Chastiefol:
 
 - **Se falhar**, sofre **2d12 de dano radiante** e fica **cego** até o próximo turno.
 - **Se passar**, sofre metade do dano e não fica cego.
@@ -92,7 +96,9 @@ bônus, o portador faz um ataque mágico à distância com uma delas, a até **1
 precisa ser chamada de volta, com outra ação ou ação bônus, antes de servir de novo.
 
 - **Golpe único**: gastando a ação e a ação bônus, o portador junta todas as lâminas num só golpe, de cima
-  para baixo, contra um único oponente. No início do próximo turno dele, a lança volta à forma um.
+  para baixo, contra um único oponente. ✦ É **um só ataque mágico**, a até **18 metros**, que usa todas as kunais
+  que estiverem com o portador: cada uma soma o seu **1d6 perfurante**, e o **modificador de conjuração** entra uma
+  vez só. Se errar, o oponente sofre metade. No início do próximo turno do portador, a lança volta à forma um.
 - **Duas lanças**: em vez das kunais, a Chastiefol pode se dividir em duas e dar um **ataque extra**.
 
 ### Forma seis: Armadura de Solaris
@@ -102,6 +108,10 @@ Uma **armadura de aço de corpo inteiro** envolve o portador, com duas garras en
 
 As garras causam **1d12 de dano cortante**, usam o modificador de conjuração no ataque e no dano, e têm as
 propriedades **leve**, **acuidade** e **luva**.
+
+✦ **Luva** quer dizer que a garra veste a mão em vez de ocupá-la: o portador não pode ser desarmado dela, e continua
+com as mãos livres para segurar objetos, escalar e fazer os gestos de uma magia. Enquanto a mão segura outra coisa,
+aquela garra não ataca.
 
 ### Forma sete: Luminosidade
 
@@ -130,11 +140,14 @@ A Chastiefol vira um **escudo**: **+3 na CA** e **resistência a dano de armas m
 
 ---
 
-## O que a ficha não diz
+## O que foi completado
 
-A transcrição só arrumou português e ordem; nenhum número mudou. Ficam em aberto:
+A transcrição só arrumou português e ordem, e os números da ficha são os da mesa. Quatro pontos não estavam escritos
+nela e foram completados, no mesmo peso das outras formas. Nas formas acima, eles levam a marca ✦:
 
-- ⚠️ **Forma dois**: a ficha fala em "pela duração", mas não diz quanto dura, e não dá a CD da salvaguarda.
-- ⚠️ **Forma quatro**: falta dizer de qual atributo é a salvaguarda.
-- ⚠️ **Forma cinco**: falta dizer quanto dano faz o golpe único.
-- ⚠️ **Forma seis**: a propriedade "luva" não está explicada.
+| Forma | O que faltava | Como ficou |
+|---|---|---|
+| Dois | Quanto dura, e a CD da salvaguarda | ✦ 10 minutos, contra a CD da Chastiefol |
+| Quatro | O atributo da salvaguarda | ✦ Constituição, a mesma de quem aguenta calor e clarão |
+| Cinco | O dano do golpe único | ✦ 1d6 por kunai em mãos, mais o modificador de conjuração; metade se errar |
+| Seis | O que é a propriedade "luva" | ✦ Não se desarma, e deixa a mão livre |

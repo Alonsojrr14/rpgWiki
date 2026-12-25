@@ -29,13 +29,19 @@ body[data-pagina='mapa'] .pagina { flex: 1; max-width: none; width: 100%; margin
 .m-divisas path.ativo { fill: #ffe9b42e; stroke: #ffe3a0; stroke-opacity: 1; stroke-width: 2; stroke-dasharray: none; }
 svg:not(.perto) :is(.m-divisas, .m-estradas, .m-vilas), svg:not(.perto) .m-nivel :is(.vila, .boca, .relevo:not(.grande)), .sem-relevo .relevo, .sem-entradas .boca, .sem-fronteiras .m-divisas, .com-original .m-divisas, .mundo[data-nivel='subterraneo'] :is(.m-divisas, .m-estradas) { display: none; }
 .m-estradas path { fill: none; stroke: #f3dcae; stroke-opacity: .85; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 1 5; vector-effect: non-scaling-stroke; }
-.m-estradas path.de-agua { stroke: #dff6ff; }
-.m-rotas path { fill: none; stroke: #ffd98a; stroke-width: 2; stroke-dasharray: 8 5; stroke-linecap: round; vector-effect: non-scaling-stroke; opacity: .8; filter: drop-shadow(0 0 1px #000); }
-.m-rotas path.por-mar { stroke: #dff6ff; stroke-dasharray: 2 6; }
-.m-rotas path.ativo { opacity: 1; stroke-width: 3.4; }
+.m-rotas path { fill: none; stroke: #ffd98a; stroke-width: 2; stroke-dasharray: 8 5; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.m-rotas > g { opacity: .8; filter: drop-shadow(0 0 1px #000); }
+.m-rotas > .ativo { opacity: 1; }
+.m-rotas > .ativo > path { stroke-width: 3.4; }
+:is(.m-estradas, .m-rotas) path.de-barco { stroke: #eafaff; stroke-opacity: 1; stroke-width: 2.2; stroke-linecap: butt; stroke-dasharray: 9 6; }
+:is(.m-estradas, .m-rotas) path.canal { stroke: #4f97ab; stroke-opacity: 1; stroke-width: 7; stroke-dasharray: none; }
+:is(.m-estradas, .m-rotas) .ponte path { stroke: #2a1a0b; stroke-opacity: 1; stroke-width: 8; stroke-linecap: butt; stroke-dasharray: none; }
+:is(.m-estradas, .m-rotas) .ponte path + path { stroke: #e2bd7c; stroke-width: 5; }
+:is(.m-estradas, .m-rotas) .ponte path + path + path { stroke: #6b4722; stroke-dasharray: 1 2.6; }
+.m-barco { pointer-events: none; }
 .m-tunel { fill: none; stroke: transparent; stroke-width: 9; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .m-tunel:is(:hover, .ativo), .todos-os-tuneis .m-tunel { stroke: #ffc263; stroke-width: 2.4; stroke-dasharray: 2 5; stroke-linecap: round; }
-.m-tunel.de-agua:is(:hover, .ativo), .todos-os-tuneis .m-tunel.de-agua { stroke: #86ecff; }
+.m-tunel.de-agua:is(:hover, .ativo), .todos-os-tuneis .m-tunel.de-agua { stroke: #b9f4ff; stroke-dasharray: 9 6; stroke-linecap: butt; }
 .mundo[data-nivel='superficie'] .m-tuneis { display: none; }
 .mundo[data-nivel='superficie'] .m-nivel[data-de='subterraneo'], .mundo[data-nivel='subterraneo'] .m-nivel[data-de='superficie'] { display: none; }
 
@@ -160,6 +166,9 @@ svg:not(.perto) .m-marca:not(:hover, :focus-visible, .ativo) .m-sub { display: n
 .legenda li { display: flex; align-items: center; gap: .8rem; line-height: 1.35; }
 .legenda img { flex: none; width: 4.5rem; height: 3rem; border: 1px solid var(--moldura); border-radius: 4px; }
 .legenda .desenho { width: 4.5rem; }
+.legenda .risco { flex: none; width: 4.5rem; height: 1.5rem; border-radius: 4px; background: #46602f; overflow: hidden; }
+.legenda .risco .agua { stroke: #5fa6b8; stroke-width: 15; stroke-dasharray: none; stroke-opacity: 1; }
+.legenda .risco:has(.de-barco) { background: #2f6a80; }
 
 .m-lua { position: absolute; width: 60px; height: 60px; pointer-events: none; transition: opacity .5s; }
 .mundo[data-nivel='subterraneo'] .m-lua, .com-original .m-lua { opacity: 0; }
@@ -210,6 +219,7 @@ svg:not(.perto) .m-marca:not(:hover, :focus-visible, .ativo) .m-sub { display: n
 .p-pino:focus-visible i { box-shadow: 0 0 0 3px #ffcf4d; }
 .p-pino.saida { width: auto; height: auto; display: flex; align-items: center; gap: .35rem; margin: -15px 0 0; translate: -50% 0; padding: .2rem .7rem; background: #2b1b0be6; border: 1px solid #d9b46a; border-radius: 99px; }
 .p-pino.saida b { position: static; transform: none; padding: 0; color: #ffe9bd; background: none; text-shadow: none; }
+.p-pino.saida .simbolo { width: 1.05rem; height: 1.05rem; color: #bfeaf6; }
 .p-pino.saida:is(:hover, :focus-visible) { background: #4a2f12; border-color: #ffcf4d; }
 .p-pino.saida:is(:hover, :focus-visible) b { color: #fff; background: none; }
 .p-seta { width: .8rem; height: .7rem; background: #ffcf6b; clip-path: polygon(0 0, 100% 50%, 0 100%, 25% 50%); }

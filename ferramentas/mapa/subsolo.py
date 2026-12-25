@@ -6,11 +6,12 @@ import json
 import sys
 
 import numpy as np
+from contourpy import contour_generator
 from PIL import Image, ImageDraw
 from scipy import ndimage
 from scipy.spatial import cKDTree
 
-from base import ALTURA, LARGURA, RAIZ, distancia, esticar, mascara
+from base import ALTURA, LARGURA, RAIZ, distancia, esticar, mascara, simplificar
 from pintar import (E, FORMA, SERRAS, Z, carimbar, cobertura, contexto, cor, cristas, curva_suave, desenho_montanha, misturar,
                     passo_suave, rampa, relevo, ruido, salvar, semear, tracar_rios)
 
@@ -262,8 +263,32 @@ def cavar():
     portas = ligar(rng, campo, rede)
     lagos = np.minimum.reduce([lagos, (d_cidade - 5.5) / 5, (d_vila - 4) / 4])
     fio = np.maximum(1 - tracar(rio, 2) / 1.15, -1)[::2, ::2] * .7
-    return dict(terra=terra, reinos=reinos, onde=onde, vilas=vilas, campo=campo, vao=vao, tipo=tipo, agua=np.maximum(lagos, fio), rios=rios,
+    return dict(terra=terra, reinos=reinos, onde=onde, vilas=vilas, campo=campo, vao=vao, tipo=tipo, lagos=lagos, agua=np.maximum(lagos, fio), rios=rios,
                 pontes=tracar(grandes + medios + portas, 2), trilha=d_grandes, vereda=np.minimum(d_medios, tracar(portas, 2)), um=um, reino=reino, d_terra=d_terra, d_mar=distancia(~um), d_rio=d_rio, d_cidade=d_cidade, d_vila=d_vila, t=t)
+
+
+def escavado(P):
+    """O relevo na escala da pintura: a aspereza, onde é chão, a fundura e onde ela vira vão."""
+    aspero = (ruido(FORMA, 58, 5, 6, .6) - .5) * 1.35
+    chao = subir(P['campo']) + aspero * .8 > .02
+    fundura = subir(P['vao'], -1) + aspero * .3
+    return aspero, chao, fundura, (fundura > .13) & chao
+
+
+def fundos():
+    """Grava dados/fundos.js: o contorno dos lagos e dos vãos pintados, para a estrada de perto saber onde pôr ponte."""
+    P = cavar()
+    aspero, chao, _, vao = escavado(P)
+    lago = (subir(P['lagos'], -1) + aspero * .5 > .1) & chao & ~vao
+    aneis = {}
+    for nome, m in (('lagos', lago), ('vaos', vao)):
+        borda = np.pad(m.astype(np.float32), 1)
+        linhas = [simplificar((l - .5) / E, .16) for l in contour_generator(z=borda).lines(.5)]
+        area = lambda l: abs(np.dot(l[:-1, 0], l[1:, 1]) - np.dot(l[1:, 0], l[:-1, 1])) / 2
+        aneis[nome] = [l for l in map(np.asarray, linhas) if len(l) > 4 and area(l) > 1.2]
+        print(nome, len(aneis[nome]), sum(map(len, aneis[nome])), 'pontos')
+    corpo = ',\n'.join(f'    {n}: [\n' + ',\n'.join('        [' + ', '.join(f'{v:.1f}' for v in l.ravel()) + ']' for l in ls) + '\n    ]' for n, ls in aneis.items())
+    (RAIZ / 'dados/fundos.js').write_text('// Gerado por ferramentas/mapa/subsolo.py fundos. O contorno da água e dos vãos de baixo: x, y, x, y...\nAedros.FUNDOS = {\n' + corpo + '\n};\n', encoding='utf8', newline='\n')
 
 
 def subsolo():
@@ -274,7 +299,6 @@ def subsolo():
     reinos, terra = P['reinos'], P['terra']
     n1 = esticar(ruido(FORMA, 300, 21, 5))
     fino = esticar(ruido(FORMA, 14, 22, 4, .6))
-    aspero = (ruido(FORMA, 58, 5, 6, .6) - .5) * 1.35
     dentro = distancia(terra) / E
     frio, seco, serra, campos, arvoredo = cobertura(P['t'], reinos, dentro, esticar(ruido(FORMA, 150, 2, 6, .6)))
     mata = (passo_suave(arvoredo, .84, 1.) * (1 - np.clip(seco * 2, 0, 1)) * (1 - passo_suave(frio, .3, .6)) * (1 - campos))[::E, ::E]
@@ -292,9 +316,7 @@ def subsolo():
     del perto, peso
 
     linhas, colunas = np.arange(FORMA[0], dtype=np.float32)[:, None], np.arange(FORMA[1], dtype=np.float32)[None]
-    chao = subir(P['campo']) + aspero * .8 > .02
-    fundura = subir(P['vao'], -1) + aspero * .3
-    vao = (fundura > .13) & chao
+    aspero, chao, fundura, vao = escavado(P)
     molhado = (subir(P['agua'], -1) + aspero * .5 > .1) & chao & ~vao
     fora = distancia(~chao) / E
 
@@ -469,4 +491,4 @@ def subsolo():
 
 
 if __name__ == '__main__':
-    subsolo()
+    fundos() if sys.argv[1:2] == ['fundos'] else subsolo()

@@ -11,7 +11,7 @@
     const TITULO = document.title;
 
     try {
-        await Promise.all(['gerado/indice-locais.js', 'gerado/mapa-reinos.js', 'gerado/subterraneo.js', 'dados/territorios.js', 'dados/tuneis.js'].map(A.script));
+        await Promise.all(['gerado/indice-locais.js', 'gerado/mapa-reinos.js', 'gerado/subterraneo.js', 'dados/territorios.js', 'dados/tuneis.js', 'dados/fundos.js', 'dados/estradas.js'].map(A.script));
     } catch {
         painel.innerHTML = '<h2>O mapa não carregou</h2><p>Verifique a conexão e recarregue a página.</p>';
         return;
@@ -47,17 +47,27 @@
         return kms.get(c.chave).slice(a, b).reduce((x, y) => x + y, 0);
     }
     function meioDoCaminho(c) {
-        const trechos = A.TUNEIS[c.nome].split('M').slice(1).map(t => t.split('L').map(p => p.split(' ').map(Number)));
+        const trechos = A.linhasDoTunel(c.nome);
         const maior = trechos[kms.get(c.chave).indexOf(Math.max(...kms.get(c.chave)))];
         return maior[Math.floor(maior.length / 2)];
     }
 
-    const curva = (pontos, desvio = .12) => pontos.slice(1).map((p, i) => {
-        const o = pontos[i];
-        const mx = (o[0] + p[0]) / 2 - (p[1] - o[1]) * desvio;
-        const my = (o[1] + p[1]) / 2 + (p[0] - o[0]) * desvio;
-        return `M${o[0]} ${o[1]}Q${mx.toFixed(1)} ${my.toFixed(1)} ${p[0]} ${p[1]}`;
-    }).join('');
+    // A estrada em pedaços: por terra, por ponte e de barco, cada um com a sua linha. Ponte passa um pouco das margens.
+    const linhaDe = p => `M${p.map(q => `${q[0]} ${q[1]}`).join('L')}`;
+    const alem = (de, ate, quanto) => { const d = Math.hypot(ate[0] - de[0], ate[1] - de[1]) || 1; return [0, 1].map(k => Number((ate[k] + (ate[k] - de[k]) / d * quanto).toFixed(2))); };
+    function trechosDaEstrada(pedacos, nome) {
+        const barcos = pedacos.filter(t => 'bc'.includes(t.letra));
+        return pedacos.map(({ letra, p }) => {
+            if (p.length < 2) return '';
+            if (letra === 't') return `<path d="${linhaDe(p)}" data-dica="${A.esc(nome)}"/>`;
+            if (letra !== 'p') return `${letra === 'c' ? `<path class="canal" d="${linhaDe(p)}"/>` : ''}<path class="de-barco" d="${linhaDe(p)}" data-dica="${A.esc(`${nome}, de barco: ${A.travessia(A.comprimentoDe(p))}`)}"/>`;
+            const d = linhaDe([alem(p[1], p[0], .5), ...p, alem(p[p.length - 2], p[p.length - 1], .5)]);
+            return `<g class="ponte" data-dica="${A.esc(`${nome}, ponte`)}"><path d="${d}"/><path d="${d}"/><path d="${d}"/></g>`;
+        }).join('') + barcos.filter(t => A.comprimentoDe(t.p) > 12).map(({ p }) => {
+            const [x, y] = p.length > 2 ? p[Math.floor(p.length / 2)] : [0, 1].map(k => (p[0][k] + p[1][k]) / 2);
+            return `<g class="m-barco" transform="translate(${x} ${y})"><g class="m-fixo"><use href="#d-barco"/></g></g>`;
+        }).join('');
+    }
 
     const marca = ({ chave, href, desenho, nome, sub = '', xy, classe, rotulo, y = 21 }) => `<a class="m-marca ${classe}" href="${href}" data-chave="${chave}" data-x="${xy[0]}" data-y="${xy[1]}" aria-label="${A.esc(rotulo)}" transform="translate(${xy[0]} ${xy[1]})">
         <g class="m-fixo"><circle class="m-toque" r="15"/><use href="#d-${desenho}"/><text y="${y}">${A.esc(nome)}</text>${sub ? `<text class="m-sub" y="${y + 13}">${A.esc(sub)}</text>` : ''}</g></a>`;
@@ -88,11 +98,10 @@
                 ${Object.entries(T.reinos).map(([s, r]) => `<path class="m-reino" data-reino="${s}" d="${r.borda}"/>`).join('')}
             </g>
             <g class="m-estradas"></g>
-            <g class="m-tuneis">${S.caminhos.map((c, i) => `<path class="m-tunel${c.agua ? ' de-agua' : ''}" data-tunel="${i}" data-dica="${A.esc(`${c.nome}: ${aPe(c)}`)}" d="${A.TUNEIS[c.nome]}"/>`).join('')}</g>
+            <g class="m-tuneis">${S.caminhos.map((c, i) => `<path class="m-tunel${c.agua ? ' de-agua' : ''}" data-tunel="${i}" data-dica="${A.esc(`${c.nome}: ${aPe(c)}`)}" d="${A.linhasDoTunel(c.nome).map(l => linhaDe(c.agua ? l : A.contornarLagos(l).map(p => p.map(v => Number(v.toFixed(1)))))).join('')}"/>`).join('')}</g>
             <g class="m-rotas" hidden>${D.rotas.map((r, i) => {
-                const pontos = r.pontas.map(p => ponto(p[0]));
-                const d = r.pontas.length > 3 ? pontos.slice(1).map(p => curva([pontos[0], p], .08)).join('') : curva(pontos);
-                return `<path d="${d}" data-rota="${i}" class="${/mar|costeira/i.test(r.tipo + r.nome) ? 'por-mar' : ''}" data-dica="${A.esc(r.nome)}"/>`;
+                const [a, ...outras] = r.pontas.map(p => p[0]);
+                return `<g data-rota="${i}">${outras.map(b => trechosDaEstrada(A.estrada('rotas', `${A.slug(r.nome)}:${a}|${b}`), r.nome)).join('')}</g>`;
             }).join('')}</g>
             <g class="m-nivel" data-de="superficie">
                 ${nomesDoRelevo(false)}${bocas()}
@@ -239,7 +248,7 @@
                     return marca({ chave: `local/${slug}/${id}`, href: `mapa.html?reino=${slug}&em=${id}`, desenho, nome, xy, classe: desenho === 'cidade' ? 'vila cidade' : 'vila', rotulo: `${nome}, ${tipo} de ${reinoDe.get(slug).n}`, y: 19 });
                 }).join('')}</g>`);
                 camadaDivisas.insertAdjacentHTML('beforeend', `<g data-de="${slug}">${Object.entries(r.locais).filter(([, l]) => l[2]).map(([id, l]) => `<path data-local="${slug}/${id}" d="${l[2]}"/>`).join('')}</g>`);
-                camadaEstradas.insertAdjacentHTML('beforeend', `<g data-de="${slug}">${D1.estradas.map(([nome, paradas, agua]) => `<path${agua ? ' class="de-agua"' : ''} d="${curva(paradas.map(p => ponto(slug, p)), .1)}" data-dica="${A.esc(nome)}"/>`).join('')}</g>`);
+                camadaEstradas.insertAdjacentHTML('beforeend', `<g data-de="${slug}">${D1.estradas.flatMap(([nome, paradas, agua]) => paradas.slice(1).map((p, i) => trechosDaEstrada(A.estradaEntre(`${slug}/${paradas[i]}`, `${slug}/${p}`, agua ? 'mar' : 'terra'), nome))).join('')}</g>`);
                 partes = [camadaVilas, camadaDivisas, camadaEstradas].map(g => g.lastElementChild);
                 povoados.set(slug, partes);
                 destacar();
@@ -434,7 +443,7 @@
         }
         svg.querySelectorAll('.m-reino').forEach(el => el.classList.toggle('ativo', el.dataset.reino === slug));
         svg.querySelectorAll('.m-divisas path').forEach(el => el.classList.toggle('ativo', aberto.tipo === 'local' && `local/${el.dataset.local}` === aberto.chave));
-        svg.querySelectorAll('.m-rotas path').forEach(el => el.classList.toggle('ativo', Boolean(slug) && D.rotas[el.dataset.rota].pontas.some(p => p[0] === slug)));
+        svg.querySelectorAll('.m-rotas > g').forEach(el => el.classList.toggle('ativo', Boolean(slug) && D.rotas[el.dataset.rota].pontas.some(p => p[0] === slug)));
         svg.querySelectorAll('.m-tunel').forEach(el => el.classList.toggle('ativo', aberto.chave === S.caminhos[el.dataset.tunel].chave || (Boolean(slug) && S.caminhos[el.dataset.tunel].reinos.includes(slug))));
         const frente = svg.querySelector('.m-reino.ativo');
         if (frente) frente.parentNode.append(frente);
@@ -533,9 +542,11 @@
         .map(m => [m.chave, m.nome, Math.hypot(m.xy[0] - xy[0], m.xy[1] - xy[1]), beira(m, xy)]).filter(m => m[2] < 95).sort((a, b) => a[2] - b[2]).slice(0, 5));
     const amostra = (nome, titulo, texto) => `<li><img src="assets/mapa/legenda/${nome}.webp" alt="" width="72" height="48" loading="lazy"><span><b>${titulo}</b> ${texto}</span></li>`;
     const sinal = (desenho, texto) => `<li>${A.desenho(desenho)}<span>${texto}</span></li>`;
+    const risco = (classe, texto) => `<li><svg class="risco m-estradas" viewBox="0 0 72 24" aria-hidden="true">${classe === 'ponte' ? '<path class="agua" d="M36-2v28"/><path d="M2 12h20M50 12h20"/><g class="ponte"><path d="M22 12h28"/><path d="M22 12h28"/><path d="M22 12h28"/></g>' : `<path class="${classe}" d="M2 12h68"/>`}</svg><span>${texto}</span></li>`;
     const LEGENDA = {
         superficie: () => `<ul class="legenda">${[['capital', 'Capital do reino'], ['cidade', 'Cidade'], ['vila', 'Vila'], ['aldeia', 'Aldeia'], ['distrito', 'Distrito ou bairro'], ['posto', 'Posto'], ['fazenda', 'Fazenda'], ['passagem', 'Passagem'],
-            ['minas', 'Mina ou povoado subterrâneo'], ['ruina', 'Ruína'], ['santuario', 'Santuário'], ['boca', 'Entrada do mundo de baixo']].map(s => sinal(...s)).join('')}</ul>`,
+            ['minas', 'Mina ou povoado subterrâneo'], ['ruina', 'Ruína'], ['santuario', 'Santuário'], ['boca', 'Entrada do mundo de baixo']].map(s => sinal(...s)).join('')}
+            ${[['estrada', 'Estrada, por terra'], ['ponte', 'Ponte'], ['de-barco', 'Daqui se segue de barco']].map(s => risco(...s)).join('')}</ul>`,
         subterraneo: () => `<ul class="legenda">${[['muralha', 'Muralha ou monte.', 'Em cima há água. Não se atravessa.'], ['parede', 'Parede e crista.', 'Separa os salões. Em cima pode correr um rio.'], ['vao', 'Vão com água.', 'Em cima há serra. Só se cruza por ponte.'],
             ['fogo', 'Vão de brasa.', 'Serra do eixo do ferro.'], ['gelo', 'Vão gelado.', 'Aguenta uma pessoa por vez.'], ['escuro', 'Vão sem fundo.', 'Só existe um.'], ['raiz', 'Mata de raiz.', 'Em cima há mata.'], ['cristal', 'Mata de cristal.', 'Não se explora.'],
             ['musgo', 'Musgo aceso.', 'Em cima há lavoura.'], ['lago', 'Lago guardado.', 'Não depende do relevo de cima.'], ['rio', 'Rio Mudo.', 'Vai-se de barco.'], ['trilha', 'Caminho.', 'O tracejado grosso liga cidades, o fino liga vilas.'], ['ponte', 'Ponte.', '']].map(s => amostra(...s)).join('')}
@@ -696,13 +707,11 @@
     let daRua = [];
     const locaisDoNivel = (qual = nivel) => qual === 'subterraneo' ? [...porCidade.values()].map(c => [c.chave, c.xy])
         : Object.entries(T.reinos).flatMap(([s, r]) => Object.entries(r.locais).map(([id, l]) => [`local/${s}/${id}`, l]));
-    function saidasDe(chave, xy, reino) {
+    function saidasDe(chave) {
         const embaixo = chave.startsWith('baixo/');
-        const ligados = embaixo ? S.caminhos.filter(c => c.reinos.includes(reino)).flatMap(c => { const i = c.reinos.indexOf(reino); return [c.reinos[i - 1], c.reinos[i + 1]].filter(Boolean).map(r => cidadeSob(r).chave); })
-            : D.reinos[reino].estradas.filter(([, p]) => p.includes(chave.split('/')[2])).flatMap(([, p]) => { const i = p.indexOf(chave.split('/')[2]); return [p[i - 1], p[i + 1]].filter(Boolean).map(id => `local/${reino}/${id}`); });
-        const todos = locaisDoNivel(embaixo ? 'subterraneo' : 'superficie').filter(([c]) => c !== chave).map(([c, p]) => ({ chave: c, p, d: Math.hypot(p[0] - xy[0], p[1] - xy[1]) * (ligados.includes(c) ? .3 : 1) })).sort((a, b) => a.d - b.d).slice(0, 7);
-        const quanto = embaixo ? A.viagensDeBaixo(xy, todos.map(t => t.p), 'pe') : A.viagensDeCima(A.chao(), xy, todos.map(t => t.p), 'pe');
-        return todos.map((t, i) => ({ chave: t.chave, nome: nomes.get(t.chave) || porCidade.get(t.chave).nome, rumo: Math.atan2(t.p[1] - xy[1], t.p[0] - xy[0]), tempo: A.contarViagem(quanto[i]), agua: !embaixo && /barco/.test(quanto[i].como) }));
+        const comNome = o => nomes.get(o.chave) || porCidade.get(o.chave).nome;
+        if (!embaixo) return A.saidasDeCima(D.reinos, chave).map(o => ({ chave: o.chave, nome: comNome(o), rumo: o.rumo, tempo: A.contarViagem(o.viagem), agua: o.agua }));
+        return A.saidasDeBaixo(S, locaisDoNivel('subterraneo'), chave).map(o => ({ chave: o.chave, nome: comNome(o), rumo: o.rumo, tempo: A.contarViagem(o.viagem), agua: o.agua }));
     }
     async function dadosDasRuas(chave) {
         const [tipo, a, b] = chave.split('/');
@@ -719,7 +728,7 @@
             reg, reino, id, baixo: Boolean(c), folga: Math.min(...locaisDoNivel(c ? 'subterraneo' : 'superficie').filter(([k]) => k !== chave).map(([, p]) => Math.hypot(p[0] - xy[0], p[1] - xy[1]))),
             capa: capa(reino, Boolean(c), reg.nome, c ? `${c.local ? 'Vila' : 'Cidade'} sob ${c.sob}` : `${reg.tipo} de ${reinoDe.get(reino).n}`),
             acoes: `${c ? '' : `<a class="botao" href="${A.url(sede ? `reino/${reino}` : chave)}">Abrir ${sede ? 'o reino' : A.esc(reg.nome)}</a>`}${outro ? `<button class="botao" type="button" data-troca="${c ? 'superficie' : 'subterraneo'}">${c ? 'Subir' : 'Descer'} até ${A.esc(nomeDoOutro)}</button>` : ''}`,
-            meio: { chao: A.chao(), xy, saidas: saidasDe(chave, xy, reino), baixo: Boolean(c), capital: sede, aguas: c ? S.marcos.filter(m => m.embaixo && /^Lago|água/.test(m.especie)) : [] }
+            meio: { chao: A.chao(), xy, saidas: saidasDe(chave), baixo: Boolean(c), capital: sede, aguas: c ? S.marcos.filter(m => m.embaixo && /^Lago|água/.test(m.especie)) : [] }
         };
     }
     const camera = {
@@ -732,10 +741,11 @@
     const xyDe = chave => { const [tipo, a, b] = chave.split('/'); return tipo === 'baixo' ? porCidade.get(chave).xy : ponto(a, b); };
     // Trechos de estrada entre uma parada e a próxima, nos reinos à vista.
     const ligacoes = ([a, b, c, d]) => nivel === 'subterraneo' ? [] : Object.entries(T.reinos).filter(([, r]) => r.caixa[0] < c && r.caixa[2] > a && r.caixa[1] < d && r.caixa[3] > b)
-        .flatMap(([s]) => D.reinos[s].estradas.filter(([, , agua]) => !agua).flatMap(([, paradas]) => paradas.slice(1).map((p, i) => [paradas[i], p].map(id => ({ chave: `local/${s}/${id}`, xy: ponto(s, id) })))));
+        .flatMap(([s]) => D.reinos[s].estradas.flatMap(([, paradas, agua]) => paradas.slice(1).map((p, i) => [...[paradas[i], p].map(id => ({ chave: `local/${s}/${id}`, xy: ponto(s, id) })), agua ? 'mar' : 'terra'])));
+    const tracado = (de, ate, grupo) => nivel === 'subterraneo' ? A.tunelEntre(S, de, ate)?.partes || null : A.estradaEntre(de, ate, grupo);
     const telaDaLua = quadro.querySelector('.m-lua');
     const guia = A.guiaDaPlanta({
-        mapa: { quadro, tela: telaDasRuas, camada: quadro.querySelector('.p-pinos'), camera, chao: chaoDePerto, vizinhos: xyDe, ligacoes, lua: () => nivel === 'superficie' && { tela: telaDaLua, x: A.LUA.ilha.centro[0] - 30, y: A.LUA.ilha.centro[1] - 30, lado: 60 } },
+        mapa: { quadro, tela: telaDasRuas, camada: quadro.querySelector('.p-pinos'), camera, chao: chaoDePerto, vizinhos: xyDe, ligacoes, tracado, lua: () => nivel === 'superficie' && { tela: telaDaLua, x: A.LUA.ilha.centro[0] - 30, y: A.LUA.ilha.centro[1] - 30, lado: 60 } },
         fichas: document.querySelector('.fichas'), painel, dadosDe: dadosDasRuas, gravar, trocarDeLugar: chave => verRuas(chave),
         sair: () => { const p = xyDe(guia.aberta().chave); fecharRuas(); mostrar(aberto, false); irPara(p, 5 / area.base); }
     });

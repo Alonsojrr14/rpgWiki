@@ -1,4 +1,6 @@
 """Grava dados/chao.js: o tipo de chão de cada quadrado de 4 km, tirado dos mesmos campos que pintam o mapa."""
+import json
+import re
 from itertools import groupby
 
 import numpy as np
@@ -35,6 +37,16 @@ def abrir_canais(chao, terra):
                     chao[v, w] = 0
 
 
+def secar_vilas(chao, terra):
+    """Vila em terra firme, na beira d'água, não pode cair num quadrado de água: dali só se sairia de barco."""
+    reinos = json.loads(re.search(r'\{.*\}', (RAIZ / 'dados/territorios.js').read_text(encoding='utf8'), re.S).group(0))['reinos']
+    for r in reinos.values():
+        for x, y, *_ in r['locais'].values():
+            q = int(y // CELULA), int(x // CELULA)
+            if not chao[q] and terra[int(y * E), int(x * E)]:
+                chao[q] = TIPOS.index('plano')
+
+
 def principal():
     _, t, terra, reinos = contexto()
     frio, seco, onde, campos, arvoredo = cobertura(t, reinos, distancia(terra) / E, esticar(ruido(FORMA, 150, 2, 6, .6)))
@@ -44,6 +56,7 @@ def principal():
         chao[media(campo) > corte] = TIPOS.index(tipo)
     chao[media(terra) < .5] = 0
     abrir_canais(chao, terra)
+    secar_vilas(chao, terra)
     pincel = Image.new('L', (LARGURA // CELULA, ALTURA // CELULA))
     ImageDraw.Draw(pincel).line([(x / CELULA, y / CELULA) for x, y in MANGUE], fill=1, width=1)
     chao[(np.asarray(pincel) > 0) & (chao > 0)] = TIPOS.index('mangue')

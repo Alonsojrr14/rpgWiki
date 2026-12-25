@@ -112,6 +112,10 @@ Espiga. Os documentos das sessões ficaram como estavam. As miúdas, só com o t
   três postos de Argus e a Estrada Baixa ficaram em fila, ao sul da fortaleza, e o Monte Koryng encostou na vila.
 - **O que foi inventado nas ruas.** As 33 localidades novas, os 1.636 lugares novos da superfície, os 293 de baixo e os
   nomes de ruas e bairros. O traçado de cada planta é calculado, não desenhado à mão.
+- **Pontes e travessias.** Onde cada estrada cruza a água, e se é por ponte ou de barco, foi calculado sobre o mapa a
+  partir do tempo que o texto já dizia. As pontes não têm nome, menos as que já estavam nos livros.
+- **Chastiefol.** Os quatro valores que faltavam na ficha: a duração do Guardião, o atributo da Purificação, o dano do
+  golpe único de Aumente e a propriedade "luva". Estão com ✦ em `livros/apendice-chastiefol.md`.
 - **Moon Island.** O texto de cada fase em `dados/lua.js`. A wiki repete a frase do mestre, "se transformar em um único
   animal", sem dizer por quê nem qual animal.
 - **Haubergeron.** A ficha antiga mostra o reino na Era da Redenção, e as ruas e os lugares novos mostram o que sobrou.
