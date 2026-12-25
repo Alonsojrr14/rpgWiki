@@ -5,9 +5,9 @@
 
     Aedros.registrar('conceito', [
         c('era-comum', 'Era Comum', 'O mundo', 'O calendário do continente', 'O ano zero é a formação de Montehara e o nascimento dos cristais. O presente vem depois de 1746 EC.', 'EC (Era Comum)', { mencoes: ['Era Comum'] }),
-        c('moon-island', 'Moon Island', 'O mundo', 'A ilha onde Sebastian foi preso', 'Ilha em forma de lua crescente, no canto noroeste do mapa e fora dos 26 reinos. Kaila prendeu Sebastian ali em 913 antes da Era Comum.', '', {
+        c('moon-island', 'Moon Island', 'O mundo', 'A ilha onde Sebastian foi preso', 'Ilha no canto noroeste do mapa, fora dos 26 reinos. Muda de forma com a lua: está inteira na lua cheia e some na lua nova. O povo de lá tem a habilidade de se transformar em um único animal. Kaila prendeu Sebastian ali em 913 antes da Era Comum.', '', {
             aliases: ['Ilha da Lua'],
-            ficha: [['Onde fica', '[Canto noroeste do mapa](mapa.html?lugar=moon-island)'], ['Quem foi preso nela', 'Sebastian'], ['Condição', 'Lá ele não pode morrer nem sair'], ['Em aberto', 'Se ele ainda está na ilha']],
+            ficha: [['Onde fica', '[Canto noroeste do mapa](mapa.html?lugar=moon-island)'], ['Forma', 'A da lua daquela noite: [inteira na cheia](mapa.html?lugar=moon-island&lua=cheia), [nenhuma na nova](mapa.html?lugar=moon-island&lua=nova)'], ['Povo', 'Tem a habilidade de se transformar em um único animal'], ['Quem foi preso nela', 'Sebastian'], ['Condição', 'Lá ele não pode morrer nem sair'], ['Em aberto', 'Se ele ainda está na ilha']],
             trechos: [{ titulo: 'A traição descoberta', doc: 'livros/livro-02-viajantes-e-cristais.md', secao: 'capitulo-4-a-traicao-descoberta-913-ec' }],
             relacoes: [{ com: 'personagem/sebastian', como: 'Prisioneiro', inverso: 'Prisão' }, { com: 'personagem/kaila', como: 'Quem a fez de prisão', inverso: 'Onde prendeu Sebastian' }]
         }),

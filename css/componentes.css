@@ -132,7 +132,7 @@
 .etiquetas { display: flex; flex-wrap: wrap; gap: .45rem; margin: var(--e3) 0 0; padding: 0; list-style: none; font: 400 1rem/1 var(--ui); }
 .etiquetas a, .etiquetas span { display: inline-block; padding: .4rem .75rem; border: 1px solid var(--moldura); border-radius: 99px; text-decoration: none; color: var(--tinta); background: #0a1116b3; }
 .etiquetas a:hover { color: var(--ouro-claro); border-color: var(--ouro); }
-.acoes-capa { margin: var(--e4) 0 0; }
+.acoes-capa { display: flex; flex-wrap: wrap; gap: .7rem; margin: var(--e4) 0 0; }
 .verbete { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: var(--e6) var(--e7); align-items: start; }
 .verbete:not(:has(.ficha)) { grid-template-columns: minmax(0, 52rem); justify-content: center; }
 .verbete-corpo { max-width: 48rem; min-width: 0; }

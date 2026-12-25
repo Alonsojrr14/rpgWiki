@@ -1,6 +1,7 @@
 """Gera dados/territorios.js: fronteira de cada reino, posição e divisa de cada localidade.
 
-Lugar já publicado fica onde está: o texto da região só decide a posição dos novos.
+Lugar já publicado fica onde está. POSTOS fixa a posição de quem ocupa ilha ou terra vazia, e o texto
+da região decide a dos outros.
 """
 import json
 import re
@@ -41,6 +42,24 @@ SEMENTES = {
     'chammonix': [(417, 57), (385, 70), (440, 30)],
     'argus': [(489, 99), (545, 72), (503, 128)],
     'aurora': [(512, 21)],
+}
+POSTOS = {
+    'ambare': {'grao-fino': (976, 37)},
+    'zigwa': {'prazo': (552, 130), 'livro-doente': (438, 172)},
+    'persoutez': {'boa-paga': (160, 197), 'canforal': (172, 206)},
+    'eilimoor': {'promocao': (984, 181), 'grao-sozinho': (990, 191)},
+    'haubergeron': {'longe-bastante': (42, 234), 'machado-enterrado': (190, 330), 'doca-morta': (44, 441)},
+    'rysengard': {'pedra-alheia': (394, 234), 'olho-aberto': (422, 266), 'folego': (442, 346)},
+    'surass': {'chuva-guardada': (958, 528), 'conves': (978, 684), 'voz-baixa': (969, 692)},
+    'agnath': {'traves': (898, 588), 'meia-volta': (859, 683), 'setima': (781, 723)},
+    'vaxtz': {'sem-vizinho': (671, 593)},
+    'potamis': {'rio-de-cor': (225, 630), 'casca-grossa': (270, 651), 'longe-d-agua': (262, 540)},
+    'von-born': {'tiro-longo': (58, 736), 'segundo-filho': (282, 434)},
+    'montehara': {'meia-tropa': (610, 522), 'lousa-fina': (614, 438), 'carga-parada': (398, 450)},
+    'argus': {'erro-de-conta': (576, 60)},
+    'kahayopan': {'cana-brava': (324, 641), 'pau-de-cheiro': (322, 546)},
+    'gawic': {'devo-nada': (651, 353)},
+    'hikaan': {'isca-seca': (866, 178)},
 }
 RUMOS = {'nordeste': (1, -1), 'noroeste': (-1, -1), 'sudeste': (1, 1), 'sudoeste': (-1, 1), 'norte': (0, -1), 'setentrional': (0, -1),
          'sul': (0, 1), 'leste': (1, 0), 'oeste': (-1, 0)}
@@ -155,6 +174,10 @@ def principal():
     tocadas = {partes[y, x] for pts in SEMENTES.values() for x, y in pts} - {0}
     dono[~terra] = -1
     dono[~np.isin(partes, list(tocadas))] = -1
+    for i, s in enumerate(slugs):
+        for x, y in POSTOS.get(s, {}).values():
+            if dono[y, x] < 0:
+                dono[partes == partes[y, x]] = i
 
     dagua = distancia(terra)
     rotulos = json.loads(re.sub(r"'", '"', re.search(r'reinos: (\{.*?\})', (RAIZ / 'dados/mapa.js').read_text(encoding='utf8'), re.S)[1]))
@@ -228,7 +251,7 @@ def principal():
                     p = melhor[1]
                     ilhotas.append(p)
             postos[a['nome']] = p
-        saida[s] = {'postos': {n: prontos.get(s, {}).get(slug(n), p) for n, p in postos.items()}, 'area': area}
+        saida[s] = {'postos': {n: {**prontos.get(s, {}), **{k: np.array(v, float) for k, v in POSTOS.get(s, {}).items()}}.get(slug(n), p) for n, p in postos.items()}, 'area': area}
 
     lote = []
     for p in ilhotas:

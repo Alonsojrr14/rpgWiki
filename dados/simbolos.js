@@ -97,3 +97,20 @@ Aedros.SIMBOLO_DO_LUGAR = [
     [/distrito|bairro|colônia/i, 'delapouite/house'], [/cidade/i, 'caro-asercion/medieval-village-01'], [/vila/i, 'delapouite/village'], [/aldeia/i, 'delapouite/huts-village'],
     [/santuário/i, 'delapouite/church'], [/posto/i, 'lorc/stone-tower'], [/fazenda/i, 'delapouite/barn'], [/passagem/i, 'delapouite/triple-gate'], [/./, 'delapouite/hut']
 ];
+
+Aedros.SIMBOLO_DO_SERVICO = [
+    [/taverna/i, 'delapouite/tavern-sign'], [/estalagem|abrigo|parada/i, 'delapouite/bed'], [/padaria/i, 'delapouite/bread'], [/a[cç]ougue/i, 'lorc/meat'], [/peixaria/i, 'delapouite/double-fish'],
+    [/cervejaria/i, 'lorc/beer-stein'], [/restaurante/i, 'delapouite/camp-cooking-pot'], [/vinhedo/i, 'lorc/grapes'], [/sapat/i, 'lorc/boots'], [/alfaiat/i, 'lorc/scissors'], [/tecela/i, 'delapouite/rolled-cloth'],
+    [/chapela/i, 'delapouite/robin-hood-hat'], [/curtume/i, 'delapouite/animal-hide'], [/sela/i, 'delapouite/saddle'], [/est[aá]bulo/i, 'delapouite/horse-head'], [/carpint/i, 'delapouite/hand-saw'],
+    [/ferr(aria|eiro)|forja/i, 'lorc/anvil'], [/armeiro|guerreiros|mercen/i, 'lorc/crossed-swords'], [/olaria/i, 'delapouite/painted-pottery'], [/vidra/i, 'delapouite/amphora'], [/velas/i, 'lorc/candle-light'],
+    [/botic|po[cç][oõ]es|alquim/i, 'delapouite/health-potion'], [/ervan/i, 'lorc/flower-pot'], [/barbea/i, 'lorc/comb'], [/livraria|biblioteca|arquivo/i, 'delapouite/book-pile'], [/registro|cart[oó]rio/i, 'lorc/quill-ink'],
+    [/cart[oó]grafo/i, 'lorc/treasure-map'], [/joalh/i, 'lorc/gems'], [/luthier/i, 'lorc/lyre'], [/penhores|financ/i, 'delapouite/two-coins'], [/loja m[aá]gica/i, 'lorc/crystal-wand'],
+    [/mercado|com[eé]rcio|emp[oó]rio|loja|estabelecimento/i, 'delapouite/shop'], [/estaleiro|porto/i, 'delapouite/harbor-dock'], [/farol/i, 'delapouite/lighthouse'], [/armaz[eé]m|dep[oó]sito/i, 'delapouite/wooden-crate'],
+    [/mina|extra/i, 'lorc/mining'], [/pedreira/i, 'delapouite/stone-pile'], [/floresta|natural/i, 'delapouite/forest'], [/recurso/i, 'lorc/wheat'], [/cemit|necr[oó]p/i, 'lorc/pirate-grave'],
+    [/templo|santu/i, 'delapouite/church'], [/sagrado/i, 'lorc/candle-flame'], [/est[aá]tua/i, 'delapouite/stone-bust'], [/memorial/i, 'delapouite/grave-flowers'], [/monumento/i, 'delapouite/obelisk'],
+    [/ru[ií]na|abandonad/i, 'delapouite/broken-wall'], [/ponte/i, 'delapouite/stone-bridge'], [/obra/i, 'delapouite/stone-wall'], [/hist[oó]rico|marco|cora[cç]/i, 'lorc/scroll-unfurled'], [/batalha/i, 'lorc/crossed-swords'],
+    [/passeio/i, 'delapouite/trail'], [/mirante|observat/i, 'lorc/spyglass'], [/jogo/i, 'delapouite/dice-six-faces-five'], [/espet|entreten/i, 'delapouite/carnival-mask'], [/banho/i, 'delapouite/water-fountain'],
+    [/desafio|treino/i, 'lorc/trophy'], [/arena/i, 'sbed/arena'], [/festa|costume|evento/i, 'delapouite/drum'], [/guarda|fortifica/i, 'delapouite/guards'], [/corte|fortaleza/i, 'lorc/castle'],
+    [/transporte/i, 'delapouite/old-wagon'], [/guilda|corpora|institui|p[uú]blico|servi/i, 'delapouite/shaking-hands'], [/perigos|amaldi|cativeiro/i, 'lorc/dread-skull'], [/mist|secreto|t[uú]ne/i, 'lorc/eyeball'],
+    [/clandestino|rede/i, 'lorc/hood'], [/bairro|distrito/i, 'delapouite/house'], [/of[ií]c/i, 'lorc/flat-hammer'], [/./, 'lorc/scroll-unfurled']
+];

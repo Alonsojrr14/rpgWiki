@@ -6,8 +6,8 @@ const ORIGEM = 'https://raw.githubusercontent.com/game-icons/icons/master';
 const PASTA = path.join(RAIZ, 'assets/simbolos');
 const AUTORES = { lorc: 'Lorc', delapouite: 'Delapouite', skoll: 'Skoll', 'caro-asercion': 'Caro Asercion', cathelineau: 'Cathelineau', darkzaitzev: 'DarkZaitzev', sparker: 'Sparker', faithtoken: 'Faithtoken', sbed: 'Sbed', 'kier-heyl': 'Kier Heyl', lucasms: 'Lucasms', catsu: 'Catsu', 'carl-olsen': 'Carl Olsen', willdabeast: 'Willdabeast', 'various-artists': 'vários artistas' };
 
-const { SIMBOLOS, SIMBOLO_DO_LUGAR, VIAGEM } = carregar();
-const usados = [...new Set([...Object.values(SIMBOLOS), ...SIMBOLO_DO_LUGAR.map(x => x[1]), ...[...VIAGEM.superficie, ...VIAGEM.subterraneo].map(m => m.simbolo)])].sort();
+const { SIMBOLOS, SIMBOLO_DO_LUGAR, SIMBOLO_DO_SERVICO, VIAGEM, PLANTAS } = carregar();
+const usados = [...new Set([...Object.values(SIMBOLOS), ...[...SIMBOLO_DO_LUGAR, ...SIMBOLO_DO_SERVICO].map(x => x[1]), ...PLANTAS.categorias.map(c => c.simbolo), ...[...VIAGEM.superficie, ...VIAGEM.subterraneo].map(m => m.simbolo)])].sort();
 mkdirSync(PASTA, { recursive: true });
 
 const refazer = process.argv.includes('--refazer');

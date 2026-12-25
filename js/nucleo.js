@@ -41,7 +41,7 @@
         if (tipo === 'reino') return `locais.html?reino=${p[0]}`;
         if (tipo === 'local') return `locais.html?reino=${p[0]}&em=${p[1]}`;
         if (tipo === 'lugar' || tipo === 'gente') return `locais.html?reino=${p[0]}&em=${p[1]}&ver=${p[2]}`;
-        if (tipo === 'baixo') return `mapa.html?nivel=subterraneo&cidade=${p[0]}`;
+        if (tipo === 'baixo') return `mapa.html?nivel=subterraneo&cidade=${p[0]}${p[1] ? `&ver=${p[1]}` : ''}`;
         if (tipo === 'relevo' || tipo === 'caminho' || tipo === 'entrada') return `mapa.html?${tipo}=${p[0]}`;
         if (tipo === 'era') return `timeline.html#${p[0]}`;
         return `verbete.html?id=${tipo}/${p.join('/')}`;
@@ -68,6 +68,7 @@
     };
     A.simboloDe = chave => A.SIMBOLOS[chave] || A.SIMBOLOS[`tipo/${chave.split('/')[0]}`];
     A.simboloDoLugar = tipo => A.SIMBOLO_DO_LUGAR.find(([re]) => re.test(tipo))[1];
+    A.simboloDoServico = tipo => A.SIMBOLO_DO_SERVICO.find(([re]) => re.test(tipo))[1];
     A.vista = (reino, embaixo) => `assets/mapa/reinos/${reino}${embaixo ? '-baixo' : ''}.webp`;
 
     A.porChave = () => {

@@ -19,7 +19,7 @@
 
     const ESPECIAIS = { estradas: 'Estradas', saidas: 'Saídas', gente: 'Gente', ganchos: 'Ganchos' };
     const NIVEIS = ['Especial', 'Importante', 'Relevante', 'Comum'];
-    const LINHAS_LUGAR = [['onde', 'Onde fica'], ['distancia', 'Distância'], ['dono', 'Quem responde'], ['oferta', 'Oferta'], ['precos', 'Preços'],
+    const LINHAS_LUGAR = [['onde', 'Onde fica'], ['distancia', 'Distância'], ['dono', 'Quem responde'], ['oferta', 'Oferta'], ['precos', 'Preços'], ['quando', 'Quando'],
         ['reputacao', 'Reputação'], ['rumor', 'Dizem que'], ['gancho', 'Gancho'], ['segredo', 'Segredo']];
     const FICHA_LOCAL = [['populacao', 'População'], ['fundacao', 'Origem'], ['economia', 'Economia'], ['cultura', 'Cultura'],
         ['arquitetura', 'Arquitetura'], ['relacao', 'Relação com o reino'], ['mesa', 'Nas sessões'], ['gente', 'Gente daqui']];
@@ -87,7 +87,7 @@
         const trilha = A.trilha([['Reinos', 'locais.html'], [r.nome, A.url(x.chave)], ...(local ? [[local.reg.nome]] : aba ? [[ESPECIAIS[aba]]] : [])]);
         const mapa = url => `<p class="acoes-capa"><a class="botao" href="${url}">${A.icone('mapa')}Ver no mapa</a></p>`;
         const comum = { trilha, fundo: A.vista(rs), emblema: A.emblema({ i: x.chave }, 'grande') };
-        if (local) return A.capa({ ...comum, selo: `${A.esc(local.reg.tipo)} de ${A.esc(r.nome)}`, nome: local.reg.nome, epiteto: local.reg.regiao ? fmt(local.reg.regiao) : '', extra: mapa(`mapa.html?reino=${rs}&em=${local.chave.split('/')[2]}`), tipo: 'local' });
+        if (local) return A.capa({ ...comum, selo: `${A.esc(local.reg.tipo)} de ${A.esc(r.nome)}`, nome: local.reg.nome, epiteto: local.reg.regiao ? fmt(local.reg.regiao) : '', extra: `<p class="acoes-capa"><a class="botao forte" href="${ruasNoMapa(local.chave)}">${A.simbolo('delapouite/trail')}Ver as ruas</a><a class="botao" href="mapa.html?reino=${rs}&em=${local.chave.split('/')[2]}">${A.icone('mapa')}Ver no mapa</a></p>`, tipo: 'local' });
         if (aba) return A.capa({ ...comum, selo: A.reinoDoEixo(r.eixo), nome: `${ESPECIAIS[aba]} de ${r.nome}`, tipo: 'reino' });
         return A.capa({ ...comum, selo: A.reinoDoEixo(r.eixo), nome: r.nome, epiteto: fmt(r.resumo), extra: mapa(`mapa.html?reino=${rs}`), tipo: 'reino' });
     }
@@ -103,6 +103,17 @@
             ${A.secoesLigadas(x.chave)}`;
     }
 
+    const ruasNoMapa = chave => { const [, rs, id] = chave.split('/'); return `mapa.html?reino=${rs}&em=${id}&ruas=sim`; };
+    async function porRuas(chave) {
+        const [, rs, id] = chave.split('/');
+        const secao = raiz.querySelector('.ruas');
+        await A.script(`gerado/ruas/${rs}.js`);
+        const { ruas = [], bairros = [] } = A.PLANTA_DE[rs].locais[id];
+        const lista = l => `<dl class="pares">${l.map(([nome, nota]) => `<div><dt>${A.esc(nome)}</dt><dd>${fmt(nota)}</dd></div>`).join('')}</dl>`;
+        secao.innerHTML = `${bairros.length ? `<h3>Bairros <small>${bairros.length}</small></h3>${lista(bairros)}` : ''}<h3>Ruas <small>${ruas.length}</small></h3>${lista(ruas)}`;
+        secao.hidden = !ruas.length;
+    }
+
     function paginaLocal(x) {
         const a = x.reg;
         const r = x.reino;
@@ -115,6 +126,7 @@
             ${grade('Gente', filhos('gente', `gente/${prefixo}`).map(n => genteHtml(n)))}
             ${grade('No núcleo', lugares.filter(l => (l.reg.zona || 'Núcleo') === 'Núcleo').map(l => lugarHtml(l)))}
             ${grade('Arredores', lugares.filter(l => l.reg.zona === 'Arredores').map(l => lugarHtml(l)))}
+            <section class="ruas" hidden></section>
             ${rotas.length ? `<section><h3>Como se chega <small>${rotas.length}</small></h3><div class="rotas">${rotas.map(t => rotaHtml(r, t)).join('')}</div></section>` : ''}
             ${A.ligacoes.de[x.chave] ? A.secoesLigadas(x.chave) : ''}`;
     }
@@ -172,6 +184,7 @@
         document.title = `${local && nome !== r.nome ? `${nome}, ${r.nome}` : aba ? `${nome} de ${r.nome}` : r.nome} | Aedros`;
         raiz.innerHTML = `${capaDe(x, local, aba)}
             <div class="reino">${menuDoReino(r, local ? p.get('em') : aba || 'geral')}<div class="reino-corpo prosa">${local ? paginaLocal(local) : aba ? paginaAba(r, aba) : paginaReino(x)}</div></div>`;
+        if (local) porRuas(local.chave).catch(() => {});
         document.getElementById('troca-reino').onchange = e => ir(`locais.html?reino=${e.target.value}`);
         A.visitar(nome || r.nome, local ? A.url(local.chave) : A.url(x.chave), local ? 'local' : 'reino');
 

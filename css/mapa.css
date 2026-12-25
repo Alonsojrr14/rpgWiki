@@ -161,6 +161,75 @@ svg:not(.perto) .m-marca:not(:hover, :focus-visible, .ativo) .m-sub { display: n
 .legenda img { flex: none; width: 4.5rem; height: 3rem; border: 1px solid var(--moldura); border-radius: 4px; }
 .legenda .desenho { width: 4.5rem; }
 
+.m-lua { position: absolute; width: 60px; height: 60px; pointer-events: none; transition: opacity .5s; }
+.mundo[data-nivel='subterraneo'] .m-lua, .com-original .m-lua { opacity: 0; }
+.luas { display: grid; grid-template-columns: repeat(8, 1fr); gap: .15rem; margin: .3rem 0 .6rem; }
+.painel .luas button { display: grid; place-items: center; min-height: 2.75rem; padding: 0; border: 1px solid transparent; border-radius: 7px; }
+.painel .luas button:hover { border-color: var(--moldura); }
+.painel .luas button[aria-pressed='true'] { border-color: var(--ouro); background: #0b1319; }
+.lua { width: 1.7rem; height: 1.7rem; }
+.lua circle { fill: #0a1116; stroke: var(--moldura); }
+.lua path { fill: #f3e6bd; }
+
+[data-modo='ruas'] #mapa { visibility: hidden; }
+[data-modo='ruas'] .mapa-opcoes { display: none; }
+#planta { position: absolute; inset: 0; z-index: 1; overflow: hidden; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; outline: none; background: #17242d; animation: chegar .35s ease-out; }
+#planta[hidden] { display: none; }
+#planta:focus-visible::after { content: ''; position: absolute; inset: 0; border: 3px solid var(--ouro); pointer-events: none; }
+#planta.arrastando, #planta.arrastando * { cursor: grabbing; }
+#planta canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+@keyframes chegar { from { opacity: 0; transform: scale(.94); } }
+.p-pinos { position: absolute; left: 0; top: 0; }
+.p-pino { position: absolute; left: 0; top: 0; width: 0; height: 0; padding: 0; border: 0; background: none; cursor: pointer; outline: none; }
+.p-pino, .lacre { --lacre: #8a7a68; }
+.p-pino i, .lacre { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; color: #fff8e6; background: radial-gradient(circle at 35% 30%, #ffffff40, transparent 60%) var(--lacre); border: 2px solid #fff3d4; box-shadow: 0 0 0 1.5px #2b1b0b, 0 2px 4px #0008; }
+.p-pino i { position: absolute; left: -15px; top: -15px; transition: transform .15s; }
+.p-pino i .simbolo, .lacre .simbolo { width: 17px; height: 17px; margin: 0; color: inherit; }
+.p-pino b { position: absolute; top: 14px; left: 0; transform: translateX(-50%); padding: 1px 4px; white-space: nowrap; font: 700 14px/1.2 var(--ui); color: #2b1a0a; text-shadow: 0 0 2px #f6e9c9, 0 0 2px #f6e9c9, 0 0 3px #f6e9c9, 0 0 4px #f6e9c9, 1px 1px 0 #f6e9c9, -1px -1px 0 #f6e9c9, 1px -1px 0 #f6e9c9, -1px 1px 0 #f6e9c9; }
+.mundo[data-nivel='subterraneo'] .p-pino b { color: #fff3d9; text-shadow: 0 0 2px #0b0f12, 0 0 3px #0b0f12, 0 0 4px #0b0f12, 1px 1px 0 #0b0f12, -1px -1px 0 #0b0f12, 1px -1px 0 #0b0f12, -1px 1px 0 #0b0f12; }
+:is(.p-pino, .lacre)[data-cat='comer'] { --lacre: #b8611c; }
+:is(.p-pino, .lacre)[data-cat='comprar'] { --lacre: #2f6f8d; }
+:is(.p-pino, .lacre)[data-cat='fazer'] { --lacre: #557a24; }
+:is(.p-pino, .lacre)[data-cat='marco'] { --lacre: #96701a; }
+:is(.p-pino, .lacre)[data-cat='templo'] { --lacre: #6f529c; }
+:is(.p-pino, .lacre)[data-cat='poder'] { --lacre: #7a3f63; }
+:is(.p-pino, .lacre)[data-cat='risco'] { --lacre: #932f27; }
+.p-pino.comum i { transform: scale(.74); }
+.p-pino.ponto i { transform: scale(.4); }
+.p-pino.ponto .simbolo, .p-pino.ponto b, .p-pino.sem-nome b { display: none; }
+.p-pino.sumido { visibility: hidden; }
+.p-pino.ativo { z-index: 4; }
+.p-pino.ativo i { transform: scale(1.3); border-color: #ffcf4d; }
+.p-pino.ativo b { top: 20px; }
+.p-pino:is(:hover, :focus-visible) { z-index: 5; }
+.p-pino:is(:hover, :focus-visible) i { transform: scale(1.2); border-color: #ffcf4d; }
+.p-pino:is(:hover, :focus-visible) b { display: block; color: #2b1a0a; background: #fff1cd; border-radius: 4px; text-shadow: none; }
+.p-pino:focus-visible i { box-shadow: 0 0 0 3px #ffcf4d; }
+.p-pino.saida { width: auto; height: auto; display: flex; align-items: center; gap: .35rem; margin: -15px 0 0; translate: -50% 0; padding: .2rem .7rem; background: #2b1b0be6; border: 1px solid #d9b46a; border-radius: 99px; }
+.p-pino.saida b { position: static; transform: none; padding: 0; color: #ffe9bd; background: none; text-shadow: none; }
+.p-pino.saida:is(:hover, :focus-visible) { background: #4a2f12; border-color: #ffcf4d; }
+.p-pino.saida:is(:hover, :focus-visible) b { color: #fff; background: none; }
+.p-seta { width: .8rem; height: .7rem; background: #ffcf6b; clip-path: polygon(0 0, 100% 50%, 0 100%, 25% 50%); }
+
+.fichas { position: absolute; z-index: 2; top: 1rem; left: 24.5rem; right: 1rem; display: flex; flex-wrap: wrap; gap: .45rem; pointer-events: none; font-family: var(--ui); }
+.fichas[hidden] { display: none; }
+.fichas button { pointer-events: auto; display: flex; align-items: center; gap: .4rem; min-height: 2.6rem; padding: 0 .95rem 0 .7rem; font: 700 1.05rem/1 var(--ui); color: var(--ouro-claro); background: #0b1319e6; border: 1px solid var(--moldura); border-radius: 99px; box-shadow: var(--sombra); white-space: nowrap; }
+.fichas button:hover { border-color: var(--ouro); }
+.fichas button[aria-pressed='true'] { color: #221503; background: linear-gradient(#ffd684, #d99a35); border-color: #ffd684; }
+.fichas small { font-weight: 400; opacity: .8; }
+.fichas .simbolo { margin: 0; }
+.painel-pinos, .painel-ruas { list-style: none; margin: 0; padding: 0; }
+.painel-pinos li { display: flex; align-items: center; gap: .7rem; padding: .28rem 0; }
+.painel-pinos button { font-weight: 700; line-height: 1.25; }
+.painel-pinos small { display: block; font-weight: 400; }
+.painel .lacre { flex: none; font-style: normal; background-color: var(--lacre); }
+.painel-ruas li { padding: .4rem 0; border-top: 1px solid var(--linha); }
+.painel-ruas button { display: block; font-weight: 700; }
+.cartao-topo { display: flex; align-items: center; gap: .8rem; }
+.cartao-topo h2 { font-size: 1.6rem; }
+.cartao-topo .painel-sub { margin: .1rem 0 0 !important; }
+.rota-total { font: 700 1.25rem/1.3 var(--titulo); color: var(--ouro-claro); }
+
 @media (max-width: 62rem) {
     .mundo { height: auto; overflow: visible; background: none !important; }
     .mundo::after { display: none; }
@@ -172,7 +241,10 @@ svg:not(.perto) .m-marca:not(:hover, :focus-visible, .ativo) .m-sub { display: n
     .nivel button { font-size: 1.12rem; }
     .mapa-opcoes { top: calc(66vh - 3.4rem); top: calc(66dvh - 3.4rem); right: auto; left: .7rem; }
     .mapa-opcoes form { right: auto; left: 0; top: auto; bottom: calc(100% + .5rem); }
-    .rosa { right: auto; left: .7rem; bottom: auto; top: 4.35rem; width: 3rem; height: 3.3rem; }
+    .rosa { right: .7rem; bottom: auto; top: 4.35rem; width: 3rem; height: 3.3rem; }
     .mapa-zoom { right: .7rem; bottom: auto; top: calc(66vh - 9.6rem); top: calc(66dvh - 9.6rem); }
     .painel button:not(.botao), .painel-itens a { padding-block: .4rem; }
+    #planta { inset: 0 0 auto; height: 66vh; height: 66dvh; }
+    .fichas { left: 0; right: 0; top: 4.1rem; padding: .2rem .7rem; flex-wrap: nowrap; overflow-x: auto; pointer-events: auto; scrollbar-width: none; }
+    [data-modo='ruas'] .rosa { top: 7.15rem; height: 2.9rem; }
 }

@@ -58,6 +58,9 @@ mestre (`campanha-nova-geracao/`) está fora do Git.
 | Verbetes de personagens, organizações, itens, shinjus, criaturas e tabela de preços | Feita |
 | Mapa pintado, com superfície e subterrâneo, fronteiras dos reinos, divisas e vilas ao aproximar | Feita |
 | Uma cidade de baixo para cada um dos 26 reinos, com 50 vilas | Feita |
+| Planta com ruas, bairros, lojas e marcos nas 631 localidades, em cima e embaixo | Feita |
+| 33 localidades novas nas ilhas e terras vazias | Feita |
+| Moon Island conforme a fase da lua | Feita |
 | Visual novo em todas as páginas | Feita |
 | Reinos e linha do tempo na nova base | Feita |
 | Início, livros, acervo e sessões | Feita |
@@ -74,6 +77,15 @@ mestre (`campanha-nova-geracao/`) está fora do Git.
   agora o cálculo do mapa. Onde a história não cabia mais na distância, ela foi ajustada: o sal vai a Hikåån para salgar o
   peixe no dia da pesca, o minério e o grão seguem de barco, Selo Verde manda raiz e queijo em vez de comida fresca. Os
   três postos de Argus e a Estrada Baixa ficaram em fila, ao sul da fortaleza, e o Monte Koryng encostou na vila.
+- **O que foi inventado nas ruas.** As 33 localidades novas, os 1.636 lugares novos da superfície, os 293 de baixo e os
+  nomes de ruas e bairros. O traçado de cada planta é calculado, não desenhado à mão.
+- **Moon Island.** O texto de cada fase em `dados/lua.js`. A wiki repete a frase do mestre, "se transformar em um único
+  animal", sem dizer por quê nem qual animal.
+- **Haubergeron.** A ficha antiga mostra o reino na Era da Redenção, e as ruas e os lugares novos mostram o que sobrou.
+- **Fichas antigas que se contradizem.** Apareceram ao escrever as ruas e não foram mexidas. Nissa Reik é aprendiz do tanque
+  em Água Fria e irmã-mor na Ermida do Martelo. Pedra Branca é "a única coisa verde do reino" de Salar, e Poço de Sombra
+  fica sob "o único bosque". Vale Verde e Fundo de Vale são, os dois, "os únicos agricultores" de Chammonix. Poço Seco
+  secou há trinta anos, e Balde Vazio, embaixo dele, espera a água há vinte.
 - **Rota Costeira do Norte.** Passa por Marfim, ao norte de Surass, mas leva a Agnath, que fica ao sul.
 - **Bessemer ao nascer.** Morta, na Sessão final pt 1; doente, nos livros.
 - **Preços de Surass.** Cinco bebidas têm um preço na lista e outro na descrição, e a espada de absorção

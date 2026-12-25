@@ -73,6 +73,7 @@
         <div class="m-fundos" style="width:${M.largura}px;height:${M.altura}px">
             <img class="m-fundo" data-de="superficie" src="assets/mapa/superficie-p.webp" alt="" draggable="false">
             <img class="m-fundo" data-de="subterraneo" alt="" draggable="false">
+            <canvas class="m-lua" data-de="superficie" width="480" height="480" style="left:${A.LUA.ilha.centro[0] - 30}px;top:${A.LUA.ilha.centro[1] - 30}px"></canvas>
             <img class="m-fundo m-original" alt="" draggable="false" hidden>
             <img class="m-fundo m-faixas" src="assets/mapa/fronteiras.webp" alt="" draggable="false">
         </div>
@@ -111,6 +112,21 @@
     const imagem = nivel => quadro.querySelector(`.m-fundo[data-de=${nivel}]`);
     const original = quadro.querySelector('.m-original');
 
+    const luaDeHoje = A.idadeDaLua();
+    let lua = A.LUA.fases.find(f => f.id === params.get('lua'))?.idade ?? null;
+    const daLua = Promise.all(['mar', 'terra'].map(n => { const i = new Image(); i.src = `assets/mapa/lua-${n}.webp`; return i.decode().then(() => i); }));
+    function pintarLua() {
+        const idade = lua ?? luaDeHoje;
+        const marca = svg.querySelector('[data-chave="conceito/moon-island"]');
+        const some = !A.contornoDaLua(idade, 1).length;
+        marca.toggleAttribute('hidden', some);
+        daLua.then(([mar, terra]) => A.pintarIlhaDaLua(quadro.querySelector('.m-lua'), idade, { mar, terra }), () => {}).then(xy => {
+            if (!xy) return;
+            [marca.dataset.x, marca.dataset.y] = xy;
+            marca.setAttribute('transform', `translate(${xy[0]} ${xy[1]})`);
+        });
+    }
+
     let nivel = 'superficie';
     let aberto = { tipo: 'geral' };
 
@@ -126,7 +142,6 @@
     }
     const escala = () => area.base * vista.k;
 
-    const dedos = new Map();
     let quadroPendente = 0;
     let repintura = 0;
     let pintado = null;
@@ -136,9 +151,9 @@
     function desenhar() {
         quadroPendente = 0;
         const e = escala();
-        const folga = (v, meia, total) => meia * 2 >= total ? total / 2 : Math.min(Math.max(v, meia), total - meia);
+        const folga = (v, meia, total, antes = 0) => meia * 2 >= total ? total / 2 : Math.min(Math.max(v, meia - antes), total - meia);
         vista.x = folga(vista.x, area.util / 2 / e, M.largura);
-        vista.y = folga(vista.y, area.r.height / 2 / e, M.altura);
+        vista.y = folga(vista.y, area.r.height / 2 / e, M.altura, empilhado.matches ? 72 / e : 0);
         const x0 = vista.x - area.meio / e;
         const y0 = vista.y - area.r.height / 2 / e;
         fundos.style.transform = `translate(${-x0 * e}px, ${-y0 * e}px) scale(${e})`;
@@ -159,7 +174,7 @@
         repintura = setTimeout(assentar, 130);
     }
     function assentar() {
-        if (dedos.size) { repintura = setTimeout(assentar, 130); return; }
+        if (gestos.ocupado()) { repintura = setTimeout(assentar, 130); return; }
         const e = escala();
         pintar(e, vista.x - area.meio / e, vista.y - area.r.height / 2 / e, true);
     }
@@ -240,11 +255,23 @@
         const e = escala();
         const px = (cx === undefined ? area.meio : cx - area.r.left) - area.meio;
         const py = (cy === undefined ? area.r.height / 2 : cy - area.r.top) - area.r.height / 2;
+        if (fator > 1 && vista.k >= LIMITE * .999) return mergulhar(fator, cx, cy);
+        empurrao = 1;
         vista.k = Math.min(LIMITE, Math.max(1, vista.k * fator));
         const n = escala();
         vista.x += px / e - px / n;
         vista.y += py / e - py / n;
         pedir();
+    }
+    let empurrao = 1;
+    function mergulhar(fator, cx, cy) {
+        empurrao *= fator;
+        if (empurrao < 1.7) return;
+        empurrao = 1;
+        const e = escala();
+        const x = vista.x + (cx === undefined ? 0 : cx - area.r.left - area.meio) / e, y = vista.y + (cy === undefined ? 0 : cy - area.r.top - area.r.height / 2) / e;
+        const perto = locaisDoNivel().map(([chave, p]) => [Math.hypot(p[0] - x, p[1] - y), chave]).sort((a, b) => a[0] - b[0])[0];
+        if (perto[0] * e < 260) verRuas(perto[1]);
     }
     function mover(dx, dy) {
         vista.x -= dx / escala();
@@ -274,49 +301,7 @@
         irPara([(a + c) / 2, (b + d) / 2], Math.min(LIMITE, Math.max(VILAS * 1.04, Math.min(area.util / (c - a), area.r.height / (d - b)) * .86) / area.base));
     }
 
-    let andou = 0;
-    let abertura = 0;
-    quadro.addEventListener('pointerdown', e => {
-        if (!dedos.size) andou = 0;
-        cancelAnimationFrame(voo);
-        dedos.set(e.pointerId, [e.clientX, e.clientY]);
-        abertura = 0;
-    });
-    window.addEventListener('pointermove', e => {
-        const antes = dedos.get(e.pointerId);
-        if (!antes) return;
-        const agora = [e.clientX, e.clientY];
-        dedos.set(e.pointerId, agora);
-        if (dedos.size === 1) {
-            andou += Math.abs(agora[0] - antes[0]) + Math.abs(agora[1] - antes[1]);
-            if (andou > 5) { quadro.classList.add('arrastando'); mover(agora[0] - antes[0], agora[1] - antes[1]); }
-        } else if (dedos.size === 2) {
-            const [a, b] = [...dedos.values()];
-            const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
-            if (abertura) ampliar(d / abertura, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2);
-            abertura = d;
-            andou = 99;
-        }
-    });
-    const soltar = e => {
-        if (!dedos.delete(e.pointerId)) return;
-        abertura = 0;
-        if (!dedos.size) quadro.classList.remove('arrastando');
-    };
-    window.addEventListener('pointerup', soltar);
-    window.addEventListener('pointercancel', soltar);
-    quadro.addEventListener('dragstart', e => e.preventDefault());
-    quadro.addEventListener('wheel', e => { e.preventDefault(); cancelAnimationFrame(voo); ampliar(Math.exp(-e.deltaY * .0016), e.clientX, e.clientY); }, { passive: false });
-    quadro.addEventListener('dblclick', e => ampliar(1.8, e.clientX, e.clientY));
-    quadro.addEventListener('keydown', e => {
-        const passo = { ArrowLeft: [70, 0], ArrowRight: [-70, 0], ArrowUp: [0, 70], ArrowDown: [0, -70] }[e.key];
-        if (passo) mover(...passo);
-        else if (e.key === '+' || e.key === '=') ampliar(1.4);
-        else if (e.key === '-') ampliar(1 / 1.4);
-        else if (e.key === '0') verTudo();
-        else return;
-        e.preventDefault();
-    });
+    const gestos = A.gestos(quadro, { pegar: () => cancelAnimationFrame(voo), mover, ampliar, tudo: verTudo });
     svg.addEventListener('focusin', e => {
         const alvo = e.target.closest('.m-marca');
         if (!alvo || !alvo.matches(':focus-visible') || vista.k === 1) return;
@@ -325,13 +310,15 @@
     for (const b of document.querySelectorAll('.mapa-zoom button')) b.innerHTML = A.icone(b.dataset.zoom);
     document.querySelector('.mapa-zoom').addEventListener('click', e => {
         const acao = e.target.closest('button')?.dataset.zoom;
+        if (guia.aberta()) return acao && guia.aproximar(acao);
+        if (acao === 'mais' && vista.k >= LIMITE * .999) return mergulhar(2);
         if (acao === 'mais') irPara([vista.x, vista.y], vista.k * 1.6);
         if (acao === 'menos') irPara([vista.x, vista.y], Math.max(1, vista.k / 1.6));
         if (acao === 'tudo') verTudo();
     });
 
     svg.addEventListener('click', e => {
-        if (andou > 5) return e.preventDefault();
+        if (gestos.arrastou()) return e.preventDefault();
         if (e.ctrlKey || e.metaKey || e.shiftKey) return;
         const alvo = e.target.closest('.m-marca');
         const tunel = e.target.closest('.m-tunel');
@@ -351,6 +338,10 @@
         if (aberto.tipo === 'lugar') p.set('lugar', partes[1]);
         if (aberto.tipo === 'baixo') p.set('cidade', partes[1]);
         if (['relevo', 'caminho', 'entrada'].includes(aberto.tipo)) p.set(aberto.tipo, partes[1]);
+        if (lua !== null) p.set('lua', A.faseDaLua(lua).id);
+        const ruas = guia.aberta();
+        if (ruas) p.set('ruas', 'sim');
+        if (ruas?.ver) p.set('ver', ruas.ver);
         const camadas = [...caixas].filter(c => c.checked !== c.defaultChecked).map(c => c.checked ? c.value : `sem-${c.value}`);
         if (camadas.length) p.set('camadas', camadas.join('.'));
         history.replaceState(null, '', `${location.pathname}${p.size ? `?${p}` : ''}`);
@@ -425,6 +416,8 @@
     document.querySelector('.nivel').onclick = e => {
         const novo = e.target.closest('button')?.dataset.nivel;
         if (!novo || novo === nivel) return;
+        const nasRuas = Boolean(guia.aberta());
+        if (nasRuas) fecharRuas();
         const slug = reinoAberto();
         const local = aberto.tipo === 'local' ? aberto.chave.split('/')[2] : null;
         const cidade = aberto.tipo === 'baixo' ? porCidade.get(aberto.chave) : null;
@@ -436,10 +429,12 @@
         } else if (slug) destino = cidade.local ? { tipo: 'local', chave: `local/${slug}/${cidade.local}` } : { tipo: 'reino', chave: `reino/${slug}` };
         trocarNivel(novo);
         mostrar(destino, Boolean(par));
+        if (nasRuas && ['reino', 'local', 'baixo'].includes(destino.tipo)) verRuas(destino.chave);
     };
 
     const TIPO_DA_CHAVE = { reino: 'reino', local: 'local', baixo: 'baixo', conceito: 'lugar', relevo: 'relevo', caminho: 'caminho', entrada: 'entrada' };
     function abrir(chave, voar = true) {
+        if (guia.aberta()) fecharRuas();
         const tipo = TIPO_DA_CHAVE[chave.split('/')[0]];
         if (tipo !== 'entrada') trocarNivel(embaixoDe(tipo, chave) ? 'subterraneo' : 'superficie');
         mostrar({ tipo, chave }, voar);
@@ -468,6 +463,7 @@
         }
     }
 
+    const ruasDe = (chave, rotulo = 'Ver as ruas') => `<button class="botao forte" type="button" data-ruas="${chave}">${A.esc(rotulo)}</button>`;
     const volta = (rotulo, chave = '') => `<button class="painel-volta" type="button" data-ir="${chave}">‹ ${rotulo}</button>`;
     const botao = (chave, nome, sub = '') => `<button type="button" data-ir="${chave}">${A.esc(nome)}${sub ? ` <small>${A.esc(sub)}</small>` : ''}</button>`;
     const dados = pares => `<dl class="painel-dados">${pares.filter(([, v]) => v).map(([r, v]) => `<div><dt>${r}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
@@ -539,7 +535,7 @@
             const quanto = new Map(tempos(ponto(slug), destinos.map(s => ponto(s)), false).map((t, i) => [destinos[i], t]));
             return `${volta('Todos os reinos')}${capa(slug, false, v.n, v.s)}
                 <p>${A.esc(v.r)}</p>
-                <div class="acoes"><a class="botao forte" href="${A.url(chave)}">Abrir o reino</a><button class="botao" type="button" data-ir="${cidade.chave}">Descer até ${A.esc(cidade.nome)}</button></div>
+                <div class="acoes">${ruasDe(`local/${slug}/${capitalDe(slug)}`, `Ver as ruas de ${v.n}`)}<a class="botao" href="${A.url(chave)}">Abrir o reino</a><button class="botao" type="button" data-ir="${cidade.chave}">Descer até ${A.esc(cidade.nome)}</button></div>
                 ${dados([['Deuses', A.ligarNomes(d.deuses.join(', '))]])}
                 <h3>Quanto tempo leva</h3>${viagem()}
                 ${rotas.length ? `<h3>Rotas para fora</h3><ul class="painel-rotas">${rotas.map(r => `<li><span>${A.esc(r.nome)}</span><ul class="painel-perto">${r.pontas.filter(p => p[0] !== slug).map(p => `<li>${botao(`reino/${p[0]}`, p[1])} ${tempo(quanto.get(p[0]))}</li>`).join('')}</ul></li>`).join('')}</ul>` : ''}
@@ -558,14 +554,19 @@
             const embaixo = S.cidades.find(c => c.reino === slug).vilas.find(x => x.local === id);
             return `${volta(A.esc(v.n), v.i)}${capa(slug, false, nomes.get(chave), `${tipo} de ${v.n}`)}
                 <p>${limpo(texto)}</p>
-                <div class="acoes"><a class="botao forte" href="${A.url(chave)}">Abrir ${A.esc(nomes.get(chave))}</a>${embaixo ? `<button class="botao" type="button" data-ir="${embaixo.chave}">Descer até ${A.esc(embaixo.nome)}</button>` : ''}</div>
+                <div class="acoes">${ruasDe(chave)}<a class="botao" href="${A.url(chave)}">Abrir ${A.esc(nomes.get(chave))}</a>${embaixo ? `<button class="botao" type="button" data-ir="${embaixo.chave}">Descer até ${A.esc(embaixo.nome)}</button>` : ''}</div>
                 ${dados([['Onde fica', limpo(regiao)], ['População', limpo(populacao)], ['Economia', limpo(economia)], ['Costume', limpo(cultura)]])}
                 ${lista('Lugares', dentro('lugar'))}${lista('Gente', dentro('gente'))}
                 <h3>Quanto tempo leva</h3>${viagem()}${listaPerto('Por perto', xy, false, vizinhos(xy, false, 5))}${relevoPerto(xy, false)}`;
         },
         lugar(chave) {
             const v = A.porChave().get(chave);
+            const fase = A.faseDaLua(lua ?? luaDeHoje);
             return `${volta('Todos os reinos')}<h2>${A.esc(v.n)}</h2><p class="painel-sub">Fora dos reinos</p><p>${A.esc(v.r)}</p>
+                <h3>${fase.nome}</h3>
+                <div class="luas" role="group" aria-label="Fase da lua">${A.LUA.fases.map(f => `<button type="button" data-lua="${f.id}" aria-pressed="${f === fase}" aria-label="${f.nome}">${A.desenhoDaLua(f.idade)}</button>`).join('')}</div>
+                <p aria-live="polite">${A.esc(fase.texto)}</p>
+                ${lua === null ? '<p class="painel-sub">É a lua desta noite.</p>' : '<p><button type="button" data-lua="hoje">Voltar à lua desta noite</button></p>'}
                 <div class="acoes"><a class="botao forte" href="${A.url(chave)}">Abrir o verbete</a></div>`;
         },
         baixo(chave) {
@@ -575,7 +576,7 @@
             const livro = A.urlDoc('livros/apendice-mundo-de-baixo.md', cap.secao);
             if (c.local) {
                 return `${volta(A.esc(cap.nome), cap.chave)}${capa(c.reino, true, c.nome, `Vila sob ${c.sob}`)}<p>${limpo(c.texto)}</p>
-                    <div class="acoes"><button class="botao forte" type="button" data-ir="local/${c.reino}/${c.local}">Subir até ${A.esc(c.sob)}</button><a class="botao" href="${livro}">Ler no livro</a></div>
+                    <div class="acoes">${ruasDe(chave)}<button class="botao" type="button" data-ir="local/${c.reino}/${c.local}">Subir até ${A.esc(c.sob)}</button><a class="botao" href="${livro}">Ler no livro</a></div>
                     ${dados([['População', limpo(c.populacao)], ['Vive de', limpo(c.vive)], ['Costume', limpo(c.costume)], ['Quem procurar', limpo(c.procurar)]])}
                     <h3>Quanto tempo leva</h3>${viagem()}${listaPerto('Até a cidade', c.xy, true, [[cap.chave, cap.nome, 0, ponto(c.reino)]])}${listaPerto('Por perto', c.xy, true, vizinhos(c.xy, true, 6).filter(([k]) => k !== cap.chave))}${relevoPerto(c.xy, true)}`;
             }
@@ -583,7 +584,7 @@
             const tuneis = S.caminhos.filter(t => t.reinos.includes(c.reino));
             return `${volta('Todas as cidades')}${capa(c.reino, true, c.nome, `Cidade sob ${c.sob}`)}
                 <p>${limpo(c.origem)}</p>
-                <div class="acoes"><button class="botao forte" type="button" data-ir="${v.i}">Subir até ${A.esc(v.n)}</button><a class="botao" href="${livro}">Ler no livro</a></div>
+                <div class="acoes">${ruasDe(chave)}<button class="botao" type="button" data-ir="${v.i}">Subir até ${A.esc(v.n)}</button><a class="botao" href="${livro}">Ler no livro</a></div>
                 ${tuneis.length ? `<h3>Para onde se vai</h3>${viagem()}<ul class="painel-rotas">${tuneis.map(t => `<li>${botao(t.chave, t.nome)}<ul class="painel-perto">${t.reinos.filter(r => r !== c.reino).map(r => { const o = cidadeSob(r); return `<li>${botao(o.chave, o.nome)} ${trajeto(t, entre(t, c.reino, r))}</li>`; }).join('')}</ul></li>`).join('')}</ul>` : ''}
                 ${relevoPerto(c.xy, true)}
                 ${dados([['População', limpo(c.populacao)], ['Economia', limpo(c.economia)], ['Costume', limpo(c.costume)], ['Lugar', limpo(c.lugar)], ['Entrada', `${limpo(c.entrada)} ${botao(`entrada/${c.reino}`, 'Ver no mapa')}`]])}
@@ -633,6 +634,19 @@
         painel.querySelectorAll('[data-meio]').forEach(b => b.setAttribute('aria-pressed', b.dataset.meio === id));
     }
     painel.addEventListener('click', e => {
+        if (guia.aberta()) return;
+        const fase = e.target.closest('[data-lua]')?.dataset.lua;
+        if (fase) {
+            lua = A.LUA.fases.find(f => f.id === fase)?.idade ?? null;
+            pintarLua();
+            pintarPainel();
+            gravar();
+            pintado = null;
+            pedir();
+            return painel.querySelector(`[data-lua="${fase}"], [aria-pressed="true"]`)?.focus({ preventScroll: true });
+        }
+        const ruas = e.target.closest('[data-ruas]');
+        if (ruas) return verRuas(ruas.dataset.ruas);
         const m = e.target.closest('[data-meio]');
         if (m) return trocarMeio(m.dataset.meio);
         const b = e.target.closest('[data-ir]');
@@ -641,14 +655,75 @@
         painel.focus({ preventScroll: true });
     });
 
+    let daRua = [];
+    const locaisDoNivel = () => nivel === 'subterraneo' ? [...porCidade.values()].map(c => [c.chave, c.xy])
+        : Object.entries(T.reinos).flatMap(([s, r]) => Object.entries(r.locais).map(([id, l]) => [`local/${s}/${id}`, l]));
+    function saidasDe(chave, xy, reino) {
+        const embaixo = nivel === 'subterraneo';
+        const ligados = embaixo ? S.caminhos.filter(c => c.reinos.includes(reino)).flatMap(c => { const i = c.reinos.indexOf(reino); return [c.reinos[i - 1], c.reinos[i + 1]].filter(Boolean).map(r => cidadeSob(r).chave); })
+            : D.reinos[reino].estradas.filter(([, p]) => p.includes(chave.split('/')[2])).flatMap(([, p]) => { const i = p.indexOf(chave.split('/')[2]); return [p[i - 1], p[i + 1]].filter(Boolean).map(id => `local/${reino}/${id}`); });
+        const todos = locaisDoNivel().filter(([c]) => c !== chave).map(([c, p]) => ({ chave: c, p, d: Math.hypot(p[0] - xy[0], p[1] - xy[1]) * (ligados.includes(c) ? .3 : 1) })).sort((a, b) => a.d - b.d).slice(0, 7);
+        const quanto = embaixo ? A.viagensDeBaixo(xy, todos.map(t => t.p), 'pe') : A.viagensDeCima(A.chao(), xy, todos.map(t => t.p), 'pe');
+        return todos.map((t, i) => ({ chave: t.chave, nome: nomes.get(t.chave) || porCidade.get(t.chave).nome, rumo: Math.atan2(t.p[1] - xy[1], t.p[0] - xy[0]), tempo: A.contarViagem(quanto[i]), agua: !embaixo && /barco/.test(quanto[i].como) }));
+    }
+    async function dadosDasRuas(chave) {
+        const [tipo, a, b] = chave.split('/');
+        const c = tipo === 'baixo' ? porCidade.get(chave) : null;
+        const reino = c ? c.reino : a, id = c ? a : b;
+        await A.script(`gerado/ruas/${reino}.js`);
+        const doReino = A.PLANTA_DE[reino];
+        const reg = { ...(c ? doReino.baixo : doReino.locais)[id], nomes: doReino.nomes };
+        const xy = c ? c.xy : ponto(reino, id);
+        const sede = id === capitalDe(reino);
+        const outro = c ? (c.local ? `local/${reino}/${c.local}` : `reino/${reino}`) : sede ? cidadeSob(reino).chave : cidadeSob(reino).vilas.find(x => x.local === id)?.chave;
+        const nomeDoOutro = outro && (c ? c.sob : porCidade.get(outro).nome);
+        return {
+            reg, reino, id, baixo: Boolean(c),
+            capa: capa(reino, Boolean(c), reg.nome, c ? `${c.local ? 'Vila' : 'Cidade'} sob ${c.sob}` : `${reg.tipo} de ${reinoDe.get(reino).n}`),
+            acoes: `${c ? '' : `<a class="botao" href="${A.url(sede ? `reino/${reino}` : chave)}">Abrir ${sede ? 'o reino' : A.esc(reg.nome)}</a>`}${outro ? `<button class="botao" type="button" data-troca="${c ? 'superficie' : 'subterraneo'}">${c ? 'Subir' : 'Descer'} até ${A.esc(nomeDoOutro)}</button>` : ''}`,
+            meio: { chao: A.chao(), xy, saidas: saidasDe(chave, xy, reino), baixo: Boolean(c), capital: sede, aguas: c ? S.marcos.filter(m => m.embaixo && /^Lago|água/.test(m.especie)) : [] }
+        };
+    }
+    const guia = A.guiaDaPlanta({ folha: document.getElementById('planta'), fichas: document.querySelector('.fichas'), painel, dadosDe: dadosDasRuas, gravar, sair: () => { fecharRuas(); mostrar(aberto); }, trocarDeLugar: chave => verRuas(chave) });
+    async function verRuas(chave, ver) {
+        const [tipo, a, b] = chave.split('/');
+        const alvo = tipo === 'reino' ? `local/${a}/${capitalDe(a)}` : chave;
+        trocarNivel(tipo === 'baixo' ? 'subterraneo' : 'superficie');
+        const sede = tipo === 'reino' || tipo === 'local' && b === capitalDe(a);
+        aberto = tipo === 'baixo' ? { tipo, chave } : sede ? { tipo: 'reino', chave: `reino/${a}` } : { tipo: 'local', chave };
+        destacar();
+        mundo.dataset.modo = 'ruas';
+        document.getElementById('planta').hidden = document.querySelector('.fichas').hidden = false;
+        try {
+            await guia.abrir(alvo, ver);
+        } catch {
+            fecharRuas();
+            pintarPainel();
+            painel.insertAdjacentHTML('afterbegin', '<p>As ruas não carregaram. Verifique a conexão e tente de novo.</p>');
+        }
+    }
+    function fecharRuas() {
+        delete mundo.dataset.modo;
+        document.getElementById('planta').hidden = document.querySelector('.fichas').hidden = true;
+        guia.fechar();
+        const p = aberto.tipo === 'baixo' ? porCidade.get(aberto.chave).xy : aberto.chave && T.reinos[aberto.chave.split('/')[1]] ? ponto(...aberto.chave.split('/').slice(1)) : null;
+        if (p) Object.assign(vista, { x: p[0], y: p[1], k: Math.min(vista.k, LIMITE * .7) });
+        medir();
+        pintado = null;
+        pedir();
+    }
+    painel.addEventListener('click', e => { if (e.target.closest('[data-troca]')) document.querySelector(`.nivel button[data-nivel="${e.target.closest('[data-troca]').dataset.troca}"]`).click(); });
+
     const campo = document.getElementById('mapa-busca');
     const achados = document.getElementById('mapa-achados');
     const alcancaveis = new Set(lugares.map(v => v.i));
     campo.oninput = () => {
         const q = campo.value.trim();
+        const daqui = q && guia.aberta() ? guia.procurar(q) : [];
+        daRua = daqui;
         const lista = q ? [...A.procurar(q, { tipos: ['conceito'], limite: 50 }).filter(v => alcancaveis.has(v.i)), ...A.procurar(q, { tipos: ['reino', 'local', 'lugar', 'gente', 'baixo', 'relevo'], limite: 9 })] : [];
         achados.hidden = !q;
-        achados.innerHTML = lista.length ? lista.map(v => `<li data-tipo="${v.t}"><button type="button" data-ir="${v.i}">${A.simbolo(A.simboloDe(v.i))}<b>${A.esc(v.n)}</b> <small>${A.esc(v.s)}</small></button></li>`).join('')
+        achados.innerHTML = lista.length + daqui.length ? daqui.map((v, i) => `<li><button type="button" data-daqui="${i}">${A.simbolo(v.pino ? A.simboloDoServico(v.pino.tipo) : 'delapouite/trail')}<b>${A.esc(v.nome)}</b> <small>${A.esc(v.sub)}</small></button></li>`).join('') + lista.map(v => `<li data-tipo="${v.t}"><button type="button" data-ir="${v.i}">${A.simbolo(A.simboloDe(v.i))}<b>${A.esc(v.n)}</b> <small>${A.esc(v.s)}</small></button></li>`).join('')
             : '<li class="nada">Nenhum lugar com esse nome.</li>';
     };
     campo.onkeydown = e => {
@@ -657,12 +732,21 @@
         if (e.key === 'ArrowDown') { e.preventDefault(); achados.querySelector('button')?.focus(); }
     };
     achados.onclick = e => {
+        const daqui = daRua[e.target.closest('[data-daqui]')?.dataset.daqui];
+        if (daqui) {
+            campo.value = '';
+            achados.hidden = true;
+            guia.escolher(daqui);
+            return painel.focus({ preventScroll: true });
+        }
         const chave = e.target.closest('[data-ir]')?.dataset.ir;
         if (!chave) return;
-        const [tipo, reino, local] = chave.split('/');
+        const [tipo, reino, local, ver] = chave.split('/');
         campo.value = '';
         achados.hidden = true;
-        abrir(['lugar', 'gente'].includes(tipo) ? `local/${reino}/${local}` : chave);
+        if (tipo === 'lugar') verRuas(`local/${reino}/${local}`, ver);
+        else if (tipo === 'baixo' && local) verRuas(`baixo/${reino}`, local);
+        else abrir(tipo === 'gente' ? `local/${reino}/${local}` : chave);
         painel.focus({ preventScroll: true });
     };
     document.addEventListener('click', e => {
@@ -672,7 +756,8 @@
     });
 
     medir();
-    new ResizeObserver(() => { medir(); pintado = null; pedir(); }).observe(quadro);
+    pintarLua();
+    new ResizeObserver(() => { medir(); pintado = null; pedir(); if (guia.aberta()) guia.medir(); }).observe(quadro);
     document.fonts?.ready.then(() => { svg.querySelectorAll('.m-marca').forEach(m => { m._largura = 0; }); pintado = null; pedir(); });
 
     const reino = params.get('reino');
@@ -689,5 +774,8 @@
     else {
         if (empilhado.matches) vista.k = Math.max(1, area.r.height / M.altura / area.base);
         mostrar({ tipo: 'geral' }, false);
+    }
+    if (params.has('ruas') || params.has('ver')) {
+        if (['reino', 'local', 'baixo'].includes(aberto.tipo)) verRuas(aberto.chave, params.get('ver'));
     }
 })();

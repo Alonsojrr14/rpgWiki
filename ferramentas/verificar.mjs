@@ -61,7 +61,7 @@ export function verificar() {
         if (/lorem ipsum/i.test(html)) falha(pagina, 'texto de preenchimento');
     }
 
-    const simbolos = [...[...chaves].filter(c => !/^(local|lugar|gente|era|documento|baixo|relevo|caminho)\//.test(c)).map(c => [c, A.SIMBOLOS[c]]), ...Object.entries(A.SIMBOLOS), ...A.SIMBOLO_DO_LUGAR.map(([re, s]) => [String(re), s]),
+    const simbolos = [...[...chaves].filter(c => !/^(local|lugar|gente|era|documento|baixo|relevo|caminho)\//.test(c)).map(c => [c, A.SIMBOLOS[c]]), ...Object.entries(A.SIMBOLOS), ...[...A.SIMBOLO_DO_LUGAR, ...A.SIMBOLO_DO_SERVICO].map(([re, s]) => [String(re), s]), ...A.PLANTAS.categorias.map(c => [`categoria/${c.id}`, c.simbolo]),
         ...[...A.VIAGEM.superficie, ...A.VIAGEM.subterraneo].map(m => [`viagem/${m.id}`, m.simbolo])];
     for (const [chave, s] of simbolos) {
         if (!s) falha(chave, 'sem símbolo em dados/simbolos.js');
@@ -108,6 +108,21 @@ export function verificar() {
         for (const n of c.passa) if (!embaixo.marcos.some(m => m.nome === n && m.embaixo)) falha(c.nome, `passa por um relevo que não existe: ${n}`);
         if (!c.texto) falha(c.nome, 'caminho de baixo sem texto no apêndice');
         if (!A.TUNEIS[c.nome]) falha(c.nome, 'túnel sem traçado em dados/tuneis.js');
+    }
+
+    const plantas = [...A.REINOS.flatMap(r => r.assentamentos.map(a => [r, 'locais', A.slug(a.nome)])),
+        ...embaixo.cidades.flatMap(c => [c, ...c.vilas].map(v => [A.REINOS.find(r => A.slug(r.nome) === c.reino), 'baixo', v.chave.split('/')[1]]))];
+    for (const [r, onde, id] of plantas) {
+        const dono = `ruas/${A.slug(r.nome)}/${onde}/${id}`;
+        const feito = A.RUAS[A.slug(r.nome)]?.[onde][id];
+        if (!feito) { falha(dono, 'localidade sem ruas em dados/ruas'); continue; }
+        const nomes = new Set([...feito.ruas, ...(feito.bairros || [])].map(([n]) => n));
+        if (feito.ruas.length < 2) falha(dono, 'menos de duas ruas com nome');
+        for (const [nome, nota] of [...feito.ruas, ...(feito.bairros || [])]) curta(`${dono}/${nome}`, nota, 30);
+        for (const l of feito.lugares || []) {
+            if (l.zona !== 'Arredores' && !nomes.has(l.onde)) falha(`${dono}/${l.nome}`, `fica em "${l.onde}", que não é rua nem bairro daqui`);
+            curta(`${dono}/${l.nome}`, l.desc, 80);
+        }
     }
 
     for (const [nome, conteudo] of Object.entries(arquivos)) {

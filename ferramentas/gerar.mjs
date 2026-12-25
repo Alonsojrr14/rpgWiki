@@ -1,16 +1,28 @@
-import { writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { RAIZ, carregar, existe, ler } from './carregar.mjs';
 
 const TIPOS_CURADOS = ['personagem', 'deus', 'organizacao', 'item', 'criatura', 'conceito'];
-const SEM_VARREDURA = new Set(['livros/apendice-reinos.md']);
+const SEM_VARREDURA = new Set(['livros/apendice-reinos.md', 'livros/apendice-ruas.md']);
 const LIMITE_LOCAIS = 24;
 
 const limpar = md => md.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*`]/g, '').replace(/^✦\s*/, '').replace(/\s+/g, ' ').trim();
 const cortar = (txt, n) => txt.length <= n ? txt : `${txt.slice(0, txt.lastIndexOf(' ', n - 1)).replace(/[,;:.]$/, '')}…`;
 const escaparRegex = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const emJs = (nome, valor) => `Aedros.${nome} = ${JSON.stringify(valor)};\n`;
+
+function livroDasRuas(A, ruas) {
+    const lista = l => l.map(([nome, nota]) => `- **${nome}**: ${nota}`).join('\n');
+    const bloco = ({ nome, tipo, bairros = [], ruas: vias = [] }) => `### ${nome} · *${tipo}*\n\n${bairros.length ? `**Bairros**\n\n${lista(bairros)}\n\n` : ''}**Ruas**\n\n${lista(vias)}\n`;
+    const lugar = l => `- **${l.nome}** *(${l.tipo})*: ${l.desc}${[['onde', 'Onde fica'], ['dono', 'Quem responde'], ['oferta', 'Oferta'], ['quando', 'Quando'], ['gancho', 'Gancho']].filter(([c]) => l[c]).map(([c, r]) => `\n  *${r}:* ${l[c]}`).join('')}`;
+    const partes = A.REINOS.map(r => {
+        const { locais, baixo } = ruas[A.slug(r.nome)];
+        const embaixo = Object.values(baixo).map(v => `${bloco({ ...v, tipo: `${v.tipo} de baixo` })}${v.lugares.length ? `\n**Lugares**\n\n${v.lugares.map(lugar).join('\n')}\n` : ''}`);
+        return `## ${r.nome}\n\n${[...Object.values(locais).map(bloco), ...embaixo].join('\n')}`;
+    });
+    return `# Apêndice: Ruas e Bairros\n\n✦ As ruas e os bairros com nome de cada localidade de Aedros, em cima e embaixo. A planta desenhada\nde cada uma está no [mapa](../mapa.html): escolha a localidade e toque em **Ver as ruas**. As lojas e os\nmarcos da superfície estão no [apêndice dos reinos](apendice-reinos.md); os do subterrâneo, aqui.\n\n${partes.join('\n')}`;
+}
 
 export function gerar(A = carregar()) {
     const documentos = A.DOCS.flatMap(g => g.items.map(d => ({ ...d, grupo: g.group })))
@@ -47,6 +59,23 @@ export function gerar(A = carregar()) {
     for (const c of embaixo.cidades) {
         principal.push({ i: c.chave, n: c.nome, t: 'baixo', s: `Cidade sob ${c.sob}`, r: cortar(limpar(c.origem), 260) });
         for (const v of c.vilas) locais.push({ i: v.chave, n: v.nome, t: 'baixo', s: `Vila sob ${v.sob}, em ${c.sob}` });
+    }
+    const ruas = {};
+    const CAMPOS_DO_LUGAR = ['nome', 'tipo', 'nivel', 'zona', 'onde', 'distancia', 'desc', 'dono', 'oferta', 'precos', 'quando', 'reputacao', 'rumor', 'gancho', 'segredo'];
+    const enxuto = (l, id) => ({ id, ...Object.fromEntries(CAMPOS_DO_LUGAR.filter(c => l[c]).map(c => [c, l[c]])) });
+    for (const x of territorio) {
+        const rs = A.slug(x.reino.nome), feito = A.RUAS?.[rs] || { locais: {}, baixo: {}, nomes: [] };
+        const doReino = ruas[rs] ||= { nomes: feito.nomes, locais: {}, baixo: {} };
+        const id = x.chave.split('/')[2];
+        if (x.tipo === 'local') doReino.locais[id] = { ...Object.fromEntries(['nome', 'tipo', 'regiao', 'populacao', 'economia', 'arquitetura'].map(c => [c, x.reg[c]])), ...feito.locais[id], lugares: [], gente: [] };
+        if (x.tipo === 'lugar') doReino.locais[id].lugares.push(enxuto(x.reg, x.chave.split('/')[3]));
+        if (x.tipo === 'gente') doReino.locais[id].gente.push([x.chave.split('/')[3], x.reg.nome, x.reg.papel]);
+    }
+    for (const c of embaixo.cidades) for (const v of [c, ...c.vilas]) {
+        const id = v.chave.split('/')[1], feito = A.RUAS?.[c.reino]?.baixo[id] || {};
+        const lugares = (feito.lugares || []).map((l, n, todos) => enxuto(l, A.slug(l.nome) + (todos.findIndex(o => o.nome === l.nome) < n ? `-${n}` : '')));
+        ruas[c.reino].baixo[id] = { nome: v.nome, tipo: v.sob === c.sob && v === c ? 'Cidade' : 'Vila', populacao: v.populacao, economia: v.economia || v.vive, lugar: v.lugar || v.texto, ruas: feito.ruas, bairros: feito.bairros, lugares, gente: [] };
+        for (const l of lugares) locais.push({ i: `${v.chave}/${l.id}`, n: l.nome, t: 'baixo', s: `${l.tipo} em ${v.nome}, embaixo` });
     }
     for (const m of embaixo.marcos) locais.push({ i: m.chave, n: m.nome, t: 'relevo', s: `${m.especie} ${m.onde}` });
     for (const c of embaixo.caminhos) locais.push({ i: c.chave, n: c.nome, t: 'relevo', s: 'Caminho do mundo de baixo' });
@@ -134,6 +163,8 @@ export function gerar(A = carregar()) {
             'gerado/indice-locais.js': emJs('indiceLocais', locais),
             'gerado/mapa-reinos.js': emJs('MAPA_REINOS', mapaReinos),
             'gerado/subterraneo.js': emJs('SUBTERRANEO', { ...embaixo, descritos: undefined }),
+            ...Object.fromEntries(Object.entries(ruas).map(([rs, v]) => [`gerado/ruas/${rs}.js`, `(Aedros.PLANTA_DE ||= {})['${rs}'] = ${JSON.stringify(v)};\n`])),
+            'livros/apendice-ruas.md': livroDasRuas(A, ruas),
             'gerado/ligacoes.js': emJs('ligacoes', { docs: varridos.map(d => [d.file, d.title]), de: lig })
         }
     };
@@ -141,6 +172,7 @@ export function gerar(A = carregar()) {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
     const { arquivos, conflitos, principal, locais } = gerar();
+    mkdirSync(path.join(RAIZ, 'gerado/ruas'), { recursive: true });
     for (const [nome, texto] of Object.entries(arquivos)) {
         writeFileSync(path.join(RAIZ, nome), texto);
         console.log(`${nome}: ${(texto.length / 1024).toFixed(0)} KB`);

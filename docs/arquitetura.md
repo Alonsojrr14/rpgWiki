@@ -9,7 +9,8 @@ Site estático, sem framework e sem dependência. O navegador lê os arquivos co
 | `livros/`, `Livros - Deuses/`, `LORE.md` | Os textos | Você |
 | `locais.js` | Reinos, localidades, lugares, habitantes e rotas | Você |
 | `dados/` | Verbetes, linha do tempo, lista de documentos, mapa | Você |
-| `gerado/` | Índice de busca, citações, dados do mapa por reino e o mundo de baixo | `ferramentas/gerar.mjs`, nunca à mão |
+| `dados/ruas/` | Ruas e bairros de cada localidade, em cima e embaixo, e os lugares das cidades de baixo | Você |
+| `gerado/` | Índice de busca, citações, dados do mapa por reino, o mundo de baixo e, em `gerado/ruas/`, o que a planta de cada reino usa | `ferramentas/gerar.mjs`, nunca à mão |
 | `assets/mapa/`, `assets/simbolos/` | O mapa pintado, as vistas de cada reino e os símbolos | `ferramentas/mapa/` e `ferramentas/simbolos.mjs` |
 | `js/`, `css/` | Código e estilos | |
 | `ferramentas/`, `testes/` | Gerador, verificador e testes (Node, sem instalar nada) | |
@@ -23,6 +24,8 @@ node --test testes/*.test.mjs
 
 O primeiro refaz o índice e as citações. O segundo falha se houver link quebrado, relação com verbete que
 não existe, nome repetido, travessão, arquivo gerado velho ou `id` duplicado.
+
+Lugar novo de `locais.js` entra também em `livros/apendice-reinos.md`, que repete os mesmos campos por extenso.
 
 Para ver no navegador: `python -m http.server` na raiz e abrir `http://localhost:8000`.
 
@@ -97,12 +100,14 @@ Quando uma localidade muda de nome, entra ou sai de `locais.js`, refaça na past
 python territorios.py
 python fronteiras.py
 python pintar.py 4
+python lua.py
 python chao.py 1
 python subsolo.py 4
 python recortes.py
 ```
 
-Localidade nova ganha posição pelo texto de `regiao`; a que já está em `dados/territorios.js` fica onde está, e se move
+Localidade nova ganha posição pelo texto de `regiao`, ou por `POSTOS`, no começo de `territorios.py`, quando ocupa ilha
+ou terra vazia; a que já está em `dados/territorios.js` fica onde está, e se move
 editando o ponto ali e rodando `territorios.py` de novo. Serras, rios e lagos estão nas listas do começo de
 `pintar.py`. As fronteiras, as divisas e o que não estava no mapa original foram inventados.
 
@@ -126,6 +131,36 @@ apêndices repetem esses números, e um teste acusa se diferirem.
 
 Estradas, rotas entre reinos e o campo `regiao` também dizem o tempo por escrito, sempre com o jeito de ir ("onze dias de
 carroça", "um dia de barco"). `testes/tempos.test.mjs` recalcula cada um e acusa o que não bater com o mapa.
+
+## Ruas
+
+Toda localidade, em cima e embaixo, abre numa planta com ruas, casas e lugares: botão "Ver as ruas", ou aproximar além do
+máximo. Afastar além do mínimo volta ao mapa. A planta não é um arquivo: `js/planta.js` a calcula na hora, sempre igual, a
+partir da ficha. O sorteio usa a chave da localidade como semente.
+
+| De onde vem | O que decide |
+|-------------|--------------|
+| `populacao` | Quantas casas e, a partir de mil pessoas, cidade com quarteirões em vez de povoado |
+| `arquitetura` | A forma do povoado (em fila, em roda, em cruz, em degraus, sobre estacas, um prédio só), a muralha e a paliçada |
+| Posição no mapa | Para que lado fica o mar, o tipo de chão e para onde saem as estradas e os barcos |
+| `dados/ruas/<reino>.js` | O nome e a nota de cada rua e bairro. `nomes` guarda nomes de reserva para as ruas que sobram |
+| `lugares`, em `locais.js` | Os pinos. `onde` com o nome de uma rua daqui põe o lugar nela; `zona: 'Arredores'` o põe fora das casas |
+| `dados/plantas.js` | As categorias dos pinos e o comércio comum (padaria, sapataria...), que aparece conforme a população |
+
+Embaixo, a cidade fica à beira d'água quando a ficha fala em cais, lago ou maré e há um lago perto dela em `dados/relevo.js`.
+
+`js/planta-tela.js` desenha a planta, `js/planta-guia.js` cuida do painel, da busca e do "Como chegar" (70 metros por minuto),
+e `js/gestos.js` tem o arrastar e o aproximar que o mapa e a planta usam. `node ferramentas/plantas.mjs` confere todas as
+plantas, e aceita um intervalo (`0 160`) para dividir o trabalho; o teste confere uma amostra. `livros/apendice-ruas.md` é
+escrito pelo gerador: mude em `dados/ruas/`.
+
+## Moon Island
+
+A forma da ilha segue a fase real da lua, calculada em `js/lua.js`. O painel dela troca de fase, e o texto de cada uma fica em
+`dados/lua.js`. Na lua nova a ilha e o nome somem do mapa, mas a busca e o endereço continuam abrindo o painel.
+`ferramentas/mapa/lua.py` pinta o mar sem a ilha e o chão dela inteira.
+
+## Citações
 
 Linha do tempo, livros em que aparece, menções nos reinos e "Leia também" são calculados pelo gerador a
 partir do nome e dos aliases.
@@ -151,6 +186,8 @@ o script da página. `ferramentas/carregar.mjs` carrega os mesmos arquivos no No
 | `A.territorio(REINOS)` | Reinos, localidades, lugares e gente em lista, com as chaves dos endereços |
 | `A.subterraneo(md, reinos, caminhos)` | Cidades, vilas e túneis do apêndice, usado pelo gerador |
 | `A.desenho(nome)`, `A.desenhoDoTipo(tipo)` | Casinha, castelo, ruína: os desenhos de localidade do mapa |
+| `A.planta(A.contextoDaPlanta(ficha, posicao))` | Planta de uma localidade: ruas, casas, pinos e saídas |
+| `A.trajetoNaPlanta(planta, de, ate)` | Caminho a pé por dentro da planta, com os trechos |
 | `A.trilha([[nome, url], [nome]])` | Caminho de navegação |
 | `A.procurar(texto, { tipos, limite })` | Busca |
 | `A.visitar(titulo, url, tipo)` | Vistos há pouco |
@@ -167,7 +204,7 @@ Títulos em Almendra, marca e nomes no mapa em Metamorphous, texto em Literata, 
 |--------|------------|
 | `verbete.html` | `?id=tipo/id` |
 | `locais.html` | `?reino=surass`, mais `&em=` (localidade), `&ver=` (lugar ou pessoa), `&aba=gente\|estradas\|saidas\|ganchos`, ou `?q=` para buscar em tudo. O antigo `#Surass` ainda abre. |
-| `mapa.html` | `?reino=`, com `&em=` para a localidade, ou `?lugar=` (fora dos reinos). `?nivel=subterraneo`, com `&cidade=`. `?relevo=`, `?caminho=` e `?entrada=` (com `nivel=subterraneo` para vê-la de baixo). `&camadas=rotas.original.sem-fronteiras.sem-relevo.sem-entradas`. O antigo `camadas=baixo` abre o subterrâneo. |
+| `mapa.html` | `?reino=`, com `&em=` para a localidade, ou `?lugar=` (fora dos reinos). `?nivel=subterraneo`, com `&cidade=`. `?relevo=`, `?caminho=` e `?entrada=` (com `nivel=subterraneo` para vê-la de baixo). `&ruas=sim` abre a planta da localidade, e `&ver=` um lugar dela. `&lua=` (`nova`, `cheia`, `quarto-minguante`...) escolhe a fase em `?lugar=moon-island`. `&camadas=rotas.original.sem-fronteiras.sem-relevo.sem-entradas`. O antigo `camadas=baixo` abre o subterrâneo. |
 | `timeline.html` | `?q=`, `#era` e `#era-n` |
 | `ler.html` | `?livro=` (título do Acervo em minúsculas, com hífen) e `#p3` para a página |
 | `livros.html` | `?doc=caminho/do/arquivo.md#secao` |

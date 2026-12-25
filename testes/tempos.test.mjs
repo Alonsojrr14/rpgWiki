@@ -44,17 +44,18 @@ test('o tempo escrito nas estradas de cada reino é o que o mapa calcula', () =>
 
 test('a distância escrita na região de cada localidade é a que o mapa calcula', () => {
     let conferidos = 0;
+    const locais = A.REINOS.flatMap(r => r.assentamentos.map(a => ({ reino: r.nome, nome: a.nome }))).sort((a, b) => b.nome.length - a.nome.length);
     const errados = A.REINOS.flatMap(r => {
         const [capital, ...outros] = r.assentamentos;
-        return outros.flatMap(a => {
-            const dito = a.regiao.match(ESCRITO);
-            if (!dito) return [];
-            const vizinho = outros.find(o => o !== a && a.regiao.endsWith(`de ${o.nome}`));
-            const certo = porExtenso(viagem(ponto(r.nome, (vizinho || capital).nome), ponto(r.nome, a.nome), MODO[dito[2]]));
+        return outros.flatMap(a => [...a.regiao.matchAll(new RegExp(ESCRITO, 'gi'))].flatMap(dito => {
+            const resto = a.regiao.slice(dito.index + dito[0].length).replace(/^ d[aeo]s? /, '');
+            const citados = locais.filter(l => l.nome !== a.nome && resto.startsWith(l.nome));
+            const vizinho = citados.find(l => resto.startsWith(`${l.nome}, em ${l.reino}`)) || citados.find(l => l.reino === r.nome);
+            const certo = porExtenso(viagem(vizinho ? ponto(vizinho.reino, vizinho.nome) : ponto(r.nome, capital.nome), ponto(r.nome, a.nome), MODO[dito[2].toLowerCase()]));
             conferidos++;
             return dito[0].toLowerCase() === certo ? [] : [`${a.nome}: ${dito[0]}, e seria ${certo}`];
-        });
+        }));
     });
     assert.deepEqual([...errados], []);
-    assert.ok(conferidos >= 30, `só ${conferidos} localidades com distância escrita`);
+    assert.ok(conferidos >= 65, `só ${conferidos} localidades com distância escrita`);
 });

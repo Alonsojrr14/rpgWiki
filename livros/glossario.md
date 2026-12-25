@@ -176,7 +176,7 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 51 | O melhor amigo que traiu o rei | **Edward.** Ver Livro IV, cap. 2. |
 | 52 | Quem é **Murcus** | **Líder do povo do mar**, aliada de Norki. Entregou o saquinho ao grupo na Sessão 2. Ver Livro VI, cap. 2. |
 | 53 | O assassino de Surass | **Carlisle**, pai de Lis. Matava por um trato com uma criatura, para que a filha surda pudesse ouvir por um curto período. **Lis está viva.** Ver Livro VI, cap. 18. |
-| 54 | Haubergeron hoje | **Reino fantasma.** Os acampamentos orcs não existem mais. O verbete do apêndice descreve o reino como era na Era da Redenção. |
+| 54 | Haubergeron hoje | **Reino fantasma.** Os acampamentos orcs não existem mais. O verbete do apêndice descreve o reino como era na Era da Redenção. As ruas, os marcos e as casas de comércio mostram quem ficou e quem voltou. |
 | 55 | Os orcs, o Parlamento e a guerra | ✦ É a versão que se conta em **Koryng**, não a causa real. O **Parlamento** continua sendo de 1652; antes dele havia em Surass um corpo político que virou o Parlamento, e o povo usa o nome atual para os dois. |
 | 56 | Grungs | Existem **indivíduos avulsos**, e **nenhuma população conhecida** nos 26 reinos. A origem fica em aberto. |
 | 57 | Helinoor | **Paladina**, criada em **Rysengard**. ✦ A ordem para a qual recruta é de **Solaris**, por causa do vínculo dela com a Chastiefol, e não de Örm. |
@@ -185,7 +185,8 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 60 | Os experimentos de Haubergeron | Obra de **Edward**, com gente **sequestrada**: partes de animais, monstros e outras raças juntadas para fazer os **seres perfeitos**, por alquimia misturada com magia e ciência. Saíam quase sempre criaturas feias. Cerca de **40% da população** de Aedros estava concentrada em Haubergeron, alvo direto deles. Emigraram e se dispersaram depois de 1739 EC. ⚠️ Não foi dito se **Varok Dranosh** participava nem se o povo de **Janna** veio de lá. |
 | 61 | O mundo de baixo | O subterrâneo de Aedros é **um formigueiro** e um **espelho do mundo superior**: cidades, lagos, florestas e caminhos que ligam os reinos. Quem o povoou foram os **experimentos de Edward** e os descendentes, que nasciam estranhos: acharam que não seriam aceitos em cima. Desceram em **duas ondas**: depois de **1652 EC** (as pequenas vilas) e depois de **1739 EC** (a leva grande, que as tornou cidades). Ver [Apêndice: O Mundo de Baixo](apendice-mundo-de-baixo.md). ✦ As populações do apêndice contam só a superfície. |
 | 62 | Onde fica Surass | Na **costa leste**, como no mapa. |
-| 63 | Moon Island no mapa | É a ilha em forma de **lua crescente**, no canto noroeste, fora dos 26 reinos. |
+| 63 | Moon Island no mapa | Fica no canto noroeste, fora dos 26 reinos. O mapa pintado mostra a forma dela numa noite de **lua crescente**. |
+| 64 | Moon Island e a lua | A ilha é um mistério, e o que ela é acompanha a **fase da lua**: aparece inteira na **lua cheia** e some na **lua nova**. O povo de lá tem a habilidade de se **transformar em um único animal**. Por que isso acontece fica em aberto de propósito. |
 
 ---
 

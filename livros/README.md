@@ -24,6 +24,8 @@ Complementos:
   Multiverso, Parlamento, filactéria e as formas canônicas dos nomes.
 - **[Apêndice: Os Reinos de Aedros](apendice-reinos.md)**: um verbete por reino, com eixo,
   divindades e o que se sabe de cada um.
+- **[Apêndice: Ruas e Bairros](apendice-ruas.md)**: as ruas e os bairros com nome de cada localidade,
+  em cima e embaixo, e os lugares das cidades de baixo.
 - **[Apêndice: O Mundo de Baixo](apendice-mundo-de-baixo.md)**: o subterrâneo de Aedros, com as 26
   cidades, as 50 vilas, os caminhos, o relevo e as entradas.
 - **[Apêndice: Mares, Serras e Matas](apendice-relevo.md)**: o relevo da superfície, nome por nome, e
