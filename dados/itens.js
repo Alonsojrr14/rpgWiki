@@ -6,6 +6,7 @@
     const L6 = 'livros/livro-06-era-da-redencao.md';
     const L7 = 'livros/livro-07-saga-das-duplicatas.md';
     const L8 = 'livros/livro-08-acervo.md';
+    const CHASTIEFOL = 'livros/apendice-chastiefol.md';
     const INTERLUDIO = 'livros/interludio-gemeas-do-ponto-de-fuga.md';
     const SURASS = { com: 'reino/surass', como: 'Onde se vende' };
 
@@ -92,12 +93,16 @@
                 aliases: ['lança de Solaris'],
                 ficha: [
                     ['Portadores', ['Helinoor', 'Endrick']],
-                    ['Configurações', 'Destravam conforme o portador cresce'],
-                    ['Décima configuração', 'Fusão Espiritual: o portador absorve a lança e a funde com o próprio espírito'],
-                    ['Redoma de Solaris', 'Barreira de luz que protege o portador']
+                    ['Formas', 'Nove, mais a décima; destravam conforme o portador cresce'],
+                    ['Trocar de forma', 'Ação bônus, 3 vezes até o amanhecer; voltar para a lança não gasta'],
+                    ['Alcance como lança', '6/30 metros, com o modificador de conjuração'],
+                    ['Redoma de Solaris', 'A oitava forma: barreira que cura e segura magias'],
+                    ['Décima configuração', 'Fusão Espiritual: o portador absorve a lança e a funde com o próprio espírito']
                 ],
                 trechos: [
                     { titulo: 'O sonho de luz', doc: L6, secao: 'capitulo-4-chastiefol-sessao-3' },
+                    { titulo: 'Como ela funciona', doc: CHASTIEFOL, secao: 'como-ela-funciona' },
+                    { titulo: 'As nove formas', doc: CHASTIEFOL, secao: 'as-nove-formas' },
                     { titulo: 'A décima configuração', doc: L7, secao: 'capitulo-8-endrick-e-a-decima-configuracao' },
                     { titulo: 'No livro de Solaris', doc: 'Livros - Deuses/solaris.md', secao: 'a-lanca-chastiefol' }
                 ],
@@ -146,7 +151,7 @@
                 ]
             }),
         item('Arma', 'espada-de-absorcao', 'Espada de absorção', 'A lâmina que guarda a magia recebida',
-            'Absorve parte do que é lançado contra ela. É vendida em duas lojas de Surass, com preços e regras diferentes.', {
+            'Absorve parte do que é lançado contra ela. ✦ São duas espadas com o mesmo nome: a da Eremita Artesão guarda a magia, e a da Q\'Zarafet é a versão simples e barata.', {
                 aliases: ['Espada de Absorção'], onde: "Eremita Artesão e Q'Zarafet, em Surass",
                 ficha: [
                     ['Na Eremita Artesão', '1.800 po, 5 kg; 2d6 + 4 da magia absorvida, 3 vezes por descanso longo'],
@@ -376,7 +381,7 @@
             ['Bêbado', '-2 em INT, CHA, DEX, SAB e ataque; +2 em testes de CON contra a dor; 30% de falha de magia arcana'],
             ['Muito bêbado', '-4 em INT, CHA, DEX e SAB; -6 no ataque; +4 em testes de CON contra a dor; 80% de falha de magia arcana']
         ]),
-        bebida('baba-de-druida', 'Baba de Druida', 'Dois copos para alucinar', 'Bebida caseira viscosa, amarelada e amarga. Conta-se que quatro copos deixam ver o futuro próximo.', '5 pp na lista, 1 pp na descrição', 'CD 15', [
+        bebida('baba-de-druida', 'Baba de Druida', 'Dois copos para alucinar', 'Bebida caseira viscosa, amarelada e amarga. Conta-se que quatro copos deixam ver o futuro próximo.', '5 pp na taverna, 1 pp onde é feita', 'CD 15', [
             ['Efeito', 'Alucina com dois copos'], ['Receita', 'Três cogumelos, uma erva amarga e água fervida']
         ]),
         bebida('bico-de-abutre', 'Bico de Abutre', 'A primeira refeição dos goblinoides', 'Fraca e saborosa para goblins, orcs e ogros. O hálito que deixa custa 1d6 de Carisma por um dia inteiro.', '5 pc', 'CD 15', [
@@ -389,13 +394,13 @@
             ['Bêbado', '-1 em INT, DEX, SAB e ataque; +1 em testes de CON contra a dor; 20% de falha de magia arcana'],
             ['Muito bêbado', '-3 em INT, CHA, SAB e ataque; -4 em DEX; +2 em testes de CON contra a dor; 70% de falha de magia arcana']
         ]),
-        bebida('cerveja-festim', 'Cerveja Festim', 'Um dia de comida num copo', 'Cerveja dos halflings que sustenta um aventureiro por um dia inteiro e o deixa pesado pelas três horas seguintes.', '3 po na lista, 2 po na descrição', 'CD 15', [
+        bebida('cerveja-festim', 'Cerveja Festim', 'Um dia de comida num copo', 'Cerveja dos halflings que sustenta um aventureiro por um dia inteiro e o deixa pesado pelas três horas seguintes.', '3 po na taverna, 2 po onde é feita', 'CD 15', [
             ['Efeito', 'Vale as refeições de um dia; -2 em todos os testes por 3 horas'], ['Receita', 'Muita cevada e folhas retiradas de treants']
         ]),
         bebida('hidromel-das-montanhas', 'Hidromel das Montanhas', 'O melhor já feito, e vicia', 'Hidromel de gigantes da montanha, com temperos da região. Quem não é gigante e bebe sempre acaba viciado.', '4 po', 'CD 15', [
             ['Vício', 'Três canecas por dia; sem elas, penalidade em tarefas de concentração e -2 nas jogadas de proteção']
         ]),
-        bebida('licor-luminoso', 'Licor Luminoso', 'O copo que brilha', 'Licor de frutas, ervas e temperos com a glândula de um besouro de fogo. O brilho tem a cor da fruta usada.', '2 po na lista, 1 po na descrição', 'CD 15', [
+        bebida('licor-luminoso', 'Licor Luminoso', 'O copo que brilha', 'Licor de frutas, ervas e temperos com a glândula de um besouro de fogo. O brilho tem a cor da fruta usada.', '2 po na taverna, 1 po onde é feito', 'CD 15', [
             ['Receita', 'Licor comum com a glândula luminosa de um besouro de fogo']
         ]),
         bebida('morto-vivo', 'Morto-Vivo', 'Vinho para não sentir nada', 'Vinho caro e sem sabor que apaga a dor e a sensação de calor e frio por seis horas.', '15 po', 'CD 17', [
@@ -405,7 +410,7 @@
             ['Efeito', '+4 em atividades físicas e algumas mentais; depois, dormir o dobro ou sofrer penalidade equivalente no dia seguinte'],
             ['Receita', 'Uma planta negra de ilhas tropicais, um destilado e uma pata de lobo']
         ]),
-        bebida('touro-louco', 'Touro Louco', 'Fúria em caneca', 'Cerveja de cereal escuro de cavernas, usada em campos de batalha. Dá fúria e pode virar quem bebe contra os amigos.', '10 po', 'CD 10', [
+        bebida('touro-louco', 'Touro Louco', 'Fúria em caneca', 'Cerveja de cereal escuro de cavernas, usada em campos de batalha. Dá fúria e pode virar quem bebe contra os amigos. Quase nenhuma taverna serve; a Espadas e Javalis é a exceção.', '10 po', 'CD 10', [
             ['Efeito', '+2 em ataque e dano, -2 na CA, por 3 ou 4 horas'],
             ['Risco', '30% de chance de desmaio com menos de 12 de Constituição; no fim da luta, um teste para não atacar os aliados'],
             ['Receita', 'Cereal escuro e dois tipos de cogumelo']
@@ -414,7 +419,7 @@
             'Acalma e dá bom sono a quem usa magia, mas faz esquecer as magias memorizadas no dia. É bebido na véspera de grandes rituais.', {
                 onde: 'Venturielli e a Taverna Espadas e Javalis, em Surass',
                 ficha: [
-                    ['Preço', '5 po na lista, 2 po na descrição'], ['Teste de Fortitude', 'CD 10 para quem usa magia, 15 para os outros'],
+                    ['Preço', '5 po a garrafa, 2 po a safra de toque desconhecido, em Venturielli'], ['Teste de Fortitude', 'CD 10 para quem usa magia, 15 para os outros'],
                     ['Efeito', 'Esquece as magias do dia; +2 em rituais e na criação de itens mágicos no dia seguinte'],
                     ['Receita', 'Maçãs ou uvas de pés afetados por magia e duas ervas mágicas']
                 ],

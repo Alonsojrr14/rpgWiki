@@ -11,10 +11,10 @@
         fundo: ['#a78a61', '#94795a', '#b69a6d', '#877055', '#9f8f78']
     };
     const PAPEIS = {
-        cima: { mesa: '#17242d', folha: '#ead9b1', moldura: '#6b4a26', rua: '#f3e6c4', via: '#f8e3a8', margem: '#7a5a34', quadra: '#dcc697', quintal: ['#cfc48c', '#c4bf85', '#d8c995', '#bdb97f'], campo: ['#d8cb8d', '#c8c587', '#e0cf98', '#b9bf83'], sulco: '#8d7f45', agua: '#a5c3c2', onda: '#5f8d95', tinta: '#38250f', halo: '#f3e6c6', copa: ['#8da05c', '#7d9352', '#9dac67'], tronco: '#4b4a22', muro: '#7d6a50', parede: '#cdb78d', praca: '#f6ebcf', sombra: '#38250f55', rota: '#a3231a', bairro: '#6b451c' },
-        baixo: { mesa: '#0b1014', folha: '#262d33', moldura: '#8a6fb8', rua: '#5d594f', via: '#776c53', margem: '#0d1114', quadra: '#474743', quintal: ['#46513f', '#4b573f', '#41503f', '#525b42'], campo: ['#46513f', '#4b573f', '#41503f', '#525b42'], sulco: '#6f8f58', agua: '#1f6470', onda: '#6fd3d6', tinta: '#0b0f12', halo: '#12181c', copa: ['#7fb3a0', '#9a86c9', '#c9b36a'], tronco: '#12181c', muro: '#8d8876', parede: '#39403f', praca: '#746c5a', sombra: '#00000080', rota: '#ff9d5c', bairro: '#d9c8ff', chao: '#3a4044', risca: '#3a444c' }
+        cima: { rua: '#e9d6a6', via: '#f0dba0', margem: '#4a3a1c', quadra: '#cdb684', quintal: ['#c9bd6a55', '#b5b25a55', '#d8c97a55', '#a3a84e55'], campo: ['#d6c65c59', '#b9c05a59', '#e3cf7a59', '#8fa04559'], sulco: '#4a4a1a', onda: '#b9e4ea', tinta: '#2c1c0b', halo: '#f3e6c6', copa: ['#4b6428', '#3f5722', '#5a7331'], tronco: '#27330f', muro: '#8d7a5c', parede: '#cdb78d', praca: '#f3e6c0', sombra: '#1c140855', rota: '#a3231a', bairro: '#5a3512' },
+        baixo: { rua: '#5d594f', via: '#776c53', margem: '#0d1114', quadra: '#474743', quintal: ['#46513f', '#4b573f', '#41503f', '#525b42'], campo: ['#46513f', '#4b573f', '#41503f', '#525b42'], sulco: '#6f8f58', agua: '#1f6470', onda: '#6fd3d6', tinta: '#0b0f12', halo: '#12181c', copa: ['#7fb3a0', '#9a86c9', '#c9b36a'], tronco: '#12181c', muro: '#8d8876', parede: '#39403f', praca: '#746c5a', sombra: '#00000080', rota: '#ff9d5c', bairro: '#d9c8ff', chao: '#3a4044' }
     };
-    const SOLOS = { mata: { folha: '#e2d9ab' }, serra: { folha: '#e6d6b3' }, neve: { folha: '#e9e6da', copa: ['#6d8b74', '#5f7d69', '#7f9b85'], campo: ['#dfdcc6', '#e7e2cf', '#d3d3bd', '#e4dfc8'] }, areia: { folha: '#f0dcae', quadra: '#e3c894', copa: ['#9aa35c', '#8c9850', '#a9ad69'] }, mangue: { folha: '#d9d3a6', copa: ['#6f8d5b', '#7d9a62', '#64824f'] } };
+    const SOLOS = { neve: { copa: ['#5f7d69', '#527060', '#6f8b7a'], campo: ['#ffffff33', '#f2f4ec33', '#dfe6dc33', '#cfd8ce33'], quintal: ['#ffffff26', '#e9eee626', '#dfe6dc26', '#cfd8ce26'], tronco: '#2c3f36' }, areia: { copa: ['#7f8238', '#6f7532', '#8f8f44'], quadra: '#dcc088' }, mangue: { copa: ['#4a6a35', '#56773e', '#3d5a2c'] } };
     const telhadoDe = p => TELHADOS[p.baixo ? 'fundo' : { neve: 'pedra', areia: 'taipa', serra: p.forma ? 'palha' : 'pedra' }[p.solo] || (p.forma ? 'palha' : 'barro')];
     const LETRA = { via: [15, 600], praca: [14, 600], cais: [14, 600], estrada: [14, 600], rua: [13, 600], escada: [13, 600] };
 
@@ -54,18 +54,29 @@
     }
     const porTom = (lista, tons, de = c => c.p) => tons.map((_, t) => juntar(lista.filter(c => c.tom === t).map(de)));
 
-    function preparar(planta) {
+    function preparar(planta, it) {
         const cor = { ...PAPEIS[planta.baixo ? 'baixo' : 'cima'], ...(planta.baixo ? {} : SOLOS[planta.solo]) };
         const tons = telhadoDe(planta);
         const puxados = planta.casas.filter(c => c.puxado).map(c => ({ p: c.puxado, tom: c.tom }));
         const casas = [...puxados, ...planta.casas];
+        const beira = G.onda(G.sorte(`beira ${planta.nome}`));
+        const campos = planta.campos.filter(({ p }) => { const c = G.centro(p); return G.dist(c, [0, 0]) < planta.L * (.94 + beira(G.rumo([0, 0], c)) * .12); });
+        const doMundo = it.ilha || it.costa;
+        const maior = doMundo && planta.costas.reduce((m, l) => G.comprimento(l) > G.comprimento(m) ? l : m);
+        const [aguas, costas] = [planta.aguas, planta.costas].map(l => l.filter((_, i) => !doMundo || planta.costas[i] !== maior));
         const cidade = planta.solos.length > 0;
-        const { claros, cumes } = telhados(casas);
+        const blocos = new Map(), bloco = planta.L / 4;
+        for (const c of casas) {
+            const id = `${Math.floor(c.p[0][0] / bloco)},${Math.floor(c.p[0][1] / bloco)}`;
+            if (!blocos.has(id)) blocos.set(id, []);
+            blocos.get(id).push(c);
+        }
+        const cercar = lista => { const ps = lista.flatMap(c => c.p), xs = ps.map(p => p[0]), ys = ps.map(p => p[1]); return [xs, ys].map(l => l.reduce((m, v) => min(m, v), Infinity)).concat([xs, ys].map(l => l.reduce((m, v) => max(m, v), -Infinity))); };
         const f = {
-            cor, tons, cidade, claros, cumes,
-            solo: juntar(planta.solos.map(s => s.p)), quadras: juntar(planta.quarteiroes), casas: porTom(casas, tons), todas: juntar(casas.map(c => c.p)),
-            campos: porTom(planta.campos, cor.campo), sulcos: sulcar([...planta.campos, ...(planta.quintais || [])]), quintais: porTom(planta.quintais || [], cor.quintal),
-            agua: juntar(planta.aguas), costa: juntar(planta.costas, false), rio: planta.rio && juntar([planta.rio.linha], false),
+            cor, tons, cidade, blocos: [...blocos.values()].map(l => ({ ...telhados(l), casas: porTom(l, tons), todas: juntar(l.map(c => c.p)), caixa: cercar(l) })),
+            solo: juntar(planta.solos.map(s => s.p)), quadras: juntar(planta.quarteiroes),
+            campos: porTom(campos, cor.campo), sulcos: sulcar([...campos, ...(planta.quintais || [])]), quintais: porTom(planta.quintais || [], cor.quintal),
+            corDaAgua: planta.baixo ? cor.agua : '#4a8791', agua: aguas.length && juntar(aguas), costa: juntar(costas, false), rio: planta.rio && juntar([planta.rio.linha], false),
             muros: juntar(planta.muros, false), gruta: planta.gruta && juntar([planta.gruta]),
             vias: planta.vias.map(v => ({ v, c: tracar(new Path2D(), cidade && v.classe !== 'praca' ? v.linha : G.suavizar(v.linha, 1), v.classe === 'praca') }))
         };
@@ -81,152 +92,246 @@
         return Object.assign(f, { copas, luz });
     }
 
-    let _grao;
-    function grao() {
-        if (_grao) return _grao;
-        const c = document.createElement('canvas');
-        c.width = c.height = 220;
-        const x = c.getContext('2d'), rng = G.sorte('papel');
-        for (let i = 0; i < 1500; i++) {
-            x.fillStyle = rng() < .5 ? '#fff' : '#3a2508';
-            x.globalAlpha = rng() * .055;
-            const r = rng() < .9 ? rng() * 1.6 : rng() * 16;
-            x.beginPath();
-            x.ellipse(rng() * 220, rng() * 220, r, r * (.3 + rng() * .7), rng() * 3, 0, PI * 2);
-            x.fill();
-        }
-        return _grao = c;
-    }
+    // Tamanho de cada lugar no mapa, em unidades: bem maior que o real, como nos mapas antigos.
+    const espaco = (planta, folga) => min(1.1 + 1.9 * max(0, min(1, (planta.L - 190) / 1300)), folga * .46);
 
-    A.telaDaPlanta = (el, { escolher, sair, esquerda, topo }) => {
-        el.innerHTML = '<canvas aria-hidden="true"></canvas><div class="p-pinos"></div>';
-        const [tela, camada] = el.children;
-        const x = tela.getContext('2d');
-        const calmo = matchMedia('(prefers-reduced-motion: reduce)');
-        const SOBRA = 180;
-        const vista = { x: 0, y: 0, k: 1 };
-        let planta = null, f = null, area = null, ativo = null, rota = null, filtro = null, pintado = null, pendente = 0, assento = 0, voo = 0, botoes = [], medidas = new Map();
+    A.telaDaPlanta = ({ tela, camada, camera, chao, escolher, topo, vizinhos, ligacoes, lua }) => {
+        const daTela = tela.getContext('2d');
+        let x = daTela;
+        const SOBRA = 260;
+        const feitas = new Map();
+        let planta = null, f = null, foco = null, ativo = null, rota = null, filtro = null, botoes = [], medidas = new Map(), area = null, c0 = null, aVista = null;
 
-        const minimo = () => min(area.util, area.alto - area.topo) / (planta.L * 2.16);
-        const maximo = () => 11;
+        const vista = { get k() { return foco ? c0.e * foco.s : 1; } };
+        const pontoDe = it => [(it.xy[0] - c0.x0) * c0.e, (it.xy[1] - c0.y0) * c0.e];
+        const origem = () => pontoDe(foco);
+        const noMundo = (it, p) => [it.xy[0] + p[0] * it.s, it.xy[1] + p[1] * it.s];
+        const olhar = () => {
+            c0 = camera.olhar();
+            const { r, esquerda, util, meio } = c0.area, t = topo();
+            area = { r, esquerda, util, meio, alto: r.height, topo: t, centro: t + (r.height - t) / 2 };
+        };
+
         function medir() {
-            const r = el.getBoundingClientRect();
-            const e = esquerda();
-            area = { r, esquerda: e, topo: topo(), util: r.width - e, alto: r.height, meio: e + (r.width - e) / 2, dpr: min(2, devicePixelRatio || 1) };
-            area.centro = area.topo + (area.alto - area.topo) / 2;
-            tela.width = round((r.width + 2 * SOBRA) * area.dpr);
-            tela.height = round((r.height + 2 * SOBRA) * area.dpr);
-            tela.style.width = `${r.width + 2 * SOBRA}px`;
-            tela.style.height = `${r.height + 2 * SOBRA}px`;
-            pintado = null;
+            olhar();
+            area.dpr = min(2, devicePixelRatio || 1);
+            medir.dpr = area.dpr;
+            folhear(area.dpr);
+            tela.style.width = `${area.r.width + 2 * SOBRA}px`;
+            tela.style.height = `${area.r.height + 2 * SOBRA}px`;
         }
-        const origem = () => [area.meio - vista.x * vista.k, area.centro - vista.y * vista.k];
-        function desenhar() {
-            pendente = 0;
-            if (!planta || !area.r.width) return;
-            const folga = planta.L * 1.05;
-            vista.k = max(minimo(), min(maximo(), vista.k));
-            vista.x = max(-folga, min(folga, vista.x));
-            vista.y = max(-folga, min(folga, vista.y));
-            const [ox, oy] = origem();
+        function folhear(d) {
+            const [w, h] = [area.r.width, area.r.height].map(v => round((v + 2 * SOBRA) * d));
+            if (tela.width !== w) tela.width = w;
+            if (tela.height !== h) tela.height = h;
+        }
+        function acompanhar() {
+            olhar();
+            if (!foco) return;
+            const [ox, oy] = origem(), { k } = vista;
             camada.style.transform = `translate(${ox}px, ${oy}px)`;
-            if (camada._k !== vista.k) {
-                camada._k = vista.k;
-                for (const b of botoes) b.el.style.transform = `translate(${b.p[0] * vista.k}px, ${b.p[1] * vista.k}px)`;
-            }
-            clearTimeout(assento);
-            if (pintado) {
-                const r = vista.k / pintado.k, dx = ox - pintado.ox * r - SOBRA * r, dy = oy - pintado.oy * r - SOBRA * r;
-                tela.style.transform = `translate(${dx}px, ${dy}px) scale(${r})`;
-                const cobre = r > .6 && r < 1.7 && dx <= 0 && dy <= 0 && dx + (area.r.width + 2 * SOBRA) * r >= area.r.width && dy + (area.alto + 2 * SOBRA) * r >= area.alto;
-                if (cobre) { assento = setTimeout(pintar, 110); return; }
-            }
-            pintar(Boolean(pintado));
+            if (camada._k === k) return;
+            camada._k = k;
+            for (const b of botoes) b.el.style.transform = `translate(${b.p[0] * k}px, ${b.p[1] * k}px)`;
         }
-        const pedir = () => { pendente ||= requestAnimationFrame(desenhar); };
 
-        function pintar(andando = false) {
-            if (andando === true) assento = setTimeout(pintar, 110);
-            const { k } = vista, d = area.dpr, [ox, oy] = origem(), { cor } = f, L = planta.L;
-            pintado = { k, ox, oy };
-            tela.style.transform = `translate(${-SOBRA}px, ${-SOBRA}px)`;
-            x.setTransform(1, 0, 0, 1, 0, 0);
-            x.fillStyle = cor.mesa;
-            x.fillRect(0, 0, tela.width, tela.height);
+        // Guarda a planta no lugar dela no mundo. Ilhota toma o tamanho da ilha pintada; porto ganha enseada até o mar.
+        function guardar(chave, nova, xy, nivel, folga) {
+            const it = { chave, planta: nova, xy, nivel, visto: 0 };
+            it.U = espaco(nova, folga);
+            it.s = it.U / nova.L;
+            if (!nova.baixo && nova.costas.length && nova.mar !== null) {
+                const praia = chao.atePraia(xy, nova.mar);
+                if (nova.ilha) {
+                    if (praia) it.s = max(it.s, min(5 * it.s, praia * .95 / (nova.R + 55)));
+                    it.U = it.s * nova.L;
+                    it.ilha = true;
+                } else {
+                    const linha = nova.costas.reduce((m, l) => G.comprimento(l) > G.comprimento(m) ? l : m).filter(p => max(abs(p[0]), abs(p[1])) < nova.L * 1.25);
+                    if (linha.length > 2) {
+                        const beira = linha.map(p => noMundo(it, p)), avanco = p => (p[0] - xy[0]) * Math.cos(nova.mar) + (p[1] - xy[1]) * Math.sin(nova.mar);
+                        const longe = max(0, (praia || 3) - avanco(G.noComprimento(beira, G.comprimento(beira) / 2).p)) + 1.6;
+                        it.costa = chao.enseada(beira, nova.mar, longe, chave);
+                    }
+                }
+            }
+            if (!nova.baixo && nova.rio) {
+                const molhada = p => nova.aguas.some(a => G.dentro(a, [(p[0] - xy[0]) / it.s, (p[1] - xy[1]) / it.s]));
+                it.riacho = chao.riacho(nova.rio.linha.map(p => noMundo(it, p)), nova.rio.larg * it.s, xy, molhada, chave);
+            }
+            if (it.ilha) nova.arvores = nova.arvores.filter(t => chao.naTerra(noMundo(it, t.p || t)));
+            it.f = preparar(nova, it);
+            feitas.set(chave, it);
+            if (feitas.size > 40) feitas.delete([...feitas.values()].filter(o => o !== foco && o !== it).sort((a, b) => a.visto - b.visto)[0].chave);
+            return it;
+        }
+        const caixaDoMundo = (sobra = SOBRA) => [c0.x0 - sobra / c0.e, c0.y0 - sobra / c0.e, c0.x0 + (area.r.width + sobra) / c0.e, c0.y0 + (area.r.height + sobra) / c0.e];
+        const aparece = (it, c = caixaDoMundo()) => it.nivel === c0.nivel && it.U * c0.e > 20 && it.xy[0] + it.U * 1.5 > c[0] && it.xy[0] - it.U * 1.5 < c[2] && it.xy[1] + it.U * 1.5 > c[1] && it.xy[1] - it.U * 1.5 < c[3];
+
+        const naJanela = it => { const [ox, oy] = pontoDe(it), k = c0.e * it.s; return [(-SOBRA - ox) / k, (-SOBRA - oy) / k, (area.r.width + SOBRA - ox) / k, (area.alto + SOBRA - oy) / k]; };
+        function comPlanta(it, fazer) {
+            const antes = [planta, f];
+            [planta, f] = [it.planta, it.f];
+            try { fazer(); } finally { [planta, f] = antes; }
+        }
+        function noLugar(it, d) {
+            const [ox, oy] = pontoDe(it), k = c0.e * it.s;
             x.setTransform(d * k, 0, 0, d * k, (ox + SOBRA) * d, (oy + SOBRA) * d);
             x.lineJoin = x.lineCap = 'round';
-            const px = 1 / k;
-            const borda = L * 1.045;
-            x.fillStyle = '#0007';
-            x.fillRect(-borda + 5 * px, -borda + 8 * px, borda * 2, borda * 2);
-            x.fillStyle = cor.folha;
-            x.fillRect(-borda, -borda, borda * 2, borda * 2);
-            x.save();
+            return 1 / k;
+        }
+
+        function pintar(parado) {
+            olhar();
+            // Andando, o desenho sai com menos pontos; quando para, sai nítido.
+            const { e, x0, y0, nivel } = c0, d = medir.dpr * (parado ? 1 : .6), c = caixaDoMundo();
+            area.dpr = d;
+            folhear(d);
+            tela.style.transform = '';
+            x.setTransform(1, 0, 0, 1, 0, 0);
+            x.fillStyle = nivel === 'superficie' ? '#2f6474' : '#262d33';
+            x.fillRect(0, 0, tela.width, tela.height);
+            const mundo = () => x.setTransform(d * e, 0, 0, d * e, (SOBRA - x0 * e) * d, (SOBRA - y0 * e) * d);
+            mundo();
+            x.lineJoin = x.lineCap = 'round';
+            const lista = [...feitas.values()].filter(it => aparece(it, c)).sort((a, b) => (a === foco) - (b === foco));
+            for (const it of lista) it.visto = performance.now();
+            const perto = lista.map(it => [it.xy, (it.U * .98) ** 2]);
+            const cima = nivel === 'superficie', comCosta = lista.filter(it => it.costa);
+            const cortes = cima ? [...chao.leitos, ...comCosta.map(it => it.costa.mar), ...[...feitas.values()].filter(it => it.riacho).map(it => it.riacho)] : [];
+            aVista = chao.recortar([c[0] - 3, c[1] - 3, c[2] + 3, c[3] + 3], e, cortes, comCosta.map(it => it.costa.cabo));
+            chao.pintar(x, c, e, nivel, { lua: lua(), vista: aVista, chaos: () => { for (const it of lista) chaoDe(it, nivel); }, livre: p => !perto.some(([o, r]) => (p[0] - o[0]) ** 2 + (p[1] - o[1]) ** 2 < r) });
+            mundo();
+            estradasDoMundo(c, lista, nivel);
+            for (const it of lista) comPlanta(it, () => {
+                const px = noLugar(it, d);
+                if (it.planta.casas.length < 500 || parado && px / medir.dpr < 2 * FOLHA * it.planta.L / LADO) { terreno(px, it); construcoes(px, it); return; }
+                const l = it.planta.L * FOLHA;
+                x.drawImage(retrato(it), -l, -l, 2 * l, 2 * l);
+            });
+            if (foco && aparece(foco, c)) {
+                const px = noLugar(foco, d);
+                if (rota) riscarRota(px);
+                if (parado) escrever(d);
+            }
+            acompanhar();
+            return lista;
+        }
+
+        // Cidade grande tem milhares de casas: com o mapa andando, vale o retrato dela; parada, o traço de verdade.
+        const FOLHA = 1.12, LADO = 1500;
+        const retratos = new Map();
+        function retrato(it) {
+            if (retratos.has(it.chave)) return retratos.get(it.chave);
+            const c = document.createElement('canvas'), k = LADO / (2 * FOLHA * it.planta.L);
+            c.width = c.height = LADO;
+            x = c.getContext('2d');
+            x.setTransform(k, 0, 0, k, LADO / 2, LADO / 2);
+            x.lineJoin = x.lineCap = 'round';
+            terreno(1 / k, it);
+            construcoes(1 / k, it);
+            x = daTela;
+            retratos.set(it.chave, c);
+            if (retratos.size > 6) retratos.delete(retratos.keys().next().value);
+            return c;
+        }
+
+        // Debaixo da planta, o chão da região cobre o que a pintura borrada teria ali.
+        const tinta = (it, cor) => {
+            const r = it.U * 1.15, g = x.createRadialGradient(...it.xy, r * .45, ...it.xy, r);
+            g.addColorStop(0, `rgb(${cor})`);
+            g.addColorStop(1, `rgba(${cor}, 0)`);
+            return g;
+        };
+        function chaoDe(it, nivel) {
+            const l = chao.liso(nivel);
+            if (!l || it.ilha) return;
+            x.fillStyle = tinta(it, chao.corEm(l.terra, it.xy));
             x.beginPath();
-            x.rect(-L, -L, 2 * L, 2 * L);
-            x.clip();
-            terreno(px);
-            construcoes(px);
-            x.restore();
-            papel(d, k, ox, oy, borda);
-            x.lineWidth = 2.4 * px;
-            x.strokeStyle = cor.moldura;
-            x.strokeRect(-L, -L, 2 * L, 2 * L);
-            x.lineWidth = px;
-            x.strokeRect(-borda + 3 * px, -borda + 3 * px, borda * 2 - 6 * px, borda * 2 - 6 * px);
-            if (rota) riscarRota(px);
-            if (andando !== true) escrever(d);
+            x.arc(...it.xy, it.U * 1.15, 0, PI * 2);
+            x.fill();
         }
-        function papel(d, k, ox, oy, borda) {
+        // Estradas entre um lugar e outro: saem da ponta da estrada de um e chegam à do outro.
+        function estradasDoMundo(c, lista, nivel) {
+            const px = 1 / c0.e, pares = new Map(), porChave = new Map(lista.map(it => [it.chave, it]));
+            const por = (a, b) => { const id = a.chave < b.chave ? `${a.chave}|${b.chave}` : `${b.chave}|${a.chave}`; if (!pares.has(id)) pares.set(id, [a, b]); };
+            for (const [a, b] of ligacoes(c)) por(a, b);
+            for (const it of lista) for (const s of it.planta.saidas) if (!s.barco) por(it, { chave: s.chave, xy: vizinhos(s.chave) });
+            const ponta = (a, b) => {
+                const it = porChave.get(a.chave);
+                if (!it) return null;
+                const rumo = G.rumo(a.xy, b.xy), saidas = it.planta.saidas.filter(s => !s.barco);
+                const s = saidas.find(o => o.chave === b.chave) || saidas.filter(o => G.abertura(o.a, rumo) < 1).sort((m, n) => G.abertura(m.a, rumo) - G.abertura(n.a, rumo))[0];
+                return s && { p: noMundo(it, s.fim.p), a: s.fim.a };
+            };
+            const linhas = new Path2D();
+            for (const [a, b] of pares.values()) {
+                if (!a.xy || !b.xy) continue;
+                const de = ponta(a, b) || { p: a.xy, a: G.rumo(a.xy, b.xy) }, ate = ponta(b, a) || { p: b.xy, a: G.rumo(b.xy, a.xy) };
+                if (max(de.p[0], ate.p[0]) < c[0] - 3 || min(de.p[0], ate.p[0]) > c[2] + 3 || max(de.p[1], ate.p[1]) < c[1] - 3 || min(de.p[1], ate.p[1]) > c[3] + 3) continue;
+                const m = G.dist(de.p, ate.p) * .3, torto = (G.sorte(a.chave + b.chave)() - .5) * .5;
+                const [q, w] = [G.polar(m, de.a + torto, de.p), G.polar(m, ate.a + torto, ate.p)];
+                linhas.moveTo(...de.p);
+                linhas.bezierCurveTo(...q, ...w, ...ate.p);
+            }
+            const cor = PAPEIS[nivel === 'superficie' ? 'cima' : 'baixo'];
             x.save();
-            x.setTransform(d, 0, 0, d, (ox + SOBRA) * d, (oy + SOBRA) * d);
-            x.globalAlpha = planta.baixo ? .5 : .85;
-            x.fillStyle = x.createPattern(grao(), 'repeat');
-            x.fillRect(-borda * k, -borda * k, 2 * borda * k, 2 * borda * k);
+            if (nivel === 'superficie') x.clip(aVista.dentro, 'evenodd');
+            x.strokeStyle = cor.margem;
+            x.globalAlpha = .7;
+            x.lineWidth = max(3.2 * px, .026);
+            x.stroke(linhas);
+            x.globalAlpha = 1;
+            x.strokeStyle = cor.via;
+            x.lineWidth = max(1.7 * px, .02);
+            x.stroke(linhas);
             x.restore();
         }
-        function terreno(px) {
+        const naRocha = it => { const l = chao.liso(it.nivel); return l ? `rgb(${chao.corEm(l.terra, it.xy).map((v, i) => round(v * .6 + [44, 49, 54][i] * .4))})` : null; };
+        function terreno(px, it) {
             const { cor } = f, grosso = v => max(v, px * .7);
             if (planta.baixo) {
-                x.strokeStyle = cor.risca;
-                x.lineWidth = grosso(.6);
-                x.beginPath();
-                for (let i = -2 * planta.L; i < 2 * planta.L; i += planta.L / 34) { x.moveTo(i, -planta.L); x.lineTo(i + planta.L * .7, planta.L); }
-                x.stroke();
-                x.fillStyle = cor.chao;
-                for (const { v, c } of f.vias) if (v.classe === 'estrada') { x.strokeStyle = cor.tinta; x.lineWidth = v.larg + 15; x.stroke(c); x.strokeStyle = cor.chao; x.lineWidth = v.larg + 12; x.stroke(c); }
-                x.strokeStyle = cor.tinta;
-                x.lineWidth = planta.L * .022;
-                x.stroke(f.gruta);
+                for (const { v, c } of f.vias) if (v.classe === 'estrada') { x.strokeStyle = cor.tinta; x.lineWidth = v.larg + 15; x.stroke(c); x.strokeStyle = it.piso || cor.chao; x.lineWidth = v.larg + 12; x.stroke(c); }
+                // Beira da caverna: some na rocha em volta, em vez de recortar um disco.
+                const piso = (it.piso ||= naRocha(it)) || cor.chao;
+                x.strokeStyle = piso;
+                for (const [larg, alfa] of [[.16, .16], [.1, .22], [.05, .34]]) { x.globalAlpha = alfa; x.lineWidth = planta.L * larg; x.stroke(f.gruta); }
+                x.globalAlpha = 1;
+                x.fillStyle = piso;
                 x.fill(f.gruta);
             }
             cor.campo.forEach((c, i) => { x.fillStyle = c; x.fill(f.campos[i]); });
             cor.quintal.forEach((c, i) => { x.fillStyle = c; x.fill(f.quintais[i]); });
             if (px < 1.6) { x.strokeStyle = cor.sulco; x.globalAlpha = .38; x.lineWidth = max(.45, px * .5); x.stroke(f.sulcos); x.globalAlpha = 1; }
-            x.save();
-            if (f.gruta) x.clip(f.gruta);
-            x.fillStyle = cor.agua;
-            x.fill(f.agua);
-            x.save();
-            x.clip(f.agua);
-            for (const [larg, alfa] of [[34, .16], [20, .22], [9, .3]]) { x.strokeStyle = cor.onda; x.globalAlpha = alfa; x.lineWidth = larg; x.stroke(f.costa); }
-            x.restore();
-            x.globalAlpha = 1;
-            x.strokeStyle = cor.tinta;
-            x.lineWidth = grosso(.9);
-            x.stroke(f.costa);
-            x.restore();
-            if (f.rio) {
+            if (f.agua && !it.ilha) {
+                x.save();
+                if (f.gruta) x.clip(f.gruta);
+                x.fillStyle = f.corDaAgua;
+                x.fill(f.agua);
+                x.save();
+                x.clip(f.agua);
+                for (const [larg, alfa] of [[34, .16], [20, .22], [9, .3]]) { x.strokeStyle = cor.onda; x.globalAlpha = alfa; x.lineWidth = larg; x.stroke(f.costa); }
+                x.restore();
+                x.globalAlpha = 1;
+                x.strokeStyle = cor.tinta;
+                x.lineWidth = grosso(.9);
+                x.stroke(f.costa);
+                x.restore();
+            }
+            if (f.rio && !it.riacho) {
+                x.save();
+                if (f.gruta) x.clip(f.gruta);
                 x.strokeStyle = cor.tinta;
                 x.lineWidth = planta.rio.larg + 1.8;
                 x.stroke(f.rio);
-                x.strokeStyle = cor.agua;
+                x.strokeStyle = f.corDaAgua;
                 x.lineWidth = planta.rio.larg;
                 x.stroke(f.rio);
                 x.strokeStyle = cor.onda;
                 x.globalAlpha = .35;
                 x.lineWidth = planta.rio.larg * .3;
                 x.stroke(f.rio);
+                x.restore();
                 x.globalAlpha = 1;
             }
             const faixas = f.vias.filter(({ v }) => !f.cidade ? v.classe !== 'praca' : v.classe === 'estrada');
@@ -236,7 +341,7 @@
             x.globalAlpha = 1;
             for (const { v, c } of faixas) { x.strokeStyle = v.classe === 'via' || v.classe === 'estrada' ? cor.via : cor.rua; x.lineWidth = v.larg; x.stroke(c); }
         }
-        function construcoes(px) {
+        function construcoes(px, it) {
             const { cor, tons } = f, fino = max(.42, px * .55);
             if (f.cidade) {
                 x.fillStyle = cor.rua;
@@ -259,25 +364,26 @@
             }
             for (const p of planta.piers) retangulo(p.p, p.a, p.c, p.larg, cor.parede, cor.tinta, fino);
             for (const p of planta.pontes) retangulo(G.polar(-p.c / 2, p.a, p.p), p.a, p.c, p.larg, cor.via, cor.tinta, max(.8, px));
+            const janela = x === daTela ? naJanela(it) : null, blocos = f.blocos.filter(b => !janela || b.caixa[0] < janela[2] && b.caixa[2] > janela[0] && b.caixa[1] < janela[3] && b.caixa[3] > janela[1]);
             x.save();
             x.translate(1.1, 1.5);
             x.fillStyle = cor.sombra;
-            x.fill(f.todas);
+            for (const b of blocos) x.fill(b.todas);
             x.restore();
-            tons.forEach((c, i) => { x.fillStyle = c; x.fill(f.casas[i]); });
+            tons.forEach((c, i) => { x.fillStyle = c; for (const b of blocos) x.fill(b.casas[i]); });
             if (px < .9) {
                 x.fillStyle = '#ffffff2b';
-                x.fill(f.claros);
+                for (const b of blocos) x.fill(b.claros);
                 x.strokeStyle = cor.tinta;
                 x.globalAlpha = .5;
                 x.lineWidth = .3;
-                x.stroke(f.cumes);
+                for (const b of blocos) x.stroke(b.cumes);
                 x.globalAlpha = 1;
             }
             x.strokeStyle = cor.tinta;
             x.lineWidth = fino;
             x.globalAlpha = px > 1.4 ? .45 : .8;
-            x.stroke(f.todas);
+            for (const b of blocos) x.stroke(b.todas);
             x.globalAlpha = 1;
             for (const p of planta.pinos) if (p.casa && (!p.comum || p === ativo)) realcar(p.casa.p, p, px);
             for (const t of planta.fortes) forte(t, px);
@@ -383,18 +489,11 @@
             const letra = (texto, px, py) => { x.strokeText(texto, px, py); x.fillText(texto, px, py); };
             x.lineJoin = 'round';
 
-            const topo = oy - planta.L * k;
             x.fillStyle = cor.bairro;
             x.strokeStyle = cor.halo;
-            const livre = !planta.saidas.some(o => abs(o.p[0]) < planta.L * .5 && o.p[1] < -planta.L * .7);
-            if (livre && planta.L * 2 * k > 420) {
-                x.font = `400 ${limitar(planta.L * k * .05, 15, 26)}px Metamorphous`;
-                x.lineWidth = 5;
-                letra(planta.nome, ox, topo + limitar(planta.L * k * .07, 24, 40));
-            }
             for (const b of planta.bairros) {
                 const px = b.c[0] * k + ox, py = b.c[1] * k + oy;
-                if (k > 2.4) continue;
+                if (k > 2.4 || k * planta.R < 80) continue;
                 const tam = limitar(planta.R * k * .055, 13, 20), fonteDoBairro = `700 ${tam}px Almendra`;
                 x.font = fonteDoBairro;
                 x.letterSpacing = '2px';
@@ -454,7 +553,7 @@
         }
         function escalaDaFolha(ox, oy, k, letra) {
             const metros = [10, 20, 50, 100, 200, 500].find(m => m * k > 70) || 500;
-            const c = metros * k, placa = oy + planta.L * k < area.alto && planta.saidas.some(o => o.p[0] < 0 && o.p[1] > planta.L * .78), px = max(area.esquerda + 16, placa ? min(ox + planta.L * k, area.r.width - 84) - c - 16 : ox - planta.L * k + 16), py = min(area.alto - 18, oy + planta.L * k - 18);
+            const c = metros * k, px = area.esquerda + 16, py = area.alto - 18;
             x.strokeStyle = f.cor.tinta;
             x.lineWidth = 1.2;
             for (let i = 0; i < 4; i++) { x.fillStyle = i % 2 ? f.cor.halo : planta.baixo ? '#d9c8ff' : f.cor.tinta; x.fillRect(px + c / 4 * i, py, c / 4, 5); x.strokeRect(px + c / 4 * i, py, c / 4, 5); }
@@ -471,7 +570,7 @@
         const visivel = b => b.saida || (filtro ? filtro.has(b.pino.cat) : !b.pino.comum || vista.k > 1.5 || b.pino === ativo);
         function arrumarPinos(ox, oy, k, cabe) {
             const postos = [], nomes = [];
-            const perto = botoes.filter(b => b.saida || k * planta.R > 60).slice().sort((a, b) => peso(a) - peso(b));
+            const perto = botoes.filter(b => b.saida ? k * planta.L > 135 : k * planta.L > 150).slice().sort((a, b) => peso(a) - peso(b));
             for (const b of botoes) if (!perto.includes(b)) b.el.className = 'p-pino sumido';
             const caixas = [];
             const bate = (l, a, y, c, d, dono) => l.some(q => q[4] !== dono && q[0] < c && q[2] > a && q[1] < d && q[3] > y);
@@ -520,74 +619,58 @@
             const seta = a => `<span class="p-seta" style="transform:rotate(${(a * 180 / PI).toFixed(0)}deg)"></span>`;
             const lista = [...planta.pinos.map(p => ({ pino: p, p: p.p })), ...planta.saidas.map(s => ({ saida: s, p: s.p }))];
             camada.innerHTML = lista.map((b, i) => b.pino
-                ? `<button type="button" class="p-pino" data-i="${i}" data-cat="${b.pino.cat}" aria-label="${A.esc(`${b.pino.nome}, ${b.pino.tipo}`)}"><i>${A.simbolo(A.simboloDoServico(b.pino.tipo))}</i><b>${A.esc(b.pino.nome)}</b></button>`
-                : `<button type="button" class="p-pino saida" data-i="${i}" aria-label="${A.esc(`Ir para ${b.saida.nome}`)}"><b>${b.saida.barco ? 'Barco para' : 'Para'} ${A.esc(b.saida.nome)}</b>${seta(b.saida.a)}</button>`).join('');
+                ? `<button type="button" class="p-pino sumido" data-i="${i}" data-cat="${b.pino.cat}" aria-label="${A.esc(`${b.pino.nome}, ${b.pino.tipo}`)}"><i>${A.simbolo(A.simboloDoServico(b.pino.tipo))}</i><b>${A.esc(b.pino.nome)}</b></button>`
+                : `<button type="button" class="p-pino saida sumido" data-i="${i}" aria-label="${A.esc(`Ir para ${b.saida.nome}`)}"><b>${b.saida.barco ? 'Barco para' : 'Para'} ${A.esc(b.saida.nome)}</b>${seta(b.saida.a)}</button>`).join('');
             botoes = lista.map((b, i) => ({ ...b, el: camada.children[i] }));
             for (const b of botoes) b.largura = (b.saida ? b.el : b.el.lastElementChild).offsetWidth;
             camada._k = null;
         }
 
-        function voar(ate) {
-            cancelAnimationFrame(voo);
-            const de = { ...vista };
-            ate.k = max(minimo(), min(maximo(), ate.k));
-            if (calmo.matches) { Object.assign(vista, ate); return pedir(); }
-            const t0 = performance.now();
-            const passo = t => {
-                const p = min(1, (t - t0) / 480), s = 1 - (1 - p) ** 3;
-                vista.k = de.k * (ate.k / de.k) ** s;
-                for (const c of ['x', 'y']) vista[c] = de[c] + (ate[c] - de[c]) * s;
-                desenhar();
-                if (p < 1) voo = requestAnimationFrame(passo);
-            };
-            voo = requestAnimationFrame(passo);
-        }
-        function ampliar(fator, cx, cy) {
-            if (!planta) return;
-            if (fator < 1 && vista.k <= minimo() * 1.001) return sair();
-            const px = (cx === undefined ? area.meio : cx - area.r.left) - area.meio, py = (cy === undefined ? area.centro : cy - area.r.top) - area.centro;
-            const antes = vista.k;
-            vista.k = max(minimo(), min(maximo(), vista.k * fator));
-            vista.x += px / antes - px / vista.k;
-            vista.y += py / antes - py / vista.k;
-            pedir();
-        }
-        const tudo = () => voar({ x: 0, y: 0, k: minimo() });
-        const gestos = A.gestos(el, { pegar: () => cancelAnimationFrame(voo), mover: (dx, dy) => { vista.x -= dx / vista.k; vista.y -= dy / vista.k; pedir(); }, ampliar, tudo });
+        const voar = ({ x: a, y: b, k }) => { olhar(); camera.voar(noMundo(foco, [a, b]), min(11, k) / foco.s, area.centro - area.alto / 2); };
+        const cabido = it => min(area.util, area.alto - area.topo) / (it.U * 2.16);
+        const pedir = () => camera.pedir();
+        const tudo = () => { olhar(); camera.voar(foco.xy, cabido(foco), area.centro - area.alto / 2); };
 
-        el.addEventListener('click', e => {
-            if (!planta || gestos.arrastou()) return;
+        camada.addEventListener('click', e => {
             const b = botoes[e.target.closest('.p-pino')?.dataset.i];
-            if (b) return escolher(b.pino ? { pino: b.pino } : { saida: b.saida });
-            area.r = el.getBoundingClientRect();
-            const [ox, oy] = origem();
-            const p = [(e.clientX - area.r.left - ox) / vista.k, (e.clientY - area.r.top - oy) / vista.k];
-            const casa = vista.k > .8 && planta.casas.find(c => c.pino && G.dentro(c.p, p));
-            if (casa) return escolher({ pino: casa.pino });
-            const perto = planta.vias.map(v => [G.naLinha(p, v.linha).d - v.larg / 2, v]).sort((a, b) => a[0] - b[0])[0];
-            if (perto && perto[1].nome && perto[0] * vista.k < 9) escolher({ via: perto[1] });
+            if (b && !camera.arrastou()) escolher(b.pino ? { pino: b.pino } : { saida: b.saida });
         });
-        el.addEventListener('focusin', e => {
+        camada.addEventListener('focusin', e => {
             const b = botoes[e.target.closest?.('.p-pino')?.dataset.i];
             if (b && e.target.matches(':focus-visible')) voar({ x: b.p[0], y: b.p[1], k: vista.k });
         });
 
         return {
-            medir: () => { medir(); if (planta) { desenhar(); } },
-            abrir(nova, enquadrar = true) {
-                planta = nova;
-                f = preparar(planta);
-                ativo = rota = filtro = pintado = null;
-                medir();
-                criarBotoes();
-                if (enquadrar) Object.assign(vista, { x: 0, y: 0, k: minimo() });
-                desenhar();
+            medir, pintar, acompanhar, guardar, tudo,
+            feita: chave => feitas.get(chave),
+            adiantar(it) { chao.liso(it.nivel); if (it.planta.casas.length >= 500) comPlanta(it, () => retrato(it)); },
+            tamanho: chave => feitas.get(chave)?.U,
+            // Toque fora dos alfinetes: casa com dono, rua com nome ou outra cidade à vista.
+            tocar(cx, cy) {
+                olhar();
+                const p = [cx - area.r.left, cy - area.r.top];
+                const outra = [...feitas.values()].find(it => it !== foco && aparece(it) && G.dist(pontoDe(it), p) < it.planta.R * it.s * c0.e);
+                if (outra) return outra.chave;
+                if (!foco) return null;
+                const [ox, oy] = origem(), q = [(p[0] - ox) / vista.k, (p[1] - oy) / vista.k];
+                const casa = vista.k > .8 && planta.casas.find(c => c.pino && G.dentro(c.p, q));
+                if (casa) return escolher({ pino: casa.pino });
+                const perto = planta.vias.map(v => [G.naLinha(q, v.linha).d - v.larg / 2, v]).sort((a, b) => a[0] - b[0])[0];
+                if (perto && perto[1].nome && perto[0] * vista.k < 9) escolher({ via: perto[1] });
             },
-            fechar() { planta = null; camada.innerHTML = ''; botoes = []; },
-            filtrar(categorias) { filtro = categorias && categorias.size ? categorias : null; pintado = null; pedir(); },
+            focar(it) {
+                foco = it;
+                ativo = rota = filtro = null;
+                planta = it?.planta || null;
+                f = it?.f || null;
+                camada.innerHTML = '';
+                botoes = [];
+                if (it) { olhar(); criarBotoes(); }
+                pedir();
+            },
+            filtrar(categorias) { filtro = categorias && categorias.size ? categorias : null; pedir(); },
             marcar(pino, voarAte = true) {
                 ativo = pino;
-                pintado = null;
                 if (pino && voarAte) voar({ x: pino.p[0], y: pino.p[1], k: max(vista.k, min(3.2, 1100 / planta.L)) }); else pedir();
             },
             verRua(via) {
@@ -597,14 +680,11 @@
             },
             riscar(nova) {
                 rota = nova;
-                pintado = null;
                 if (!nova) return pedir();
                 const xs = nova.pontos.map(p => p[0]), ys = nova.pontos.map(p => p[1]);
                 voar({ x: (max(...xs) + min(...xs)) / 2, y: (max(...ys) + min(...ys)) / 2, k: min(3.4, min(area.util / (max(...xs) - min(...xs) + 40), area.alto / (max(...ys) - min(...ys) + 40)) * .72) });
             },
-            ampliar: fator => voar({ x: vista.x, y: vista.y, k: vista.k * fator }),
-            noMinimo: () => vista.k <= minimo() * 1.001,
-            tudo, vista
+            enquadrada: () => { olhar(); return foco && abs(Math.log(c0.e / cabido(foco))) < .05; }
         };
     };
 

@@ -67,6 +67,39 @@ mestre (`campanha-nova-geracao/`) está fora do Git.
 | Retirar `style.css`, `script.js` e `livros.js` | Feita |
 | Revisão independente, acessibilidade e celular | Contraste e erros conferidos em 26 endereços, em 1366 e 390 px de largura; mapa testado com mouse e teclado; falta a revisão independente |
 
+## Contradições decididas
+
+Em 25 de dezembro de 2026, com autorização do mestre para decidir. As de peso estão nas decisões 5 e 65 a 73 de
+`livros/glossario.md`: Bessemer ao nascer, quem criou o Coração, a entrada da Flor de Lis, a CA do Rinoceronte, Alasther, os
+preços de Surass, a espada de absorção, a Rota Costeira do Norte, a gente de Aurora com dois cargos e o altar de Santa
+Espiga. Os documentos das sessões ficaram como estavam. As miúdas, só com o texto acertado:
+
+| Onde | O que ficou |
+|------|-------------|
+| Água Fria e Ermida do Martelo | Nissa Reik é só a aprendiz do tanque. A irmã-mor da Ermida é a Irmã Dagny. |
+| Têmpera Velha | Halvard Reik, o Moço, é filho do mestre de Água Fria. |
+| Cruz do Carvão | Halda Toll é irmã da mestra de coivara. |
+| Bigorna Quebrada | Bruno Talvo é primo das gêmeas do Pouso das Cargas. |
+| Ponte dos Prisioneiros | Vurk Uln é primo da taverneira, que é mais nova que ele. |
+| Vau do Lingote | Onno Grall é o feitor do Pátio das Barras, na cidade, e desce ao vau para conferir. |
+| Casa da Liga | Torda Lim conduz os ensaios e responde a Orbara Vend. |
+| Ponta Norte | São três dias de trenó entre Aurora e Vigília Norte, como na rota, e não dois. |
+| Lente e Meia-Luz | Os dois Aksel Fell são primos com o mesmo nome. |
+| Pedra Branca e Campos de Crosta | Nem a única coisa verde de Salar, nem a única exportação: há o bosque e há o vidro. |
+| Vale Verde e Fundo de Vale | As duas vilas, juntas, são as únicas que plantam em Chammonix. |
+| Boca de Mina | Teve uma mina, que parou no quarto passo. |
+| Poço Seco e Balde Vazio | A água sumiu há trinta anos, em cima e embaixo. |
+| Sombra Nova | O Velho das Tâmaras volta anos depois para ver as mudas. |
+| Ager e Hollowfield | Amélia Corte mora em Hollowfield e vai às assembleias. O Altar sem Teto não fica mais "a dois dias dali". |
+| Rysengard | Halgrim Rast é o mestre-de-veio mais velho; Ynge Rast, o que está há mais tempo no cargo. |
+| Pedra do Nome | As doze irmãs guardam e recitam; quem talha é o Irmão Torv Fjunn. |
+| Casa da Fita | Enquanto Teo Ferravin socorre na curva, a família toca a Duas Jarras. |
+| Cinza do Planalto | O mapa põe a aldeia a dias de Lasthope. O portão que fecha é o da estrada do oeste, e não o da cidade. |
+| Sombra do Registro e Papel do Norte | Ficam no primeiro observatório da colônia, longe da cidade. O observatório mudou, o arquivo não. |
+| Terraço Baixo | É bairro afastado, por causa da luz das janelas. Quem trabalha nas Torres sobe para vários turnos seguidos. |
+| Casa da Fita | Fica na última curva da Descida das Pipas, antes de Barreira. A Curva do Santinho continua perto do Fundo do Vale. Cada carro tombado ganha uma fita em cada nicho. |
+| Cinza do Planalto, Céu Claro e Torre Sexta | A arquitetura passou a combinar com o resto da ficha: acampamento, terraço com cemitério e fundação sem torre. |
+
 ## Em aberto, à espera do mestre
 
 - **O que foi inventado no mapa.** As fronteiras, as divisas das vilas, serras e rios fora da imagem original, 17 das
@@ -82,16 +115,5 @@ mestre (`campanha-nova-geracao/`) está fora do Git.
 - **Moon Island.** O texto de cada fase em `dados/lua.js`. A wiki repete a frase do mestre, "se transformar em um único
   animal", sem dizer por quê nem qual animal.
 - **Haubergeron.** A ficha antiga mostra o reino na Era da Redenção, e as ruas e os lugares novos mostram o que sobrou.
-- **Fichas antigas que se contradizem.** Apareceram ao escrever as ruas e não foram mexidas. Nissa Reik é aprendiz do tanque
-  em Água Fria e irmã-mor na Ermida do Martelo. Pedra Branca é "a única coisa verde do reino" de Salar, e Poço de Sombra
-  fica sob "o único bosque". Vale Verde e Fundo de Vale são, os dois, "os únicos agricultores" de Chammonix. Poço Seco
-  secou há trinta anos, e Balde Vazio, embaixo dele, espera a água há vinte.
-- **Rota Costeira do Norte.** Passa por Marfim, ao norte de Surass, mas leva a Agnath, que fica ao sul.
-- **Bessemer ao nascer.** Morta, na Sessão final pt 1; doente, nos livros.
-- **Preços de Surass.** Cinco bebidas têm um preço na lista e outro na descrição, e a espada de absorção
-  tem duas fichas. A tabela segue a lista e os verbetes mostram as duas versões.
-- **Shinju do Rinoceronte.** CA 19 no compêndio, CA 17 na Sessão 4.
-- **Entrada da Flor de Lis.** Na mina de Koryng, no Livro VII; do lado oposto à mina, em `locais.js`.
-- **Alasther.** Monge no texto da batalha, aprendiz de mago no Livro IV.
 - **PDF de Zoe Hurt.** Não está no repositório. O Acervo avisa e leva ao verbete dela.
 - **`livros/apendice-reinos.md`.** Continua duplicando `locais.js`, sem gerador.

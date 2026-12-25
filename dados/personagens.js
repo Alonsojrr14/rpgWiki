@@ -105,9 +105,9 @@
                 relacoes: [ONZE, gente('norki-teiko', 'Salvou da decapitação', 'Um dos que o salvaram')]
             }),
         p('alasther', 'Alasther', 'O aprendiz que virou Alaster Crowley', 'Protagonista', [GUERRA, REINADO],
-            'Aprendiz novo de Merlin e um dos onze. Sobreviveu, virou bibliotecário de Surass com o nome de Alaster Crowley e escreveu os livros assinados por A.A. Wolff.', {
+            'Monge que virou aprendiz de Merlin e um dos onze. Sobreviveu, virou bibliotecário de Surass com o nome de Alaster Crowley e escreveu os livros assinados por A.A. Wolff.', {
                 oficio: 'Bibliotecário e autor', reino: 'reino/surass', aliases: ['Alaster Crowley', 'A.A. Wolff'],
-                ficha: [['Nome que adotou', 'Alaster Crowley'], ['Pseudônimo', 'A.A. Wolff'], ['Obras', ['*Zoe Hurt*', '*Josh Rosfield*']], ['Destino', 'Passou o resto da vida entre livros, em Surass']],
+                ficha: [['Nome que adotou', 'Alaster Crowley'], ['Pseudônimo', 'A.A. Wolff'], ['Obras', ['*Zoe Hurt*', '*Josh Rosfield*']], ['Como lutava', 'De mãos vazias, com a magia nas mãos ✦'], ['Destino', 'Passou o resto da vida entre livros, em Surass']],
                 trechos: [linha('Alasther'), noLivro('O que foi feito dos que sobraram', 4, 'capitulo-13-o-que-foi-feito-dos-que-sobraram')],
                 relacoes: [ONZE, gente('josh-rosfield', 'Biografou', 'Biógrafo'), gente('zoe-hurt', 'Lutou ao lado e biografou', 'Companheiro de guerra e biógrafo')]
             }),
@@ -221,7 +221,7 @@
                 relacoes: [gente('amber', 'Filha', 'Pai'), gente('lathliss', 'Companheiro de viagem', 'Companheiro de viagem')]
             }),
         p('marceline-abadeer', 'Marceline Abadeer', 'A que foi Deusa do Multiverso', 'Protagonista', [REDENCAO, SAGA],
-            'Filha de Desty e Edward, nasceu doente no Ponto de Fuga e viveu por uma filactéria. Ascendeu a Deusa do Multiverso, que não existe mais, e criou Emma.', {
+            'Filha de Desty e Edward, nasceu doente no Ponto de Fuga, dada por morta, e viveu por uma filactéria. Ascendeu a Deusa do Multiverso, que não existe mais, e criou Emma.', {
                 aliases: ['Marceline'],
                 ficha: [['Família', ['Desty e Edward, pais', 'Bessemer, irmã gêmea', 'Örm e James, avós', 'Khaleesi, bisavó']], ['Origem', 'Nascida no Ponto de Fuga'], ['Obra', ['Emma, o Projeto M01', 'Diário de 1740 EC', 'Manual do Projeto M01']], ['Destino', 'Viva ao fim da Saga. Uma geração depois, está desaparecida']],
                 trechos: [noLivro('O parto fora do tempo', 'interludio', 'capitulo-2-o-parto-fora-do-tempo'), noLivro('O Diário', 7, 'capitulo-1-o-diario-1740-ec'), noLivro('O sacrifício', 7, 'capitulo-5-o-sacrificio')],

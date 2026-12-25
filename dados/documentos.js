@@ -17,7 +17,8 @@ Aedros.DOCS = [
         { file: 'livros/apendice-ruas.md', title: 'Apêndice: Ruas e Bairros' },
         { file: 'livros/apendice-mundo-de-baixo.md', title: 'Apêndice: O Mundo de Baixo' },
         { file: 'livros/apendice-relevo.md', title: 'Apêndice: Mares, Serras e Matas' },
-        { file: 'livros/apendice-shinjus.md', title: 'Apêndice: Compêndio das Shinjus' }
+        { file: 'livros/apendice-shinjus.md', title: 'Apêndice: Compêndio das Shinjus' },
+        { file: 'livros/apendice-chastiefol.md', title: 'Apêndice: As Formas da Chastiefol' }
     ]},
     { group: 'Documento único', items: [
         { file: 'LORE.md', title: 'LORE completo' }

@@ -57,7 +57,7 @@ Arthur reúne os grupos que até então trabalhavam separados. São **onze guerr
 | **Melinda** | Guerreira de duas espadas. Luta ao lado de Timonthe na batalha final. |
 | **Ishtar** | Alquimista e curandeira do grupo. É ela quem tenta, e não consegue, fechar a ferida de Norki. |
 | **Hendrick** | Comandante de fato no campo: é quem organiza quem socorre quem. |
-| **Alasther** | Discípulo de Merlin, o aprendiz novo. |
+| **Alasther** | Discípulo de Merlin, o aprendiz novo. ✦ Monge antes de ser mago: luta de mãos vazias, e a magia lhe sai pelas mãos, em chama. |
 | **Merlin** | Mago mestre, o mais poderoso do continente, e antigo mestre de **Edward**. |
 
 ## Capítulo 5: A guerra fria com Eilimoor

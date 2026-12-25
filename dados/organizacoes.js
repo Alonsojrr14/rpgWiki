@@ -22,7 +22,7 @@
         o('ordem-da-flor-de-lis', 'Ordem da Flor de Lis', 'Ordem', 'Onde a magia incomum se reúne',
             'Acolhe seres de magia fora do comum e é liderada por Adalind Evans II em 1746. Chega-se à sede por entradas escondidas pelo continente.', {
                 aliases: ['Flor de Lis'],
-                ficha: [['Liderança', 'Adalind Evans II'], ['Entrada conhecida', 'Na mina de Koryng, em Surass'], ['Convocação', 'Hoje a moeda e a carta aparecem entre as coisas de cada um, sem entregador']],
+                ficha: [['Liderança', 'Adalind Evans II'], ['Entrada conhecida', 'Na face norte do Monte Koryng, em Surass, do lado oposto à mina'], ['Convocação', 'Hoje a moeda e a carta aparecem entre as coisas de cada um, sem entregador']],
                 trechos: [glossario('Ordem da Flor de Lis'), noLivro('A reunião urgente', 7, 'capitulo-12-a-ordem-da-flor-de-lis')]
             }),
         o('ordem-de-paladinos-de-solaris', 'Ordem de paladinos de Solaris', 'Ordem', 'Os paladinos que saem de Rysengard',

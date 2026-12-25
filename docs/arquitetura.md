@@ -87,6 +87,7 @@ Sinal novo que as letras do site não tenham precisa entrar ali, senão cada apa
 | `dados/mapa.js` | Contorno do continente, lugares fora dos reinos e, de cada túnel, os reinos (`reinos`), se é de água (`agua`) ou estreito (`estreito`) e o relevo que atravessa (`passa`) |
 | `dados/relevo.js` | Nome e ponto de cada mar, serra, rio e mata, com o que ele vira embaixo, e as 26 entradas (`ENTRADAS`) |
 | `dados/territorios.js` | Fronteira de cada reino, ponto e divisa de cada localidade |
+| `dados/rios.js` | O leito dos rios da superfície, com a largura, saído das mesmas listas que `pintar.py` usa. É o que mantém o rio nítido de perto |
 | `dados/tuneis.js` | Traçado dos túneis |
 | `assets/mapa/superficie.webp`, `subsolo.webp` | Os dois mapas pintados. Os `-p` são a versão leve, trocada pela grande ao aproximar |
 | `assets/mapa/fronteiras.webp` | A faixa de cor que acompanha as fronteiras |
@@ -100,6 +101,7 @@ Quando uma localidade muda de nome, entra ou sai de `locais.js`, refaça na past
 python territorios.py
 python fronteiras.py
 python pintar.py 4
+python rios.py
 python lua.py
 python chao.py 1
 python subsolo.py 4
@@ -134,8 +136,22 @@ carroça", "um dia de barco"). `testes/tempos.test.mjs` recalcula cada um e acus
 
 ## Ruas
 
-Toda localidade, em cima e embaixo, abre numa planta com ruas, casas e lugares: botão "Ver as ruas", ou aproximar além do
-máximo. Afastar além do mínimo volta ao mapa. A planta não é um arquivo: `js/planta.js` a calcula na hora, sempre igual, a
+Toda localidade, em cima e embaixo, tem planta com ruas, casas e lugares, e ela fica **dentro do próprio mapa**, no lugar
+da localidade: é aproximar até as ruas aparecerem, ou usar "Ver as ruas", que voa até lá. Não há troca de tela. A câmera é
+uma só, a de `js/pagina-mapa.js`, medida em pixels por unidade do mapa:
+
+| Escala | O que se vê |
+|---|---|
+| até `LONGE` (9) | Só o mapa pintado, com fronteiras, estradas e marcas |
+| de `LONGE` a `PERTO` (24) | A pintura vira o chão de perto, e cada marca vira a cidade desenhada |
+| de `PERTO` a `FUNDO` (2600) | O chão de perto, com as ruas. Longe de qualquer cidade para em `CAMPO` (60), para sempre haver uma referência à vista |
+
+Com o mapa parado, `chegar` desenha as localidades à vista, uma de cada vez, e abre o painel daquela que está no centro.
+`js/chao-perto.js` faz o chão: cores tiradas da pintura já sem o borrão da costa, matas, picos, e uma beira só em volta de
+costa, rios, riachos e enseadas. O tamanho da cidade no mapa é maior que o real, como em mapa antigo; dentro dela, a régua
+e os caminhos usam metros de verdade.
+
+A planta não é um arquivo: `js/planta.js` a calcula na hora, sempre igual, a
 partir da ficha. O sorteio usa a chave da localidade como semente.
 
 | De onde vem | O que decide |
@@ -149,7 +165,7 @@ partir da ficha. O sorteio usa a chave da localidade como semente.
 
 Embaixo, a cidade fica à beira d'água quando a ficha fala em cais, lago ou maré e há um lago perto dela em `dados/relevo.js`.
 
-`js/planta-tela.js` desenha a planta, `js/planta-guia.js` cuida do painel, da busca e do "Como chegar" (70 metros por minuto),
+`js/planta-tela.js` desenha as plantas e os alfinetes por cima desse chão, `js/planta-guia.js` cuida do painel, da busca e do "Como chegar" (70 metros por minuto),
 e `js/gestos.js` tem o arrastar e o aproximar que o mapa e a planta usam. `node ferramentas/plantas.mjs` confere todas as
 plantas, e aceita um intervalo (`0 160`) para dividir o trabalho; o teste confere uma amostra. `livros/apendice-ruas.md` é
 escrito pelo gerador: mude em `dados/ruas/`.

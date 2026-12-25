@@ -522,7 +522,8 @@
         if (costa || ctx.ilha) {
             const alvo = G.polar(ctx.ilha ? R + 55 : recuoDoMar, ctx.mar);
             const base = vias.flatMap(v => v.linha).reduce((m, p) => G.dist(p, alvo) < G.dist(m, alvo) ? p : m);
-            const passo = Array.from({ length: 60 }, (_, i) => G.polar(i * 4, ctx.mar, base)).filter(p => !molhado(p));
+            const reta = Array.from({ length: 60 }, (_, i) => G.polar(i * 4, ctx.mar, base)), agua = reta.findIndex(molhado);
+            const passo = agua < 0 ? reta : reta.slice(0, max(1, agua));
             if (passo.length > 1) nova('cais', passo, 4);
             const beira = passo[passo.length - 1];
             piers.push({ p: beira, a: ctx.mar, c: 26, larg: 3.5 });
@@ -674,7 +675,9 @@
             const v = vias.find(v => v.classe === 'estrada' && v.saida === g.saida);
             const linha = v ? v.linha.filter(dentro) : [];
             const p = linha.length ? linha.reduce((m, q) => G.dist(q, [0, 0]) > G.dist(m, [0, 0]) ? q : m) : G.polar(R * 1.15, g.a);
-            return { nome: g.saida.nome, chave: g.saida.chave, tempo: g.saida.tempo, p, a: g.saida.rumo };
+            const inteira = v && G.dist(v.linha[0], [0, 0]) > G.dist(v.linha[v.linha.length - 1], [0, 0]) ? [...v.linha].reverse() : v?.linha;
+            const fim = inteira ? { p: inteira[inteira.length - 1], a: G.rumo(inteira[max(0, inteira.length - 3)], inteira[inteira.length - 1]) } : { p, a: g.saida.rumo };
+            return { nome: g.saida.nome, chave: g.saida.chave, tempo: g.saida.tempo, p, a: g.saida.rumo, fim };
         });
         if (!piers.length) return;
         const giro = s => Math.sin(s.rumo - ctx.mar);
@@ -842,7 +845,7 @@
     A.planta = ctx => {
         const rng = G.sorte(ctx.chave);
         const planta = ctx.pop >= 1000 ? cidade(ctx, rng) : povoado(ctx, rng);
-        Object.assign(planta, { chave: ctx.chave, nome: ctx.nome, baixo: ctx.baixo, solo: ctx.solo, mar: ctx.mar, bairros: [], palicada: ctx.madeira || ctx.pop < 1000 });
+        Object.assign(planta, { chave: ctx.chave, nome: ctx.nome, baixo: ctx.baixo, solo: ctx.solo, mar: ctx.mar, ilha: ctx.ilha, bairros: [], palicada: ctx.madeira || ctx.pop < 1000 });
         costurar(planta.grafo);
         batizar(planta, ctx);
         sinalizar(planta, ctx);

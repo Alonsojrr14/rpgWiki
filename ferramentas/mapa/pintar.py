@@ -217,10 +217,8 @@ def curva_suave(pontos, passo=1.2):
     return np.concatenate(saida + [p[-1:]])
 
 
-def tracar_rios(terra, rng):
-    """Cada rio nasce fino na serra e engrossa até a foz; o que passa da costa é cortado pela máscara da terra."""
-    tela = Image.new('L', (FORMA[1], FORMA[0]))
-    d = ImageDraw.Draw(tela)
+def linhas_dos_rios(rng):
+    """O leito de cada rio, da nascente à foz: pontos e largura, em unidades do mapa."""
     for pontos in RIOS:
         c = curva_suave(pontos)
         s = np.linspace(0, 1, len(c))
@@ -229,9 +227,16 @@ def tracar_rios(terra, rng):
         fase = rng.uniform(0, 6.28, 3)
         dist = np.arange(len(c)) * 1.2
         serpente = np.sin(dist / 5.2 + fase[0]) * 1.7 + np.sin(dist / 12 + fase[1]) * 2.6 + np.sin(dist / 2.6 + fase[2]) * .5
-        c = c + np.stack([-v[:, 1], v[:, 0]], 1) * (serpente * np.sin(np.pi * np.clip(s, .02, 1)) ** .5)[:, None]
+        yield c + np.stack([-v[:, 1], v[:, 0]], 1) * (serpente * np.sin(np.pi * np.clip(s, .02, 1)) ** .5)[:, None], .55 + 1.75 * s ** .8
+
+
+def tracar_rios(terra, rng):
+    """Cada rio nasce fino na serra e engrossa até a foz; o que passa da costa é cortado pela máscara da terra."""
+    tela = Image.new('L', (FORMA[1], FORMA[0]))
+    d = ImageDraw.Draw(tela)
+    for c, larguras in linhas_dos_rios(rng):
         for k in range(len(c) - 1):
-            w = (.55 + 1.75 * s[k] ** .8) * E
+            w = larguras[k] * E
             d.line([tuple(c[k] * E), tuple(c[k + 1] * E)], fill=255, width=max(1, int(w)))
             d.ellipse((c[k][0] * E - w / 2, c[k][1] * E - w / 2, c[k][0] * E + w / 2, c[k][1] * E + w / 2), fill=255)
     return (np.asarray(tela) > 0) & terra

@@ -73,13 +73,15 @@ Helinoor adormece e se vê num lugar de pura luz. Uma voz ecoa na cabeça dela:
 > Chastiefol. Ela tem muitos segredos e irá evoluir com você. Seja a luz que acaba com a escuridão."*
 
 Ela acorda com a lança caindo sobre o próprio peito. A **Chastiefol** tem configurações que se
-destravam conforme a portadora cresce, a décima só será alcançada por outra pessoa, sete anos
-depois (Livro VII, cap. 8).
+destravam conforme a portadora cresce, e a décima só será alcançada por outra pessoa, sete anos
+depois (Livro VII, cap. 8). As nove primeiras estão no
+[Apêndice: As Formas da Chastiefol](apendice-chastiefol.md).
 
 ## Capítulo 5: A mina de Koryng · [*Sessão 4*](../arquivos%20de%20sessoes/Sessão%204.docx)
 
 **Koryng**, vila mineira do reino de **Surass**. Orcs escravizando crianças dentro da mina. Primeiro confronto com **Holkar**, que usa uma shinju de
-**rinoceronte** para invocar a própria armadura como ação bônus, e que consegue fugir.
+**rinoceronte** para invocar a própria armadura como ação bônus, e que consegue fugir. ✦ A armadura
+dele tem CA 17, e a shinju dá até 19: Holkar ainda não tirava dela tudo o que ela tem.
 
 As crianças são levadas de volta a Koryng. A moça da taverna entrega uma cesta de frutas:
 *"Nunca poderemos agradecer o suficiente pelo que vocês fizeram, vocês são nossos heróis!"*
@@ -269,7 +271,8 @@ Todos no submundo, e a revelação completa: **Marceline é filha de Desty, irm�
 Örm.**
 
 A imortalidade do coração é *"nada menos que uma dobra no caminho da morte e para a morte"*. A avó e
-a mãe criaram o coração quando as gêmeas nasceram no Ponto de Fuga. Bessemer nasceu doente;
+a mãe criaram o coração quando as gêmeas nasceram no Ponto de Fuga: ✦ abriram a dobra, e Edward pôs
+nela o cristal. Bessemer nasceu morta, sem respirar, e foi isso que a trouxe de volta;
 Marceline nasceu em outro tempo, porque o cordão se cortou numa dobra do espaço-tempo. Ao resgatá-la,
 Desty viu que ela estava destinada a salvar tudo o que existe, com os amigos, e com **Lorian**.
 

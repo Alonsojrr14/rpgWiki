@@ -171,15 +171,18 @@ svg:not(.perto) .m-marca:not(:hover, :focus-visible, .ativo) .m-sub { display: n
 .lua circle { fill: #0a1116; stroke: var(--moldura); }
 .lua path { fill: #f3e6bd; }
 
-[data-modo='ruas'] #mapa { visibility: hidden; }
+/* O mesmo mapa, cada vez mais perto: --perto vai de 0 (pintura) a 1 (ruas), em degraus. */
 [data-modo='ruas'] .mapa-opcoes { display: none; }
-#planta { position: absolute; inset: 0; z-index: 1; overflow: hidden; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; outline: none; background: #17242d; animation: chegar .35s ease-out; }
-#planta[hidden] { display: none; }
-#planta:focus-visible::after { content: ''; position: absolute; inset: 0; border: 3px solid var(--ouro); pointer-events: none; }
-#planta.arrastando, #planta.arrastando * { cursor: grabbing; }
-#planta canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
-@keyframes chegar { from { opacity: 0; transform: scale(.94); } }
-.p-pinos { position: absolute; left: 0; top: 0; }
+.m-ruas { position: absolute; left: -260px; top: -260px; transform-origin: 0 0; will-change: transform; pointer-events: none; opacity: 0; }
+.mundo:not(.chegando) .m-ruas { display: none; }
+.de-perto .m-fundos { visibility: hidden; }
+.chegando svg :is(.m-fronteiras, .m-estradas, .m-rotas, .m-tuneis) { opacity: calc(1 - var(--perto)); }
+.de-perto svg :is(.m-costa, .m-fronteiras, .m-estradas, .m-rotas, .m-tuneis) { display: none; }
+.chegando .m-marca.desenhada use { opacity: calc(1 - var(--perto)); }
+.chegando .m-marca.desenhada text { transform: translateY(var(--desce, 0)); }
+.de-perto .m-marca.desenhada .m-toque { display: none; }
+.de-perto .m-marca.aqui { display: none; }
+.p-pinos { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .p-pino { position: absolute; left: 0; top: 0; width: 0; height: 0; padding: 0; border: 0; background: none; cursor: pointer; outline: none; }
 .p-pino, .lacre { --lacre: #8a7a68; }
 .p-pino i, .lacre { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; color: #fff8e6; background: radial-gradient(circle at 35% 30%, #ffffff40, transparent 60%) var(--lacre); border: 2px solid #fff3d4; box-shadow: 0 0 0 1.5px #2b1b0b, 0 2px 4px #0008; }
@@ -244,7 +247,6 @@ svg:not(.perto) .m-marca:not(:hover, :focus-visible, .ativo) .m-sub { display: n
     .rosa { right: .7rem; bottom: auto; top: 4.35rem; width: 3rem; height: 3.3rem; }
     .mapa-zoom { right: .7rem; bottom: auto; top: calc(66vh - 9.6rem); top: calc(66dvh - 9.6rem); }
     .painel button:not(.botao), .painel-itens a { padding-block: .4rem; }
-    #planta { inset: 0 0 auto; height: 66vh; height: 66dvh; }
     .fichas { left: 0; right: 0; top: 4.1rem; padding: .2rem .7rem; flex-wrap: nowrap; overflow-x: auto; pointer-events: auto; scrollbar-width: none; }
     [data-modo='ruas'] .rosa { top: 7.15rem; height: 2.9rem; }
 }

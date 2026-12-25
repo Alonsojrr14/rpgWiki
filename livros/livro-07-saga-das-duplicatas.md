@@ -294,7 +294,8 @@ nunca ter demonstrado capacidade física antes disso.
 ## Capítulo 12: A Ordem da Flor de Lis
 
 **Adalind Evans II** lidera a Ordem, cuja sede se alcança por entradas escondidas pelo continente,
-uma delas na mina de **Koryng**, em Surass, a mesma da Sessão 4. **Ezio** está presente.
+uma delas na face norte do **Monte Koryng**, em Surass, do lado oposto à mina da Sessão 4. **Ezio**
+está presente.
 
 Ninguém sabe por que foi convocado, e ninguém sabe que todos os outros também estariam lá. Mas todos
 desconfiam de que seja grave: de todas as vezes que Ezio os chamou, **esta é a primeira em que ele

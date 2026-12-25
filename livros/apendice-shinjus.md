@@ -539,7 +539,7 @@ declarado); a ordenação acima é só de leitura, os valores estão preservados
 *A shinju de **Holkar**, vista em cena na mina de Koryng.*
 
 - Seu valor de **Força se torna 20**; se já for, ganha **+2**.
-- **CA 19.**
+- **CA 19.** Na mina, a armadura de Holkar tinha CA 17: ✦ ele ainda não tirava tudo da shinju.
 
 **Chifre no punho da armadura:**
 - **Acertar:** proficiência + Força

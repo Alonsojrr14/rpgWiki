@@ -127,7 +127,7 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 2 | Verus × Elrond | **Verus foi renomeado para Elrond.** Mesma divindade: Verus é o nome da era do Multiverso, Elrond é o nome na Realidade Única. Usar **Elrond** em textos novos. |
 | 3 | Lecas | Integrada ao panteão e à criação do mundo como guardiã da justiça, da ordem e do equilíbrio entre os domínios; padroeira simbólica do Parlamento. |
 | 4 | Ezequiel × Ezio | **São pessoas diferentes.** **Ez / Ezequiel** = rei de Surass, filho de Arthur II. **Ezio** = protagonista da Era da Redenção e **rei de Gawic**. |
-| 5 | Bessemer nasceu doente ou morta | **Nasceu doente**, como a irmã. |
+| 5 | Bessemer nasceu doente ou morta | **As duas coisas, no mesmo parto.** As gêmeas nasceram doentes a ponto de não respirar e foram dadas por mortas; o cristal e a filactéria as trouxeram de volta. É por isso que Edward e o submundo dizem *nasceram mortas*. |
 | 6 | Idade de Khaleesi | Explicada pelo **sangue feérico** da linhagem. |
 | 7 | Causa da Guerra Esquecida | **Causa real:** o segredo de Khaleesi e a traição do melhor amigo do rei. **Versão pública:** a madeira exportada por Surass. |
 | 8 | Adalind Evans | **Ada / Adalind Evans** = a guerreira de 1652 (morta na batalha). **Adalind Evans II** = neta de Adam, líder da Liga das Sombras e, depois, da Ordem da Flor de Lis. |
@@ -187,6 +187,16 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 62 | Onde fica Surass | Na **costa leste**, como no mapa. |
 | 63 | Moon Island no mapa | Fica no canto noroeste, fora dos 26 reinos. O mapa pintado mostra a forma dela numa noite de **lua crescente**. |
 | 64 | Moon Island e a lua | A ilha é um mistério, e o que ela é acompanha a **fase da lua**: aparece inteira na **lua cheia** e some na **lua nova**. O povo de lá tem a habilidade de se **transformar em um único animal**. Por que isso acontece fica em aberto de propósito. |
+| 65 | Quem criou o Coração de Bessemer | **Edward** fez o cristal e a filactéria. ✦ **Örm** e **Desty** abriram a dobra no caminho da morte, e por isso o submundo diz que a avó e a mãe *criaram o coração*. |
+| 66 | Entrada da Flor de Lis em Koryng | Na **face norte do Monte Koryng**, do lado oposto à mina. A mina é só a mina. |
+| 67 | CA da shinju do Rinoceronte | A shinju dá **CA 19**. Os 17 da Sessão 4 são de **Holkar**: ✦ ele ainda não tirava tudo dela. |
+| 68 | Alasther, monge ou mago | **Os dois.** ✦ Era monge antes de Merlin o tomar como aprendiz, e por isso luta de mãos vazias, com a magia nas mãos. |
+| 69 | Bebidas com dois preços | Vale o preço da lista, que é o da **Taverna Espadas e Javalis**. ✦ O da descrição é o que se paga onde a bebida é feita; no Vinho de Mago, é o da safra de toque desconhecido. O Touro Louco quase nenhuma taverna serve, e a Espadas e Javalis é a exceção. |
+| 70 | Espada de absorção | ✦ **São duas espadas com o mesmo nome**: a da Eremita Artesão, de 1.800 po, guarda a magia absorvida; a da Q'Zarafet, de 100 po, é a versão simples. |
+| 71 | Rota Costeira do Norte | ✦ Sobe de Surass a **Marfim** para carregar e só então desce a costa até **Agnath**, no sul. O nome ficou da primeira perna. |
+| 72 | Gente com dois cargos em Aurora | ✦ **Sivert Aal** são dois, pai e filho: o pai no Abrigo do Meio, o filho em Vigília Norte. **Tyra Lund** chefia os dois postos do norte, e quem guarda o arquivo é a irmã, **Asta Lund**. **Brita Fell** cuida das estufas de Noite Longa, e a irmã, **Embla Fell**, das doze de Meia-Noite. |
+| 73 | Santa Espiga e o Altar sem Teto | O **Altar sem Teto** fica na cidade de Ager. ✦ Santa Espiga nasceu em volta de um altar irmão dele, no fim da Vereda dos Romeiros. |
+| 74 | As formas da Chastiefol | A lança tem **nove formas** na ficha de mesa, transcritas em [apendice-chastiefol.md](apendice-chastiefol.md). ✦ *Forma* e *configuração* são a mesma coisa, e a **décima** é a **Fusão Espiritual**, que Endrick destravou. |
 
 ---
 
@@ -257,13 +267,13 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | **Amber** | Uma das filhas de Lorian. |
 | **Grimmor, Porunga, Necro, Aslam, Vexen** | Personagens de **outra mesa**, convocados pela crise multiversal. Não pertencem à cronologia de Aedros. |
 | **Varok Dranosh** | Rei orc de Haubergeron na Era da Redenção. Foram orcs do grupo dele que levaram as crianças de Koryng. |
-| **Helinoor** | Paladina criada em Rysengard, uma das protagonistas da Era da Redenção, ligada à lança **Chastiefol**, de Solaris. |
+| **Helinoor** | Paladina criada em Rysengard, uma das protagonistas da Era da Redenção, ligada à lança **Chastiefol**, de Solaris ([as nove formas](apendice-chastiefol.md)). |
 | **Garruck** | Rei do reino anão escondido em Montehara. |
 | **Thadeus Foster** | Rei de Växtz. |
 | **Talbot** | **É o sobrenome de Edward.** O nome completo do antagonista é **Edward Talbot**, e os experimentos que formaram a horda de 1652 eram obra dele mesmo, não de um terceiro. |
 | **Talewdbardot** | Nome sob o qual Edward Talbot opera, e **anagrama de "Edward Talbot"**. É o nome que batiza a cosmologia do submundo: os 9 Infernos de Talewdbardot. |
 | **Hendrick** / **Atreus Endrick** | O comandante de campo da Guerra Esquecida. Depois dela virou **pirata e capitão de navio**, e é por esse nome de mar que o continente o conhece; **Atreus Endrick** é o nome verdadeiro, que quase ninguém sabe. É na cabine dele que a Era da Redenção começa. ⚠️ A coincidência com o nome do paladino **Endrick** nunca foi explicada em mesa. |
-| **Alasther** / **Alaster Crowley** | Aprendiz novo de Merlin e um dos onze de 1652. Sobreviveu, virou **bibliotecário de Surass** e **autor**, com o pseudônimo de **A.A. Wolff**: as biografias de Zoe Hurt e de Josh Rosfield são dele. |
+| **Alasther** / **Alaster Crowley** | Aprendiz novo de Merlin, ✦ monge antes disso, e um dos onze de 1652. Sobreviveu, virou **bibliotecário de Surass** e **autor**, com o pseudônimo de **A.A. Wolff**: as biografias de Zoe Hurt e de Josh Rosfield são dele. |
 | **Aurora Astrid** | Guerreira rúnica dos onze; arrancou o cristal do peito de Edward. Depois da guerra virou **dona de armas em Surass**. |
 | **Rudy** | **Sexto protagonista** da Saga das Duplicatas. |
 | **Ushgar** | ✦ Aldeia agrícola do vale baixo de **Haubergeron**, onde fica a biblioteca de quarenta livros em que **Edward Talbot**, ainda estudioso de caravana, conversava com a órfã **Dalila Moira**. O nome é meu; o material só dizia "uma aldeia de Haubergeron". |

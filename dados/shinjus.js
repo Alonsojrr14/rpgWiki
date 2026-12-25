@@ -65,7 +65,7 @@
         secundaria1('do', 'Porco Espinho', 'Aumenta Força, Constituição e CA e faz crescer nas mãos espinhos que se arremessam ou se soltam em salva.'),
         secundaria1('do', 'Rinoceronte', 'Dá Força 20, CA 19, um chifre no punho da armadura e uma investida que derruba.', {
             mencoes: ['Shinju do Rinoceronte', 'shinju de rinoceronte'],
-            ficha: [['Vista em cena', 'Na mina de Koryng, quando Holkar a usou para invocar a armadura']],
+            ficha: [['Vista em cena', 'Na mina de Koryng, quando Holkar a usou para invocar a armadura'], ['CA de Holkar', '17. Ele ainda não tirava tudo da shinju ✦']],
             trechos: [{ titulo: 'Na mina de Koryng', doc: 'livros/livro-06-era-da-redencao.md', secao: 'capitulo-5-a-mina-de-koryng-sessao-4' }],
             relacoes: [{ com: 'personagem/holkar', como: 'Portador', inverso: 'Shinju' }]
         }),

@@ -37,8 +37,10 @@ Arthur, sequestrar Khaleesi e perder Desty.
 **Desty**, nascida **Dalila**, engravida de Edward, e a gestação é complicada.
 
 O parto acontece no **Ponto de Fuga**, o lugar onde não existe tempo nem espaço. Nascem gêmeas
-**Marceline** e **Bessemer**: e nascem **doentes**. O cordão umbilical se rompe numa dobra do
-espaço-tempo, e as duas acabam nascendo em tempos diferentes uma da outra.
+**Marceline** e **Bessemer**: e nascem **doentes**, tanto que nenhuma das duas respira. São dadas por
+mortas, e é assim que Edward e o submundo contam o parto na Sessão final: *nasceram mortas*. O cordão
+umbilical se rompe numa dobra do espaço-tempo, e as duas acabam nascendo em tempos diferentes uma da
+outra.
 
 Daí vem o **Paradoxo do Ponto de Fuga**, que é lei deste mundo e não erro de continuidade:
 
@@ -49,7 +51,7 @@ concebida. É por isso que Desty pôde ver o futuro de uma filha que ainda não 
 
 ## Capítulo 3: O Coração e a filactéria
 
-Para que as duas sobrevivessem, Edward improvisou com o que tinha, e o que ele tinha era o poder que
+Para trazer as duas de volta, Edward improvisou com o que tinha, e o que ele tinha era o poder que
 o estava consumindo:
 
 - em **Bessemer**, colocou um **cristal roxo** que ele mesmo criou, e que a partir dali se chamaria **Coração de Bessemer**.
@@ -58,8 +60,9 @@ o estava consumindo:
 - em **Marceline**, colocou uma **filactéria** no coração.
 
 A imortalidade do coração não é milagre nem bênção: é **uma dobra no caminho da morte**. Quem criou os
-dois corações foi Edward, e é ele quem diz isso na Sessão final. ⚠️ Outra fala da mesma sessão dá o
-crédito a Örm e a Desty, avó e mãe.
+dois corações foi Edward, e é ele quem diz isso na Sessão final. Outra fala da mesma sessão dá o
+crédito a Örm e a Desty, avó e mãe. ✦ As duas falas estão certas: Edward fez o cristal e a filactéria,
+e quem abriu a dobra para eles foram a dona do caminho e a do destino.
 
 Essa mesma filactéria, muito depois, será o **Núcleo Arcano** de um constructo chamado Emma.
 

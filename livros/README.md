@@ -32,6 +32,8 @@ Complementos:
   como se atravessa cada um.
 - **[Apêndice: Compêndio das Shinjus](apendice-shinjus.md)**: as 58 shinjus e suas regras de mesa,
   por categoria.
+- **[Apêndice: As Formas da Chastiefol](apendice-chastiefol.md)**: as nove formas da lança de Solaris e as
+  regras de mesa de cada uma.
 
 ## Arquivos originais de sessão
 

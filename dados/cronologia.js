@@ -57,7 +57,7 @@ Aedros.CRONOLOGIA = [
         livro: 'livros/interludio-gemeas-do-ponto-de-fuga.md',
         events: [
             ["Fora do tempo", "Os três amores de Edward: ele sabia que os três iriam morrer, e foi buscar poder para impedir. O poder o enlouqueceu."],
-            ["Fora do tempo", "A gestação de Desty é complicada. O parto acontece no Ponto de Fuga, lugar onde não existe tempo nem espaço. Marceline e Bessemer nascem doentes."],
+            ["Fora do tempo", "A gestação de Desty é complicada. O parto acontece no Ponto de Fuga, lugar onde não existe tempo nem espaço. Marceline e Bessemer nascem doentes, sem respirar, e são dadas por mortas."],
             ["Fora do tempo", "Edward salva as filhas: crava em Bessemer o cristal que ficaria conhecido como Coração de Bessemer, e no coração de Marceline uma filactéria."],
             ["Fora do tempo", "O poder consome Edward. Desty separa as irmãs e esconde as duas dele, é por isso que crescem sem se conhecer."],
             ["Consequência", "O Coração de Bessemer é o mesmo cristal que Edward carrega no peito em 1652; a filactéria de Marceline é o que hoje compõe o Núcleo Arcano de Emma (M01)."]

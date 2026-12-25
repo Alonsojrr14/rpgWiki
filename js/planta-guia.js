@@ -7,24 +7,23 @@
     const andando = metros => `${passos(metros)}, ${A.plural(minutos(metros), 'minuto', 'minutos')} a pé`;
     const LINHAS = [['quando', 'Quando'], ['oferta', 'O que tem'], ['precos', 'Preços'], ['dono', 'Quem responde'], ['reputacao', 'Reputação'], ['rumor', 'Dizem que'], ['gancho', 'Gancho'], ['segredo', 'Segredo']];
 
-    A.guiaDaPlanta = ({ folha, fichas, painel, dadosDe, sair, trocarDeLugar, gravar }) => {
-        const tela = A.telaDaPlanta(folha, {
+    A.guiaDaPlanta = ({ mapa, fichas, painel, dadosDe, sair, trocarDeLugar, gravar }) => {
+        const tela = A.telaDaPlanta({
+            ...mapa,
             escolher: ({ pino, via, saida }) => { if (saida) trocarDeLugar(saida.chave); else abrirCartao(pino ? { tipo: 'pino', de: pino } : { tipo: 'via', de: via }, false); },
-            sair: () => sair(),
-            topo: () => {
-                const fim = fichas.offsetHeight ? fichas.offsetTop + fichas.offsetHeight - folha.offsetTop : 0;
-                // Folha deitada na largura da tela: a sobra embaixo vira espaço para a rosa dos ventos em cima.
-                return fim + Math.max(0, Math.min(48, folha.clientHeight - fim - folha.clientWidth));
-            },
-            esquerda: () => matchMedia('(max-width: 62rem)').matches ? 0 : document.querySelector('.lado').offsetWidth + 24
+            topo: () => topo
         });
+        // Guardada, porque medir a página a cada quadro obrigaria o navegador a refazer o leiaute no meio do voo.
+        let topo = 0;
+        const medirFichas = () => { topo = fichas.offsetHeight ? fichas.offsetTop + fichas.offsetHeight - mapa.quadro.offsetTop : 0; };
+        new ResizeObserver(medirFichas).observe(fichas);
         const limpo = txt => A.ligarNomes(A.linhaMd(txt || ''));
         let lugar = null, planta = null, cartao = { tipo: 'geral' }, categoria = '', partida = null, pedido = 0;
 
         const texto = (rotulo, valor) => valor ? `<div><dt>${rotulo}</dt><dd>${valor}</dd></div>` : '';
         const icone = p => `<i class="lacre" data-cat="${p.cat}">${A.simbolo(A.simboloDoServico(p.tipo))}</i>`;
         const linhaDoLugar = (p, extra) => `<li>${icone(p)}<button type="button" data-pino="${p.id}">${A.esc(p.nome)} <small>${A.esc(extra ?? ruaDe(p))}</small></button></li>`;
-        const ruaDe = p => p.fora ? (p.reg.distancia || 'Fora da folha') : planta.vias[p.via].nome || 'Beco sem nome';
+        const ruaDe = p => p.fora ? (p.reg.distancia || 'Nos arredores') : planta.vias[p.via].nome || 'Beco sem nome';
         const volta = (rotulo, acao) => `<button class="painel-volta" type="button" data-acao="${acao}">‹ ${rotulo}</button>`;
         const doPino = id => planta.pinos.find(p => p.id === id);
         const entrada = () => {
@@ -40,6 +39,7 @@
         function pintarFichas() {
             const ha = CATEGORIAS.map(c => [c, planta.pinos.filter(p => p.cat === c.id).length]).filter(([, n]) => n);
             fichas.innerHTML = ha.map(([c, n]) => `<button type="button" data-cat="${c.id}" aria-pressed="${c.id === categoria}">${A.simbolo(c.simbolo)}${c.nome} <small>${n}</small></button>`).join('');
+            medirFichas();
         }
 
         const PAINEIS = {
@@ -148,24 +148,33 @@
         painel.addEventListener('change', e => { if (planta && e.target.id === 'partida') { partida = e.target.value; pintar(); document.querySelector('#partida')?.closest('.escolha')?.querySelector('button')?.focus(); } });
 
         return {
-            async abrir(chave, ver) {
-                const vez = ++pedido;
+            tela,
+            // Desenha um lugar sem abrir o painel dele: é o que põe os vizinhos no mapa.
+            async desenhar(chave) {
+                if (tela.feita(chave)) return tela.feita(chave);
                 const dados = await dadosDe(chave);
-                if (vez !== pedido) return;
-                lugar = dados;
-                planta = A.planta(A.contextoDaPlanta({ ...dados.reg, chave }, dados.meio));
+                const it = tela.feita(chave) || tela.guardar(chave, A.planta(A.contextoDaPlanta({ ...dados.reg, chave }, dados.meio)), dados.meio.xy, dados.baixo ? 'subterraneo' : 'superficie', dados.folga);
+                it.dados ||= dados;
+                return it;
+            },
+            async abrir(chave, ver, voar = true) {
+                const vez = ++pedido;
+                const it = await this.desenhar(chave);
+                if (vez !== pedido) return false;
+                lugar = it.dados;
+                planta = it.planta;
                 categoria = '';
                 partida = null;
                 pintarFichas();
-                tela.abrir(planta);
+                tela.focar(it);
                 const pino = ver && doPino(ver);
                 cartao = { tipo: 'geral' };
+                if (voar && !pino) tela.tudo();
                 abrirCartao(pino ? { tipo: 'pino', de: pino } : { tipo: 'geral' });
+                return true;
             },
-            fechar() { pedido++; planta = lugar = null; tela.fechar(); fichas.innerHTML = ''; },
-            medir: () => tela.medir(),
+            fechar() { pedido++; planta = lugar = null; tela.focar(null); fichas.innerHTML = ''; },
             aberta: () => planta && { chave: planta.chave, ver: ['pino', 'rota'].includes(cartao.tipo) && !cartao.de.comum ? cartao.de.id : null },
-            aproximar: acao => { if (acao === 'tudo') tela.tudo(); else if (acao === 'menos' && tela.noMinimo()) sair(); else tela.ampliar(acao === 'mais' ? 1.6 : 1 / 1.6); },
             procurar(q) {
                 const s = A.semAcento(q);
                 const acha = n => A.semAcento(n || '').includes(s);

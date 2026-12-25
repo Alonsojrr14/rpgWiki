@@ -344,8 +344,8 @@ Grall**, o feitor do pátio, tem um sobrinho aqui que ele finge não ter.
     couro com o selo de Ambare costurado no peito e um punção de conferência que ele gira entre os
     dedos ao esperar.
   *Jeito:* Confere o selo do carregamento sem olhar para quem o trouxe.
-  *O que faz:* Responde pelo pátio de transbordo, por onde desce tudo que Ambare sela e sobe tudo
-    que chega bruto.
+  *O que faz:* Responde pelo Pátio das Barras, na cidade, e desce ao vau para conferir o transbordo,
+    por onde sai tudo que Ambare sela e sobe tudo que chega bruto.
   *Gancho:* Tem um sobrinho trabalhando no vau que ele finge não ter, e a carga desse sobrinho nunca
     é conferida duas vezes.
 
@@ -1260,7 +1260,8 @@ teto altíssimo e prateleiras de cadinhos numerados na parede.
 
 - **Sala dos Ensaios** *(Instituição, Relevante)*: ✦ Onde se testa cada liga nova em corpo de prova
   padronizado. Uma fórmula aprovada aqui vira segredo de família por gerações.
-  *Quem responde:* **Mestra de liga Orbara Vend**, que preside o Conselho e a Casa.
+  *Quem responde:* ✦ **Torda Lim**, ensaiadora, que responde a **Orbara Vend**, presidente do
+    Conselho e da Casa.
 - **O Quarenta e Um** *(Marco histórico, Comum)*: ✦ Na parede de cadinhos numerados, só este fica de
   boca para baixo. É o do ensaio que Torda Lim repetiu doze vezes sem conseguir o mesmo resultado.
   Ela proibiu lavar e não deixa ninguém varrer embaixo.
@@ -1310,7 +1311,7 @@ lado, currais de mula do outro e sacaria de carvão empilhada por toda parte.
     chapéu de aba curta, capote de lã curto e um cabresto enrolado na mão que ela usa como chicote
     sem nunca bater.
   *Jeito:* Pesa o carvão na frente do tropeiro e confere de novo depois que ele sai.
-  *O que faz:* Prima da mestra de coivara, controla a pesagem do carvão que sobe para a cidade e as
+  *O que faz:* Irmã da mestra de coivara, controla a pesagem do carvão que sobe para a cidade e as
     mulas que o levam.
   *Gancho:* Uma tropa passou de madrugada com carvão que não foi pesado por ninguém.
 
@@ -2285,7 +2286,7 @@ bigorna partida ao meio servindo de degrau na porta da estalagem.
     avental de estalagem sobre camisa aberta e uma bigorna partida ao meio na porta, servindo de
     degrau.
   *Jeito:* Conta a história da bigorna partida para todo hóspede novo, e a história muda.
-  *O que faz:* Sobrinho das irmãs de Pouso das Cargas, mantém estalagem, ferraria de estrada e o
+  *O que faz:* Primo das irmãs de Pouso das Cargas, mantém estalagem, ferraria de estrada e o
     comércio de sucata que abastece Cinzeiro.
   *Gancho:* A bigorna partida tem a marca de uma casa que Von Born prefere não citar.
 
@@ -2383,7 +2384,7 @@ com telhado baixo por causa do vapor.
 
 **Relação com o reino.** Atende quem não pode pagar Água Fria.
 
-**Gente daqui.** **Temperador Halvard Reik, o Moço**, sobrinho do mestre de Água Fria.
+**Gente daqui.** **Temperador Halvard Reik, o Moço**, filho do mestre de Água Fria.
 
 **Gente**
 
@@ -2400,7 +2401,7 @@ com telhado baixo por causa do vapor.
 
 - **Tanque Antigo** *(Oficina, Relevante)*: ✦ O tanque de têmpera original do reino, que dá
   resultado bom o bastante para ferramenta e ruim demais para lâmina de encomenda.
-  *Quem responde:* **Temperador Halvard Reik, o Moço**, sobrinho do mestre de Água Fria.
+  *Quem responde:* **Temperador Halvard Reik, o Moço**, filho do mestre de Água Fria.
 - **Tabuleta do Segundo Lugar** *(Marco histórico, Comum)*: ✦ Uma tábua grande na entrada, bem
   pintada: *O segundo melhor tanque do reino. São só dois.* A aldeia a repinta todo ano com letra
   maior. O tanque de Água Fria mandou um pote de tinta uma vez, e ele foi usado.
@@ -2767,7 +2768,7 @@ ferramentas novas deixadas em fila no chão, esperando a vez.
 
 **Relação com o reino.** Toda casa manda a primeira peça do ano para ser abençoada.
 
-**Gente daqui.** **Irmã-mor Nissa Reik**, filha do mestre de têmpera de Água Fria.
+**Gente daqui.** ✦ **Irmã Dagny**, a irmã-mor, ferreira que largou o ofício.
 
 **Gente**
 
@@ -2784,7 +2785,7 @@ ferramentas novas deixadas em fila no chão, esperando a vez.
 
 - **Bigorna de Bênção** *(Templo de Bessemer, Relevante)*: ✦ Uma bigorna consagrada onde se dá o
   primeiro golpe simbólico em cada ferramenta nova do reino. Arma não é abençoada aqui, por regra.
-  *Quem responde:* **Irmã-mor Nissa Reik**, filha do mestre de têmpera de Água Fria.
+  *Quem responde:* ✦ **Irmã Dagny**, a irmã-mor, ferreira que largou o ofício.
 - **Horta dos Doze** *(Monumento, Comum)*: ✦ Cada irmão fincou na horta a última arma que fez. As
   lanças servem de estaca para o tomate e as espadas, para a vagem. Ficam ali até enferrujar por
   completo. O irmão mais antigo já perdeu a dele e parece dez anos mais moço.
@@ -3094,7 +3095,7 @@ Bebedouro.
   bebem sem se matar, por um acordo velho: dentro do bebedouro ninguém tem clã. Quem quebra a regra
   é jogado para fora pelos dois lados ao mesmo tempo.
   *Onde fica:* Terreno neutro entre as encostas
-  *Quem responde:* ✦ **Ghurza Uln**, orc velha e enorme, que já expulsou dois reis.
+  *Quem responde:* ✦ **Ghurza Uln**, orc enorme, que já expulsou dois reis.
   *Oferta:* Cerveja forte 2 pp; carne de caça no espeto 1 po; briga arbitrada no pátio, aposta
     mínima 5 pp.
 - **Muro de Quem Procura** *(Memorial, Importante)*: ✦ Famílias de meio continente vêm deixar aqui
@@ -3716,7 +3717,7 @@ corrente de bloqueio no meio e uma mesa de registro fixa na pedra.
 
 **Relação com o reino.** É o filtro entre a superfície e o fundo do reino.
 
-**Gente daqui.** **Sargento Vurk Uln**, sobrinho da taverneira do Bebedouro.
+**Gente daqui.** **Sargento Vurk Uln**, primo da taverneira do Bebedouro.
 
 **Gente**
 
@@ -3734,7 +3735,7 @@ corrente de bloqueio no meio e uma mesa de registro fixa na pedra.
 
 - **Livro de Descidas** *(Registro, Relevante)*: ✦ Um livro em que se anota quem desce aos Poços e
   quem sobe. As duas listas não batem, e ninguém foi encarregado de explicar a diferença.
-  *Quem responde:* **Sargento Vurk Uln**, sobrinho da taverneira do Bebedouro.
+  *Quem responde:* **Sargento Vurk Uln**, primo da taverneira do Bebedouro.
 - **Mesa do Resgate** *(Marco histórico, Comum)*: ✦ A mesa de pedra onde as famílias contavam moeda
   para tirar alguém dos Poços. O tampo tem uma depressão lisa, feita por dedos empurrando dinheiro.
   Do lado do guarda a pedra está nova.
@@ -4590,7 +4591,7 @@ argamassa, que o gelo aperta em vez de soltar.
     leiteira no olho esquerdo que não o impede de achar veio, e um martelo de sondagem tão gasto que
     a cabeça virou oval.
   *Jeito:* Bate na parede e escuta antes de olhar, e faz isso mesmo em parede de casa.
-  *O que faz:* É o mestre-de-veio mais velho em atividade e quem decide onde Rysengard cava no ano
+  *O que faz:* É o mestre-de-veio há mais tempo no cargo e quem decide onde Rysengard cava no ano
     seguinte, decisão que sustenta o reino inteiro.
   *Gancho:* Ele apontou três veios errados seguidos, o que nunca aconteceu, e não aceita que ninguém
     sonde por ele.
@@ -5275,7 +5276,8 @@ encosta ao redor, todas com o mesmo telhado de laje.
 
 **Economia.** Culto, registro funerário e a talha de nomes em pedra.
 
-**Cultura.** Doze irmãs que talham nome em pedra e recitam a lista uma vez por ano.
+**Cultura.** Doze irmãs que guardam os nomes em pedra e recitam a lista uma vez por ano, e um irmão
+que os talha.
 
 **Arquitetura.** Um terraço murado onde a parede inteira é feita de placas com nomes talhados, e uma
 casa de culto pequena de pedra nua no centro.
@@ -6171,8 +6173,8 @@ constrói para cima, se constrói para o lado.
     vestido preto de missa usado todo dia e um bastão de espinheiro que ela bate no chão para pedir
     silêncio, e consegue.
   *Jeito:* Chama todo mundo abaixo de cinquenta anos de menino, inclusive a escrivã do silo.
-  *O que faz:* Fala pelas doze casas fundadoras nas assembleias do Silo Comum, e o voto que ela
-    anuncia costuma já estar decidido antes da reunião.
+  *O que faz:* Mora em Hollowfield e vem à cidade para as assembleias do Silo Comum, onde fala pelas
+    doze casas da vila, e o voto que ela anuncia costuma já estar decidido antes da reunião.
   *Gancho:* Ela vem defendendo uma família que não é das doze, e ninguém entende por quê.
 
 **Núcleo**
@@ -6476,12 +6478,12 @@ da casa de jogo, ex-carroceiro sem uma perna.
 
 #### Santa Espiga · *Aldeia*
 
-**Região.** Norte, junto ao Altar sem Teto
+**Região.** Norte, no fim da Vereda dos Romeiros
 
 **População.** ~150
 
-**Origem.** ✦ Formou-se em volta do altar, de gente que veio para uma festa de colheita e resolveu
-ficar.
+**Origem.** ✦ Formou-se em volta de um altar irmão do Altar sem Teto, de gente que veio para uma
+festa de colheita e resolveu ficar.
 
 **Economia.** ✦ Hospedagem de romeiro e cultivo das ofertas: o que se oferece no Altar precisa ter
 sido plantado por quem oferece, e quem vem de longe compra terra emprestada aqui.
@@ -6505,8 +6507,8 @@ Aurel**, que aluga leiras a romeiros e sabe o nome de todos que passaram em vint
     grisalho solto com espigas secas trançadas nele, túnica de linho cru e as unhas com terra que
     ela não limpa por princípio.
   *Jeito:* Recusa oferta cultivada fora da aldeia e explica por quê todas as vezes, com paciência.
-  *O que faz:* Cultiva e certifica o que pode ser oferecido no Altar sem Teto, já que a oferta
-    precisa ter sido plantada com a mão que a oferece.
+  *O que faz:* Cultiva e certifica o que pode ser oferecido no altar da aldeia e no Altar sem Teto,
+    na cidade, já que a oferta precisa ter sido plantada com a mão que a oferece.
   *Gancho:* Chegou-lhe uma oferta plantada em Hollowfield, e ela não sabe se aceita.
 - **Cego Aurel** *(Hospedeiro de romeiros)*
   *Aparência:* Sessenta e sete anos, cego dos dois olhos desde menino, magro e de andar seguro
@@ -7571,8 +7573,8 @@ junco trançado, com canoas amarradas na base de cada escada.
 - A reserva do silo está menor do que os registros dizem, e os registros estão perfeitos. ✦
 - Um reino vizinho ofereceu guarnição "para proteger a colheita". Ager nunca teve tropa dentro de
   casa. ✦
-- O entardecer de Hollowfield nunca terminou, e o Altar sem Teto continua sendo usado normalmente a
-  dois dias dali. Ninguém em Ager ligou uma coisa à outra. ✦
+- O entardecer de Hollowfield nunca terminou, e o Altar sem Teto continua sendo usado normalmente,
+  como se nada fosse. Ninguém em Ager ligou uma coisa à outra. ✦
 
 ### Venturielli
 
@@ -8496,7 +8498,7 @@ morando nos cômodos que ainda têm telhado.
 
 #### Casa da Fita · *Posto*
 
-**Região.** Curva do Santinho, na Descida das Pipas
+**Região.** Última curva da Descida das Pipas, antes de Barreira
 
 **População.** ~30
 
@@ -8519,13 +8521,15 @@ onde a árvore da curva está coberta de fitas coloridas.
   *Aparência:* Quarenta e oito anos, atarracado, barba curta grisalha, avental de estalagem sempre
     limpo e uma sacola de fitas coloridas no ombro, das que ele amarra na curva.
   *Jeito:* Primo pobre da casa grande e orgulhoso disso, atende a todos igual.
-  *O que faz:* Socorre acidente na curva e amarra as fitas, além de tocar a estalagem Duas Jarras.
+  *O que faz:* Socorre acidente na curva e amarra as fitas. Enquanto está aqui, a estalagem Duas
+    Jarras, na cidade, fica com a família.
   *Gancho:* Ele guarda os nomes dos dezenove e recita todos quando bebe, o que é raro.
 
 **Núcleo**
 
-- **Nicho das Fitas** *(Santuário, Relevante)*: ✦ O nicho de pedra com a imagem de Pahrs e dezenove
-  fitas, uma por carro tombado. Toda fita nova é amarrada por quem socorreu.
+- **Nicho das Fitas** *(Santuário, Relevante)*: ✦ O nicho irmão do da Curva do Santinho, com a
+  imagem de Pahrs. Cada carro tombado na descida ganha duas fitas, uma lá e outra aqui, e por isso
+  os dois têm dezenove. Toda fita nova é amarrada por quem socorreu.
   *Quem responde:* **Socorrista Teo Ferravin**, da estalagem Duas Jarras.
 - **Fita Dobrada** *(Memorial, Comum)*: ✦ Caixinha de madeira pregada perto da árvore da curva, com
   uma fita nova dentro, passada e dobrada. É para o próximo. Todo carreteiro sabe o que há na caixa,
@@ -19669,8 +19673,9 @@ falar com as mãos.
   *Perigo:* Moderado. Depois da ocupação orc, o Parlamento mantém patrulha quinzenal, o que resolveu
     o problema e não devolveu a confiança.
 - **Rota Costeira do Norte** *(Rota marítima)*: ✦ Um dia de barco até Marfim, em cabotagem, à vista
-  da costa o tempo todo. É a rota mais movimentada do reino e a primeira que qualquer marinheiro de
-  Surass aprende.
+  da costa o tempo todo. Quem segue para Agnath carrega em Marfim e desce a costa de volta para o
+  sul: o nome ficou da primeira perna. É a rota mais movimentada do reino e a primeira que qualquer
+  marinheiro de Surass aprende.
   *Liga:* Surass a Marfim e adiante a Agnath
   *Perigo:* Baixo, mas o trecho do paredão de Marfim tem corrente traiçoeira e já engoliu barco de
     gente experiente.
@@ -30719,7 +30724,7 @@ palmas e nenhuma construção de alvenaria ainda.
 - **O Velho das Tâmaras** *(Plantador)*
   *Aparência:* Idade que ninguém sabe, entre setenta e noventa; encurvado, pele como couro velho,
     barba rala branca, túnica remendada e um saco de mudas amarrado à cintura, sempre cheio.
-  *Jeito:* Planta em lugares improváveis e não volta para ver se pegou.
+  *Jeito:* Planta em lugares improváveis e só volta anos depois para ver se pegou.
   *O que faz:* Plantou mudas por sessenta anos no descampado; onze pegaram e cada uma virou ponto de
     sombra na rota.
   *Gancho:* Ele parou de plantar este ano e não disse por quê, e a aldeia inteira está preocupada.
@@ -31253,7 +31258,7 @@ claridade.
 
 - **Campos de Crosta** *(Extração, Importante)*: Placas brancas cortadas em lotes, tão claras que ao
   meio-dia cegam quem não cobre os olhos. ✦ O sal de Salar atravessa meio continente para chegar às
-  casas de salga de **Hikåån**, e é a única exportação do reino, o que o torna simultaneamente
+  casas de salga de **Hikåån**, e é quase tudo o que o reino exporta, o que o torna simultaneamente
   indispensável e frágil.
   *Onde fica:* Planície branca até o horizonte
   *Quem responde:* ✦ Lotes familiares, herdados, medidos com corda e sem cerca.
@@ -31430,8 +31435,8 @@ anos; ✦ **Carreiro Muni**, que faz a viagem do sal duas vezes por mês.
 
 **População.** ~110
 
-**Origem.** ✦ Ocupada por famílias que preferiram viver na pedra a viver no sal, e que sustentam a
-única coisa verde do reino.
+**Origem.** ✦ Ocupada por famílias que preferiram viver na pedra a viver no sal, e que sustentam o
+verde mais bem cuidado do reino.
 
 **Economia.** ✦ Tamareiras irrigadas por um lençol raso, e a lenha rala que abastece os fornos de
 vidro.
@@ -31461,8 +31466,8 @@ pessoa mais temida do reino.
 **Núcleo**
 
 - **Tamareiras de Pedra Branca** *(Recurso, Importante)*: ✦ Quarenta tamareiras irrigadas gota a
-  gota de um lençol raso, e a única coisa verde do reino. Cada árvore tem nome, dona e um registro
-  de produção que remonta a seis gerações.
+  gota de um lençol raso, o verde mais bem cuidado do reino. Cada árvore tem nome, dona e um
+  registro de produção que remonta a seis gerações.
   *Quem responde:* ✦ **Guardiã do lençol Amina Nuh**, que controla a irrigação e cuja autoridade
     nesse assunto ninguém contesta, nem a anciã da cidade.
   *Oferta:* Tâmara a peso; muda de tamareira, raríssima, 20 po e aprovação da guardiã.
@@ -32849,8 +32854,8 @@ Chammonix é quase um milagre administrativo.
 **Economia.** ✦ Batata, centeio de montanha e a criação de vaca leiteira, além do queijo de
 altitude.
 
-**Cultura.** ✦ Os únicos agricultores de um reino de guias. São chamados de *os de baixo* e
-alimentam todo mundo que zomba deles.
+**Cultura.** ✦ Com os de Fundo de Vale, os únicos agricultores de um reino de guias. São chamados de
+*os de baixo* e alimentam todo mundo que zomba deles.
 
 **Arquitetura.** Casas de madeira com celeiro no andar de cima, onde o feno também serve de
 isolamento térmico.
@@ -33128,8 +33133,8 @@ cravadas nas paredes, que servem de guia na nevasca.
 
 **Economia.** Centeio, batata, cerveja de montanha e o feno de inverno.
 
-**Cultura.** Os únicos agricultores de um reino de guias, chamados de gente de baixo com desprezo e
-alimentando todo mundo.
+**Cultura.** Com os de Vale Verde, os únicos agricultores de um reino de guias, chamados de gente de
+baixo com desprezo e alimentando todo mundo.
 
 **Arquitetura.** Casas de pedra e madeira no fundo abrigado do vale, com celeiros de feno maiores
 que as moradias e telhados carregados de neve o ano inteiro.
@@ -33190,7 +33195,8 @@ que as moradias e telhados carregados de neve o ano inteiro.
 
 **Economia.** Transbordo de minério, conserto de trenó e a hospedagem de condutor.
 
-**Cultura.** Aldeia que vive do que passa e nunca teve mina própria, o que gera piada eterna.
+**Cultura.** Aldeia que vive do que passa. A única mina que teve parou no quarto passo, o que gera
+piada eterna.
 
 **Arquitetura.** Uma boca escorada na encosta, com galpão de ferramenta encostado nela e casas de
 mineiro de pedra baixa dispostas em terraço.
@@ -33962,7 +33968,8 @@ astrônoma-mor; **Halvar Lund**, mestre-ótico.
   refeição forte à meia-noite e dorme das oito às quatro da tarde. Hóspede que chega com horário de
   gente comum é acomodado, com educação e com pena.
   *Onde fica:* Junto ao terraço
-  *Quem responde:* ✦ **Sivert Aal**, que não vê o sol desde a juventude por escolha própria.
+  *Quem responde:* ✦ **Família Aal**, que ficou com a casa quando o pai, **Sivert**, foi cuidar do
+    Abrigo do Meio.
   *Oferta:* Cama 5 pp; ceia de meia-noite 4 pp; lamparina de leitura, cortesia.
 - **Mesa dos Presságios** *(Estabelecimento, Comum)*: ✦ Onde os astrólogos que não conseguiram vaga
   no terraço leem o céu para quem paga. Metade é charlatanice e a outra metade é gente boa demais
@@ -33975,7 +33982,7 @@ astrônoma-mor; **Halvar Lund**, mestre-ótico.
   noite por noite, em rolos numerados. É a fonte que **Lasthope** consulta quando duvida do próprio
   Colégio, e a única do continente capaz de datar um fenômeno com precisão de dia.
   *Onde fica:* Subsolo do observatório
-  *Quem responde:* ✦ **Arquivista Tyra Lund**, filha da astrônoma-mor, que localiza qualquer noite
+  *Quem responde:* ✦ **Arquivista Asta Lund**, filha da astrônoma-mor, que localiza qualquer noite
     dos últimos quinhentos anos em menos de uma hora.
   *Oferta:* Consulta 5 po; datação de fenômeno relatado 20 po, com prazo de um mês.
   *Gancho:* Alguém pediu, e pagou adiantado, a datação de um fenômeno descrito num relato de
@@ -34052,8 +34059,8 @@ o abate de rena.
 **Relação com o reino.** ✦ Alimenta a cidade e é a única fonte de comida fresca em seis meses de
 inverno.
 
-**Gente daqui.** ✦ **Estufeira Brita Fell**, irmã da astróloga da Mesa dos Presságios, que cuida das
-doze estufas; ✦ **Rendeiro Aksel**, que conduz a manada de renas.
+**Gente daqui.** ✦ **Estufeira Embla Fell**, irmã da astróloga da Mesa dos Presságios e da estufeira
+de Noite Longa, que cuida das doze estufas; ✦ **Rendeiro Aksel**, que conduz a manada de renas.
 
 **Gente**
 
@@ -34072,7 +34079,7 @@ doze estufas; ✦ **Rendeiro Aksel**, que conduz a manada de renas.
   **Salar**, aquecidas por fornalhas alimentadas dia e noite. Produzem folha, raiz e um pouco de
   fruta no meio do inverno mais duro do continente, e o vidro que as cobre custou mais que a vila
   inteira.
-  *Quem responde:* ✦ **Estufeira Brita Fell**, que controla a temperatura das doze e dorme em turnos
+  *Quem responde:* ✦ **Estufeira Embla Fell**, que controla a temperatura das doze e dorme em turnos
     de quatro horas por causa disso.
   *Oferta:* Vegetal fresco a peso, caro; muda para estufa própria 5 po; conserto de vidraça,
     prioridade absoluta sobre tudo.
@@ -34136,8 +34143,9 @@ posto e não quer voltar.
     lã e pele, luvas cortadas nos dedos para escrever e um caderno de céu preso ao peito por dentro
     do casaco, para não congelar.
   *Jeito:* Escreve com a mão esquerda para manter a direita quente, e a letra sai ilegível.
-  *O que faz:* Registra o céu no ponto mais ao norte habitado do continente, onde a noite dura meses
-    e o registro vale mais que em qualquer observatório.
+  *O que faz:* Filho e xará do abrigadeiro de Ponta Norte, registra o céu no ponto mais ao norte
+    habitado do continente, onde a noite dura meses e o registro vale mais que em qualquer
+    observatório.
   *Gancho:* Ele registrou uma luz que voltou três noites seguidas na mesma posição, e a posição não
     é de estrela nenhuma. ✦
 
@@ -34329,11 +34337,12 @@ desenhado.
 
 #### Terraço Baixo · *Distrito*
 
-**Região.** Platô, abaixo do observatório principal
+**Região.** Platô, um degrau abaixo da cidade
 
 **População.** ~1.100
 
-**Origem.** ✦ Bairro dos astrônomos de turno e dos aprendizes.
+**Origem.** ✦ Bairro dos astrônomos de turno e dos aprendizes, erguido longe da cidade para a luz
+das janelas não estragar o céu.
 
 **Economia.** Observação, cálculo e a cópia de registro de céu.
 
@@ -34343,7 +34352,8 @@ normal.
 **Arquitetura.** Casas de pedra com terraços de observação no telhado, escadas externas para não
 abrir a casa ao frio e cúpulas pequenas de madeira giratória.
 
-**Relação com o reino.** É onde mora quem trabalha nas Torres.
+**Relação com o reino.** É onde mora quem trabalha nas Torres: sobe de trenó, cumpre vários turnos
+seguidos e só então volta para casa.
 
 **Gente daqui.** **Astrônoma-mor Vigdis Lund**.
 
@@ -34470,7 +34480,7 @@ nas estufas para dividir o calor.
 
 **Relação com o reino.** Alimenta o observatório junto com Meia-Noite.
 
-**Gente daqui.** ✦ **Estufeira Brita Fell**, das doze estufas.
+**Gente daqui.** ✦ **Estufeira Brita Fell**, das Estufas do Leste.
 
 **Gente**
 
@@ -34478,7 +34488,8 @@ nas estufas para dividir o calor.
   *Aparência:* Quarenta e quatro anos, mãos com terra sob as unhas, cabelo castanho preso com fita,
     avental sobre casaco grosso e queimaduras de fornalha nos dois antebraços.
   *Jeito:* Dorme em turnos de quatro horas por causa das fornalhas e trata isso como normal.
-  *O que faz:* Controla a temperatura das doze estufas que dão o único vegetal fresco do norte.
+  *O que faz:* Controla a temperatura das Estufas do Leste, que com as doze de Meia-Noite dão o
+    único vegetal fresco do norte.
   *Gancho:* Uma vidraça trincou por dentro, sem impacto externo, e ela não sabe explicar.
 
 **Núcleo**
@@ -34520,8 +34531,9 @@ nas estufas para dividir o calor.
 
 **Cultura.** Noventa pessoas que torcem por céu limpo com uma intensidade quase religiosa.
 
-**Arquitetura.** Um cemitério em terraços com placas de posição estelar em cada sepultura, e uma
-casa de coveiro com telescópio pequeno no telhado.
+**Arquitetura.** Um terraço de observação no alto e, abaixo dele, um cemitério em terraços com
+placas de posição estelar em cada sepultura, e uma casa de coveiro com telescópio pequeno no
+telhado.
 
 **Relação com o reino.** É o terraço reserva do reino.
 
@@ -34746,7 +34758,8 @@ janela só, virada para o sul.
   *Aparência:* Trinta e seis anos, rosto marcado por queimadura de fumaça, barba curta, gorro de lã
     sempre torto e um avental que ele nunca lava porque diz que o cheiro faz parte do produto.
   *Jeito:* Trabalha nas duas horas de luz e dorme no resto, por escolha.
-  *O que faz:* Defuma carne de rena e cultiva fungo comestível em galeria fria.
+  *O que faz:* Primo e xará do vidraceiro de Lente, defuma carne de rena e cultiva fungo comestível
+    em galeria fria.
   *Gancho:* O fungo dele cresceu mais rápido este inverno, e ele desconfia que a rocha esteja mais
     quente.
 
@@ -34802,7 +34815,8 @@ um abrigo de dois cômodos meio enterrado na base.
     branco preso sob capuz de pele, casaco duplo e luvas com a ponta dos dedos cortada para
     escrever.
   *Jeito:* Recusou duas convocações de volta e não explicou a nenhuma.
-  *O que faz:* Observa do ponto mais setentrional habitado e envia o registro a cada quinze dias.
+  *O que faz:* Chefia os dois postos do norte: observa de Vigília Norte, o ponto mais setentrional
+    habitado, vem medir aqui quando o mar abre e envia o registro a cada quinze dias.
   *Gancho:* Ela registrou a alteração de 1746 e mandou o resultado à mãe, não ao Colégio.
 
 **Núcleo**
@@ -34882,7 +34896,7 @@ degraus e galpões de serragem para isolamento.
 
 #### Papel do Norte · *Aldeia*
 
-**Região.** Junto ao observatório, ala de escrita
+**Região.** Platô, na antiga ala de escrita do primeiro observatório
 
 **População.** ~130
 
@@ -34993,22 +35007,23 @@ muro de pedra, por medo de fogo.
 
 #### Sombra do Registro · *Aldeia*
 
-**Região.** Subsolo do observatório
+**Região.** Subsolo do primeiro observatório, no platô, longe da cidade
 
 **População.** ~80
 
-**Origem.** ✦ Assentamento em torno do arquivo subterrâneo de rolos de registro.
+**Origem.** ✦ Assentamento em torno do arquivo subterrâneo de rolos de registro. O observatório
+mudou para a cidade, e os rolos ficaram: não aguentariam a viagem.
 
 **Economia.** Guarda de arquivo, controle de umidade e a datação de fenômeno.
 
 **Cultura.** Oitenta pessoas que vivem entre quinhentos anos de céu escrito e falam baixo.
 
-**Arquitetura.** Câmaras no subsolo do observatório, com paredes duplas, controle de umidade por
-leito de carvão e estantes de ferro em vez de madeira.
+**Arquitetura.** Câmaras no subsolo do observatório antigo, com paredes duplas, controle de umidade
+por leito de carvão e estantes de ferro em vez de madeira.
 
 **Relação com o reino.** Guarda a memória do reino.
 
-**Gente daqui.** ✦ **Arquivista Tyra Lund**, filha da astrônoma-mor, quando está na cidade.
+**Gente daqui.** ✦ **Arquivista Asta Lund**, filha da astrônoma-mor, quando não está na cidade.
 
 **Gente**
 
@@ -35055,14 +35070,14 @@ leito de carvão e estantes de ferro em vez de madeira.
 
 **Economia.** Abrigo, muda de rena e o socorro de trenó.
 
-**Cultura.** Cinquenta pessoas cuja função é existir no meio de dois dias de gelo.
+**Cultura.** Cinquenta pessoas cuja função é existir no meio de três dias de gelo.
 
 **Arquitetura.** Um abrigo de pedra e turfa no fim da trilha, com curral de rena de muda, galpão de
 trenó e um mastro de sinal alto.
 
 **Relação com o reino.** Torna possível a linha do Trenó do Registro.
 
-**Gente daqui.** ✦ **Abrigadeiro Sivert Aal**, o estalajadeiro da Casa de Vigília.
+**Gente daqui.** ✦ **Abrigadeiro Sivert Aal**, que foi estalajadeiro da Casa de Vigília, na cidade.
 
 **Gente**
 
@@ -35075,7 +35090,7 @@ trenó e um mastro de sinal alto.
 
 **Núcleo**
 
-- **Abrigo do Meio** *(Abrigo, Relevante)*: ✦ Único abrigo dos dois dias de gelo entre Aurora e
+- **Abrigo do Meio** *(Abrigo, Relevante)*: ✦ Único abrigo dos três dias de trenó entre Aurora e
   Vigília Norte, com muda de rena e ceia a qualquer hora.
   *Quem responde:* ✦ **Sivert Aal**, abrigadeiro.
   *Gancho:* Um trenó parou aqui e seguiu para o norte fora do calendário de quinze dias. ✦
@@ -37742,21 +37757,23 @@ vez, o que destoa de tudo mais na cidade.
 
 #### Cinza do Planalto · *Aldeia*
 
-**Região.** Planalto seco, a oeste
+**Região.** Planalto seco, a oeste, no portão da estrada da capital
 
 **População.** ~150
 
-**Origem.** ✦ Aldeia de quem acampa fora dos muros quando o portão fecha.
+**Origem.** ✦ Aldeia de quem acampa do lado de fora quando fecha o portão da estrada do oeste, a
+dias da capital.
 
 **Economia.** Acampamento pago, água de estábulo e o comércio noturno.
 
 **Cultura.** Cento e cinquenta pessoas que vivem de quem chegou tarde, e por isso trabalham de
 noite.
 
-**Arquitetura.** Carvoarias no planalto com fornos cobertos e casas de pedra baixa, sempre com
-depósito de combustível maior que a moradia.
+**Arquitetura.** Acampamento de lona a céu aberto, com currais, cocheiras de tábua e umas poucas
+casas de pedra baixa junto a um monte de cinza que só cresce.
 
-**Relação com o reino.** É a válvula de escape do horário da capital.
+**Relação com o reino.** O portão da estrada segue o horário da capital, e a aldeia é a válvula de
+escape dele.
 
 **Gente daqui.** ✦ **Acampadeira Neusa Bram**, prima do mestre de feira.
 
@@ -37767,16 +37784,16 @@ depósito de combustível maior que a moradia.
     de mão sempre aceso e uma bolsa de moedas presa por dentro da roupa.
   *Jeito:* Cobra pelo lugar e dá água de graça, por ordem antiga dos estábulos.
   *O que faz:* Administra o acampamento de quem chega depois de o portão fechar.
-  *Gancho:* Um grupo acampa toda lua nova, paga adiantado e some antes do amanhecer sem entrar na
-    cidade.
+  *Gancho:* Um grupo acampa toda lua nova, paga adiantado e some antes do amanhecer sem passar o
+    portão.
 
 **Núcleo**
 
 - **Acampamento de Fora** *(Acampamento, Comum)*: ✦ Onde acampa quem chega depois de o portão
   fechar. Cobra-se o lugar e dá-se água de graça, por ordem antiga dos estábulos.
   *Quem responde:* ✦ **Neusa Bram**, acampadeira.
-  *Gancho:* Um grupo acampa toda lua nova, paga adiantado e some antes do amanhecer sem entrar na
-    cidade. ✦
+  *Gancho:* Um grupo acampa toda lua nova, paga adiantado e some antes do amanhecer sem passar o
+    portão. ✦
 - **Morro da Cinza** *(Marco histórico, Comum)*: ✦ A cinza de todas as fogueiras do acampamento vai
   para o mesmo monte, há gerações. Já tem a altura de três pessoas e capim no topo. Daquele lado da
   capital não há outro morro, e sobe-se nele de madrugada para ver se o portão abriu.
@@ -37871,8 +37888,8 @@ cada terraço e cisternas de chuva em série.
 **Cultura.** Sessenta pessoas que cuidam de uma obra parada há quarenta anos e apostam quando vai
 recomeçar.
 
-**Arquitetura.** Uma torre de observação isolada com cúpula fixa, alojamento de dois cômodos na base
-e um caminho de laje ligando-a às Torres Altas.
+**Arquitetura.** Uma fundação de torre isolada, que nunca subiu, com os blocos numerados e
+empilhados ao lado, alojamento de dois cômodos e um caminho de laje no rumo das Torres Altas.
 
 **Relação com o reino.** É a ambição inacabada do Colégio.
 
@@ -38326,7 +38343,8 @@ cumprimentam.
 **Surass** (Marfim) ⟷ **Agnath** (Agnath)
 
 À vista da costa o tempo todo. É a primeira rota que qualquer marinheiro de Surass aprende, e liga o
-porto lotado da capital aos estaleiros do sul.
+porto lotado da capital aos estaleiros do sul. ✦ O navio sobe a Marfim para carregar e só então
+desce a costa: o nome ficou da primeira perna.
 
 **O que circula:** Peixe, madeira de casco e carga que não cabe na capital.
 

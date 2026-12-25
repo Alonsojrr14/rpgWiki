@@ -1116,7 +1116,7 @@ primeiro balde. Embaixo há barco à espera, porque o fundo é o meio de um lago
 
 **Vilas.**
 
-- **Balde Vazio** *(sob Poço Seco, ~70)*: Espera a água voltar há vinte anos e não se muda. A
+- **Balde Vazio** *(sob Poço Seco, ~70)*: Espera a água voltar há trinta anos e não se muda. A
   cisterna está varrida, e as cordas são trocadas todo ano. De noite há quem ouça água do outro lado
   da parede.
   *Vive de:* Pouso para quem vem de Mar Guardado e barro cozido.
