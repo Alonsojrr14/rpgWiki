@@ -92,13 +92,16 @@ vec3 r4(float v,vec3 a,vec3 b,vec3 c,vec3 d){v=clamp(v,0.,1.)*3.;return v<1.?mix
         tex.colorSpace = T.NoColorSpace;
         tex.wrapS = tex.wrapT = T.MirroredRepeatWrapping;
         const TIPO = { aedros: 0, coroa: 1, semguerra: 2, desfiada: 3, rosalith: 4, costurada: 5, cinzas: 6, semmontanha: 7, afogada: 8, mata: 9, mortos: 10, inverno: 11, viajantes: 12, outra: 13 };
+        // As outras terras têm padrão e cores em dados/planos.js, os mesmos que o pintor de planos.html usa.
+        const PADRAO = { igual: 20, liso: 21, veias: 22, luzes: 23, faixas: 24, aneis: 25, buraco: 26, partido: 27, metade: 28, placas: 29, manchas: 30, nevoa: 31 },
+            PINTURA = D.pinturas;
         const matGlobo = new T.ShaderMaterial({
             uniforms: { mapa: { value: tex }, sol: { value: SOL }, t: U.t, ruido: U.ruido },
-            vertexShader: `attribute float tipo;attribute vec3 tom;varying vec3 vL,vN,vV;varying vec3 vT;varying float vK;
-void main(){vL=normalize(position);mat4 m=modelMatrix*instanceMatrix;vN=normalize(mat3(m)*normal);vec4 w=m*vec4(position,1.);vV=cameraPosition-w.xyz;vT=tom;vK=tipo;gl_Position=projectionMatrix*viewMatrix*w;}`,
+            vertexShader: `attribute float tipo;attribute vec3 tom,luzeiro;varying vec3 vL,vN,vV;varying vec3 vT,vB;varying float vK;
+void main(){vL=normalize(position);mat4 m=modelMatrix*instanceMatrix;vN=normalize(mat3(m)*normal);vec4 w=m*vec4(position,1.);vV=cameraPosition-w.xyz;vT=tom;vB=luzeiro;vK=tipo;gl_Position=projectionMatrix*viewMatrix*w;}`,
             fragmentShader:
                 RUIDO +
-                `varying vec3 vL,vN,vV,vT;varying float vK;uniform sampler2D mapa;uniform vec3 sol;uniform float t;
+                `varying vec3 vL,vN,vV,vT,vB;varying float vK;uniform sampler2D mapa;uniform vec3 sol;uniform float t;
 void main(){vec3 p=normalize(vL);float lon=atan(p.x,p.z),lat=asin(clamp(p.y,-1.,1.));float lod=log2(max(length(fwidth(p))*650.,1.));
 vec3 c=textureLod(mapa,vec2(.5+lon/3.14159,.5+lat/3.14159*.96),lod).rgb;float po=smoothstep(.93,1.12,abs(lat)+(n(p*7.)-.5)*.22);c=mix(c,lat>0.?mix(C(0xa9c4d2),vec3(.8,.85,.88),n(p*14.)):mix(C(0x2d6f8f),C(0x4f93ad),n(p*9.)),po);int k=int(vK+.5);float g=dot(c,vec3(.333)),m=fb(p*3.+vK*7.),f=fb(p*9.+vK*3.),terra=smoothstep(-.02,.09,c.r-c.b);vec3 e=vec3(0),br=C(0x9fd0ff);
 if(k==1){c=g*C(0xb48cff)*1.7;e=C(0xc04bff)*cr(m,16.)*.7;br=C(0xc78bff);}
@@ -114,30 +117,43 @@ else if(k==10){c=g*C(0x7fa8d8)*1.28;e=C(0x4fa8ff)*cr(m,22.)*.8;}
 else if(k==11){c=mix(c,r4(f,C(0x9fc4da),C(0xc4e2ee),C(0xe6f5fb),vec3(1)),.5+terra*.45);br=vec3(1);}
 else if(k==12){c*=C(0x8fe0d0)*1.28;e=C(0xe4fff8)*clamp(cos((p.x+p.y)*26.)*6.-5.2,0.,1.)*.7;br=C(0xa8fff0);}
 else if(k==13)c=mix(c*.5+g*vT*.8,vT*(.35+f),smoothstep(.45,.62,m)*.5);
+else if(k>20){br=vB;c=mix(c,g*1.9*vT,.74);float d=length(p-vec3(.08,.42,.9));
+if(k==22)e=br*cr(m,17.)*.75;
+else if(k==23)e=br*smoothstep(.6,.7,f)*.85;
+else if(k==24)e=br*clamp(cos(p.y*20.+m*7.)*4.-3.,0.,1.)*.55;
+else if(k==25)e=br*clamp(cos(d*30.)*4.-3.,0.,1.)*.55;
+else if(k==26){c*=smoothstep(.36,.5,d);e=br*exp(-abs(d-.5)*15.)*.8;}
+else if(k==27){d=abs(p.x+(m-.5)*.8+p.y*.25);c*=smoothstep(.04,.1,d);e=br*exp(-abs(d-.1)*22.)*.8;}
+else if(k==28)c=mix(c,g*1.9*br,smoothstep(-.06,.06,p.x+(m-.5)*.5));
+else if(k==29){vec2 q=vec2(p.x-p.y*.5+(m-.5)*.9,-p.y-p.x*.3-(m-.5)*.7)*3.2+9.,j=abs(fract(q)-.5);c*=.6+.75*h(vec3(floor(q),2.));e=br*smoothstep(.43,.49,max(j.x,j.y))*.5;}
+else if(k==30)c=mix(c,br*(.4+f*.7),smoothstep(.5,.56,m)*.85);
+else if(k==31)c=mix(c,br*(.45+f*.7),smoothstep(.36,.62,m*.7+f*.3)*.88);}
 vec3 N=normalize(vN);float s=clamp(dot(N,sol)*1.1+.12,0.,1.);if(k==0){float nu=smoothstep(.52,.72,fb(p*vec3(4.,8.,4.)+vec3(t*.012,0.,0.)+m));c=mix(c,vec3(.9),nu*.5);vec3 H=normalize(sol+normalize(vV));e+=C(0xfff0cf)*pow(max(dot(N,H),0.),36.)*.26*(1.-terra)*(1.-nu)*(1.-po);}
 float fr=pow(1.-max(dot(N,normalize(vV)),0.),2.6);gl_FragColor=vec4(c*(.2+1.12*s)+e+br*fr*(.25+.75*s)*.85,1.);}`
         });
+        const cru = c => new T.Color().setStyle(c, T.NoColorSpace);
         function mundos(lista, seg) {
             const g = new T.SphereGeometry(1, seg, (seg / 2) | 0),
                 I = new T.InstancedMesh(g, matGlobo, lista.length);
-            g.setAttribute('tipo', new T.InstancedBufferAttribute(new Float32Array(lista.map(m => TIPO[m[0]])), 1));
+            g.setAttribute('tipo', new T.InstancedBufferAttribute(new Float32Array(lista.map(m => TIPO[m[0]] ?? PADRAO[PINTURA[m[0]][0]])), 1));
             g.setAttribute(
                 'tom',
                 new T.InstancedBufferAttribute(
                     new Float32Array(
-                        lista.flatMap(() => {
-                            const c = new T.Color().setHSL(rnd(), 0.65, 0.55);
+                        lista.flatMap(m => {
+                            const c = PINTURA[m[0]] ? cru(PINTURA[m[0]][1]) : new T.Color().setHSL(rnd(), 0.65, 0.55);
                             return [c.r, c.g, c.b];
                         })
                     ),
                     3
                 )
             );
+            g.setAttribute('luzeiro', new T.InstancedBufferAttribute(new Float32Array(lista.flatMap(m => (PINTURA[m[0]] ? cru(PINTURA[m[0]][2]).toArray() : [1, 1, 1]))), 3));
             I.frustumCulled = false;
             cena.add(I);
             return I;
         }
-        const OUTROS = D.mundos.filter(m => m[0] !== 'aedros').map(([n, x, y, r], i) => ({ n, x: x - 800, z: y - 900, r, y: r > 24 ? 0 : r > 20 ? (i % 2 ? 22 : -22) : i % 2 ? -34 : 34, f: rnd() }));
+        const OUTROS = D.mundos.filter(m => m[0] !== 'aedros').map(([n, x, y, r], i) => ({ n, x: x - 800, z: y - 900, r, y: r > 24 ? 0 : r > 15 ? (i % 2 ? 20 : -20) : i % 2 ? -36 : 36, f: rnd() }));
         const IA = mundos([['aedros']], 96),
             IO = mundos(
                 OUTROS.map(o => [o.n]),
@@ -593,6 +609,59 @@ float poeira=step(.9965,h(floor(d*420.)))*faixa;gl_FragColor=vec4(c*v*.85+vec3(.
             brilho(...FU, 900, '#e6ecff', 0.75, new T.CanvasTexture(c));
             brilho(...FU, 330, '#ffffff', 0.8);
         }
+        // ---- Os Caminhos: não são um lugar, são fios de aurora que atravessam todos os domínios. E a casa de quem os tece.
+        const CM = [400, 300, -770];
+        const matFio = new T.ShaderMaterial({
+            uniforms: { t: U.t, e: { value: 0 }, foco: { value: 0.45 } },
+            transparent: true,
+            depthWrite: false,
+            blending: T.AdditiveBlending,
+            side: T.DoubleSide,
+            vertexShader: `attribute vec3 cor;attribute vec2 fio;varying vec3 vC,vN,vV;varying vec2 vU,vF;void main(){vC=cor;vU=uv;vF=fio;vN=normal;vV=cameraPosition-position;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,
+            fragmentShader: `varying vec3 vC,vN,vV;varying vec2 vU,vF;uniform float t,e,foco;void main(){float a=pow(abs(dot(normalize(vN),normalize(vV))),1.6);a*=.3+.7*pow(.5+.5*sin(vU.x*vF.y-t*.9+vF.x*9.),1.5);a*=smoothstep(0.,.06,vU.x)*smoothstep(1.,.94,vU.x);gl_FragColor=vec4(vC*max(a,0.)*(vF.x<0.?e:1.)*foco,1.);}`
+        });
+        {
+            const TONS = ['#2fe39a', '#4a86ff', '#a05cff', '#ff6fc4', '#8ff0e0'],
+                fios = [],
+                [cx, cy, cz] = CM;
+            // Cada caminho é uma trança: os mesmos pontos, com os fios se afastando e se juntando.
+            const tranca = (pontos, quantos, grossura, solta, perdida) => {
+                for (let k = 0; k < quantos; k++) {
+                    const g = new T.TubeGeometry(
+                            new T.CatmullRomCurve3(pontos.map(([x, y, z], i) => V3(x + sin(i * 1.3 + k * 2.1) * solta, y + sin(i * 0.9 + k * 1.7 + 1) * solta, z + cos(i * 1.1 + k * 2.6) * solta))),
+                            pontos.length * 7,
+                            grossura,
+                            5
+                        ),
+                        n = g.attributes.position.count,
+                        c = cru(TONS[fios.length % 5]),
+                        marca = (perdida ? -1 : 1) * (0.05 + rnd());
+                    g.setAttribute('cor', new T.BufferAttribute(new Float32Array(n * 3).map((_, i) => [c.r, c.g, c.b][i % 3]), 3));
+                    g.setAttribute('fio', new T.BufferAttribute(new Float32Array(n * 2).map((_, i) => (i % 2 ? pontos.length * 1.4 : marca)), 2));
+                    fios.push(g);
+                }
+            };
+            const roda = (r, g, y) => [cos(g * G) * r, y, sin(g * G) * r],
+                volta = (de, ate, passo, f) => Array.from({ length: Math.floor(abs(ate - de) / passo) + 1 }, (_, i) => f(de + Math.sign(ate - de) * i * passo)),
+                abismo = INF.map((q, i) => [cos(i * 1.9) * q.r * 0.7, q.y + 26, OZ + sin(i * 1.9) * q.r * 0.7]);
+            // Vem do Nada, passa por todas as moradas e sai pela casa e pelo Ponto de Fuga.
+            tranca([[-1900, 420, 700], [-1150, 240, 420], ...volta(165, -200, 15, g => roda(545 + 34 * sin(g * 3 * G), g, 95 + 60 * sin(g * 6 * G))), [-420, 260, -560], FU, [220, 390, -830], [cx + 24, cy + 40, cz + 16], [900, 420, -700], [1900, 620, -900]], 4, 1.7, 14);
+            // Pelos elementos e pelos espelhos, e desce por dentro dos nove infernos.
+            tranca([[1900, 520, 300], [1100, 300, 260], ...volta(20, 350, 15, g => roda(330 + 40 * sin(g * 4 * G), g, 95 + 45 * sin(g * 5 * G))), roda(480, 40, 150), roda(560, 75, 60), ...abismo, [-500, abismo.at(-1)[1] - 80, 500], [-1500, abismo.at(-1)[1] - 20, 900]], 4, 1.6, 12);
+            // Atravessa Aedros de ponta a ponta.
+            tranca([[-1800, 700, -500], [-800, 420, -300], [-330, 210, -110], [-60, 150, 30], [150, 150, 60], [430, 230, 90], [760, 330, -260], [cx + 24, cy + 40, cz + 16], [120, 620, -1100], [-500, 900, -1700]], 4, 1.6, 12);
+            // O manto: sai pela janela da casa e se desfaz nos caminhos.
+            tranca([[cx + 19, cy + 10, cz], [cx + 34, cy + 16, cz + 2], [cx + 52, cy + 34, cz + 6], [cx + 60, cy + 66, cz - 8], [cx + 36, cy + 104, cz - 26], [cx - 70, cy + 124, cz - 40], [cx - 230, cy + 90, cz - 40], FU], 7, 0.8, 5);
+            // Na Era do Multiverso, de terra em terra.
+            for (const [de, ate] of [[24, 99], [15, 24], [0, 15]]) {
+                const l = OUTROS.filter(o => o.r > de && o.r <= ate).map(o => [o.x, o.y, o.z]);
+                if (l.length > 3) tranca([[l[0][0] * 1.2, 210, l[0][2] * 1.2], ...l, l[0], [l[1][0] * 1.3, 240, l[1][2] * 1.3]], 2, 1.1, 5, true);
+            }
+            const m = new T.Mesh(T.mergeGeometries(fios), matFio);
+            m.frustumCulled = false;
+            cena.add(m);
+            brilho(cx, cy + 40, cz, 300, '#ffd9a0', 0.35);
+        }
         const raios = RAIOS.map(([x, y, z]) => {
             const p = [];
             let q = V3(x, y, z);
@@ -629,6 +698,7 @@ float poeira=step(.9965,h(floor(d*420.)))*faixa;gl_FragColor=vec4(c*v*.85+vec3(.
             });
             IO.instanceMatrix.needsUpdate = true;
             IO.visible = e > 0.001;
+            matFio.uniforms.e.value = e;
             matMarca.opacity = 0.55 * liso(0.6, 1, 1 - e);
             marcas.visible = e < 0.4;
         }
@@ -657,16 +727,18 @@ float poeira=step(.9965,h(floor(d*420.)))*faixa;gl_FragColor=vec4(c*v*.85+vec3(.
         for (const p of P.values())
             if (p.verb?.startsWith('deus/')) {
                 const m = MOR[p.verb.slice(5)];
-                on(p.id, m.x, MY, m.z, m.r, { ly: m.r + 4, forte: 1, bola: 1, inc: 0.2 });
+                if (m) on(p.id, m.x, MY, m.z, m.r, { ly: m.r + 4, forte: 1, bola: 1, inc: 0.2 });
             }
         for (const q of INF) on(q.n, 0, q.y, OZ, q.r * 0.86, { lx: q.r + 30, ly: 4, forte: 1, inc: 0.34, inf: q.r });
         on('ponto-de-fuga', ...FU, 120, { ly: 60, forte: 1, bola: 0.5 });
+        on('a-casa-do-tear', CM[0], CM[1] + 26, CM[2], 92, { ly: 74, forte: 1, bola: 0.9, inc: 0.24 });
+        on('os-caminhos', 0, -190, 0, 520, { ly: 480, forte: 1, inc: 0.36 });
         on('o-nada', -1300, 200, -900, 500, { ly: 0, perto: 0 });
         for (const p of P.values())
             if (p.perdida) {
                 const m = OUTROS.find(o => o.n === p.des);
                 if (p.des === 'outra') on(p.id, 0, 0, 0, 205, { perto: 0, ly: 0, inc: 0.85 });
-                else on(p.id, m.x, m.y, m.z, m.r * 1.25, { ly: m.r + 3, perto: 1000, bola: 0.8, inc: 0.6 });
+                else on(p.id, m.x, m.y, m.z, m.r * 1.25, { ly: m.r + 3, perto: m.r > 24 ? 1000 : m.r > 15 ? 850 : 700, bola: 0.8, inc: 0.6 });
             }
 
         // ---- câmera
@@ -736,10 +808,12 @@ float poeira=step(.9965,h(floor(d*420.)))*faixa;gl_FragColor=vec4(c*v*.85+vec3(.
         // Gira em volta do plano até nenhuma esfera ficar na frente.
         function livre(id, a, d, az, inc) {
             const bolas = [...P.values()].filter(p => p.id !== id && p.bola === 1).map(p => [V3(p.x, p.y, p.z), p.r + 14]);
-            if (id !== 'aedros-o-plano-material' && !P.get(id).perdida) bolas.push([V3(0, 0, 0), era === 'unica' ? 136 : 60]);
+            // Quem olha uma terra perdida não quer outra na frente.
+            if (P.get(id).perdida) for (const o of OUTROS) if (o.n !== P.get(id).des) bolas.push([V3(o.x, o.y, o.z), o.r + 3]);
+            if (id !== 'aedros-o-plano-material') bolas.push([V3(0, 0, 0), era === 'unica' ? 136 : 60]);
             const l = new T.Line3(),
                 q = V3(0, 0, 0);
-            for (const i of [inc, inc + 0.25, inc + 0.5])
+            for (const i of [inc, inc + 0.25, inc + 0.5, inc + 0.75])
                 for (let k = 0; k < 17; k++) {
                     const g = az + (k % 2 ? 1 : -1) * Math.ceil(k / 2) * 0.3,
                         p = olhar(a, d, g, i);
@@ -754,12 +828,14 @@ float poeira=step(.9965,h(floor(d*420.)))*faixa;gl_FragColor=vec4(c*v*.85+vec3(.
         };
         const geral = t => {
             parar();
+            matFio.uniforms.foco.value = 0.45;
             voar(...vistaGeral(), t);
         };
         function abrir(id, t) {
             const p = P.get(id);
             parar();
             giro = false;
+            matFio.uniforms.foco.value = id === 'os-caminhos' ? 1.1 : 0.45;
             const r = id === 'aedros-o-plano-material' && era === 'multiverso' ? 42 : p.r,
                 a = V3(p.x, p.y, p.z);
             voar(livre(id, a, r * max(4.1, (baixoDe() ? 3.7 : 3.15) / asp()), p.inf ? 0.3 : 0.16, p.inc ?? 0.3), a, t);

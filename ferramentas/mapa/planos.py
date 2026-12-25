@@ -416,6 +416,74 @@ def rio(folha, d):
     folha.paste(parte, (px0, py0))
 
 
+def caminhos(folha, d):
+    """Os Caminhos: fios de aurora que atravessam todos os domínios. Não são um lugar: não têm começo nem fim na folha."""
+    tons = ['#7dffc0', '#8fb8ff', '#c79bff', '#ffb0e0', '#e4fff4']
+    base = np.asarray(folha.convert('RGB'), np.float32)
+    # Os borrões são moles: pinta em meia resolução, um por cor, e amplia.
+    meia = (folha.size[0] // 2, folha.size[1] // 2)
+    linhas = [np.array(curva(f, 40)) for f in d['caminhos']]
+    for n, tom in enumerate(tons):
+        forca = np.zeros(folha.size[::-1], np.float32)
+        for largura, borrao, alfa in ((15, 9, .3), (2, .7, .85)):
+            fino = largura < 5
+            esc = E if fino else E / 2
+            mascara = Image.new('L', folha.size if fino else meia)
+            traco = ImageDraw.Draw(mascara)
+            for j, linha in enumerate(linhas):
+                k = np.arange(len(linha))
+                # Cada caminho é uma trança de fios que se afastam e se juntam.
+                rumo = np.gradient(linha, axis=0)
+                lado = np.stack([-rumo[:, 1], rumo[:, 0]], 1) / (np.hypot(rumo[:, 0], rumo[:, 1])[:, None] + 1e-6)
+                fio = linha + lado * (np.sin(k / 47 + n * 1.26 + j) * (17 + 9 * np.sin(k / 90 + j)))[:, None]
+                viva = .5 + .5 * np.sin(k / 61 + n * 2.1 + j * 1.7)
+                for i in range(0, len(fio) - 3, 3):
+                    traco.line([tuple(q * esc) for q in fio[i:i + 4]], fill=int(255 * alfa * (.12 + .88 * viva[i] ** 1.5)), width=max(1, round(largura * esc)))
+            mascara = mascara.filter(ImageFilter.GaussianBlur(borrao * esc))
+            forca = np.maximum(forca, np.asarray(mascara if fino else mascara.resize(folha.size, Image.BICUBIC), np.float32) / 255)
+        onde = forca > .004
+        base[onde] = 255 - (255 - base[onde]) * (1 - cor(tom) / 255 * forca[onde][:, None])
+    folha.paste(imagem(base).convert('RGBA'))
+
+
+def casa(folha, d):
+    """A Casa do Tear: metade do céu é noite e metade é manhã, e o manto sai pela janela."""
+    cx, cy, raio = d['casa']
+    lado = int(raio * 2 * E) * 2
+    x, y = malha(lado)
+    q = np.hypot(x, y)
+    a, f = le(R[1], x * 160 + 40, y * 160), le(FINO, x * 260, y * 260)
+    noite = rampa(suave(y, -1, .5), '#0a1030', '#26306a', '#6a5a9a')
+    manha = rampa(suave(y, -1, .5), '#5d86b8', '#e0b48c', '#ffe6b0')
+    c = por(noite, manha, suave(x + (a - .5) * .5, -.25, .35))
+    sorte = np.random.default_rng(12)
+    for _ in range(26):
+        px, py = sorte.uniform(-.9, -.1), sorte.uniform(-.9, .1)
+        c = luz(c, '#ffffff', np.exp(-((x - px) ** 2 + (y - py) ** 2) / sorte.uniform(4e-5, 2.4e-4)) * .9)
+    morro = .36 + .12 * x * x + .03 * np.sin(x * 5) + (a - .5) * .05
+    trigo = rampa(np.clip(.5 + .5 * np.sin(x * 60 / (.6 + y.clip(0)) + a * 5) * .6 + (f - .5) * .6, 0, 1), '#5e4a1c', '#b08a34', '#f0cf74')
+    c = por(c, trigo, suave(y - morro, 0, .02))
+    dentro = lambda x0, x1, y0, y1: suave(x, x0 - .008, x0) * suave(-x, -x1 - .008, -x1) * suave(y, y0 - .008, y0) * suave(-y, -y1 - .008, -y1)
+    c = por(c, np.array([86, 58, 40], np.float32) * (.75 + .5 * f[..., None]), dentro(-.42, .22, .02, .46))
+    telhado = suave(y - (-.36 + np.abs(x + .1) * .86), 0, .015) * suave(-y, -.05, -.035)
+    c = por(c, np.array([58, 40, 52], np.float32) * (.7 + .6 * f[..., None]), telhado)
+    c = por(c, np.array([48, 34, 30], np.float32), dentro(.06, .13, -.36, -.14))
+    c = por(c, cor('#2a1a14'), dentro(-.32, -.2, .2, .46))
+    for x0, x1 in ((-.1, .12),):
+        c = por(c, cor('#ffdf94'), dentro(x0, x1, .13, .31))
+        c = por(c, cor('#4a2f1e'), dentro((x0 + x1) / 2 - .008, (x0 + x1) / 2 + .008, .13, .31))
+    c = luz(c, '#ffc060', np.exp(-((x - .01) ** 2 + (y - .22) ** 2) / .05) * .6)
+    # O manto: sai da janela, sobe e se desfaz em fios.
+    t = np.clip((x - .06) / .9, 0, 1)
+    eixo = .22 - 1.0 * t ** 1.4 + .09 * np.sin(t * 8)
+    for k, tom in enumerate(['#c9d6ff', '#7dffc0', '#8fb8ff', '#c79bff', '#ffffff', '#ffb0e0']):
+        fio = eixo + (k - 2.5) * (.022 + .085 * t) + .02 * np.sin(t * 14 + k)
+        c = luz(c, tom, np.exp(-((y - fio) / (.016 + .008 * t)) ** 2) * suave(x, .04, .09) * .9)
+    c = luz(c, '#e8b858', np.exp(-np.abs(q - .955) / .014))
+    img = ponto_a_ponto(c, suave(-q, -.99, -.965)).resize((lado // 2, lado // 2), Image.LANCZOS)
+    folha.paste(img, (int(cx * E - img.width / 2), int(cy * E - img.height / 2)), img)
+
+
 def margem(folha, d):
     px, py, raio = d['caronte']
     lado = int(raio * 2.6 * E)
@@ -469,6 +537,43 @@ def infernos(folha, d):
 # ---------------------------------------------------------------- os mundos
 
 MAPA = np.asarray(Image.open(RAIZ / 'assets/mapa/superficie-p.webp').convert('RGB'), np.float32)
+
+
+PINTURAS = dados()['pinturas']
+
+
+def pintura(c, padrao, tom, brilho, x, y, z, m, f, terra):
+    """As terras que não têm pintura própria: um padrão e duas cores, os mesmos de js/planos3d-cena.js."""
+    if padrao == 'igual':
+        return c
+    cinza, b = c.mean(-1, keepdims=True) / 255 * 1.75, cor(brilho)
+    c = por(c, cinza * cor(tom), np.full(x.shape, .72, np.float32))
+    d = np.sqrt((x - .08) ** 2 + (y + .22) ** 2 + (z - .97) ** 2)
+    if padrao == 'veias':
+        c = luz(c, brilho, crista(m, 13) * .85)
+    elif padrao == 'luzes':
+        c = luz(c, brilho, suave(f, .66, .76) * .95)
+    elif padrao == 'faixas':
+        c = luz(c, brilho, np.clip(np.cos(y * 20 + m * 7) * 4 - 3, 0, 1) * .75)
+    elif padrao == 'aneis':
+        c = luz(c, brilho, np.clip(np.cos(d * 30) * 4 - 3, 0, 1) * .75)
+    elif padrao == 'buraco':
+        c = luz(c * suave(d, .36, .5)[..., None], brilho, np.exp(-np.abs(d - .5) * 15) * .9)
+    elif padrao == 'partido':
+        d = np.abs(x + (m - .5) * .8 - y * .25)
+        c = luz(c * suave(d, .04, .1)[..., None], brilho, np.exp(-np.abs(d - .1) * 22) * .9)
+    elif padrao == 'metade':
+        c = por(c, cinza * b, suave(x + (m - .5) * .5, -.06, .06))
+    elif padrao == 'placas':
+        px, py = (x + y * .5 + (m - .5) * .9) * 3.2 + 9, (y - x * .3 + (f - .5) * .3 - (m - .5) * .7) * 3.2 + 9
+        sorte = np.modf(np.abs(np.sin(np.floor(px) * 12.9 + np.floor(py) * 78.2) * 43758.5))[0]
+        junta = np.maximum(np.abs(px % 1 - .5), np.abs(py % 1 - .5))
+        c = luz(c * (.62 + .7 * sorte)[..., None], brilho, suave(junta, .44, .49) * .7)
+    elif padrao == 'manchas':
+        c = por(c, b * (.45 + f[..., None] * .8), suave(m, .5, .56) * .85)
+    elif padrao == 'nevoa':
+        c = por(c, b * (.55 + f[..., None] * .7), suave(m * .7 + f * .3, .36, .62) * .88)
+    return c
 
 
 def globo(lado, destino='aedros', semente=0):
@@ -525,6 +630,9 @@ def globo(lado, destino='aedros', semente=0):
         alfa = alfa * suave(m + f * .3 - (x + 1) * .3 - .2, 0, .05)
         c = luz(c, '#fff2c8', suave(-(m + f * .3 - (x + 1) * .3 - .2), -.12, 0) * .9)
         brilho = '#fff2c8'
+    elif destino in PINTURAS:
+        c = pintura(c, *PINTURAS[destino], x, y, z, m, f, terra)
+        brilho = PINTURAS[destino][2]
     elif destino != 'aedros':
         sorte = np.random.default_rng(semente)
         tom = 128 + sorte.uniform(-1, 1, 3) * 110
@@ -546,7 +654,7 @@ def halo(lado, tom, forca):
 
 
 def mundos(d):
-    esc, meio = 2, d['raios']['material']
+    esc, meio = 4, d['raios']['material']
     folha = Image.new('RGBA', (meio * 2 * esc,) * 2)
     for i, (destino, px, py, raio) in enumerate(d['mundos']):
         lado = int(raio * 2 * esc)
@@ -575,6 +683,8 @@ def sozinho(d):
 
 def pintar_roda(d):
     folha = roda(d).convert('RGBA')
+    caminhos(folha, d)
+    casa(folha, d)
     margem(folha, d)
     rio(folha, d)
     infernos(folha, d)

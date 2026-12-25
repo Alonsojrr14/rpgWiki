@@ -228,7 +228,9 @@ Plano novo pede seção no apêndice e linha em `PLANOS`; terra perdida nova tro
 `planos-3d.html`, também no menu Beta, mostra o mesmo desenho de `planos.html`, com os mesmos dados (`dados/planos.js`), textos (`livros/apendice-planos.md`) e endereços. Não muda nada em `planos.html`.
 
 - `js/planos3d-cena.js` tem mundos, anéis, Astral, rio, céu, câmera, toque e a descida pelo rio; `js/planos3d-obras.js` tem as doze moradas, o Feérico, as Sombras, Caronte e os nove infernos; `js/pagina-planos-3d.js` cuida do painel, dos nomes e dos botões.
-- Deus, inferno ou terra nova em `dados/planos.js` precisa também da sua cena em `planos3d-obras.js` (`CENAS`, `NOINF`) ou da sua pintura em `planos3d-cena.js` (`TIPO`). O teste avisa.
+- Deus ou inferno novo em `dados/planos.js` precisa também da sua cena em `planos3d-obras.js` (`CENAS`, `NOINF`). O teste avisa.
+- Os Caminhos não são um lugar: são os fios de `caminhos`, em pontos da folha, que o pintor e o alvo do toque seguem. Em 3D os fios saem das posições dos próprios planos.
+- Terra perdida nova: um lugar em `mundos`, uma linha em `pinturas` (padrão, cor e brilho, lida pelo pintor de `planos.html` e pelo 3D), uma linha em `PLANOS` e o texto no apêndice. Depois, `python ferramentas/mapa/planos.py mundos aedros`.
 - O ruído das pinturas vem de uma textura feita na hora. Não troque por conta no shader: em Windows a abertura passa de 3 para 18 segundos.
 - Mudou a pintura do mapa (serra, mata, costa)? Refaça `assets/mapa/3d/` e `gerado/relevo-3d.js` com `python ferramentas/mapa/relevo3d.py cima PASTA`, `baixo PASTA` e `gravar PASTA`. Mudou só texto, estrada ou localidade, não precisa.
 

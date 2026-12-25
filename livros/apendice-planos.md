@@ -55,6 +55,7 @@ Nada disto muda a regra de D&D. As magias funcionam como no livro; o que muda é
 | **Viagem Planar** | Qualquer plano que exista | ✦ Pede um diapasão afinado para o plano. Os afinados para os mundos perdidos não soam mais |
 | **Portal** | Qualquer plano que exista | O deus dono do lugar pode recusar |
 | Os portais antigos, no fundo de Edimos | ⚠️ Não se sabe | Já estavam lá quando a cratera se chamava Garganta do Diabo |
+| Os **Caminhos** | Qualquer plano, em qualquer tempo | ⚠️ Só se viu acontecer com Desty ou Lorian levando |
 | Morrer | Submundo | Pelas Lágrimas de Örm. A volta é que é difícil |
 
 ### O que não é outro plano
@@ -197,8 +198,8 @@ olhava para dentro da roda via vários no meio.
 ### As moradas dos deuses
 
 ✦ Cada divindade tem a sua, do lado oposto ao de quem a completa: a guerra diante da festa, a terra diante do
-céu, o sol diante da lua, o equilíbrio diante da morte. **Desty** é a exceção: não mora na roda, guarda o
-Ponto de Fuga.
+céu, o sol diante da lua, o equilíbrio diante da morte. **Desty** é a exceção: mora fora da roda, na
+[Casa do Tear](#a-casa-do-tear), ao lado do Ponto de Fuga que ela guarda.
 
 ✦ **Para onde vão os mortos.** Todos chegam a Örm primeiro. Dali *descem ou sobem, conforme o que
 mereceram*: quem viveu bem é levado à morada do deus que honrou, e quem fez por onde desce aos infernos. Örm
@@ -343,6 +344,51 @@ quando cair.
 *Gancho:* ✦ os protagonistas escreveram o fim do Multiverso. O que está escrito pode ser lido, e o que pode
 ser lido pode ser rasgado.
 
+### Os Caminhos
+
+**Não são um lugar.** São os fios por onde tudo o que acontece vai de um instante ao outro, e **atravessam todos os
+domínios e o Multiverso inteiro**: passam pelas moradas, pelos elementos, pelos infernos, por cada terra e pelo
+Nada. Quem os vê, vê **auroras**, às vezes sobre um chão de **areia**. **Edward** os estudava quando conheceu
+**Desty**, que os tece e guarda.
+
+O grupo da Era da Redenção se acostumou a vê-los. Foi deles que **Lorian** tirou a força para abrir o portal de
+auroras que levou todos ao laboratório de Edward, antes de tudo, e foi neles que o grupo encontrou Desty na
+última batalha. No fim, **Marceline** se desfez em caminhos e foi embora por todos eles ao mesmo tempo
+(Sessão final, pt 2).
+
+✦ Como passam por toda parte, entra-se neles de qualquer lugar, e não há porta para vigiar. O que se vê lá dentro
+muda com quem olha. A areia é a mesma da pequena ampulheta que **Zoe** deu a Desty.
+
+**Na Era do Multiverso.** Iam de terra em terra, e eram a única coisa que ligava uma à outra. ✦ Ninguém os seguia
+até o fim: na terra seguinte, o caminho já parecia ter sido sempre dali. Na última batalha começaram a se despedaçar.
+
+**Hoje.** ✦ Continuam atravessando todos os domínios, e no centro só passam por Aedros. Onde havia outra terra, o fio
+acaba no ar. As auroras do rito dos balões e as do céu de Aurora são o mais perto que um vivo chega de os ver sem
+morrer.
+
+*Gancho:* ✦ há pegadas novas na areia. São de alguém que anda de costas.
+
+⚠️ Se qualquer um pode aprender a entrar neles, ou só quem Desty e Lorian levam, o material não diz.
+
+### A Casa do Tear
+
+✦ Onde **Desty** vive. É uma casa de lavoura no meio de um trigal, do lado de fora da roda, a poucos passos do Ponto
+de Fuga: a casa de **Ushgar** em que ela cresceu quando se chamava **Dalila**, refeita de memória. A memória erra em
+detalhes, e ela deixou os erros. Metade do céu é noite, metade é manhã, e cada cômodo está numa hora diferente.
+
+✦ Na sala há um tear, e nele o manto que ela veste, que nunca ficou pronto. O pano sai pela janela, sobe e se desfaz
+em fios. É ali que os caminhos passam mais perto uns dos outros, mas não é ali que começam. Na cozinha, a mesa está
+posta para três. Ela come sozinha.
+
+**Na Era do Multiverso.** ✦ Já era uma só. Da janela viam-se todas as terras, e ela conhecia cada uma pelo avesso, que
+é o lado em que se veem os nós.
+
+**Hoje.** ✦ O tear continua. Falta no manto um pedaço do tamanho de uma mão, e ela não o tece de novo. Quem pergunta
+ouve que aquele pedaço está emprestado.
+
+*Gancho:* ✦ alguém tem sentado no terceiro lugar da mesa. O prato amanhece usado, e Desty, que vê o passado e o
+futuro ao mesmo tempo, não sabe de quem é.
+
 ### O Nada
 
 O que havia antes de **Desty** abrir o tempo, e o que há do lado de fora. Não é escuro nem frio, porque não é.
@@ -353,9 +399,12 @@ O que havia antes de **Desty** abrir o tempo, e o que há do lado de fora. Não 
 
 ## As terras perdidas ✦
 
-O que o grupo da Era da Redenção viveu foi *"apenas uma das inúmeras tentativas"*. Estas são doze das outras,
-todas inventadas. Ninguém contou quantas eram. Todas eram Aedros, com o mesmo mapa e um acontecimento
-diferente, e nenhuma existe mais.
+O que o grupo da Era da Redenção viveu foi *"apenas uma das inúmeras tentativas"*. Estas são cinquenta e
+duas das outras, todas inventadas. Ninguém contou quantas eram. Todas eram Aedros, com o mesmo mapa e um
+acontecimento diferente, e nenhuma existe mais.
+
+Os deuses e os planos comuns eram os mesmos para todas, e por isso o que mudava era sempre coisa de gente. Uma
+terra perdida também não responde o que está em aberto na nossa: ali foi de outro jeito, e só.
 
 ### A Coroa de Edward
 
@@ -441,6 +490,343 @@ perto de si mesmo que as distâncias acabaram, e com elas os reinos.
 
 *O que sobrou:* um grupo deles que estava fora quando ela caiu. São os únicos Viajantes que podem se reunir, e
 os nossos dariam tudo para saber como.
+
+### A Terra sem Ruptura
+
+✦ Em −1200 EC os bruxos discutiram, e ninguém foi embora. Sem dissidentes não houve **Viajantes**, e a
+magia de atravessar distâncias nunca foi inventada. Cada vale tinha a sua bruxa, a sua lei e a certeza de
+ser o mundo inteiro.
+
+*O que sobrou:* um mapa na Casa da Palavra, assinado por trinta vales, em que cada um se desenhou sozinho
+no centro.
+
+### A Terra das Duas Caras
+
+✦ **Kaila** descobriu a traição e perdoou. **Sebastian** e **Ananya** ficaram soltos, imortais e felizes, e
+o contrapeso do universo não teve onde parar. A cada geração nascia mais gente com o rosto de um dos dois,
+até não nascer mais ninguém com outro.
+
+*O que sobrou:* no Plano das Sombras, uma multidão de duas sombras só, repetidas.
+
+### O Pomar
+
+✦ **Kaila** não guardou o feitiço: plantou a **Maçã da Imortalidade**, e quem passava colhia. Ninguém
+morria, e com o tempo ninguém mais quis ter filhos. A última criança dessa terra tinha dois mil anos e
+ainda era chamada de menina.
+
+*O que sobrou:* nas Lágrimas de Örm, o dia em que ela caiu. O barqueiro fez uma viagem só, e foi a mais
+cheia de todas.
+
+### A Garganta Aberta
+
+✦ A **Garganta do Diabo** não parou de crescer. Primeiro engoliu o deserto, depois as estradas que davam a
+volta nele. No fim, os reinos eram uma borda em torno de um buraco, e a profissão mais respeitada era a de
+quem media a beira.
+
+*O que sobrou:* no Plano da Terra, uma ponte de Edimos, comprida demais, que não encosta em nenhum dos
+lados.
+
+### A Terra da Bigorna
+
+✦ Os anões não entraram em Montehara: desceram dela, com as forjas nas costas. **Doherimm** virou uma
+cidade em cada reino. Tudo era de metal e bem feito, das pontes às árvores, porque as de madeira tinham ido
+para os fornos.
+
+*O que sobrou:* no Plano do Fogo, uma chama de forja que ainda segue o horário de trabalho de lá.
+
+### A Casa Inteira
+
+✦ Em 720 EC as famílias que iam fundar **Eilimoor** desfizeram as malas. Surass teve porto e lavoura, e um
+trono só. **Edward** e **Arthur** nasceram primos, dividiram o quarto, e ninguém precisou trair ninguém. Os
+dois passaram a vida brigando por causa de uma janela.
+
+*O que sobrou:* no Plano Feérico, um convite para um jantar das duas casas. O lugar ainda está posto.
+
+### A Lei do Machado
+
+✦ **Haubergeron** não parou no leste. Por volta de 1100 EC o continente inteiro obedecia à regra dele: quem
+toma, tem. Houve trezentos reis em cem anos. O último reinou uma tarde e gastou o tempo procurando alguém
+que quisesse o cargo.
+
+*O que sobrou:* em Pyrrhos, um batalhão só de reis, que não aceita receber ordem.
+
+### A Terra sem Lasthope
+
+✦ O **Ano Sem Colheita** não aconteceu. Foi uma terra farta e, por isso mesmo, sem capital: ninguém
+precisou andar até o meio do continente para não morrer. As seis estradas nunca se cruzaram, e os reinos se
+conheciam só de ouvir falar.
+
+*O que sobrou:* no Plano Astral, uma encruzilhada. Quem passa por ela encontra gente que nunca tinha se
+visto e que estranha a falta.
+
+### A Terra dos Segredos
+
+✦ **Carlisle Al-Ghul** não fundou uma irmandade, fundou um reino, e o juramento da **Liga das Sombras**
+virou lei para todos. Segredo era moeda. Os ricos eram os que sabiam mais, e os pobres já tinham contado
+tudo, até o próprio nome.
+
+*O que sobrou:* na Noite Guardada, um cofre com o tesouro desse reino. Está cheio, e Serenity não diz de
+quê.
+
+### O Portão de Argus
+
+✦ **Argus** foi construída para olhar o que havia além do fim da estrada. Numa noite, abriram o portão. O
+último relatório da guarnição chegou inteiro a Lasthope, com assinatura e data, e dizia que não havia
+motivo para preocupação. Todos os outros reinos escreveram o mesmo, um por ano, do norte para o sul.
+
+*O que sobrou:* em Glaciara, um portão no meio do gelo, aberto para o lado de cá. Nem os caçadores do gelo
+chegam perto.
+
+### A Terra das Rainhas
+
+✦ **Dromoka** e **Elira** desceram do platô de Aurora e o continente se ajoelhou. As duas dragoas dividiram
+tudo, uma de dia e a outra de noite, e as luzes do norte passaram a acompanhar a corte. Foi um governo
+justo. Só era difícil discordar.
+
+*O que sobrou:* no Alto, um trono de gelo com dois assentos. Laxus manda tirar a neve.
+
+### A Terra sem Véu
+
+✦ Em 1400 EC as cortes feéricas e os reinos mortais não assinaram pacto nenhum, e as portas ficaram abertas
+dos dois lados. Meio continente morava lá e trabalhava aqui. A única lei era a da hospitalidade, e houve
+guerras inteiras interrompidas porque alguém ofereceu chá.
+
+*O que sobrou:* no Plano Feérico, uma vila de mortais que se considera visita há trezentos anos.
+
+### O Primeiro Filho
+
+✦ **Edward** nasceu primeiro. Herdou a coroa de Eilimoor e não teve a vida livre para estudar: nunca foi
+aprendiz de **Merlin** nem fez cristal nenhum. Foi um rei correto, engordou, criou cavalos. Às vezes parava
+no meio de uma frase, como quem esqueceu o nome de alguém.
+
+*O que sobrou:* em Finis, um lugar vazio. É a única terra em que Edward não deixou nada nos infernos.
+
+### A Guerra da Madeira
+
+✦ O que os livros contam aqui, lá foi verdade: a guerra de 1650 foi mesmo pela madeira de Surass. Não havia
+segredo por trás. Os reinos lutaram até a última árvore, e a paz foi assinada em pedra porque não sobrou
+papel.
+
+*O que sobrou:* na Mata Primeira, uma clareira com milhares de tocos cortados a machado. Tyriër não deixa
+replantar.
+
+### A Terra dos Onze
+
+✦ Ninguém morreu na colina em 1652. Os **onze** voltaram, o povo os aclamou, e cada um ficou com um pedaço
+do continente. Em vinte anos estavam em guerra uns com os outros, todos convencidos de estar do lado certo.
+**Zoe** foi a única que recusou a coroa.
+
+*O que sobrou:* no Campo Vermelho, onze estandartes. De manhã lutam entre si e à tarde jantam juntos.
+
+### A Terra que Lembra
+
+✦ **Merlin** morreu antes de terminar o feitiço, e ninguém esqueceu nada. A guerra virou feriado, depois
+virou dívida, depois virou motivo. Surass e Eilimoor lutaram mais quatro vezes, e cada criança sabia de cor
+o nome de quem devia odiar.
+
+*O que sobrou:* em Inferna, um livro de nomes que ainda recebe anotações.
+
+### A Esquecida
+
+✦ O feitiço de **Merlin** saiu forte demais. Não apagou a guerra: apagou tudo. O continente acordou sem
+saber ler, sem saber de quem era a casa nem de quem eram os filhos. Foram gentis uns com os outros, porque
+ninguém tinha motivo para não ser.
+
+*O que sobrou:* em toda parte dos planos comuns, gente que não sabe de onde veio. Quase nunca é de lá, mas
+ninguém tem como provar.
+
+### A Mecânica
+
+✦ **Norki** aceitou ser filho de **Edward**. O gorila mecânico foi só o primeiro. Vieram soldados, pontes,
+bois e, por fim, vizinhos, todos de engrenagem. Quando a última pessoa morreu, as máquinas continuaram
+abrindo as lojas na hora certa.
+
+*O que sobrou:* em Ferrovia, um trem que ninguém ali construiu e que é o único a chegar no horário.
+
+### A Vindima Roxa
+
+✦ **Timonthe** dividiu as **uvas mágicas** com todo mundo. Os vinhedos de Venturielli pegaram a muda, e em
+uma geração o continente inteiro tinha cabelo roxo e conversava com cervos. Não se fechou um só acordo
+comercial, porque os bichos também votavam.
+
+*O que sobrou:* na Mesa Posta, um barril que Pahrs só abre para quem prometer não perguntar a safra.
+
+### A Bandeira de Hendrick
+
+✦ Depois da guerra, **Hendrick** não juntou uma tripulação, juntou todos os portos. O continente passou a
+ser só o lugar onde se consertava navio. Havia uma lei, escrita na vela do capitão, e ela mudava com o
+vento. Diziam que era a terra mais livre de todas, e a que mais naufragava.
+
+*O que sobrou:* no Palácio de Coral, uma mesa reservada para uma tripulação que chega cantando toda noite.
+
+### O Reinado Achado
+
+✦ Em 1660 **Khaleesi** disse sim, e não partiu para lugar nenhum. O sangue feérico a manteve moça, e ela
+reinou bem por quase um século. O povo desaprendeu a escolher, a discordar e a imaginar outra pessoa
+naquela cadeira. Ela também.
+
+*O que sobrou:* no Plano Feérico, uma coroa pendurada num galho. A rainha das fadas pediu que não mexam.
+
+### A Febre do Minério
+
+✦ **Arthur II** contou ao continente de onde vinha a riqueza de Surass. Ele abria a passagem, e vinte e
+seis reinos cavavam. O **minério feérico** foi parar em espada, em telhado e em sopa. O chão brilhava de
+noite, e as pessoas começaram a brilhar também.
+
+*O que sobrou:* no Plano Feérico, uma cratera que as cortes cercaram. É por causa dela que hoje se pergunta
+tanto na porta.
+
+### A Terra sem Coroa
+
+✦ **Arthur II** teve de escolher entre o trono e **Diana**, e casou com ela numa vila de pescadores. O
+**Parlamento** ficou, deu certo, e os outros reinos copiaram. Tudo se votava. A última sessão tratou dos
+terremotos e foi adiada por falta de quórum.
+
+*O que sobrou:* na Casa da Balança, uma ata sem fim. Lecas lê um trecho por dia e parece gostar.
+
+### A Terra da Lua Cheia
+
+✦ **Solaris** não desceu no litoral, e **Helinoor** seguiu com a maldição dela. Uma mordida aqui, outra
+ali, e em dez anos metade do continente uivava. Acabaram se acertando: as portas ganharam tranca por
+dentro, e o dia seguinte à lua cheia era feriado para pedir desculpas.
+
+*O que sobrou:* no Plano Etéreo, um uivo. Os cachorros de Aedros respondem, e ninguém sabe a quem.
+
+### A Terra das Shinjus
+
+✦ Alguém juntou as cinquenta e oito **shinjus** e, em vez de guardar, distribuiu. Cada vila ficou com uma.
+Havia a cidade da formiga, onde ninguém parava, e a do bicho-preguiça, onde ninguém chegou a terminar o
+muro. Funcionou até alguém perguntar qual era a melhor.
+
+*O que sobrou:* na Mata Primeira, cinquenta e oito pegadas diferentes na mesma trilha, todas indo embora.
+
+### A Silenciosa
+
+✦ Ninguém descobriu **Carlisle**, e o trato foi cumprido até o fim. **Lis** passou a ouvir tudo, porque
+todo som do mundo ia para ela. O resto do continente ficou mudo: o mar, os sinos, o choro. Aprenderam a
+falar com as mãos, e era ela quem tapava os ouvidos.
+
+*O que sobrou:* no Plano de Caronte, uma parede lisa que não se abre com música. A música chega nela e
+some.
+
+### O Catorze de Junho
+
+✦ O **Festival da Colheita** de Växtz foi tão bom que ninguém quis que acabasse. O rei **Thadeus Foster**
+decretou mais um dia, e depois mais um. Quando notaram, o sol nascia sempre na mesma data. Ninguém
+envelhecia, a cerveja não acabava, e havia gente chorando atrás das barracas.
+
+*O que sobrou:* em Frigus, uma barraca de maçã do amor. É sempre a primeira hora da festa, e o dono sorri
+sem parar.
+
+### A Carta Aberta
+
+✦ **Zoe Hurt** plantou uma mensagem na cabeça de uma criança, e ela passou para todas as outras. Em um mês
+o continente pensava em voz alta. Não houve mais mentira, nem surpresa, nem conversa. Os casamentos duraram
+uma semana ou a vida toda.
+
+*O que sobrou:* em Mendacium, uma cela vazia com um aviso na porta. Os diabos não conseguiram enganar
+ninguém que veio de lá.
+
+### A Terra dos Lorians
+
+✦ Quando **Lorian** saltou no Ponto de Fuga, foi aqui que mais dele caiu. O ferreiro era Lorian, o capitão
+era Lorian, e os três ladrões da ponte também. Davam-se bem, desde que ninguém falasse em quem tinha
+chegado primeiro.
+
+*O que sobrou:* no Astral, um acampamento com doze canecas iguais. Uma delas ainda está quente.
+
+### A Acolhida
+
+✦ Em 1739 os **experimentos de Haubergeron** saíram de lá com medo do que iam ouvir, e na primeira vila
+alguém pôs mais pratos na mesa. Não precisaram descer. O subterrâneo ficou vazio, e em vinte anos já
+ninguém se lembrava de achar aquilo estranho.
+
+*O que sobrou:* no submundo, muitas famílias que ainda andam juntas. Quem veio do mundo de baixo às vezes
+para e fica olhando.
+
+### O Jardim de Emily
+
+✦ Em cada terra havia uma **Emily** doente. Nesta, **Marceline** chegou a tempo e a cura pegou. A elfa
+viveu, plantou, e deu nome de gente a cada árvore. Nunca houve **Emma**, e Emily dizia sentir falta de uma
+irmã que não tinha.
+
+*O que sobrou:* na Mata Primeira, um canteiro. Uma das árvores se chama Emma, e é a mais nova.
+
+### A Terra da Cópia
+
+✦ O projeto de 1740 deu certo uma vez. **Marceline** deixou aqui uma duplicata para cuidar de tudo no lugar
+dela, e a cópia levou a tarefa a sério: respondeu a cada prece, uma por uma, até as que se contradiziam. O
+mundo ficou cheio de milagres que não combinavam.
+
+*O que sobrou:* no Ponto de Fuga, um bilhete com a letra de Marceline, que ela garante não ter escrito.
+
+### A Partida ao Meio
+
+✦ **Khrogan** testou a arma nova e não conseguiu parar o golpe. O corte foi do norte ao deserto, e as duas
+metades se afastaram um palmo por ano. No começo dava para conversar de um lado para o outro. Depois, só
+com bandeiras.
+
+*O que sobrou:* no Plano do Ar, uma ponte de corda com um nó no meio, feito por duas pessoas que nunca se
+tocaram.
+
+### O Entardecer
+
+✦ Ninguém foi a **Hollowfield** procurar **Kael**. O milho cresceu até Lasthope, com o sol sempre a ponto
+de se pôr, e em cada encruzilhada havia um espantalho virado para quem chegava. Colhia-se o ano todo. Não
+se dizia para quem.
+
+*O que sobrou:* no Dia Aberto, um canto do campo em que é fim de tarde. Os campeões de Solaris treinam de
+costas para ele.
+
+### A Terra dos Faróis
+
+✦ **Lorian Prime** pôs faróis em toda parte e braceletes em todo braço. Ninguém andou mais. As estradas
+fecharam de mato, e os mapas viraram enfeite. Um dia os faróis pararam, e cada pessoa estava num lugar que
+não sabia onde ficava.
+
+*O que sobrou:* no Plano Etéreo, luzes que piscam em intervalos certos. Quem as segue chega sempre a uma
+sala de jantar vazia.
+
+### A Terra dos Balões
+
+✦ O rito dos balões deixou de ser uma vez por mês. Todo dia, às **20:02**, o continente soltava mais um
+para **Marceline**, e as auroras foram se juntando até cobrir a noite. Já não se via estrela nem lua. Ela
+não voltou, e ninguém quis ser o primeiro a parar.
+
+*O que sobrou:* no Astral, balões acesos que sobem devagar. Quem encosta o ouvido neles escuta um pedido.
+
+### A Terra dos Campeões
+
+✦ O homem que vencia todos os torneios vendeu a receita. A droga desceu de Persoutéz para os portos, e em
+cinco anos qualquer padeiro levantava uma carroça. Ninguém passava dos trinta. As estátuas eram magníficas,
+e quase não havia quem as limpasse.
+
+*O que sobrou:* em Venatus, uma arena com a melhor plateia dos infernos. Todos pagaram a entrada com o
+mesmo frasco.
+
+### A Terra das Fases
+
+✦ O que acontece com **Moon Island** aqui acontecia com o continente inteiro lá. Aparecia completo na lua
+cheia e sumia na lua nova. O povo plantava depressa, guardava tudo em barcos e tinha um animal para ser
+quando o chão faltasse. Por que era assim, também não sabiam.
+
+*O que sobrou:* no Plano da Água, uma frota ancorada que espera a lua cheia. Já houve muitas.
+
+### A Terra Escrita
+
+✦ Uma folha do **Livro do Destino** caiu aqui, e alguém a copiou. Todos sabiam o dia do próprio casamento,
+da falência e da morte, e chegavam na hora. Era um lugar calmo e sem curiosidade nenhuma. No fim da folha
+estava escrito que ela acabava ali.
+
+*O que sobrou:* na Casa da Palavra, a cópia. Está guardada com a face virada para baixo.
+
+### A Quase Igual
+
+✦ Tudo o que aconteceu aqui aconteceu lá, com os mesmos nomes, nos mesmos dias. A única diferença conhecida
+é uma padaria em Lasthope que abria do outro lado da rua. Foi a última a cair, em 1746, e quem estava nela
+achou que a história tinha dado certo.
+
+*O que sobrou:* nada que se reconheça. Se alguém de lá estivesse entre nós, não teria como saber.
 
 ### As outras
 

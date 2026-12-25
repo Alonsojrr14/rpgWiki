@@ -13,6 +13,11 @@
             relacoes: [{ com: 'personagem/sebastian', como: 'Prisioneiro', inverso: 'Prisão' }, { com: 'personagem/kaila', como: 'Quem a fez de prisão', inverso: 'Onde prendeu Sebastian' }]
         }),
         c('ponto-de-fuga', 'Ponto de Fuga', 'Tempo e destino', 'O lugar sem tempo nem espaço', 'Onde as gêmeas nasceram, onde a Saga das Duplicatas terminou e onde se escreve no Livro do Destino.', 'Ponto de Fuga'),
+        c('os-caminhos', 'Os Caminhos', 'Tempo e destino', 'As auroras que atravessam tudo', 'Os fios por onde tudo o que acontece vai de um instante ao outro. Não são um lugar: atravessam todos os domínios e o Multiverso. Desty os tece, Edward a conheceu quando os estudava, e Marceline se desfez neles.', '', {
+            mencoes: ['Os Caminhos'], ficha: [['No mapa', '[Mapa dos planos](planos.html?plano=os-caminhos)'], ['Onde ficam', 'Em lugar nenhum: passam por todos'], ['Quem os guarda', 'Desty, que mora na [Casa do Tear](planos.html?plano=a-casa-do-tear)'], ['Como se veem', 'Auroras, sobre um chão de areia'], ['Em aberto', 'Quem pode aprender a entrar neles']],
+            trechos: [{ titulo: 'O que são', doc: PLANOS, secao: 'os-caminhos' }],
+            relacoes: [{ com: 'deus/desty', como: 'Guardiã', inverso: 'O que ela guarda' }, { com: 'personagem/edward-talbot', como: 'Quem os estudava', inverso: 'O que estudava' }, { com: 'personagem/lorian', como: 'Quem tirou deles um portal', inverso: 'De onde tirou o portal' }, { com: 'personagem/marceline-abadeer', como: 'Quem se desfez neles', inverso: 'No que se desfez' }]
+        }),
         c('paradoxo-do-ponto-de-fuga', 'Paradoxo do Ponto de Fuga', 'Tempo e destino', 'Nascer fora do tempo', 'Quem nasce fora do tempo pode existir antes de ter nascido. É por isso que Bessemer forja na criação do mundo.', 'Paradoxo do Ponto de Fuga'),
         c('duplicatas', 'Duplicatas', 'Tempo e destino', 'O contrapeso do universo', 'Um mecanismo de equilíbrio nascido da imortalidade de Sebastian e Ananya: os mesmos rostos reaparecem ao longo dos séculos.', 'Duplicatas', { mencoes: ['Duplicatas', 'duplicatas'] }),
         c('coexistencia', 'Coexistência de versões', 'Tempo e destino', 'Encontrar a si mesmo', 'Enquanto houve viagem no tempo e Multiverso, a mesma pessoa podia ocupar a mesma cena que outra versão de si.', 'Coexistência de versões'),

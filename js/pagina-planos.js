@@ -18,7 +18,7 @@
         'aedros-o-plano-material': [CX, CY, R.material], 'plano-feerico': [CX, CY - 200, 150], 'plano-das-sombras': [CX, CY + 200, 150], 'plano-etereo': [CX - 245, CY, 90],
         'plano-da-agua': [CX, CY - 340, 120], 'plano-da-terra': [CX + 340, CY, 120], 'plano-do-fogo': [CX, CY + 340, 120], 'plano-do-ar': [CX - 340, CY, 120],
         'lagrimas-de-orm': [CX, 1240, 160], 'plano-de-caronte': [...D.caronte.slice(0, 2), 80], 'plano-astral': [CX + 431, CY - 431, 170],
-        'ponto-de-fuga': [D.fuga[0], D.fuga[1], 110], 'o-nada': [190, 250, 180]
+        'ponto-de-fuga': [D.fuga[0], D.fuga[1], 110], 'a-casa-do-tear': [D.casa[0], D.casa[1], 130], 'os-caminhos': [CX, 1150, 900], 'o-nada': [190, 250, 180]
     };
     for (const [deus, x, y] of D.moradas) onde[daMorada.get(deus).id] = [x, y, R.morada * (deus === 'orm' ? 1.35 : 1.15)];
     for (const [id, x, y, rx] of D.infernos) onde[id] = [x, y, rx];
@@ -37,6 +37,8 @@
     const [e0, e1] = R.elementos;
     const [m0, m1] = R.espelhos;
     const noAnel = (graus, texto, classe) => { const [x, y] = polar((e0 + e1) / 2, graus).split(' '); return nome(x, y, texto, classe); };
+    // Uma linha macia pelos pontos: cada ponto puxa a curva, e ela passa pelo meio de dois em dois.
+    const macia = p => `M${p[0].join(' ')}` + p.slice(1, -1).map((q, i) => `Q${q.join(' ')} ${(q[0] + p[i + 2][0]) / 2} ${(q[1] + p[i + 2][1]) / 2}`).join('') + `L${p.at(-1).join(' ')}`;
     const rio = `M${D.rio.map(p => p.join(' ')).join('L')}`;
     const emMundos = D.mundos.filter(m => m[0] !== 'aedros');
     const deDesenho = new Map([...planos.values()].filter(p => p.perdida).map(p => [p.desenho, p]));
@@ -55,11 +57,13 @@
             ${emMundos.map(([d, x, y, r]) => alvo(deDesenho.get(d).id, circulo(x, y, r))).join('')}</g>
         <g class="p-era" data-de="unica"><image href="assets/planos/aedros.webp" x="${CX - R.material}" y="${CY - R.material}" width="${lado}" height="${lado}"/>
             ${alvo('aedros-o-plano-material', circulo(CX, CY, R.material))}</g>
+        ${alvo('os-caminhos', `<path d="${D.caminhos.map(macia).join('')}"/>`).replace('p-alvo', 'p-alvo p-fio p-trama')}
         ${alvo('lagrimas-de-orm', `<path d="${rio}"/>`).replace('p-alvo', 'p-alvo p-fio')}
         ${alvo('plano-de-caronte', circulo(D.caronte[0], D.caronte[1], D.caronte[2] + 6))}
         ${D.moradas.map(([deus, x, y]) => alvo(daMorada.get(deus).id, circulo(x, y, R.morada * (deus === 'orm' ? 1.18 : 1)))).join('')}
         ${D.infernos.map(([id, x, y, rx]) => alvo(id, `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${rx * .2}"/>`)).join('')}
         ${alvo('ponto-de-fuga', circulo(D.fuga[0], D.fuga[1], D.fuga[2] + 8))}
+        ${alvo('a-casa-do-tear', circulo(D.casa[0], D.casa[1], D.casa[2] + 6))}
         ${nome(CX, CY - 240, 'Feérico')}${nome(CX, CY + 240, 'Sombras')}${nome(CX - 243, CY, 'Etéreo', 'menor p-perto')}
         ${noAnel(-90, 'Água')}${noAnel(0, 'Terra')}${noAnel(98, 'Fogo')}${noAnel(180, 'Ar')}
         ${noAnel(-45, 'Lodo', 'menor p-perto')}${noAnel(45, 'Magma', 'menor p-perto')}${noAnel(135, 'Cinza', 'menor p-perto')}${noAnel(-135, 'Gelo', 'menor p-perto')}
@@ -67,10 +71,10 @@
         ${nome(762, 1336, 'Lágrimas de Örm', 'menor dir p-perto')}${nome(D.caronte[0] + 14, D.caronte[1] + 56, 'Caronte', 'menor')}
         ${D.moradas.map(([deus, x, y]) => { const p = daMorada.get(deus); return embaixo(x, y + R.morada * (deus === 'orm' ? 1.18 : 1), [p.curto, p.nome]); }).join('')}
         ${D.infernos.map(([id, x, y, rx]) => nome(x + rx + 16, y + 6, planos.get(id).nome, 'esq')).join('')}
-        ${nome(D.fuga[0] + D.fuga[2] + 24, D.fuga[1], 'Ponto de Fuga', 'esq')}
+        ${nome(D.fuga[0] + D.fuga[2] + 24, D.fuga[1], 'Ponto de Fuga', 'esq')}${nome(D.casa[0], D.casa[1] + D.casa[2] + 24, 'Desty')}${nome(400, 1790, 'Os Caminhos')}
         <g class="p-era" data-de="unica">${nome(CX, CY + R.aedros + 32, 'Aedros', 'grande')}</g>
         <g class="p-era" data-de="multiverso">${nome(CX, CY + D.mundos[0][3] + 6, 'Aedros', 'p-perto')}
-            ${emMundos.filter(m => m[0] !== 'outra').map(([d, x, y, r]) => nome(x, y + r + 4, deDesenho.get(d).curto, 'menor p-junto')).join('')}</g>
+            ${emMundos.filter(m => m[0] !== 'outra').map(([d, x, y, r]) => nome(x, y + r + 4, deDesenho.get(d).curto, `terra ${r > 20 ? 'p-junto' : r > 15 ? 'p-colado' : 'p-rente'}`)).join('')}</g>
     </svg>`;
     const svg = quadro.querySelector('svg');
 
@@ -89,7 +93,10 @@
         svg.setAttribute('viewBox', `${camera.x - w / 2 / camera.s} ${camera.y - h / 2 / camera.s} ${w / camera.s} ${h / camera.s}`);
         svg.style.setProperty('--f', (Math.min(24, Math.max(12, 24 * camera.s)) / camera.s).toFixed(2));
         quadro.classList.toggle('perto', camera.s > .62);
+        // Quanto menor a terra, mais de perto é preciso olhar para o nome dela aparecer.
         quadro.classList.toggle('junto', camera.s > 1.6);
+        quadro.classList.toggle('colado', camera.s > 2.5);
+        quadro.classList.toggle('rente', camera.s > 3.6);
     }
     const parar = () => { cancelAnimationFrame(voo); voo = 0; };
 
@@ -203,7 +210,7 @@
         if (!voando) return;
         if (!atual) return voar(inicio());
         const [x, y, r] = onde[atual];
-        voar(enquadrar(x, y, r * 3.4, r * 3.4, planos.get(atual).perdida ? 3.4 : 1.5));
+        voar(enquadrar(x, y, r * 3.4, r * 3.4, planos.get(atual).perdida ? (atual !== 'as-outras' && r < 28 ? 4.4 : 3.4) : 1.5));
     }
     function trocarEra(nova) {
         era = nova;

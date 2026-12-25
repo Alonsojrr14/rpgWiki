@@ -19,13 +19,17 @@ body[data-pagina='planos'] .nivel button { padding: 0 .5rem; white-space: nowrap
 .p-alvo.ativo { stroke: #ffdc94; stroke-width: 3.5; }
 .p-alvo.p-fio { fill: none; stroke-width: 26; vector-effect: none; pointer-events: stroke; stroke-linecap: round; }
 .p-alvo.p-fio:hover, .p-alvo.p-fio.ativo { fill: none; stroke: #bff6ff55; }
+.p-alvo.p-trama { stroke-width: 34; }
+.p-alvo.p-trama:hover { stroke: #bff6ff22; }
+.p-alvo.p-trama.ativo { stroke: #bff6ff3d; }
 
 .p-nome { font: 400 calc(var(--f) * 1px)/1 var(--marca); fill: #ffedc6; stroke: #05070bd9; stroke-width: calc(var(--f) * .26px); stroke-linejoin: round; paint-order: stroke; text-anchor: middle; pointer-events: none; }
 .p-nome.grande { font-size: calc(var(--f) * 1.3px); }
 .p-nome.menor { font-size: calc(var(--f) * .8px); fill: #d9d0ba; }
 .p-nome.esq { text-anchor: start; }
 .p-nome.dir { text-anchor: end; }
-#roda:not(.perto) .p-perto, #roda:not(.junto) .p-junto { display: none; }
+.p-nome.terra { font-size: calc(var(--f) * .62px); fill: #f1e4c4; }
+#roda:not(.perto) .p-perto, #roda:not(.junto) .p-junto, #roda:not(.colado) .p-colado, #roda:not(.rente) .p-rente { display: none; }
 
 .capa-plano { height: 9.5rem; margin: .6rem -1.25rem 0; background-color: #05080c; background-repeat: no-repeat; -webkit-mask: linear-gradient(#000 60%, transparent); mask: linear-gradient(#000 60%, transparent); }
 .capa-plano + h2 { position: relative; margin-top: -1.9rem; text-shadow: 0 2px 5px #000, 0 0 12px #000; }

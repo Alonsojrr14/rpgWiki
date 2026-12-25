@@ -21,7 +21,7 @@ Aedros.SIMBOLOS = {
     'criatura/orcs': 'delapouite/orc-head', 'criatura/anoes': 'delapouite/dwarf-face', 'criatura/draconatos': 'lorc/dragon-head', 'criatura/dragoes-brancos': 'lorc/double-dragon',
     'criatura/povo-feerico': 'lorc/fairy', 'criatura/elfos': 'kier-heyl/elf-helmet', 'criatura/grungs': 'lorc/frog', 'criatura/halflings': 'lorc/beer-stein',
     'criatura/goblins': 'delapouite/goblin-head', 'criatura/gigantes-da-montanha': 'delapouite/giant', 'criatura/sereias': 'delapouite/mermaid',
-    'conceito/era-comum': 'delapouite/calendar', 'conceito/moon-island': 'delapouite/island', 'conceito/ponto-de-fuga': 'lorc/portal', 'conceito/paradoxo-do-ponto-de-fuga': 'various-artists/infinity',
+    'conceito/era-comum': 'delapouite/calendar', 'conceito/moon-island': 'delapouite/island', 'conceito/ponto-de-fuga': 'lorc/portal', 'conceito/os-caminhos': 'lorc/aura', 'conceito/paradoxo-do-ponto-de-fuga': 'various-artists/infinity',
     'conceito/duplicatas': 'lorc/mirror-mirror', 'conceito/coexistencia': 'delapouite/yin-yang', 'conceito/multiverso': 'lorc/ringed-planet', 'conceito/shinjus': 'lorc/paw-print',
     'conceito/plano-feerico': 'delapouite/fairy-wings', 'conceito/plano-de-caronte': 'delapouite/canoe', 'conceito/nove-infernos': 'lorc/imp',
     'conceito/cristais-de-montehara': 'lorc/crystal-cluster', 'conceito/filacteria': 'delapouite/locked-heart', 'conceito/ascensao': 'lorc/angel-wings',

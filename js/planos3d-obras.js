@@ -362,6 +362,41 @@
             CENAS[n]();
             brilho(MOR[n].x, MY, MOR[n].z, MOR[n].r * 3.3, MOR[n].c, 0.3);
         }
+        // A Casa do Tear, fora da roda: trigal, noite de um lado e manhã do outro, e o manto que sai pela janela.
+        {
+            lugar(400, 300, -770);
+            por(cil(80, 66, 9, 40), '#8a6a32', 0, -5, 0, { am: 5, p: 22 });
+            por(cone(66, 52, 22), '#4b3a34', 0, -35, 0, { r: [PI, 0, 0], am: 18, p: 16, lado: 1, flat: 1 });
+            for (let i = 0; i < 620; i++) {
+                const a = rnd() * 2 * PI,
+                    r = 22 + Math.sqrt(rnd()) * 54,
+                    x = cos(a) * r,
+                    z = Math.round((sin(a) * r) / 5) * 5,
+                    h = 5 + rnd() * 3;
+                if ((abs(x) < 25 && abs(z) < 19) || (abs(x + 10) < 5 && z > 0) || hypot(x, z) > 75) continue;
+                por(cone(1.1, h, 4), rnd() < 0.5 ? '#e2b64c' : '#c8963a', x, h / 2, z);
+            }
+            por(box(38, 18, 24), '#8a5f40', 0, 9, 0);
+            por(box(40, 2.4, 26), '#5b5049', 0, 1, 0);
+            const telha = new T.CylinderGeometry(17, 17, 44, 3).rotateZ(PI / 2);
+            por(telha, '#59384a', 0, 24, 0, { s: [1, 0.72, 1.12], r: [PI / 2, 0, 0], flat: 1 });
+            por(box(5, 18, 5), '#6a5a52', 11, 32, -4);
+            por(box(6, 12, 1), '#3a2418', -10, 7, 12.2);
+            for (const [x, z, a, b] of [[7, 12.2, 11, 0.8], [19.2, 0, 0.8, 11]]) por(box(a, 8, b), '#ffd884', x, 10, z, { e: 0.95 });
+            por(box(0.8, 8, 1.4), '#4a2f1e', 7, 10, 12.3);
+            // O tear, no terreiro, com os fios esticados.
+            for (const q of [-1, 1]) por(box(1.6, 24, 1.6), '#7b5233', 36, 12, 6 + q * 9);
+            for (const y of [3, 23]) por(box(1.8, 1.8, 21), '#93663f', 36, y, 6);
+            ['#c9d6ff', '#7dffc0', '#8fb8ff', '#c79bff', '#ffb0e0'].forEach((c, i) => {
+                for (let k = 0; k < 3; k++) por(cil(0.22, 0.22, 20, 4), c, 36, 13, -1 + (i * 3 + k) * 1.05, { e: 0.8 });
+            });
+            // A ampulheta que Zoe deu, grande demais para ser lembrança.
+            for (const y of [1, 19]) por(cil(6, 6, 1.6, 18), '#d6a95a', -38, y, 24);
+            por(cone(5, 9, 16), '#ffe0a0', -38, 6, 24, { e: 0.35 });
+            por(cone(5, 9, 16), '#cfe6ff', -38, 14, 24, { r: [PI, 0, 0], e: 0.25 });
+            por(cil(1.6, 2.4, 20, 7), '#5f4630', -42, 10, -30);
+            for (let i = 0; i < 7; i++) por(ico(7 + rnd() * 4), i % 2 ? '#6f8f4a' : '#88a857', -42 + (rnd() - 0.5) * 16, 24 + rnd() * 9, -30 + (rnd() - 0.5) * 16, { flat: 1 });
+        }
         {
             const l = Object.values(MOR),
                 I = new T.InstancedMesh(new T.SphereGeometry(1, 40, 26), vidro('vec3(1)', '.95', '2.4'), l.length),
