@@ -1,0 +1,177 @@
+// A forma do mapa em 3D: a altura de cada ponto, em cima e embaixo. Só contas, sem tela: roda no navegador, na oficina e nos testes.
+// As montanhas são as mesmas do mapa pintado, uma por uma (gerado/relevo-3d.js). Tudo em unidades do mapa: 1024 por 768.
+(function (raiz) {
+    const A = raiz.Aedros;
+    const { PI, sin, cos, min, max, abs, floor, hypot, atan2, exp, sqrt } = Math;
+    const L = 1024, C = 768, W = L + 1, N = C + 1;
+    const F = A.FORMA_3D = { L, C, W, N };
+
+    const liso = F.liso = (a, b, x) => { x = min(1, max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
+    const h2 = (x, y) => { let h = Math.imul(x, 374761393) + Math.imul(y, 668265263); h = Math.imul(h ^ h >>> 13, 1274126177); return ((h ^ h >>> 16) >>> 0) / 4294967296; };
+    const ruido = F.ruido = (x, y) => {
+        const i = floor(x), j = floor(y), a = x - i, b = y - j, u = a * a * (3 - 2 * a), v = b * b * (3 - 2 * b);
+        return (h2(i, j) * (1 - u) + h2(i + 1, j) * u) * (1 - v) + (h2(i, j + 1) * (1 - u) + h2(i + 1, j + 1) * u) * v;
+    };
+    const fbm = F.fbm = (x, y) => ruido(x, y) * .52 + ruido(x * 2.1 + 7.3, y * 2.1 + 1.7) * .28 + ruido(x * 4.3 + 3.1, y * 4.3 + 9.2) * .2;
+    const crista = (x, y) => { const n = 1 - abs(ruido(x, y) * 2 - 1), m = 1 - abs(ruido(x * 2.2 + 5, y * 2.2 + 3) * 2 - 1); return n * n * .65 + m * m * n * .35; };
+
+    // Números guardados em texto: de dezesseis em dezesseis bits.
+    F.abrir = texto => { const s = atob(texto), b = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) b[i] = s.charCodeAt(i); return new Uint16Array(b.buffer); };
+    F.coisas = (texto, tipos) => { const n = F.abrir(texto), l = []; for (let i = 0; i < n.length; i += 4) l.push({ x: n[i] / 32, y: n[i + 1] / 32, t: n[i + 2] / 64, tipo: tipos[n[i + 3]] }); return l; };
+
+    F.poligonos = d => d.split('M').slice(1).map(t => { const n = t.match(/-?\d+(?:\.\d+)?/g).map(Number), p = []; for (let i = 0; i + 1 < n.length; i += 2) p.push(n[i], n[i + 1]); return p; }).filter(p => p.length > 5);
+
+    // Distância até a costa: positiva em terra, negativa na água. Exata perto da beira, aproximada longe.
+    F.distancia = poligonos => {
+        const d = new Float32Array(W * N).fill(1e4), dentro = new Uint8Array(W * N), RAIO = 4;
+        for (let j = 0; j < N; j++) {
+            const y = j + .0007, cortes = [];
+            for (const p of poligonos) for (let i = 0, k = p.length - 2; i < p.length; k = i, i += 2) if ((p[i + 1] > y) !== (p[k + 1] > y)) cortes.push(p[i] + (p[k] - p[i]) * (y - p[i + 1]) / (p[k + 1] - p[i + 1]));
+            cortes.sort((a, b) => a - b);
+            for (let i = 0; i + 1 < cortes.length; i += 2) for (let x = max(0, Math.ceil(cortes[i])); x <= min(L, cortes[i + 1]); x++) dentro[j * W + x] = 1;
+        }
+        for (const p of poligonos) for (let i = 0, k = p.length - 2; i < p.length; k = i, i += 2) {
+            const [ax, ay, bx, by] = [p[k], p[k + 1], p[i], p[i + 1]], dx = bx - ax, dy = by - ay, q = dx * dx + dy * dy || 1;
+            for (let y = max(0, floor(min(ay, by) - RAIO)); y <= min(C, max(ay, by) + RAIO); y++) for (let x = max(0, floor(min(ax, bx) - RAIO)); x <= min(L, max(ax, bx) + RAIO); x++) {
+                const t = max(0, min(1, ((x - ax) * dx + (y - ay) * dy) / q)), v = hypot(ax + dx * t - x, ay + dy * t - y), o = y * W + x;
+                if (v < d[o]) d[o] = v;
+            }
+        }
+        const D = Math.SQRT2;
+        const olhar = (o, p, passo) => { if (d[p] + passo < d[o]) d[o] = d[p] + passo; };
+        for (let y = 0; y < N; y++) for (let x = 0; x < W; x++) { const o = y * W + x; if (x) olhar(o, o - 1, 1); if (y) { olhar(o, o - W, 1); if (x) olhar(o, o - W - 1, D); if (x < L) olhar(o, o - W + 1, D); } }
+        for (let y = N - 1; y >= 0; y--) for (let x = L; x >= 0; x--) { const o = y * W + x; if (x < L) olhar(o, o + 1, 1); if (y < C) { olhar(o, o + W, 1); if (x < L) olhar(o, o + W + 1, D); if (x) olhar(o, o + W - 1, D); } }
+        for (let o = 0; o < d.length; o++) if (!dentro[o]) d[o] = -d[o];
+        return d;
+    };
+
+    F.em = (grade, x, y) => {
+        x = max(0, min(L - .001, x)); y = max(0, min(C - .001, y));
+        const i = floor(x), j = floor(y), u = x - i, v = y - j, o = j * W + i;
+        return (grade[o] * (1 - u) + grade[o + 1] * u) * (1 - v) + (grade[o + W] * (1 - u) + grade[o + W + 1] * u) * v;
+    };
+
+    // Quanto chão cada lugar ocupa: pelo tipo, sem encostar no vizinho.
+    const TAMANHO = { capital: 3.6, cidade: 2.9, vila: 2.1, distrito: 2, aldeia: 1.7, posto: 1.4, fazenda: 1.5, santuario: 1.5, ruina: 1.5, minas: 1.7, passagem: 1.4, baixo: 3.6, toca: 1.8 };
+    F.medir = lugares => {
+        for (const a of lugares) {
+            let d = 99;
+            for (const b of lugares) if (a !== b) d = min(d, hypot(a.x - b.x, a.y - b.y));
+            a.r = min(TAMANHO[a.desenho] || 1.6, d * .44);
+        }
+        return lugares;
+    };
+
+    // Edimos fica dentro da cratera, "do primeiro ao quarto nível": quatro degraus de cidade até o fundo.
+    const CRATERA = F.CRATERA = { x: 465, y: 733, rx: 27, ry: 15, fundo: -7.5 };
+    F.naCratera = (x, y) => hypot((x - CRATERA.x) / CRATERA.rx, (y - CRATERA.y) / CRATERA.ry) + (ruido(x / 7, y / 7) - .5) * .1;
+    const degrau = r => {
+        const t = max(0, min(1, (1 - r) / .74)) * 4, i = min(3, floor(t));
+        return t >= 4 ? 1 : (i + liso(.62, .98, t - i)) / 4;
+    };
+
+    // Alisa o chão onde há lugar e deixa a subida em volta, sem mexer no mar.
+    function assentar(H, sd, lugares, chaoMinimo) {
+        for (const l of lugares) {
+            let soma = 0, n = 0;
+            const R = l.r * 1.12, longe = R + 9;
+            for (let y = floor(l.y - R); y <= l.y + R + 1; y++) for (let x = floor(l.x - R); x <= l.x + R + 1; x++) if (x >= 0 && y >= 0 && x < W && y < N && (!sd || sd[y * W + x] > .4)) { soma += H[y * W + x]; n++; }
+            l.h = max(chaoMinimo(l), n ? soma / n : 0);
+            // Porto fica no nível do mar, mesmo com a serra encostada nas costas.
+            if (sd && F.naCratera(l.x, l.y) > 1.2) l.h = min(l.h, .4 + max(0, F.em(sd, l.x, l.y) - 6) * .7);
+            for (let y = max(0, floor(l.y - longe)); y <= min(C, l.y + longe); y++) for (let x = max(0, floor(l.x - longe)); x <= min(L, l.x + longe); x++) {
+                const o = y * W + x, fora = max(0, hypot(x - l.x, y - l.y) - R) * .95;
+                if (sd && sd[o] <= 0) continue;
+                H[o] = min(max(H[o], l.h - fora), l.h + fora);
+            }
+        }
+    }
+
+    // O leito desce sempre, da nascente à foz, e abre o próprio vale.
+    function correr(H, rios) {
+        return rios.map(rio => {
+            let nivel = Infinity;
+            const leito = rio.map(([x, y, w]) => { nivel = min(nivel, max(.04, F.em(H, x, y) - .1)); return [x, y, w, nivel]; });
+            for (let k = leito.length - 2; k > 0; k--) leito[k][3] = min(leito[k - 1][3], leito[k + 1][3] + .55 * hypot(leito[k][0] - leito[k + 1][0], leito[k][1] - leito[k + 1][1]));
+            for (const [cx, cy, w, h] of leito) {
+                const longe = 9;
+                for (let y = max(0, floor(cy - longe)); y <= min(C, cy + longe); y++) for (let x = max(0, floor(cx - longe)); x <= min(L, cx + longe); x++) {
+                    const o = y * W + x, d = max(0, hypot(x - cx, y - cy) - w * .6 - .35);
+                    if (H[o] > h - .16 + d * 1.15) H[o] = h - .16 + d * 1.15;
+                }
+            }
+            return leito;
+        });
+    }
+
+    const PEDRA = { pedra: [142, 128, 108], nevada: [136, 132, 128], gelada: [168, 186, 202], barro: [186, 112, 62], ferro: [116, 92, 74] };
+    const ALTO = { pedra: .66, nevada: .74, gelada: .66, barro: .5, ferro: .58 };
+
+    F.superficie = ({ costa, montes, rios, lugares }) => {
+        const sd = F.distancia(costa), H = new Float32Array(W * N), monte = new Float32Array(W * N), neve = new Uint8Array(W * N), pedra = new Uint8Array(W * N * 4);
+        for (const m of montes) {
+            const colina = m.tipo.startsWith('colina-'), tom = colina ? m.tipo.slice(7) : m.tipo;
+            const R = m.t * (colina ? .62 : .78), alto = m.t * (colina ? .2 : ALTO[tom]), cy = m.y - m.t * .16, fase = h2(floor(m.x * 9), floor(m.y * 9)) * 40, arestas = 5 + floor(h2(floor(m.y * 7), 3) * 4);
+            const nevado = !colina && (tom === 'nevada' || tom === 'gelada');
+            for (let y = max(0, floor(cy - R)); y <= min(C, cy + R); y++) for (let x = max(0, floor(m.x - R)); x <= min(L, m.x + R); x++) {
+                const dx = (x - m.x) / R, dy = (y - cy) / R, d = hypot(dx, dy) * (1 + (ruido(x * .21 + fase, y * .21) - .5) * .5);
+                if (d >= 1) continue;
+                const o = y * W + x;
+                let f;
+                if (colina) f = (1 - d * d) ** 2;
+                else {
+                    const a = atan2(dy, dx), aresta = 1 - abs(sin(a * arestas / 2 + fase + d * 2.4 + (ruido(x * .3, y * .3 + fase) - .5) * 1.6));
+                    f = (1 - d) ** 1.12 * (.74 + .26 * aresta * min(1, d * 2.6) + .26 * (1 - min(1, d * 2.6))) + crista(x * .17 + fase, y * .17) * .16 * (1 - d) * min(1, d * 3);
+                }
+                const h = f * alto, antes = monte[o];
+                monte[o] = Math.cbrt(antes ** 3 + h ** 3);
+                if (colina) continue;
+                const peso = h / (h + antes + .001), cor = PEDRA[tom], q = o * 4;
+                for (let k = 0; k < 3; k++) pedra[q + k] = antes ? pedra[q + k] * (1 - peso) + cor[k] * peso : cor[k];
+                pedra[q + 3] = max(pedra[q + 3], 255 * liso(.05, .24, f));
+                if (nevado) neve[o] = max(neve[o], 255 * liso(.36, .58, f + (ruido(x * .5, y * .5) - .5) * .2));
+            }
+        }
+        for (let y = 0; y < N; y++) for (let x = 0; x < W; x++) {
+            const o = y * W + x, d = sd[o];
+            if (d <= 0) { H[o] = max(-3, d * .55); continue; }
+            const longe = liso(2, 26, d);
+            H[o] = .42 * (1 - exp(-d / 1.3)) + .75 * (1 - exp(-max(0, d - 1.5) / 14)) + (fbm(x / 34, y / 34) - .42) * 2.3 * longe + (fbm(x / 9 + 40, y / 9) - .5) * .5 * longe + monte[o] * liso(0, 5, d);
+            H[o] = max(H[o], min(.3, d * .3));
+            const r = F.naCratera(x, y);
+            if (r < 1.5) {
+                const borda = 2.6 * exp(-(((r - 1.06) / .16) ** 2));
+                H[o] = r < 1 ? 2.4 + (CRATERA.fundo - 2.4) * degrau(r) + borda * .15 : H[o] * (1 - .6 * exp(-((r - 1) / .2))) + borda * .8 + .6 * exp(-((r - 1) / .2));
+            }
+        }
+        assentar(H, sd, lugares, () => .34);
+        return { H, sd, neve, pedra, leitos: correr(H, rios) };
+    };
+
+    // Embaixo: parede de rocha onde não há salão, chão liso nos salões, e os vãos descem em degraus até a água, a brasa ou o escuro.
+    // Vem de assets/mapa/3d/baixo-forma.webp: vermelho é a distância até a parede, verde a fundura do vão, azul o que há no fundo.
+    F.TIPOS_DE_FUNDO = ['agua', 'gelo', 'fogo', 'areia', 'escuro'];
+    F.embaixo = ({ pontos, montes, lugares }) => {
+        const H = new Float32Array(W * N), sd = new Float32Array(W * N), fundo = new Uint8Array(W * N);
+        const ler = (x, y, k) => pontos[(min(C - 1, y) * L + min(L - 1, x)) * 4 + k];
+        for (let y = 0; y < N; y++) for (let x = 0; x < W; x++) {
+            const o = y * W + x, d = sd[o] = (ler(x, y, 0) - 128) / 12, v = ler(x, y, 1) / 255, azul = ler(x, y, 2);
+            fundo[o] = floor(azul / 40);
+            if (d <= 0) H[o] = min(1, -d / 1.1) * (3.1 + fbm(x / 11, y / 11) * 3.4 + crista(x / 17, y / 17) * 2.2) + liso(5, 10.4, -d) * 1.5;
+            else {
+                H[o] = (fbm(x / 13, y / 13) - .5) * .3 * liso(0, 3, d);
+                if (v > .01) { const t = v * 3, i = floor(t); H[o] -= (i + liso(.25, .8, t - i)) / 3 * 6.4; }
+                if (fundo[o] === 6) H[o] = -.35;
+            }
+        }
+        for (const m of montes) {
+            const R = m.t * .62, alto = m.t * .5, cy = m.y - m.t * .12, fase = h2(floor(m.x * 9), floor(m.y * 9)) * 40;
+            for (let y = max(0, floor(cy - R)); y <= min(C, cy + R); y++) for (let x = max(0, floor(m.x - R)); x <= min(L, m.x + R); x++) {
+                const o = y * W + x, d = hypot(x - m.x, y - cy) / R * (1 + (ruido(x * .3 + fase, y * .3) - .5) * .5);
+                if (d < 1 && sd[o] < 0) H[o] = max(H[o], (1 - d) ** 1.1 * alto * (.8 + .4 * crista(x * .2 + fase, y * .2)) + 2.4 * min(1, -sd[o] / 1.1));
+            }
+        }
+        assentar(H, null, lugares, () => 0);
+        return { H, sd, fundo };
+    };
+})(typeof window === 'undefined' ? globalThis : window);

@@ -23,6 +23,9 @@
             ['acervo.html', 'acervo', 'tipo/acervo', 'Acervo'],
             ['sessoes.html', 'sessoes', 'tipo/sessao', 'Sessões'],
             ['indice.html', 'indice', 'tipo/indice', 'Índice de A a Z']
+        ]],
+        ['Beta', [
+            ['mapa-3d.html', 'mapa-3d', 'tipo/mapa', 'Mapa em 3D']
         ]]
     ];
 
@@ -48,7 +51,7 @@
             <nav aria-label="Seções"><ul class="menu" id="menu">${itens}</ul></nav>
             <button class="botao-busca" type="button" aria-haspopup="dialog">${A.icone('lupa')}<span>Buscar em Aedros</span><kbd>/</kbd></button>
         </header>`);
-    if (pagina !== 'mapa') document.body.insertAdjacentHTML('beforeend', `
+    if (pagina !== 'mapa' && pagina !== 'mapa-3d') document.body.insertAdjacentHTML('beforeend', `
         <footer class="rodape">
             <p>Aedros, continente de RPG de mesa. ZeroByte.</p>
             <p><span aria-hidden="true">✦</span> marca o que foi escrito para preencher o mundo; o resto vem da mesa.</p>

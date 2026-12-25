@@ -1,0 +1,97 @@
+/* O mapa em 3D, em beta. O painel, a busca e os botões são os de css/mapa.css; aqui fica só o que muda. */
+body[data-pagina='mapa-3d'] { display: flex; flex-direction: column; background: #0a1116; overscroll-behavior: none; }
+body[data-pagina='mapa-3d'] .pagina { flex: 1; max-width: none; width: 100%; margin: 0; padding: 0; }
+.mundo3d { position: relative; height: calc(100vh - var(--topo)); height: calc(100dvh - var(--topo)); overflow: hidden; background: #16303d; }
+#tela { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; outline: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+#tela:active { cursor: grabbing; }
+#tela:focus-visible { box-shadow: inset 0 0 0 3px var(--ouro); }
+#letras { position: absolute; inset: 0; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity .6s; }
+.pronto #letras { opacity: 1; }
+
+.letreiro { position: absolute; left: 0; top: 0; display: none; flex-direction: column; align-items: center; white-space: nowrap; will-change: transform; --borda: #140c05; text-shadow: 0 0 2px var(--borda), 0 0 2px var(--borda), 0 0 4px var(--borda), 1px 1px 0 var(--borda), -1px -1px 0 var(--borda), 1px -1px 0 var(--borda), -1px 1px 0 var(--borda); }
+.letreiro.vista { display: flex; animation: surge .25s; }
+@keyframes surge { from { opacity: 0; } }
+.letreiro b { font: 700 14px/1.15 var(--ui); color: #fff6e0; }
+.letreiro small { font: 400 12px/1.15 var(--ui); color: #f0dfc0; }
+.letreiro.capital b { font: 400 14.5px/1.15 var(--marca); letter-spacing: .06em; text-transform: uppercase; color: #ffe9bd; }
+[data-nivel='subterraneo'] .letreiro.capital b { text-transform: none; letter-spacing: .01em; font-size: 15px; }
+.letreiro.cidade b { font-size: 15.5px; }
+.letreiro.relevo b { font: italic 600 14px/1.15 var(--texto); letter-spacing: .03em; color: #efe8d8; }
+.letreiro.relevo.grande b { font-size: 16.5px; }
+.letreiro:is(.agua, .rio, .vao, .lago) b { color: #c9f2fb; --borda: #0d2c3b; }
+.letreiro:is(.mata, .raiz) b { color: #d9f0b8; }
+.letreiro:is(.campo, .musgo, .luz) b { color: #ffeaa0; }
+.letreiro.fogo b { color: #ffc79a; }
+.letreiro.cristal b { color: #e2cbff; }
+.letreiro.caminho b { font-size: 13px; color: #ffd98a; }
+.letreiro.caminho.de-agua b { color: #a9f1f1; }
+.letreiro.boca b { font-size: 13px; color: #ffe0ab; }
+.letreiro.bairro b { font: italic 700 15px/1.15 var(--titulo); letter-spacing: .08em; color: #ffe3a6; opacity: .9; }
+.letreiro.ativo b { color: #ffcf6b; }
+.letreiro.pino { --lacre: #8a7a68; }
+.letreiro.pino i { display: grid; place-items: center; width: 24px; height: 24px; order: 2; border-radius: 50%; color: #fff8e6; background: var(--lacre); border: 1.5px solid #fff3d4; box-shadow: 0 0 0 1px #2b1b0b, 0 2px 4px #0008; }
+.letreiro.pino i .simbolo { width: 14px; height: 14px; margin: 0; }
+.letreiro.pino b { font-size: 13px; }
+.letreiro.pino.ativo i { border-color: #ffcf4d; box-shadow: 0 0 0 3px #ffcf4d80; }
+.letreiro i[data-cat='comer'] { --lacre: #b8611c; }
+.letreiro i[data-cat='comprar'] { --lacre: #2f6f8d; }
+.letreiro i[data-cat='fazer'] { --lacre: #557a24; }
+.letreiro i[data-cat='marco'] { --lacre: #96701a; }
+.letreiro i[data-cat='templo'] { --lacre: #6f529c; }
+.letreiro i[data-cat='poder'] { --lacre: #7a3f63; }
+.letreiro i[data-cat='risco'] { --lacre: #932f27; }
+
+.mundo3d .rosa { right: 4.6rem; bottom: 1.1rem; width: 3.6rem; height: 3.6rem; padding: 0; background: none; border: 0; pointer-events: auto; }
+.mundo3d .rosa svg { width: 100%; height: 100%; overflow: visible; }
+.mundo3d .painel h4 { font-size: 1.1rem; color: var(--tinta); margin: .8rem 0 .2rem; }
+.mundo3d .painel-itens button { font-weight: 700; }
+.mundo3d[data-nivel='subterraneo'] .viagem { grid-template-columns: repeat(2, 1fr); }
+.mundo3d[data-nivel='subterraneo'] .painel-lista { display: block; }
+.nota3d { margin-top: 1.2rem !important; }
+.horas { display: grid; grid-template-columns: 1fr 1fr; gap: .35rem; margin-top: .4rem; }
+.horas button { min-height: 2.75rem; padding: 0 .3rem; font: 400 1.02rem/1 var(--ui); color: var(--tinta); background: #0b1319; border: 1px solid var(--moldura); border-radius: 7px; }
+.horas button[aria-pressed='true'] { color: #221503; font-weight: 700; background: linear-gradient(#ffd684, #d99a35); border-color: #ffd684; }
+.mundo3d .mapa-opcoes form { max-height: calc(100dvh - var(--topo) - 9rem); overflow-y: auto; }
+.mundo3d .mapa-camadas + .mapa-camadas { padding-top: .8rem; border-top: 1px solid var(--linha); }
+#puxador { display: none; }
+
+.dica3d { position: absolute; z-index: 1; left: calc(50% + 11.5rem); bottom: 1.4rem; transform: translateX(-50%); margin: 0; padding: .55rem 1.1rem; max-width: min(34rem, calc(100% - 38rem)); font: 400 1.05rem/1.3 var(--ui); text-align: center; color: var(--tinta); background: #0b1319d9; border: 1px solid var(--moldura); border-radius: 1.4rem; pointer-events: none; transition: opacity .8s, visibility .8s; }
+.sabe .dica3d { opacity: 0; visibility: hidden; }
+.so-dedo { display: none; }
+@media (pointer: coarse) { .so-dedo { display: inline; } .so-mouse { display: none; } }
+
+#veu3d { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; background: #05070a; opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; }
+#veu3d.fechado { opacity: 1; visibility: visible; }
+#veu3d p, #espera p { margin: 0; font: 400 1.35rem/1.3 var(--titulo); color: var(--ouro-claro); }
+#espera { position: absolute; inset: 0; z-index: 5; display: grid; place-content: center; justify-items: center; gap: 1.1rem; padding: 1.5rem; text-align: center; background: radial-gradient(circle at 50% 45%, #1c3540, #0a1116 70%); transition: opacity .6s; }
+#espera.saiu { opacity: 0; pointer-events: none; }
+#espera img { border-radius: 50%; border: 2px solid var(--moldura); animation: respira 2.4s ease-in-out infinite; }
+#espera.erro p { max-width: 34rem; font: 400 1.15rem/1.5 var(--texto); color: var(--tinta); }
+@keyframes respira { 50% { transform: scale(1.05); box-shadow: 0 0 34px #eab75466; } }
+
+@media (max-width: 62rem) {
+    .mundo3d .rosa { top: 4.3rem; right: .5rem; bottom: auto; width: 3.2rem; height: 3.2rem; }
+    .mundo3d .mapa-opcoes { top: 4.7rem; left: .7rem; right: auto; }
+    .mundo3d .mapa-opcoes[open] { z-index: 4; }
+    .mundo3d .mapa-opcoes form { top: calc(100% + .5rem); bottom: auto; max-height: calc(100dvh - var(--topo) - 9.2rem); }
+    .mundo3d .mapa-zoom { top: 8rem; right: .7rem; }
+    .mundo3d .lado { position: absolute; left: 0; right: 0; top: auto; bottom: 0; width: auto; padding: 0; gap: 0; display: grid; grid-template-rows: auto auto minmax(0, 1fr); height: 7.6rem; background: linear-gradient(#17242dfa, #0f191ffa); border-top: 1px solid var(--moldura); border-radius: 16px 16px 0 0; box-shadow: 0 -10px 30px #0009; transition: height .28s ease; padding-bottom: env(safe-area-inset-bottom); }
+    .mundo3d[data-folha='alta'] .lado { height: 46%; }
+    #puxador { display: block; height: 1.9rem; background: none; border: 0; touch-action: none; }
+    #puxador::before { content: ''; display: block; width: 3rem; height: 5px; margin: auto; background: var(--moldura); border-radius: 9px; }
+    .mundo3d .mapa-procura { margin: 0 .8rem .6rem; }
+    .mundo3d .mapa-procura input { box-shadow: none; font-size: 1rem; }
+    .mundo3d .mapa-achados { inset: auto 0 calc(100% + 4px); max-height: 46dvh; overflow-y: auto; }
+    .mundo3d .painel { overflow-y: auto; overscroll-behavior: contain; background: none; border: 0; border-radius: 0; box-shadow: none; padding: .2rem 1.1rem 1.4rem; -webkit-overflow-scrolling: touch; }
+    .mundo3d .painel-capa { margin: .4rem -1.1rem .9rem; padding: 3.2rem 1.1rem .8rem; }
+    .mundo3d .painel h2 { font-size: 1.6rem; }
+    .dica3d { left: 50%; bottom: 8.6rem; width: max-content; max-width: calc(100% - 1.6rem); }
+    [data-folha='alta'] .dica3d { opacity: 0; }
+}
+@media (max-width: 62rem) and (max-height: 30rem) {
+    .mundo3d .lado { right: auto; width: min(22rem, 46%); height: 7rem; border-radius: 0 16px 0 0; }
+    .mundo3d[data-folha='alta'] .lado { height: calc(100% - 4rem); }
+    .mundo3d .nivel { left: auto; right: 4rem; transform: none; width: 17rem; }
+    .mundo3d .mapa-opcoes { top: .7rem; }
+}
+@media (prefers-reduced-motion: reduce) { .letreiro.vista, #espera img { animation: none; } .mundo3d .lado, #veu3d, #letras { transition: none; } }

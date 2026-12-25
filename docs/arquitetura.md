@@ -212,6 +212,16 @@ lê a seção pelo título, e os parágrafos que começam com `**Na Era do Multi
 Plano novo pede seção no apêndice e linha em `PLANOS`; terra perdida nova troca um `outra` de `mundos` pelo desenho dela.
 `testes/planos.test.mjs` acusa o que faltar.
 
+## Mapa em 3D (beta)
+
+`mapa-3d.html`, no menu Beta, é o mapa inteiro em relevo, em cima e embaixo. Usa os mesmos dados e endereços de `mapa.html` e não muda nada nele nem em `planos.html`. Altura, forma das casas e tamanho dos lugares são desenho da página, não são cânone.
+
+- `js/mapa3d-forma.js` calcula as alturas: a costa e os rios vêm de `dados/`, e as montanhas são as mesmas da pintura, uma por uma. Rio sempre desce, e porto fica no nível do mar.
+- `js/mapa3d-oficina.js` roda num Web Worker: faz o relevo e a planta de cada localidade, com `js/planta.js`.
+- `js/mapa3d-cena.js` tem chão, mar, luz, câmera e gestos; `js/mapa3d-mundo.js` põe as matas, estradas, túneis, marcas e a Ilha da Lua; `js/mapa3d-pecas.js` tem as peças; `js/mapa3d-cidade.js` ergue a cidade de perto; `js/pagina-mapa-3d.js` cuida de letreiros, painel, busca e endereço.
+- `assets/tres/tres.js` é a Three.js (licença MIT) só com o que a página usa. O comando para refazer está em `ferramentas/tres.mjs`.
+- Mudou a pintura do mapa (serra, mata, costa)? Refaça `assets/mapa/3d/` e `gerado/relevo-3d.js` com `python ferramentas/mapa/relevo3d.py cima PASTA`, `baixo PASTA` e `gravar PASTA`. Mudou só texto, estrada ou localidade, não precisa.
+
 ## Citações
 
 Linha do tempo, livros em que aparece, menções nos reinos e "Leia também" são calculados pelo gerador a
@@ -257,6 +267,7 @@ Títulos em Almendra, marca e nomes no mapa em Metamorphous, texto em Literata, 
 | `verbete.html` | `?id=tipo/id` |
 | `locais.html` | `?reino=surass`, mais `&em=` (localidade), `&ver=` (lugar ou pessoa), `&aba=gente\|estradas\|saidas\|ganchos`, ou `?q=` para buscar em tudo. O antigo `#Surass` ainda abre. |
 | `mapa.html` | `?reino=`, com `&em=` para a localidade, ou `?lugar=` (fora dos reinos). `?nivel=subterraneo`, com `&cidade=`. `?relevo=`, `?caminho=` e `?entrada=` (com `nivel=subterraneo` para vê-la de baixo). `&ruas=sim` abre a planta da localidade, e `&ver=` um lugar dela. `&lua=` (`nova`, `cheia`, `quarto-minguante`...) escolhe a fase em `?lugar=moon-island`. `&camadas=rotas.original.sem-fronteiras.sem-relevo.sem-entradas`. O antigo `camadas=baixo` abre o subterrâneo. |
+| `mapa-3d.html` | Os mesmos de `mapa.html` (`reino`, `em`, `lugar`, `nivel`, `cidade`, `relevo`, `caminho`, `entrada`, `lua`, `ver`), mais `&hora=amanhecer\|entardecer\|noite`. |
 | `planos.html` | `?plano=` (`id` do título no apêndice) e `?era=multiverso`. |
 | `timeline.html` | `?q=`, `#era` e `#era-n` |
 | `ler.html` | `?livro=` (título do Acervo em minúsculas, com hífen) e `#p3` para a página |

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Mapa de Aedros em 3D</title>
+    <meta name="description" content="O mapa de Aedros em relevo, em versão beta: os 26 reinos, as cidades e o mundo de baixo em três dimensões.">
+    <meta name="theme-color" content="#0a1116">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/icone.png">
+    <link rel="preload" href="assets/fontes/almendra.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/mapa.css">
+    <link rel="stylesheet" href="css/mapa-3d.css">
+    <script src="js/nucleo.js"></script>
+    <script src="dados/simbolos.js"></script>
+</head>
+<body data-pagina="mapa-3d">
+    <main>
+        <h1 class="so-leitor">Mapa de Aedros em 3D, versão beta</h1>
+        <div class="mundo3d" id="mundo3d" data-nivel="superficie" data-folha="baixa">
+            <canvas id="tela" tabindex="0" role="application" aria-label="Mapa em 3D. Setas andam, mais e menos aproximam, Q e E giram, zero mostra tudo."></canvas>
+            <div id="letras" aria-hidden="true"></div>
+            <div class="nivel" role="group" aria-label="Nível do mapa" data-tapa>
+                <button type="button" data-nivel="superficie" aria-pressed="true">Superfície</button>
+                <button type="button" data-nivel="subterraneo" aria-pressed="false">Subterrâneo</button>
+            </div>
+            <details class="mapa-opcoes" data-tapa>
+                <summary>Luz e camadas</summary>
+                <form onsubmit="return false">
+                    <fieldset class="mapa-camadas" data-so="superficie"><legend>Hora do dia</legend>
+                        <div class="horas"><button type="button" data-hora="amanhecer" aria-pressed="false">Amanhecer</button><button type="button" data-hora="dia" aria-pressed="true">Dia</button><button type="button" data-hora="entardecer" aria-pressed="false">Entardecer</button><button type="button" data-hora="noite" aria-pressed="false">Noite</button></div>
+                    </fieldset>
+                    <fieldset class="mapa-camadas"><legend>Mostrar</legend>
+                        <label class="chave" data-so="superficie">Fronteiras<input type="checkbox" role="switch" value="fronteiras" checked></label>
+                        <label class="chave" data-so="superficie">Estradas<input type="checkbox" role="switch" value="estradas" checked></label>
+                        <label class="chave" data-so="superficie">Rotas entre reinos<input type="checkbox" role="switch" value="rotas"></label>
+                        <label class="chave" data-so="superficie">Carroças e barcos<input type="checkbox" role="switch" value="viajantes" checked></label>
+                        <label class="chave" data-so="subterraneo" hidden>Caminhos<input type="checkbox" role="switch" value="tuneis" checked></label>
+                        <label class="chave">Nomes do relevo<input type="checkbox" role="switch" value="relevo" checked></label>
+                        <label class="chave">Entradas do mundo de baixo<input type="checkbox" role="switch" value="entradas" checked></label>
+                    </fieldset>
+                </form>
+            </details>
+            <div class="mapa-zoom" role="group" aria-label="Aproximação" data-tapa><button type="button" data-zoom="mais" aria-label="Aproximar"></button><button type="button" data-zoom="menos" aria-label="Afastar"></button><button type="button" data-zoom="tudo" aria-label="Ver o mapa inteiro"></button></div>
+            <button class="rosa" type="button" aria-label="Virar para o norte" data-tapa><svg viewBox="-36 -36 72 72" aria-hidden="true"><path d="M0-20 4.6-4.6 20 0 4.6 4.6 0 20-4.6 4.6-20 0-4.6-4.6z"/><path class="metade" d="M0-20V20L-4.6 4.6 4.6-4.6zM-20 0H20L4.6 4.6-4.6-4.6z"/><path class="norte" d="M0-20 4.6-4.6H-4.6z"/><text y="-23">N</text></svg></button>
+            <p class="dica3d" data-tapa><span class="so-dedo">Um dedo anda, dois aproximam e giram. Toque num nome para abrir.</span><span class="so-mouse">Arraste para andar, role para aproximar, botão direito gira. Clique num nome para abrir.</span></p>
+            <div class="lado" id="folha" data-tapa>
+                <button type="button" id="puxador" aria-expanded="false" aria-controls="painel" aria-label="Abrir o painel"></button>
+                <div class="mapa-procura"><label class="so-leitor" for="mapa-busca">Achar no mapa</label><span class="entrada"><input type="text" id="mapa-busca" placeholder="Achar cidade, taverna, pessoa…" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="search"><button type="button" class="limpa" aria-label="Limpar"></button></span><ul class="mapa-achados" id="mapa-achados" hidden></ul></div>
+                <aside class="painel" id="painel" tabindex="-1" aria-label="Detalhes do lugar escolhido"></aside>
+            </div>
+            <div id="veu3d" aria-live="polite"><p></p></div>
+            <div id="espera" role="status"><img src="assets/images/icone.png" alt="" width="96" height="96"><p>Abrindo o mapa</p></div>
+        </div>
+        <noscript><p>O mapa em 3D precisa de JavaScript. <a href="mapa.html">Abrir o mapa de sempre</a>.</p></noscript>
+    </main>
+    <script src="js/markdown.js"></script>
+    <script src="js/procura.js"></script>
+    <script src="dados/documentos.js"></script>
+    <script src="gerado/indice.js"></script>
+    <script src="js/controles.js"></script>
+    <script src="js/casca.js"></script>
+    <script src="js/catalogo.js"></script>
+    <script src="dados/mapa.js"></script>
+    <script src="dados/chao.js"></script>
+    <script src="dados/rios.js"></script>
+    <script src="dados/viagem.js"></script>
+    <script src="js/viagem.js"></script>
+    <script src="dados/lua.js"></script>
+    <script src="js/lua.js"></script>
+    <script src="dados/plantas.js"></script>
+    <script src="js/geometria.js"></script>
+    <script src="js/mapa-desenhos.js"></script>
+    <script src="js/pagina-mapa-3d.js"></script>
+</body>
+</html>
