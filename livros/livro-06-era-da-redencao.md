@@ -363,7 +363,8 @@ continente. Aedros, visto por dentro, é um formigueiro. Ver o
 
 ### Ezio volta para casa
 
-**Ezio** voltou, virou rei de **Gawic** e levou com ele a palavra de **Laxus**. Espalhou-a pelo reino e
+**Ezio** voltou para casa sem ser rei. A coroa de **Gawic** veio depois, e com ela a palavra de **Laxus**:
+espalhou-a pelo reino e
 ergueu um templo para o deus que, durante a campanha, o visitava em sonho. Foi num desses sonhos, na
 [Sessão 6](../arquivos%20de%20sessoes/Sessão%206.docx), que Laxus lhe jogou a espada, com o queixo no
 punho e um elogio de má vontade: *"acho que está finalmente progredindo"*.
@@ -376,6 +377,10 @@ quisesse, e mandou abrir a abóbada em cima do degrau, para não atrapalhar.
 história a quem perguntasse e pagava a leitura do céu para as caravanas. Convenceu primeiro os
 carreteiros, que vivem de saber se vai chover, e eles levaram a palavra pelas estradas. O templo está
 no [apêndice dos reinos](apendice-reinos.md#gawic).
+
+**Mia**, que ele tinha adotado criança, já era adulta quando ele reinava. É nesse reinado que entra na
+história um bardo chamado **James**, e o que Ezio fez com ele está no
+[Livro VII](livro-07-saga-das-duplicatas.md#por-que-ele-nao-sabia-a-maldicao-de-ezio).
 
 ---
 

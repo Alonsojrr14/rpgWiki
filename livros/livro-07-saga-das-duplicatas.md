@@ -123,13 +123,16 @@ onde elas estão.
 
 ### Por que ele não sabia: a maldição de Ezio
 
-A cena acima só funciona por causa de uma coisa que aconteceu vinte e poucos anos antes, e que
+A cena acima só funciona por causa de uma coisa que aconteceu poucos anos antes, e que
 ninguém tinha contado ao leitor.
 
 **Mia era filha adotiva de Ezio.** Khaleesi teve dois filhos: Arthur II, que ficou na linha do trono
-de Surass, e **Mia**, que cresceu longe dele, adotada por quem viria a ser rei de **Gawic**. Não era uma
-pupila nem uma agregada: era filha, criada como filha na casa de um rei. ✦ O rei, nesse tempo, era o
-pai de Ezio. Ele mesmo só foi coroado ao voltar da campanha da Redenção (Livro VI).
+de Surass, e **Mia**, que cresceu longe do irmão, adotada por Ezio em **Gawic**. Não era uma pupila nem
+uma agregada: era filha, criada como filha.
+
+A ordem das coisas importa. Quando Ezio adotou Mia, **ela era criança**. Quando voltou para casa, depois
+da campanha da Redenção (Livro VI), **ele ainda não era rei**: a coroa veio depois da volta. E só depois da
+coroa, com **Mia já adulta**, aconteceu o que vem a seguir.
 
 **James era um bardo que tocava para Ezio de vez em quando.** Não era da corte, não morava lá, não
 tinha posição: era o músico que aparecia, tocava e ia embora. Foi assim que conheceu Mia, e é assim
@@ -144,12 +147,12 @@ partes**, que é a coisa mais fria deste material inteiro:
   Nunca fica onde está tempo suficiente para criar raiz, voltar atrás ou procurar alguém. Um bardo
   que não pode ficar é um bardo que não pode ser pai.
 - **Esquecer.** A relação com Mia e a existência da filha são **apagadas da memória dele**. Não foram
-  escondidas: foram tiradas. James passou a vida inteira sem saber que tinha amado alguém e sem
+  escondidas: foram tiradas. James passou esses anos sem saber que tinha amado alguém e sem
   saber que tinha uma filha.
 
 **E aí está a parte que ninguém esperava: nem Ezio sabia da maldição.**
 
-Não é figura de linguagem. O homem que lançou o feitiço passou os vinte e tantos anos seguintes sem
+Não é figura de linguagem. O rei que lançou o feitiço passou os anos seguintes sem
 saber que o tinha lançado. ✦ Um feitiço que apaga um vínculo do mundo não distingue de quem está
 apagando: fechou-se sobre o autor junto com a vítima. Ezio treinou Endrick, convocou a Ordem, chamou
 todo mundo de urgência e conviveu com James sem em momento algum reconhecer nele o pai da neta que
@@ -194,8 +197,8 @@ E aqui está a parte que dói: **nem a ascensão corrigiu isso.**
 
 ✦ Virar deusa não é ficar sabendo de tudo. Cada divindade enxerga dentro do próprio domínio, e o
 domínio de Örm é o **fim**: os mortos, o fogo, o que se encerra. Ela vê quem morreu, vê quando, vê
-o que ficou por fechar. Não vê fios, não vê intenção, não vê o que um homem fez numa sala há vinte
-anos e escondeu até de si mesmo. Isso é destino, e destino é o domínio da filha dela, não o dela.
+o que ficou por fechar. Não vê fios, não vê intenção, não vê o que um rei fez numa sala anos
+antes e escondeu até de si mesmo. Isso é destino, e destino é o domínio da filha dela, não o dela.
 Uma deusa do fim que procura um abandono no passado encontra exatamente o que qualquer mortal
 encontraria: um homem que foi embora.
 
@@ -234,7 +237,7 @@ Sem a ascensão não há Desty. Sem Desty não há quem reúna o panteão. Sem p
 moldar o mundo, não há Kyrion para encher os oceanos, não há mundo.
 
 É o laço fechado do Ponto de Fuga na sua forma mais cruel: **o mundo existe porque uma menina foi
-criada sem pai.** Desfazer a maldição de um homem mortal de Gawic custaria a criação inteira, e não em
+criada sem pai.** Desfazer a maldição de um rei mortal de Gawic custaria a criação inteira, e não em
 sentido figurado: o pano se solta do avesso, e não sobra nem quem lamente.
 
 ✦ Ela tentou uma vez. Fez o que uma tecedeira faria, puxou o fio um dedo, só para ver, e viu o

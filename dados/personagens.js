@@ -228,7 +228,7 @@
                 relacoes: [deus('desty', 'Mãe', 'Filha'), deus('bessemer', 'Irmã gêmea', 'Irmã gêmea'), deus('orm', 'Avó, a quem chama de vovó', 'Neta'), gente('james', 'Avô', 'Neta'), gente('emma', 'Criação', 'Criadora'), gente('emily', 'Tentou salvar', 'Quem tentou salvá-la'), gente('josh-rosfield', 'Salvou, transformando em cristal', 'Quem o salvou'), item('shinju-da-hydra', 'Replicou a magia', 'Replicou sua magia'), grupo('culto-de-marceline', 'Culto', 'Deusa cultuada')]
             }),
         p('ezio', 'Ezio', 'O rei de Gawic', 'Protagonista', [REDENCAO, SAGA],
-            'Protagonista da Era da Redenção. Depois da campanha voltou, virou rei de Gawic, espalhou a palavra de Laxus pelo reino e ergueu um templo para ele. Adotou Mia e amaldiçoou James por engravidá-la, num feitiço que apagou da memória dele o próprio ato.', {
+            'Protagonista da Era da Redenção. Depois da campanha voltou, virou rei de Gawic, espalhou a palavra de Laxus pelo reino e ergueu um templo para ele. Adotou Mia quando ela era criança e, já rei, com ela adulta, amaldiçoou James por engravidá-la, num feitiço que apagou da memória dele o próprio ato.', {
                 oficio: 'Rei', reino: 'reino/gawic',
                 ficha: [['Família', 'Mia, filha adotiva'], ['Coroa', 'Virou rei depois que voltou da campanha da Redenção'], ['Fé', 'Laxus, a quem ergueu um templo em Gawic'], ['Arma', 'A espada de Laxus, que muda de adaga para espada'], ['Não confundir com', 'Ezequiel, o Ez, rei de Surass']],
                 trechos: [linha('Ezio'), noLivro('Ezio volta para casa', 6, 'ezio-volta-para-casa'), noLivro('A maldição de Ezio', 7, 'por-que-ele-nao-sabia-a-maldicao-de-ezio')],
