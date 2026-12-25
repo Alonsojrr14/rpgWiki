@@ -81,6 +81,15 @@
         return m;
     };
 
+    // Quanto o chão da cidade já virou o do mapa no ponto [x, y] dela, em metros: 0 dentro, 1 na beira.
+    // Em volta dos cais de fora ele demora mais a descer, senão o mar cobre as tábuas.
+    const encosta = A.encostaDaCidade = (d, l, x, y) => {
+        const q = hypot(x, y) * d.s, f = liso(l.r * 1.02, l.r * 1.36, q);
+        if (!f || d.plano <= 1.02) return f;
+        const cais = d.piers.reduce((m, p) => { const t = max(0, min(p.c, (x - p.p[0]) * cos(p.a) + (y - p.p[1]) * sin(p.a))); return min(m, hypot(x - p.p[0] - cos(p.a) * t, y - p.p[1] - sin(p.a) * t)); }, 1e9);
+        return max(f * liso(14, 14 + d.R * .3, cais), liso(l.r * d.plano, l.r * max(1.36, d.plano + .13), q));
+    };
+
     A.cidades3D = (C, { pedir, leve, calmo }) => {
         const material = daCasa(C.U), vida = A.vida3D(C, { leve }), prontas = new Map(), pedidas = new Map();
         const LIMITE = min(C.FUROS, leve ? 2 : 3);
@@ -132,13 +141,14 @@
         }
 
         function chaoDaCidade(d, l, tex, pai) {
-            const Rp = l.r * 1.42, n = 84, pos = [], idx = [], molha = [];
-            const naAgua = (x, y) => d.aguas.some(p => G.dentro(p, [x, y])) || Boolean(d.rio && G.naLinha([x, y], d.rio.linha).d < d.rio.larg * .5);
+            const Rp = l.r * 1.42, n = 84, pos = [], idx = [];
+            // O mar é fundo de uma vez. O leito do rio desce aos poucos, senão a margem sai em dentes.
+            const passo = 2 * Rp / n / d.s, leito = d.rio && d.rio.larg * .5 + passo;
+            const naAgua = (x, y) => d.aguas.some(p => G.dentro(p, [x, y])) ? 1 : d.rio ? .8 * (1 - liso(0, leito, G.naLinha([x, y], d.rio.linha).d)) : 0;
             for (let j = 0; j <= n; j++) for (let i = 0; i <= n; i++) {
-                const dx = (i / n * 2 - 1) * Rp, dy = (j / n * 2 - 1) * Rp, q = hypot(dx, dy), t = F.em(C.mundo[d.baixo ? 'subterraneo' : 'superficie'].H, max(0, l.x + dx), max(0, l.y + dy)), agua = q < Rp * 1.05 && naAgua(dx / d.s, dy / d.s);
-                const f = liso(l.r * 1.02, l.r * 1.36, q), chao = agua ? l.h - 2.5 * d.s : l.h;
+                const dx = (i / n * 2 - 1) * Rp, dy = (j / n * 2 - 1) * Rp, q = hypot(dx, dy), t = F.em(C.mundo[d.baixo ? 'subterraneo' : 'superficie'].H, max(0, l.x + dx), max(0, l.y + dy)), agua = q < Rp * 1.05 ? naAgua(dx / d.s, dy / d.s) : 0;
+                const f = encosta(d, l, dx / d.s, dy / d.s), chao = l.h - 2.5 * d.s * agua;
                 pos.push(l.x + dx - C.MX, chao * (1 - f) + (t + .02) * f, l.y + dy - C.MZ);
-                molha.push(agua);
                 if (i && j && hypot(dx - Rp / n, dy - Rp / n) < Rp) { const v = j * (n + 1) + i, [a, b, c] = [v - n - 2, v - n - 1, v - 1]; idx.push(a, c, b, b, c, v); }
             }
             const g = new T.BufferGeometry();
@@ -170,12 +180,12 @@
             const barcos = d.piers.map(p => { const q = adiante(p.p, p.a, p.c * .7); return { x: l.x + (q[0] - sin(p.a) * 6) * d.s, y: l.y + (q[1] + cos(p.a) * 6) * d.s, h: l.h - 1.6 * d.s, t: 7 * d.s, giro: -p.a }; });
             if (barcos.length) C.repetir(P.andante('barco'), barcos, { pai: g });
             const arvores = d.arvores.filter(a => hypot(a[0], a[1]) * d.s < l.r * 1.3).map(([x, y, r], i) => ({ x: l.x + x * d.s, y: l.y + y * d.s, t: r * d.s * 1.9, giro: i * 2.4, h: 0 }));
-            for (const a of arvores) { const f = liso(l.r * 1.02, l.r * 1.36, hypot(a.x - l.x, a.y - l.y)); a.h = l.h * (1 - f) + C.alturaEm(a.x, a.y) * f; }
+            for (const a of arvores) { const f = encosta(d, l, (a.x - l.x) / d.s, (a.y - l.y) / d.s); a.h = l.h * (1 - f) + C.alturaEm(a.x, a.y) * f; }
             if (arvores.length) C.repetir(P.mato(d.baixo ? l.mato || 'cogumelo-ambar' : d.solo === 'neve' ? 'pinheiro' : 'arvore'), arvores, { pai: g });
 
             const pontos = d.pinos.map(p => ({ ...p, x: l.x + p.p[0] * d.s, y: l.y + p.p[1] * d.s, h: (hypot(p.p[0], p.p[1]) * d.s > l.r * 1.2 ? C.alturaEm(l.x + p.p[0] * d.s, l.y + p.p[1] * d.s) : l.h) + max(5, p.topo) * d.s }));
             const bairros = d.bairros.map(b => ({ ...b, x: l.x + b.c[0] * d.s, y: l.y + b.c[1] * d.s, h: l.h + 14 * d.s }));
-            return { lugar: l, grupo: g, dados: d, vida: d.vida && vida.criar(d, l, g), pontos, bairros, Rp, usada: performance.now() };
+            return { lugar: l, grupo: g, dados: d, vida: vida.criar(d, l, g), pontos, bairros, Rp, usada: performance.now() };
         }
 
         function derrubar(c) {
@@ -207,12 +217,12 @@
         }
         // Os furos no chão valem para um nível só: ao trocar, as cidades do outro saem.
         const limpar = baixo => { for (const c of [...prontas.values()]) if (c.dados.baixo !== baixo) derrubar(c); };
-        // Na cidade viva dá para chegar mais perto, até a altura dos telhados. Ao sair, o limite volta sem dar tranco.
-        const DE_LONGE = C.ctl.minDistance, DE_PERTO = .25;
+        // Dentro de um lugar dá para chegar mais perto, até a altura dos telhados. Ao sair, o limite volta sem dar tranco.
+        const DE_LONGE = C.ctl.minDistance, DE_PERTO = .12;
         C.passos.push(dt => {
-            let dentro = false;
-            for (const c of prontas.values()) if (c.vida) { c.vida.passo(calmo ? 0 : dt); if (hypot(C.ctl.target.x + C.MX - c.lugar.x, C.ctl.target.z + C.MZ - c.lugar.y) < c.lugar.r * 1.1) dentro = true; }
-            C.ctl.minDistance = dentro ? DE_PERTO : min(DE_LONGE, max(DE_PERTO, C.ctl.getDistance()));
+            let dentro = 0;
+            for (const c of prontas.values()) if (c.vida) { c.vida.passo(calmo ? 0 : dt); if (hypot(C.ctl.target.x + C.MX - c.lugar.x, C.ctl.target.z + C.MZ - c.lugar.y) < c.lugar.r * 1.1) dentro = max(DE_PERTO, min(DE_LONGE, c.dados.s * 30)); }
+            C.ctl.minDistance = dentro || min(DE_LONGE, max(DE_PERTO, C.ctl.getDistance()));
         });
         return { chamar, prontas, limpar, ligarVida: vida.ligar };
     };

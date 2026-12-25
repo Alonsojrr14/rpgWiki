@@ -4,7 +4,7 @@
     importScripts('nucleo.js', 'territorio.js', 'geometria.js', 'viagem.js', 'planta.js', 'mapa3d-forma.js', 'mapa3d-obras.js', 'mapa3d-vida.js', '../dados/mapa.js', '../dados/lua.js', '../dados/rios.js', '../dados/viagem.js', '../dados/chao.js',
         '../dados/plantas.js', '../dados/territorios.js', '../dados/estradas.js', '../dados/tuneis.js', '../dados/fundos.js', '../gerado/mapa-reinos.js', '../gerado/subterraneo.js', '../gerado/relevo-3d.js');
     const A = self.Aedros, F = A.FORMA_3D, T = A.TERRITORIOS, S = A.SUBTERRANEO;
-    const { hypot } = Math;
+    const { hypot, min, max } = Math;
     const capitalDe = r => Object.keys(T.reinos[r].locais)[0];
     const xyDe = (r, id) => T.reinos[r].locais[id].slice(0, 2);
     const debaixo = S.cidades.flatMap(c => [c, ...c.vilas].map(v => [v.chave, xyDe(c.reino, v.local || capitalDe(c.reino)), c.reino]));
@@ -37,10 +37,12 @@
             const saidas = comNome(baixo ? A.saidasDeBaixo(S, debaixo.map(([c, p]) => [c, p]), chave) : A.saidasDeCima(A.MAPA_REINOS.reinos, chave));
             const aguas = baixo ? S.marcos.filter(m => m.embaixo && /^Lago|água/.test(m.especie)) : [];
             const planta = A.planta(A.contextoDaPlanta(reg, { chao: A.chao(), xy, saidas, baixo, capital: id === capitalDe(reino), aguas }));
-            const viva = A.CIDADES_VIVAS.includes(chave), { casas, soltas, vida } = A.obras3D(planta, r / planta.R, viva);
+            const feitio = baixo ? '' : A.MAPA_REINOS.reinos[a].locais[b][0], { casas, soltas, vida } = A.obras3D(planta, r / planta.R, true);
+            // Até onde o chão da cidade é plano, em raios: no porto, até a ponta do último cais.
+            const plano = min(1.28, planta.piers.reduce((m, p) => max(m, (hypot(p.p[0], p.p[1]) + p.c) / planta.R), 1.02));
             const limpo = p => p.map(q => [q[0], q[1]]);
             return [{
-                chave, vida: vida && A.caminhosDaCidade(planta, vida), soltas: soltas.map(o => ({ ...o, p: [...o.p] })), R: planta.R, s: r / planta.R, solo: planta.solo, baixo, mar: planta.mar, ilha: planta.ilha, casas, quantas: planta.casas.length,
+                chave, vida: A.caminhosDaCidade(planta, vida, feitio), soltas: soltas.map(o => ({ ...o, p: [...o.p] })), R: planta.R, plano, s: r / planta.R, solo: planta.solo, baixo, mar: planta.mar, ilha: planta.ilha, casas, quantas: planta.casas.length,
                 vias: planta.vias.map(v => ({ classe: v.classe, larg: v.larg, nome: v.nome, linha: limpo(v.linha) })),
                 quadras: planta.quarteiroes.map(limpo), solos: planta.solos.map(s => limpo(s.p)), campos: planta.campos.map(c => ({ p: limpo(c.p), tom: c.tom })), aguas: planta.aguas.map(limpo),
                 piers: planta.piers.map(p => ({ p: [...p.p], a: p.a, c: p.c, larg: p.larg })), pontes: planta.pontes.map(o => ({ p: [...o.p], a: o.a, c: o.c, larg: o.larg })), muros: planta.muros.map(limpo), torres: limpo(planta.torres), fortes: planta.fortes.map(f => ({ patio: limpo(f.patio), torre: limpo(f.torre) })),

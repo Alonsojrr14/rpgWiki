@@ -220,7 +220,7 @@ Plano novo pede seção no apêndice e linha em `PLANOS`; terra perdida nova tro
 - `js/mapa3d-oficina.js` roda num Web Worker: faz o relevo e a planta de cada localidade, com `js/planta.js`.
 - `js/mapa3d-cena.js` tem chão, mar, luz, câmera e gestos; `js/mapa3d-mundo.js` põe as matas, estradas, túneis, marcas e a Ilha da Lua; `js/mapa3d-pecas.js` tem as miniaturas vistas de longe; `js/mapa3d-cidade.js` ergue a cidade de perto; `js/pagina-mapa-3d.js` cuida de letreiros, painel, busca e endereço.
 - `js/mapa3d-obras.js` ergue as construções de perto, dentro da oficina: a casa comum de cada região (enxaimel, palha, pedra, taipa, mundo de baixo), o que cada tipo de lugar tem de seu (`TIPOS`: templo, forja, farol, arena...), muralha, castelo, praça e cais. O número da `MATERIA` em cada face diz ao material de `js/mapa3d-cidade.js` se ele desenha telha, bloco, viga ou janela. Tipo de lugar novo cai na loja comum até ganhar linha em `TIPOS`.
-- `js/mapa3d-vida.js` dá vida às cidades de `CIDADES_VIVAS` (por enquanto só Lasthope): na oficina escolhe por onde se anda, e na página move gente, carroças, fumaça, fonte e pombos. Ninguém ali tem nome nem é cânone. Para outra cidade, basta pôr a chave dela na lista.
+- `js/mapa3d-vida.js` dá vida a todas as localidades, em cima e embaixo: na oficina escolhe por onde se anda, navega e pasta; na página move gente, carroças, barcos, rebanhos, fumaça, fonte e pássaros. A quantidade segue o tamanho do lugar. `Ruína` e `Cidade perdida` ficam vazias. Ninguém ali tem nome nem é cânone.
 - `assets/tres/tres.js` é a Three.js (licença MIT) só com o que a página usa. O comando para refazer está em `ferramentas/tres.mjs`.
 
 ### Mapa dos planos em 3D (beta)

@@ -287,7 +287,7 @@
         document.title = `${p.nome} no mapa em 3D | Aedros`;
         abrirFolha(true);
         gravar();
-        focar(p.x, p.y, c.vida ? .8 : max(C.ctl.minDistance * 1.1, l.r * 1.5), .6);
+        focar(p.x, p.y, max(c.dados.s * 95, .4), .6);
     }
 
     // ---------- folha: painel ao lado no computador, gaveta embaixo no celular

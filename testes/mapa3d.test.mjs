@@ -64,24 +64,39 @@ test('mapa em 3D: cada construção é um sólido fechado, virado para fora, e t
     for (const [tipo, obra] of [['Templo de Örm', 'templo'], ['Farol', 'farol'], ['Arena', 'arena'], ['Cemitério', 'cemiterio'], ['Estaleiro', 'estaleiro'], ['Fortificação', 'forte'], ['Mercado', 'mercado'], ['Mina', 'mina'], ['Banho', 'banho']]) assert.equal(O.deQue(tipo)[0], obra, tipo);
 });
 
-test('mapa em 3D: na cidade viva se anda pela rua, sem atravessar casa, e quem não é vivo não paga por isso', () => {
-    for (const chave of A.CIDADES_VIVAS) {
-        // A planta que a oficina usou, com as mesmas saídas.
-        const escolher = A.caminhosDaCidade;
-        let planta;
-        A.caminhosDaCidade = (p, f) => { planta = p; return escolher(p, f); };
-        const l = cima.lugares.find(x => x.chave === chave), c = O.pedir('cidade', { chave, r: l.r }), { rotas, parados, fumos } = c.vida;
-        A.caminhosDaCidade = escolher;
-        assert.ok(rotas.length > 40 && parados.length > 40 && fumos.length > 100, chave);
-        let dentro = 0, total = 0;
-        for (const r of rotas) {
-            assert.ok(r.linha.every(Number.isFinite) && r.fim > 10 && r.peso > 0, `${chave}: caminho torto`);
-            for (let i = 3; i < r.linha.length; i += 15) { const q = [r.linha[i], r.linha[i + 1]]; assert.ok(r.linha[i + 2] > r.linha[i - 1], 'caminho parado'); total++; if (planta.casas.some(k => Math.hypot(k.c[0] - q[0], k.c[1] - q[1]) < 20 && A.geometria.dentro(k.p, q))) dentro++; }
+test('mapa em 3D: todo lugar habitado tem vida, e ninguém atravessa casa, rio ou mar', () => {
+    const escolher = A.caminhosDaCidade, dentro = A.geometria.dentro, vistos = { barcos: 0, bichos: 0 };
+    let planta;
+    A.caminhosDaCidade = (p, ...mais) => { planta = p; return escolher(p, ...mais); };
+    // Uma de cada: capital, porto, rio, aldeia, vila rural, neve ou serra, e as de baixo.
+    const chaves = ['local/surass/surass', 'local/potamis/potamis', 'local/ager/hollowfield', 'local/ager/fonte-do-trigo', 'local/ager/sol-nascente', 'local/aurora/aurora', 'local/venturielli/ermida-da-vinha', 'baixo/nove-quilhas'];
+    for (const chave of chaves) {
+        const l = cima.lugares.find(x => x.chave === chave) || { r: 7 }, { rotas, parados, bichos, barcos } = O.pedir('cidade', { chave, r: l.r }).vida;
+        assert.ok(rotas.length, `${chave}: ninguém na rua`);
+        vistos.barcos += barcos.length; vistos.bichos += bichos.length;
+        const emCasa = q => planta.casas.some(k => Math.hypot(k.c[0] - q[0], k.c[1] - q[1]) < 30 && dentro(k.p, q)), noMar = q => planta.aguas.some(a => dentro(a, q));
+        let fora = 0, total = 0;
+        for (const r of [...rotas, ...barcos]) {
+            assert.ok(r.linha.every(Number.isFinite) && r.fim > 5, `${chave}: caminho torto`);
+            for (let i = 3; i < r.linha.length; i += 24) {
+                const q = [r.linha[i], r.linha[i + 1]];
+                assert.ok(r.linha[i + 2] > r.linha[i - 1], `${chave}: caminho parado`);
+                total++;
+                if (r.classe !== 'agua') fora += emCasa(q) || r.classe !== 'pier' && noMar(q) ? 1 : 0;
+                else assert.ok(r.porte > 5 ? noMar(q) : true, `${chave}: barco em terra`);
+            }
         }
-        assert.ok(dentro / total < .02, `${chave}: ${dentro} de ${total} pontos dentro de casa`);
+        // Um ponto em cima da linha da praia cai para qualquer lado no arredondamento.
+        assert.ok(fora <= total * .005, `${chave}: ${fora} de ${total} pontos fora da rua`);
+        for (const q of [...parados, ...bichos]) assert.ok(q.every(Number.isFinite), chave);
+        for (const q of bichos) assert.ok(!emCasa(q) && !noMar(q), `${chave}: bicho fora do pasto`);
     }
-    const outra = cima.lugares.find(x => x.chave === 'local/surass/surass') || cima.lugares.find(x => !A.CIDADES_VIVAS.includes(x.chave));
-    assert.equal(O.pedir('cidade', { chave: outra.chave, r: outra.r }).vida, null);
+    A.caminhosDaCidade = escolher;
+    assert.ok(vistos.barcos > 5 && vistos.bichos > 50);
+    for (const [r, id] of [['montehara', 'rosalith'], ['von-born', 'casa-extinta-de-volkarn']]) {
+        const chave = `local/${r}/${id}`, v = O.pedir('cidade', { chave, r: cima.lugares.find(x => x.chave === chave).r }).vida;
+        assert.ok(['rotas', 'parados', 'fumos', 'bichos'].every(k => !v[k].length), `${chave} caiu: não tem quem viva lá`);
+    }
 });
 
 test('mapa em 3D: mora na seção Beta e não entra no mapa nem nos planos', () => {
