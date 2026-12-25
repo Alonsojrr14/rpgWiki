@@ -74,15 +74,11 @@ svg:not(.perto) .m-marca:not(:hover, :focus-visible, .ativo) .m-sub { display: n
 .m-marca.apagado { opacity: .25; }
 .com-original .m-marca:not(.ativo, :hover) text { display: none; }
 
-.mapa-regua { position: absolute; right: 5rem; bottom: 1.25rem; z-index: 2; display: flex; align-items: end; gap: .8rem; pointer-events: none; font-family: var(--ui); color: var(--ouro-claro); text-shadow: 0 1px 3px #000, 0 0 2px #000; }
-.rosa { width: 4.2rem; height: 4.6rem; filter: drop-shadow(0 1px 3px #000); }
+.rosa { position: absolute; right: 5rem; bottom: 1.25rem; z-index: 2; width: 4.2rem; height: 4.6rem; pointer-events: none; filter: drop-shadow(0 1px 3px #000); }
 .rosa path { fill: #d9b46a; stroke: #1d130a; stroke-width: 1; stroke-linejoin: round; }
 .rosa .metade { fill: #6d5230; }
 .rosa .norte { fill: #f6e2b0; }
 .rosa text { fill: #ffe9bd; stroke: #1a1007; stroke-width: 3; paint-order: stroke; text-anchor: middle; font: 400 14px/1 var(--marca); }
-.escala { display: grid; gap: .2rem; justify-items: center; padding-bottom: .35rem; }
-.escala small { font-size: 1rem; }
-.barra { height: .55rem; border: 1px solid #1a1007; background: linear-gradient(90deg, #ffe9bd 50%, #6d4a22 50%); background-size: 50% 100%; box-shadow: 0 1px 4px #000; }
 
 .nivel, .mapa-opcoes, .mapa-zoom, .lado { z-index: 2; font-family: var(--ui); }
 .nivel { position: absolute; top: 1rem; left: 1rem; width: 22rem; display: flex; padding: .3rem; background: #0b1319e6; border: 1px solid var(--moldura); border-radius: 99px; box-shadow: var(--sombra); }
@@ -170,9 +166,7 @@ svg:not(.perto) .m-marca:not(:hover, :focus-visible, .ativo) .m-sub { display: n
     .nivel button { font-size: 1.12rem; }
     .mapa-opcoes { top: calc(66vh - 3.4rem); top: calc(66dvh - 3.4rem); right: auto; left: .7rem; }
     .mapa-opcoes form { right: auto; left: 0; top: auto; bottom: calc(100% + .5rem); }
-    .mapa-regua { right: auto; left: .7rem; bottom: auto; top: 4.35rem; align-items: center; gap: .5rem; padding: .1rem .75rem .1rem .3rem; background: #0b1319d9; border: 1px solid var(--moldura); border-radius: var(--raio); }
-    .rosa { width: 2.3rem; height: 2.6rem; }
-    .escala { padding: .1rem 0 .15rem; }
+    .rosa { right: auto; left: .7rem; bottom: auto; top: 4.35rem; width: 3rem; height: 3.3rem; }
     .mapa-zoom { right: .7rem; bottom: auto; top: calc(66vh - 9.6rem); top: calc(66dvh - 9.6rem); }
     .painel button:not(.botao), .painel-itens a { padding-block: .4rem; }
 }

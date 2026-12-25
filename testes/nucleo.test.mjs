@@ -103,6 +103,16 @@ test('relevo de cima e de baixo apontam um para o outro', () => {
     assert.equal(A.url('caminho/a-espinha'), 'mapa.html?caminho=a-espinha');
 });
 
+test('todo lugar que abre no mapa tem descrição', () => {
+    const vilas = embaixo.cidades.flatMap(c => c.vilas);
+    assert.equal(vilas.length, 50);
+    for (const v of vilas) assert.ok(v.texto.length >= 100 && v.vive && v.costume && v.procurar.startsWith('**') && v.populacao, v.nome);
+    for (const m of embaixo.marcos) assert.ok(m.texto.length >= 60 && m.onde, m.nome);
+    for (const c of embaixo.cidades) assert.ok(c.entrada.length >= 100 && c.origem, c.nome);
+    for (const c of embaixo.caminhos) assert.ok(c.texto, c.nome);
+    for (const r of A.REINOS) for (const a of r.assentamentos) assert.ok(a.fundacao && a.regiao && a.economia && a.cultura, a.nome);
+});
+
 test('distância de cada trecho no mapa é a que está no apêndice', () => {
     const tabela = A.trecho(ler('livros/apendice-mundo-de-baixo.md'), 'quanto-se-anda');
     for (const c of embaixo.caminhos) {

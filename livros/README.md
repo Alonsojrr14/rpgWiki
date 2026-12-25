@@ -24,8 +24,10 @@ Complementos:
   Multiverso, Parlamento, filactéria e as formas canônicas dos nomes.
 - **[Apêndice: Os Reinos de Aedros](apendice-reinos.md)**: um verbete por reino, com eixo,
   divindades e o que se sabe de cada um.
-- **[Apêndice: O Mundo de Baixo](apendice-mundo-de-baixo.md)**: o subterrâneo de Aedros, com as nove
-  cidades, os caminhos e as entradas.
+- **[Apêndice: O Mundo de Baixo](apendice-mundo-de-baixo.md)**: o subterrâneo de Aedros, com as 26
+  cidades, as 50 vilas, os caminhos, o relevo e as entradas.
+- **[Apêndice: Mares, Serras e Matas](apendice-relevo.md)**: o relevo da superfície, nome por nome, e
+  como se atravessa cada um.
 - **[Apêndice: Compêndio das Shinjus](apendice-shinjus.md)**: as 58 shinjus e suas regras de mesa,
   por categoria.
 

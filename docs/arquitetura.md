@@ -105,14 +105,18 @@ A posição de cada localidade sai do texto de `regiao`. Serras, rios e lagos es
 `pintar.py`. As fronteiras, as divisas e o que não estava no mapa original foram inventados.
 
 As cidades de baixo são lidas de `livros/apendice-mundo-de-baixo.md`: título `### Nome · sob Reino`, os campos em
-negrito e a linha `**Vilas.**`. Túnel novo entra em `caminhosDeBaixo`, em `dados/mapa.js`, e no apêndice.
+negrito e, em `**Vilas.**`, uma ficha por vila: `- **Nome** *(sob Localidade, ~população)*: descrição`, seguida de
+`*Vive de:*`, `*Costume:*` e `*Quem procurar:*`. Túnel novo entra em `caminhosDeBaixo`, em `dados/mapa.js`, e no apêndice.
 
 O chão de baixo é o de cima virado do avesso. `subsolo.py` lê as serras, os rios, as matas e o mar de `pintar.py` e
 troca cada um: água vira rocha, serra vira vão, mata vira raiz, lavoura vira musgo. Os lagos que já estavam escritos
-no apêndice são exceção e ficam em `LAGOS`. O nome de cada par está em `dados/relevo.js` e o texto do lado de baixo,
-no apêndice, em "O relevo ao contrário". `verificar.mjs` acusa nome sem texto, texto sem nome e túnel sem distância.
+no apêndice são exceção e ficam em `LAGOS`. O nome de cada par está em `dados/relevo.js`. O texto do lado de baixo
+fica no mesmo apêndice, em "O relevo ao contrário", e o do lado de cima, em `livros/apendice-relevo.md`.
 
-A régua do mapa usa 45 unidades por dia a pé na superfície e 60 por jornada embaixo (`DIA`, em `pagina-mapa.js`).
+Tudo o que abre no mapa precisa de descrição: `verificar.mjs` acusa nome sem texto, texto curto demais, texto sem
+nome e túnel sem distância.
+
+As distâncias dos painéis usam 45 unidades por dia a pé na superfície e 60 por jornada embaixo (`DIA`, em `pagina-mapa.js`).
 
 Linha do tempo, livros em que aparece, menções nos reinos e "Leia também" são calculados pelo gerador a
 partir do nome e dos aliases.

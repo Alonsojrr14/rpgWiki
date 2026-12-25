@@ -15,6 +15,7 @@ Aedros.DOCS = [
         { file: 'livros/glossario.md', title: 'Glossário e decisões canônicas' },
         { file: 'livros/apendice-reinos.md', title: 'Apêndice: Os Reinos de Aedros' },
         { file: 'livros/apendice-mundo-de-baixo.md', title: 'Apêndice: O Mundo de Baixo' },
+        { file: 'livros/apendice-relevo.md', title: 'Apêndice: Mares, Serras e Matas' },
         { file: 'livros/apendice-shinjus.md', title: 'Apêndice: Compêndio das Shinjus' }
     ]},
     { group: 'Documento único', items: [

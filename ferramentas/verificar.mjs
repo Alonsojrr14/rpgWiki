@@ -84,8 +84,19 @@ export function verificar() {
     }
     const nomesDeMarco = embaixo.marcos.map(m => m.chave);
     for (const n of nomesDeMarco.filter((n, k) => nomesDeMarco.indexOf(n) !== k)) falha(n, 'nome de relevo repetido em dados/relevo.js');
+    const curta = (chave, texto, minimo) => { if ((texto || '').length < minimo) falha(chave, `descrição com menos de ${minimo} letras: "${texto || ''}"`); };
+    for (const m of embaixo.marcos) curta(m.chave, m.texto, 60);
+    for (const c of embaixo.caminhos) curta(c.chave, c.texto, 60);
+    for (const c of embaixo.cidades) {
+        curta(c.chave, c.origem, 60);
+        curta(`entrada/${c.reino}`, c.entrada, 100);
+        for (const v of c.vilas) {
+            curta(v.chave, v.texto, 100);
+            for (const k of ['populacao', 'vive', 'costume', 'procurar']) if (!v[k]) falha(v.chave, `falta o campo ${k}`);
+        }
+    }
+    for (const r of A.REINOS) for (const a of r.assentamentos) curta(`${r.nome}/${a.nome}`, [a.fundacao, a.regiao, a.economia, a.cultura].join(' '), 100);
     for (const m of embaixo.marcos.filter(m => m.embaixo)) {
-        if (!m.texto) falha(m.chave, 'relevo de baixo sem texto no apêndice');
         const par = embaixo.marcos.find(x => x.chave === m.par);
         if (par && !m.onde.endsWith(par.nome)) falha(m.chave, `o apêndice diz "${m.onde}" e dados/relevo.js diz "${par.nome}"`);
     }

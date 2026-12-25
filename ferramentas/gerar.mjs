@@ -18,7 +18,7 @@ export function gerar(A = carregar()) {
     const varridos = documentos.filter(d => !SEM_VARREDURA.has(d.file));
     const curados = TIPOS_CURADOS.flatMap(t => A.dados[t] || []);
     const territorio = A.territorio(A.REINOS);
-    const embaixo = A.subterraneo(ler('livros/apendice-mundo-de-baixo.md'), A.REINOS, A.MAPA.caminhosDeBaixo, A.RELEVO, A.ENTRADAS);
+    const embaixo = A.subterraneo(ler('livros/apendice-mundo-de-baixo.md'), ler('livros/apendice-relevo.md'), A.REINOS, A.MAPA.caminhosDeBaixo, A.RELEVO, A.ENTRADAS);
     const eras = A.CRONOLOGIA.map(e => ({ ...e, id: A.slug(e.title), nome: A.nomeDaEra(e) }));
 
     const principal = curados.map(v => ({
@@ -48,7 +48,7 @@ export function gerar(A = carregar()) {
         principal.push({ i: c.chave, n: c.nome, t: 'baixo', s: `Cidade sob ${c.sob}`, r: cortar(limpar(c.origem), 260) });
         for (const v of c.vilas) locais.push({ i: v.chave, n: v.nome, t: 'baixo', s: `Vila sob ${v.sob}, em ${c.sob}` });
     }
-    for (const m of embaixo.marcos) locais.push({ i: m.chave, n: m.nome, t: 'relevo', s: `${m.especie} ${m.embaixo ? m.onde : 'na superfície'}` });
+    for (const m of embaixo.marcos) locais.push({ i: m.chave, n: m.nome, t: 'relevo', s: `${m.especie} ${m.onde}` });
     for (const c of embaixo.caminhos) locais.push({ i: c.chave, n: c.nome, t: 'relevo', s: 'Caminho do mundo de baixo' });
     for (const e of eras) principal.push({ i: `era/${e.id}`, n: e.nome, t: 'era', s: A.plural(e.events.length, 'acontecimento', 'acontecimentos') });
     for (const d of documentos) principal.push({ i: `documento/${A.slug(d.file.replace(/\.md$/, ''))}`, n: d.title, t: 'documento', s: d.grupo, url: A.urlDoc(d.file) });
@@ -121,7 +121,7 @@ export function gerar(A = carregar()) {
         reinos: Object.fromEntries(A.REINOS.map(r => [A.slug(r.nome), {
             eixo: r.eixo,
             deuses: semMarca(r.deuses).split(',').map(d => d.trim()),
-            locais: Object.fromEntries(r.assentamentos.map(a => [A.slug(a.nome), [a.tipo, semMarca(a.fundacao || a.regiao)]])),
+            locais: Object.fromEntries(r.assentamentos.map(a => [A.slug(a.nome), [a.tipo, semMarca(a.fundacao || a.regiao), ...[a.regiao, a.populacao, a.economia, a.cultura].map(semMarca)]])),
             estradas: (r.rotas || []).map(t => [t.nome, paradas(r, t), /marítim|fluvial|barc/i.test(t.tipo)]).filter(([, l]) => l.length > 1)
         }])),
         rotas: A.LIGACOES.map(l => ({ nome: l.nome, tipo: l.tipo, pontas: l.pontas.map(p => [A.slug(p.reino), p.reino]) }))

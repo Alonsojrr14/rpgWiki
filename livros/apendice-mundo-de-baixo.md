@@ -91,10 +91,28 @@ barulho da debulha no teto.
 **O lugar.** O **Campo Aceso**, uma planície coberta de musgo que brilha, onde se trabalha como se
 fosse luar.
 
-**Entrada.** Uma cisterna abandonada num campo de Ager.
+**Entrada.** Uma cisterna abandonada num campo de Ager. A tampa é uma mó quebrada, e a parede tem
+estribos de ferro. Descer leva uma hora, e à noite o fundo brilha.
 
-**Vilas.** **Eira Surda**, sob Eira Grande: debulha no mesmo dia que a vila de cima, para o som ser
-um só. **Corda Baixa**, sob Vau das Carroças: atravessa o Rio Mudo puxando a balsa à mão.
+**Vilas.**
+
+- **Eira Surda** *(sob Eira Grande, ~400)*: Debulha no mesmo dia que a vila de cima, para o som ser
+  um só. São seis eiras redondas num salão baixo, com o chão forrado de palha para abafar o pisar.
+  Fora da debulha, o silêncio é tanto que se conversa por gesto.
+  *Vive de:* Grão pálido debulhado, palha para colchão e forragem.
+  *Costume:* Quem espirra durante a debulha paga a janta de todos.
+  *Quem procurar:* **Nico Palmas**, que marca o compasso. Encosta a mão no teto, sente a eira de
+    cima começar e dá o sinal.
+- **Corda Baixa** *(sob Vau das Carroças, ~250)*: Atravessa o Rio Mudo puxando a balsa à mão. As
+  casas ficam no meio do Campo Aceso, longe da cheia, e a turma da balsa desce até o rio por turnos
+  de dez dias.
+  *Vive de:* Passagem, cobrada por cabeça e nunca por peso.
+  *Costume:* Aposta-se quantos passageiros vêm na próxima travessia, e o dinheiro vai para quem
+    puxou a corda.
+  *Quem procurar:* **Zeferina Punho**, chefe da balsa. Sente pela corda quando há alguma coisa
+    parada no fundo do rio.
+
+**Gente.**
 
 - **Bero Casco** *(Mestre de semeadura)*
   *Aparência:* Cinquenta anos, pernas de boi da cintura para baixo, ombros largos, chapéu de palha
@@ -118,10 +136,28 @@ madeira que cai das rampas de cima.
 **O lugar.** O **Teto de Cascos**: nove quilhas velhas, viradas para baixo, que servem de telhado à
 praça.
 
-**Entrada.** Uma rampa abandonada, que continua por dentro da pedra depois de a água acabar.
+**Entrada.** Uma rampa abandonada, que continua por dentro da pedra depois de a água acabar. Só se
+entra de barco pequeno, deitado, com a maré vazando. Lá dentro há um sino para avisar que se chegou.
 
-**Vilas.** **Serragem**, sob Prancha: faz cola e estopa para os barcos do Rio Mudo. **Mastro
-Deitado**, sob Cavername: mora dentro de um mastro que não coube na saída.
+**Vilas.**
+
+- **Serragem** *(sob Prancha, ~150)*: Faz cola e estopa para os barcos do Rio Mudo. Fica tão perto
+  de Nove Quilhas que se ouve um martelo da outra. O pó que cai da serraria de cima junta em montes
+  mornos, e as crianças dormem neles.
+  *Vive de:* Cola de casca, estopa de raiz e pó prensado, que queima devagar.
+  *Costume:* Ninguém acende chama dentro da vila, porque o pó no ar pega fogo. A luz é só de musgo,
+    em pote.
+  *Quem procurar:* **Amélia Dedo-Colado**, mestra da cola. Pelo cheiro da estopa, diz em que barco
+    ela foi usada.
+- **Mastro Deitado** *(sob Cavername, ~120)*: Mora dentro de um mastro que não coube na saída. Ele
+  caiu de uma rampa de cima e entalou na galeria: cavaram em volta e ficaram. Tem portas cortadas na
+  lateral e uma rua só, no miolo.
+  *Vive de:* Peça curva, remo e cabo de ferramenta.
+  *Costume:* Cada família só pode escavar para um lado, para o mastro não partir.
+  *Quem procurar:* **Otto Nó**, carpinteiro. Bate no lenho todo dia, de ponta a ponta, para ouvir
+    onde está rachando.
+
+**Gente.**
 
 - **Mestra Quina Farpa** *(Construtora de barcos)*
   *Aparência:* Cinquenta e dois anos, espinhos curtos de ouriço na nuca e nos antebraços, mãos
@@ -143,9 +179,20 @@ Deitado**, sob Cavername: mora dentro de um mastro que não coube na saída.
 **O lugar.** A **Rua dos Encaixes**, onde se fazem membros sob medida, com fila de gente de todas
 as cidades.
 
-**Entrada.** Um duto de fornalha desativado em Ambare.
+**Entrada.** Um duto de fornalha desativado em Ambare. É estreito e cobre de fuligem quem passa. É
+por ela que se reconhece, em Ambare, quem veio de baixo.
 
-**Vila.** **Cinza Fria**, sob Cinza Alta: separa da cinza o metal que as fundições perdem.
+**Vilas.**
+
+- **Cinza Fria** *(sob Cinza Alta, ~300)*: Separa da cinza o metal que as fundições perdem. A cinza
+  desce por uma chaminé velha e cai num pátio onde se trabalha de pano no rosto. Apesar do nome,
+  fica a poucos passos da Fornalha Funda e é quente o ano inteiro.
+  *Vive de:* Metal em grão, vendido a Malho Surdo, e cinza para sabão.
+  *Costume:* Metal com inscrição não se derrete antes de alguém ler em voz alta o que está escrito.
+  *Quem procurar:* **Jandira Narina**, peneira há trinta anos e respira por um lado só. Reconhece de
+    que fornalha veio a cinza.
+
+**Gente.**
 
 - **Dorn Três-Mãos** *(Mestre de forja)*
   *Aparência:* Quarenta e sete anos, um terceiro braço curto no peito que segura a peça enquanto os
@@ -168,8 +215,19 @@ parou ali.
 **O lugar.** O **Parapeito**, uma mureta comprida à beira de um vão cujo fundo ninguém mediu.
 
 **Entrada.** Uma fresta atrás da fortaleza, que as sentinelas de cima tomam por toca de bicho.
+Passa-se de lado, sem mochila. Vigia Funda deixa ossos roídos na boca, para a toca continuar
+convincente.
 
-**Vila.** **Posto Quatro**, sob Posto Três: é a última parada quente antes de Vigia Funda.
+**Vilas.**
+
+- **Posto Quatro** *(sob Posto Três, ~60)*: É a última parada quente antes de Vigia Funda. Um salão
+  só, com um fogão no meio e camas em roda, entre o gelo e o corredor.
+  *Vive de:* Hospedagem, paga em lenha. Quem chega sem lenha lava a louça.
+  *Costume:* Uma cama fica sempre arrumada e vazia, para quem chegar sem aviso.
+  *Quem procurar:* **Irineu Orelha-Quente**, cozinheiro. Conta os sinais de luz que vêm de Vigia
+    Funda e anota todos na parede.
+
+**Gente.**
 
 - **Anselmo Vigília** *(Chefe da escala)*
   *Aparência:* Quarenta e quatro anos, olhos grandes e amarelos que não piscam, pescoço que gira
@@ -191,9 +249,20 @@ parou ali.
 **O lugar.** A **Abóbada**, um teto coberto de bichos-lume que os astrônomos daqui desenham há
 vinte anos, em constelações próprias.
 
-**Entrada.** Uma fenda no platô de Aurora, atrás de um cemitério.
+**Entrada.** Uma fenda no platô de Aurora, atrás de um cemitério. São trezentos degraus de gelo, com
+corda de um lado só. Desce-se de dia, quando Aurora dorme.
 
-**Vila.** **Meio-Dia**, sob Meia-Noite: nunca apaga as lamparinas.
+**Vilas.**
+
+- **Meio-Dia** *(sob Meia-Noite, ~350)*: Nunca apaga as lamparinas. São mais de mil, e há sempre
+  alguém com o óleo na mão. Quem vem de Céu de Dentro chega de olhos apertados e leva um dia para se
+  acostumar.
+  *Vive de:* Verdura de estufa e óleo de lamparina.
+  *Costume:* Quem apaga uma lamparina sem querer fica de guarda dela por um mês.
+  *Quem procurar:* **Clara Sem-Pálpebra**, chefe do óleo. Dorme de venda, duas horas por vez, e sabe
+    de ouvido qual pavio está no fim.
+
+**Gente.**
 
 - **Sorel Vaga** *(Cartógrafa)*
   *Aparência:* Vinte e nove anos, nascida embaixo, pele escura com pintas que brilham de leve no
@@ -216,10 +285,27 @@ por inteiro.
 **O lugar.** As **Termas do Vapor**, que soltam a fumaça por frestas na neve.
 
 **Entrada.** Uma cavidade de gelo sob Poço Fundo de Neve. É a fumaça que a cavadeira **Torva**
-sentiu.
+sentiu. O gelo fecha a passagem no auge do inverno, e Fumaça Mansa a reabre com água quente.
 
-**Vilas.** **Caldeira**, sob Vale Verde: cozinha com a água das fontes. **Décimo Segundo**, sob
-Cabana Onze: é o abrigo que a trilha de cima não tem no mapa.
+**Vilas.**
+
+- **Caldeira** *(sob Vale Verde, ~280)*: Cozinha com a água das fontes. A panela da vila é um buraco
+  na rocha, onde a água ferve sozinha, e cada família tem uma rede com o seu nome para baixar a
+  comida.
+  *Vive de:* Pão no vapor, caldo e conserva para a viagem pelo gelo.
+  *Costume:* A primeira rede do dia é de quem chegou de viagem.
+  *Quem procurar:* **Berta Queixo**, guarda da panela. Sabe quando a fonte vai falhar, porque o
+    caldo muda de gosto.
+- **Décimo Segundo** *(sob Cabana Onze, ~40)*: É o abrigo que a trilha de cima não tem no mapa. Duas
+  salas cavadas no gelo, com forro de pele e uma porta que só abre para dentro. Já salvou gente da
+  superfície que caiu numa fenda e voltou jurando que tinha sonhado.
+  *Vive de:* Do que os viajantes deixam e do treino de cão para o gelo.
+  *Costume:* As regras ficam escritas na porta, e a última linha é sempre de quem dormiu ali por
+    último.
+  *Quem procurar:* **Abel Unha**, guia do Lago dos Onze. Testa o gelo com a ponta do dedo antes de
+    deixar alguém pisar.
+
+**Gente.**
 
 - **Velha Miúda** *(Dona das termas)*
   *Aparência:* Setenta anos, menos de um metro, orelhas longas de lebre dobradas sob a touca.
@@ -242,9 +328,26 @@ ao sol tem preço, fila e horário.
 **O lugar.** O **Pátio dos Vinte Minutos**, onde a cidade inteira se cala enquanto o sol passa.
 
 **Entrada.** Uma fenda lateral a meia altura da cratera, que os de cima usam para jogar entulho.
+Espera-se o fim do turno, porque o entulho cai sem aviso. Um pano branco na borda quer dizer que há
+gente subindo.
 
-**Vilas.** **Sombra Inteira**, sob Sombra Longa: vende lugar na fila da luz para quem prefere o
-escuro. **Corda Curta**, sob Corda Longa: emenda a corda que a vila de cima joga fora.
+**Vilas.**
+
+- **Sombra Inteira** *(sob Sombra Longa, ~500)*: Vende a própria vez na fila da luz e vive bem no
+  escuro. Nenhuma casa tem janela para o Pátio, e quase todo mundo ali é de olho sensível: tecelão,
+  afinador, gente que trabalha melhor pelo tato.
+  *Vive de:* Da vez vendida e de tecido feito no escuro.
+  *Costume:* Não se descreve cor a ninguém. Descreve-se a textura.
+  *Quem procurar:* **Tomásia Íris**, corretora da fila. Sabe quem anda comprando lugar demais e
+    ainda não descobriu por quê.
+- **Corda Curta** *(sob Corda Longa, ~200)*: Emenda a corda que a vila de cima joga fora. Cada nó
+  diz quem o fez, e num salão se guarda um pedaço de toda corda que já rompeu.
+  *Vive de:* Corda emendada, escada de nó e rede de carga para o Rumo da Água.
+  *Costume:* Quem emenda a corda é o primeiro a se pendurar nela.
+  *Quem procurar:* **Duarte Falange**, mestre de nó. Pela ponta rompida, diz se a corda cedeu ou foi
+    cortada.
+
+**Gente.**
 
 - **Ravi Pálpebra** *(Guarda da fila)*
   *Aparência:* Trinta e três anos, pele de lagarto nos ombros, que muda de cor quando ele toma sol.
@@ -266,10 +369,28 @@ na porta do vizinho.
 
 **O lugar.** A **Sala das Versões**, com bancos em roda e nenhuma cadeira no meio.
 
-**Entrada.** Uma cova rasa na colina da batalha, que a chuva reabre todo ano.
+**Entrada.** Uma cova rasa na colina da batalha, que a chuva reabre todo ano. Os de baixo a fecham
+por respeito, com uma pedra chata. Levantar a pedra sem bater antes é ofensa.
 
-**Vilas.** **Colina Oca**, sob Alta Colina: guarda o que a terra do campo de batalha devolve.
-**Segunda Malhada**, sob Malhada: troca grão por peixe com Maré Cega.
+**Vilas.**
+
+- **Colina Oca** *(sob Alta Colina, ~300)*: Guarda o que a terra do campo de batalha devolve. A cada
+  chuva de cima, o teto solta fivela, botão, ponta de lança. Tudo é limpo e posto em prateleira, com
+  o dia e o lugar em que caiu.
+  *Vive de:* Do que pagam para procurar um parente nas prateleiras, e de musgo de tinta.
+  *Costume:* Osso não vai para a prateleira. Enterra-se no mesmo dia, sem perguntar de que lado
+    lutou.
+  *Quem procurar:* **Firmino Clavícula**, zelador das prateleiras. Devolve qualquer coisa a quem
+    provar que é da família, e não cobra.
+- **Segunda Malhada** *(sob Malhada, ~900)*: Troca grão por peixe com Maré Cega. É a maior vila
+  deste lado e tem feira própria, armada a uma distância segura do Vão de Koryng, por onde a Trilha
+  dos Feridos passa.
+  *Vive de:* Cereal de musgo, feira e pouso de viajante.
+  *Costume:* Ninguém diz *Meia Lembrança*. Diz-se *lá atrás*, e todo mundo entende.
+  *Quem procurar:* **Genoveva Calcanhar**, chefe da feira. Fecha troca no olho, sem balança, e
+    Contrapeso finge que não sabe.
+
+**Gente.**
 
 - **Odete Cicatriz** *(Contadora)*
   *Aparência:* Setenta e um anos, metade do corpo coberta de escama opaca, voz de quem já falou para
@@ -294,10 +415,27 @@ sal pesado à vista de todos.
 **O lugar.** A **Balança Grande**, dois pratos do tamanho de carroças suspensos numa fenda, onde se
 decide disputa entre cidades.
 
-**Entrada.** O porão de um armazém de Gawic, com dono que cobra aluguel e nunca desceu.
+**Entrada.** O porão de um armazém de Gawic, com dono que cobra aluguel e nunca desceu. A passagem
+fica atrás da terceira prateleira. Paga-se ao vigia em sal, e ele anota como carga.
 
-**Vilas.** **Meia Medida**, sob Ponte Ruiva: compra o que Contrapeso se recusou a pesar. **Porta do
-Bardo**, sob Vau do Bardo: tem a única taverna de baixo com música toda noite.
+**Vilas.**
+
+- **Meia Medida** *(sob Ponte Ruiva, ~700)*: Compra o que Contrapeso se recusou a pesar: coisa
+  roubada, coisa sem dono, coisa que ninguém sabe o que é. Os balcões ficam virados para a parede,
+  para comprador e vendedor não se verem.
+  *Vive de:* Revenda.
+  *Costume:* Não se pergunta quanto a mercadoria custou antes.
+  *Quem procurar:* **Baltazar Meia-Língua**, comprador. Paga mais pela história do que pelo objeto,
+    e guarda as duas coisas.
+- **Porta do Bardo** *(sob Vau do Bardo, ~350)*: Tem a única taverna de baixo com música toda noite.
+  Chama-se **A Corda Solta**, e o palco é um toco oco das Raízes do Alaúde, que leva a voz até o
+  fundo do salão.
+  *Vive de:* Música, hospedagem e instrumento feito da raiz que cai.
+  *Costume:* Quem toca come de graça, mas a casa escolhe a última música.
+  *Quem procurar:* **Violante Três-Cordas**, cantora e dona da taverna. Canta em três vozes ao mesmo
+    tempo e só usa a terceira quando quer que alguém vá embora.
+
+**Gente.**
 
 - **Ilse Duas-Vozes** *(Juíza da Balança)*
   *Aparência:* Cinquenta e oito anos, alta, uma segunda boca pequena na garganta que fala junto com
@@ -322,10 +460,28 @@ sozinho. Quem decide é a **Mesa dos Sete**, sorteada todo ano.
 **O lugar.** Um salão redondo com milhares de nomes cortados na parede, o **Rol dos Levados**: a
 gente sequestrada por Edward, escrita por quem ainda lembrava. Há muito espaço em branco.
 
-**Entrada.** Um poço seco no Campo dos Soltos, na descida dos Poços.
+**Entrada.** Um poço seco no Campo dos Soltos, na descida dos Poços. A corda fica escondida na pedra
+da borda. Os orcs evitavam o lugar, porque dele subia voz.
 
-**Vilas.** **Quarenta Velas**, sob Ushgar: guarda cópia dos livros da vila de cima, uma folha de
-cada vez. **Eco de Ferro**, sob Grivnak: trabalha no ritmo da mina, para um barulho cobrir o outro.
+**Vilas.**
+
+- **Quarenta Velas** *(sob Ushgar, ~250)*: Guarda cópia dos livros da vila de cima, uma folha de
+  cada vez. Um buraco no assoalho da sala dos livros de Ushgar basta: a folha desce à noite e volta
+  antes do dia.
+  *Vive de:* Cópia, vela e cevada.
+  *Costume:* Há uma vela para cada livro. A do que ainda não foi copiado fica apagada, e faltam
+    três.
+  *Quem procurar:* **Ismênia Pulso**, copista. Percebeu que duas folhas não são do mesmo livro que
+    as outras e ainda não contou a ninguém.
+- **Eco de Ferro** *(sob Grivnak, ~300)*: Trabalha no ritmo da mina, para um barulho cobrir o outro.
+  Quando os mineiros de cima param, a vila inteira congela no gesto em que estava, e só se mexe na
+  batida seguinte.
+  *Vive de:* Minério de veio fino, que os de cima desprezam.
+  *Costume:* No dia em que Grivnak canta a própria derrota, os de baixo escutam de pé, calados.
+  *Quem procurar:* **Brás Tímpano**, puxador da batida. Conhece cada mineiro de cima pelo golpe e
+    nunca viu nenhum.
+
+**Gente.**
 
 - **Orsa Remendo** *(Guardiã do Rol)*
   *Aparência:* Sessenta e poucos anos, um braço humano e outro coberto de pelo cinza, costura
@@ -348,10 +504,26 @@ ficar sozinho no lago gelado.
 
 **O lugar.** A **Nave**, a rua principal, coberta pelas costelas do bicho.
 
-**Entrada.** Uma gruta de maré no fiorde, seca por uma hora a cada lua.
+**Entrada.** Uma gruta de maré no fiorde, seca por uma hora a cada lua. Quem perde a hora espera a
+lua seguinte. Há comida e cobertor guardados no fundo, para esse caso.
 
-**Vilas.** **Vértebra**, sob Osso de Baleia: fica onde termina a cauda do bicho. **Salga Escura**,
-sob Fiorde Fundo: salga o peixe que o lago gelado dá.
+**Vilas.**
+
+- **Vértebra** *(sob Osso de Baleia, ~120)*: Fica onde termina a cauda do bicho. Cada casa ocupa um
+  osso da ponta, do maior para o menor, e na última só cabe uma pessoa. As Raízes do Cabo pingam sal
+  ali ao lado.
+  *Vive de:* Sal de raiz, colhido em pano, e agulha, anzol e pente de osso.
+  *Costume:* Família que cresce muda para o osso de cima.
+  *Quem procurar:* **Edite Nuca**, entalhadora. Jura que o osso da ponta é de outro animal.
+- **Salga Escura** *(sob Fiorde Fundo, ~250)*: Salga o peixe que o lago gelado dá. Os tanques são
+  cavados na margem e fechados com pedra, e o cheiro avisa da vila antes da primeira lamparina.
+  *Vive de:* Peixe sem olho em barril, a ração de quem faz o Rio Mudo.
+  *Costume:* Forasteiro só entra em casa depois de provar o peixe do primeiro barril sem fazer
+    careta.
+  *Quem procurar:* **Godofredo Brânquia**, mestre de tanque. Não sente cheiro nenhum, e por isso
+    prova tudo.
+
+**Gente.**
 
 - **Bruma Guelra** *(Mestra da pesca)*
   *Aparência:* Trinta e nove anos, guelras finas nas costelas, dedos sem unha, sempre com frio.
@@ -375,10 +547,27 @@ história não entra.
 **O lugar.** O **Cais das Duas Portas**, onde se descarrega de um lado e se confere do outro.
 
 **Entrada.** Um armazém da orla, com um dono que aluga o porão e nunca pergunta por que ele é tão
-grande.
+grande. A parede do fundo corre em trilho. Dois toques, uma pausa e mais um toque abrem pelo lado de
+dentro.
 
-**Vilas.** **Lampião Apagado**, sob Ilha Lampeão: recebe barco à noite e nunca acende sinal.
-**Mangue Virado**, sob Mangue Alto: cresce entre raízes que descem do teto.
+**Vilas.**
+
+- **Lampião Apagado** *(sob Ilha Lampeão, ~180)*: Recebe barco à noite e nunca acende sinal. O
+  piloto se guia por uma corda esticada no fundo da água, que segue com a vara. Quem não sabe da
+  corda bate na pedra.
+  *Vive de:* Pilotagem e carga que não quer passar pelo Cais das Duas Portas.
+  *Costume:* Não se diz a hora a ninguém, porque a hora conta quem chegou.
+  *Quem procurar:* **Ramiro Retina**, piloto. Enxerga no escuro completo e vira o rosto quando
+    alguém traz lamparina.
+- **Mangue Virado** *(sob Mangue Alto, ~220)*: Cresce entre raízes que descem do teto. As casas são
+  trançadas nas próprias raízes, acima da água, e sobem um palmo por ano com elas.
+  *Vive de:* Caranguejo branco e guia pelas Raízes do Mangue.
+  *Costume:* Metade da vila só anda por cima, nas raízes, e a outra metade só por baixo, na água.
+    Casamento entre as duas é festa grande.
+  *Quem procurar:* **Iolanda Pinça**, guia. Atravessa a mata de raiz sem lamparina e cobra em fruta
+    da superfície.
+
+**Gente.**
 
 - **Lázaro Bigode** *(Conferente)*
   *Aparência:* Quarenta e oito anos, bigodes longos de gato que tremem quando a história não fecha.
@@ -401,10 +590,26 @@ fino.
 
 **O lugar.** O **Pasto Fundo**, um salão de líquen rasteiro onde o rebanho anda solto.
 
-**Entrada.** Uma cava de queijo na encosta sul, com o fundo que dá para outra cava.
+**Entrada.** Uma cava de queijo na encosta sul, com o fundo que dá para outra cava. O boi branco
+passa por ali à noite, de casco enrolado em pano. O queijeiro ganha leite e não faz perguntas.
 
-**Vilas.** **Chifre Inteiro**, sob Chifre Torto: amansa os bois brancos que puxam carga. **Invernada
-Funda**, sob Boi Deitado: recolhe o rebanho quando o teto congela.
+**Vilas.**
+
+- **Chifre Inteiro** *(sob Chifre Torto, ~300)*: Amansa os bois brancos que puxam carga. O curral é
+  uma espiral: o animal entra bravo pela borda e, quando chega ao meio, já aceita a canga. Leva
+  quarenta dias.
+  *Vive de:* Boi amansado, alugado por jornada, e couro.
+  *Costume:* Não se bate em boi. Quem bate perde o nome na vila e passa a ser chamado pelo do
+    animal.
+  *Quem procurar:* **Malvina Cangote**, domadora. Encosta a testa na do boi, e ele para.
+- **Invernada Funda** *(sob Boi Deitado, ~200)*: Recolhe o rebanho quando o teto congela. É um salão
+  comprido, de palha alta, onde gente e boi dormem na mesma fileira para dividir o calor.
+  *Vive de:* Cria, leite e queijo de inverno.
+  *Costume:* Fala-se por assobio, e baixo, porque assobio alto levanta o rebanho.
+  *Quem procurar:* **Lúcio Beiço**, parteiro de boi. Nasceu uma cria que enxerga, a primeira em
+    gerações, e ele a esconde até decidir o que isso quer dizer.
+
+**Gente.**
 
 - **Teodoro Casco** *(Vaqueiro velho)*
   *Aparência:* Sessenta e seis anos, chifres curtos que ele lixa toda semana, passo pesado.
@@ -428,10 +633,26 @@ cumprimento de quem acorda.
 **O lugar.** O **Mercado do Teto**, com barracas penduradas em cordas sobre o vazio, porque o chão
 ficou pequeno.
 
-**Entrada.** O fundo falso de uma adega em Lasthope, usado por quem paga e não pergunta.
+**Entrada.** O fundo falso de uma adega em Lasthope, usado por quem paga e não pergunta. É a entrada
+mais movimentada de Aedros, e a mais cara. Em dia de feira há fila, e o preço sobe.
 
-**Vilas.** **Sétimo Poço**, sob Seis Poços: é o poço que os de cima nunca contaram. **Meio
-Caminho**, sob Fim de Estrada: hospeda quem ainda não decidiu para onde ir.
+**Vilas.**
+
+- **Sétimo Poço** *(sob Seis Poços, ~600)*: É o poço que os de cima nunca contaram. Dá a água mais
+  limpa de Avesso, e a fila começa antes de a cidade acordar. Quem está na fila gira a roda para
+  quem está na frente.
+  *Vive de:* Água, lavanderia e horta de musgo.
+  *Costume:* A partilha da água se decide em assembleia, de mão erguida, e Avesso não tem voto.
+  *Quem procurar:* **Quitéria Nó-dos-Dedos**, que conta as mãos na assembleia. Já negou água à
+    cidade por três dias, e a cidade pediu desculpa.
+- **Meio Caminho** *(sob Fim de Estrada, ~400)*: Hospeda quem ainda não decidiu para onde ir. O
+  quarto se paga por dia, e a diária sobe a cada semana, para ajudar a decidir.
+  *Vive de:* Hospedagem, carregador por diária e coisa usada.
+  *Costume:* Ninguém se despede. Diz-se *já volto*, e metade volta.
+  *Quem procurar:* **Salomão Duas-Testas**, hospedeiro. Dá sempre dois conselhos opostos e costuma
+    acertar num deles.
+
+**Gente.**
 
 - **Tavo Meio-Dia** *(Corretor de caminhos)*
   *Aparência:* Quarenta e um anos, metade do rosto coberta de penas curtas e castanhas, olho de
@@ -457,11 +678,32 @@ para ver.
 **O lugar.** A **Mesa das Oito**, com uma cadeira para cada vila. Sete estão sempre vazias, e
 limpas.
 
-**Entrada.** Uma fenda na encosta sul, atrás do vapor das fontes.
+**Entrada.** Uma fenda na encosta sul, atrás do vapor das fontes. O vapor queima quem entra
+depressa. Passa-se agachado, de pano molhado no rosto, contando até quarenta.
 
-**Vilas.** **Fonte Dupla**, sob Elbrus: divide a água quente com a encosta de cima, que não sabe
-disso. **Começo de Trilha**, sob Fim de Trilha: é onde começa, embaixo, a estrada para o sul.
-**Vento Parado**, sob Vento Cortado: guarda queijo, livro e doente, porque ali o ar não muda.
+**Vilas.**
+
+- **Fonte Dupla** *(sob Elbrus, ~350)*: Divide a água quente com a encosta de cima, que não sabe
+  disso. Quando Elbrus enche os banhos, a daqui baixa dois palmos; quando esvazia, transborda. A
+  vila vive nessa maré.
+  *Vive de:* Banho e cuidado de velho e de doente.
+  *Costume:* Quem cuida de alguém até o fim herda o lugar da pessoa na água.
+  *Quem procurar:* **Perpétua Joelho**, dona dos banhos. Sabe o que cada dor quer dizer e só conta
+    se perguntarem duas vezes.
+- **Começo de Trilha** *(sob Fim de Trilha, ~80)*: É onde começa, embaixo, a estrada para o sul.
+  Daqui até Mar Guardado não há água, e a vila existe para conferir se quem passa sabe disso.
+  *Vive de:* Odre, ração e guia pela Muralha do Sal.
+  *Costume:* Escreve-se o nome na pedra ao sair e risca-se ao voltar. Há nomes sem risco.
+  *Quem procurar:* **Joaquim Sola**, guia. Fez o trecho mais de cem vezes e ainda conta os passos em
+    voz alta.
+- **Vento Parado** *(sob Vento Cortado, ~100)*: Guarda queijo, livro e doente, porque ali o ar não
+  muda. A fumaça da vela sobe reta até o teto, e papel largado no ar cai sempre no mesmo lugar.
+  *Vive de:* Guarda por encomenda, para todas as cidades.
+  *Costume:* Não se corre nem se bate porta, para não mexer no ar.
+  *Quem procurar:* **Eulália Sopro**, zeladora das prateleiras. Respira tão devagar que já foi dada
+    por morta duas vezes.
+
+**Gente.**
 
 - **Nira Pedra-Mansa** *(Talhadeira)*
   *Aparência:* Trinta e um anos, braços longos demais, pele cinza que racha no frio e cicatriza na
@@ -485,10 +727,26 @@ todas as cidades desce para ver.
 
 **O lugar.** O **Anel de Areia**, no meio da cidade, com arquibancada talhada em volta.
 
-**Entrada.** Um alçapão no nível de serviço, embaixo do primeiro anel da arena de cima.
+**Entrada.** Um alçapão no nível de serviço, embaixo do primeiro anel da arena de cima. Só se abre
+durante uma luta, quando o barulho da plateia cobre o da dobradiça.
 
-**Vilas.** **Banco de Fora**, sob Vinte Rodadas: aloja quem perdeu e ainda não quis ir embora.
-**Areia Velha**, sob Poeira: peneira a areia do Anel depois de cada prova.
+**Vilas.**
+
+- **Banco de Fora** *(sob Vinte Rodadas, ~450)*: Aloja quem perdeu e ainda não quis ir embora. Na
+  entrada há um banco comprido, gasto no meio, onde se espera a vontade de voltar ao Anel. Ninguém
+  apressa ninguém.
+  *Vive de:* Bandagem, massagem, tala e braço forte para carregar.
+  *Costume:* A derrota se conta uma vez, sentado, e depois vira piada.
+  *Quem procurar:* **Custódio Costela**, enfaixador. Perdeu trinta e uma provas e treina quem ganhou
+    dele.
+- **Areia Velha** *(sob Poeira, ~350)*: Peneira a areia do Anel depois de cada prova. Sai dela
+  dente, botão, moeda que ninguém usa. A areia volta mais fina, e os lutadores dizem que lembra de
+  quem caiu.
+  *Vive de:* Areia, tijolo e reboco.
+  *Costume:* O que se acha na peneira fica exposto por sete dias antes de ter dono.
+  *Quem procurar:* **Nestor Poro**, peneirador. Conhece cada lutador pelo peso da pegada.
+
+**Gente.**
 
 - **Jaci Dois-Joelhos** *(Juíza do Anel)*
   *Aparência:* Trinta e sete anos, pernas de gafanhoto dobradas para trás, dois dentes quebrados e
@@ -511,10 +769,26 @@ quando há e a pé quando falta.
 **O lugar.** A **Escadaria Seca**, uma cachoeira sem água, onde se senta para conversar no fim do
 turno.
 
-**Entrada.** Uma comporta esquecida, que só abre por dentro.
+**Entrada.** Uma comporta esquecida, que só abre por dentro. Bate-se cinco vezes com pedra e
+espera-se. Três batidas de volta querem dizer que a água está alta, e tenta-se outro dia.
 
-**Vilas.** **Comporta Cinco**, sob Comporta Quatro: segura a água que a escada de cima deixa passar.
-**Foz de Dentro**, sob Foz Larga: é onde o leito seco volta a ter maré.
+**Vilas.**
+
+- **Comporta Cinco** *(sob Comporta Quatro, ~150)*: Segura a água que a escada de cima deixa passar.
+  São cinco portas de pedra num corredor inclinado, e só uma pode ficar aberta por vez. Com as cinco
+  abertas, o Leito Seco vira rio em uma hora.
+  *Vive de:* Pedágio de água e conserto de barco de fundo chato.
+  *Costume:* A cada troca de turno, diz-se em voz alta o estado das cinco portas, mesmo sem ninguém
+    por perto.
+  *Quem procurar:* **Raimunda Membrana**, guarda da terceira porta, a que emperra. Só ela sabe onde
+    bater.
+- **Foz de Dentro** *(sob Foz Larga, ~600)*: É onde o leito seco volta a ter maré. Duas vezes por
+  dia a água entra pela areia, sem onda e sem barulho, e os barcos encalhados se levantam sozinhos.
+  *Vive de:* Praticagem e espera: cama, comida e jogo para quem perdeu a água.
+  *Costume:* Encontro se marca por maré. Quem se atrasa diz que a água atrasou.
+  *Quem procurar:* **Evaristo Barbatana**, prático. Dorme com o pé na água para acordar com a maré.
+
+**Gente.**
 
 - **Benício Nadadeira** *(Piloto)*
   *Aparência:* Vinte e seis anos, mãos largas com membrana, ouvido colado no chão mais vezes do que
@@ -538,10 +812,26 @@ luto aqui também.
 **O lugar.** A **Floresta de Vigas**, um salão com milhares de escoras, cada uma com a data em que
 foi posta.
 
-**Entrada.** Uma galeria que os mapas de cima dão como desabada.
+**Entrada.** Uma galeria que os mapas de cima dão como desabada. O entulho da boca é solto e se tira
+com a mão. Lá dentro as escoras são novas, e isso entrega o lugar a quem entende de mina.
 
-**Vilas.** **Boca Fechada**, sob Boca Nova: é de mineiros que juram não ter ouvido nada. **Último
-Degrau**, sob Escada Longa: conserta por baixo a escadaria que nunca termina.
+**Vilas.**
+
+- **Boca Fechada** *(sob Boca Nova, ~250)*: É de mineiros que juram não ter ouvido nada. O veio novo
+  de cima passa a dois palmos do teto, e numa noite alguém bateu do outro lado, três vezes, e
+  esperou resposta.
+  *Vive de:* Escora e cunha de ferro.
+  *Costume:* Não se bate em pedra à toa. Quem bate três vezes seguidas dorme fora.
+  *Quem procurar:* **Valdemar Dente-de-Ferro**, chefe de turno. Foi ele quem ouviu, e nega.
+- **Último Degrau** *(sob Escada Longa, ~120)*: Conserta por baixo a escadaria que nunca termina. Os
+  degraus de cima são o teto das casas, e cada família responde pelos seus. Degrau que range é
+  vergonha.
+  *Vive de:* Calço, cunha e sola de sapato.
+  *Costume:* Quem casa ganha um degrau para cuidar.
+  *Quem procurar:* **Hortênsia Tornozelo**, mestra de calço. Diz que a escada cresceu dois degraus
+    sem ninguém ter feito.
+
+**Gente.**
 
 - **Ferrugem Dalva** *(Mestra de escora)*
   *Aparência:* Cinquenta e cinco anos, placas de tatu nas costas, voz rouca de pó.
@@ -564,10 +854,27 @@ esquecido.
 **O lugar.** A **Praia de Dentro**: o mar que secou em cima, antes do calendário, continua aqui
 embaixo, parado e sem onda.
 
-**Entrada.** Um poço de sal-gema fundo demais, que parou de dar lucro.
+**Entrada.** Um poço de sal-gema fundo demais, que parou de dar lucro. Desce-se no balde do guincho,
+um de cada vez. A manivela está sempre engraxada, embora a mina esteja fechada.
 
-**Vilas.** **Reflexo**, sob Espelho: mora do outro lado da lâmina de água. **Crosta de Dentro**, sob
-Crosta Nova: corta o teto de sal em bloco, com muito cuidado.
+**Vilas.**
+
+- **Reflexo** *(sob Espelho, ~200)*: Mora do outro lado da lâmina de água. O teto é a crosta fina do
+  sal, sempre úmida, e a vila se vê nele de cabeça para baixo. Nas seis semanas da colheita, ouve-se
+  o pé de quem trabalha em cima.
+  *Vive de:* Flor de sal, que pinga, endurece no teto e se colhe com pano.
+  *Costume:* Na colheita de cima ninguém fala alto, porque o teto é fino para os dois lados.
+  *Quem procurar:* **Leonor Escama**, colhedora. Anda no teto por uma rede de cordas e diz que já
+    viu alguém acenar de lá.
+- **Crosta de Dentro** *(sob Crosta Nova, ~250)*: Corta o teto de sal em bloco, com muito cuidado. O
+  vão de cada bloco é escorado no mesmo dia, e há uma regra que não se discute: nunca embaixo do
+  caminho das carroças.
+  *Vive de:* Bloco de sal, para casa, banco e lápide.
+  *Costume:* Corta-se das dez às quatro, quando os de cima dormem para fugir do calor.
+  *Quem procurar:* **Gervásio Omoplata**, mestre de corte. Assina cada bloco no lado que ninguém vai
+    ver.
+
+**Gente.**
 
 - **Irmã Salina** *(Zeladora da praia)*
   *Aparência:* Quarenta e nove anos, pele quase transparente, veias azuis, cabelo branco desde
@@ -590,11 +897,27 @@ acidente.
 
 **O lugar.** O **Cais de Dentro**, com um farol que não acende: toca.
 
-**Entrada.** Uma gruta alagada na costa, só na maré mais baixa do mês.
+**Entrada.** Uma gruta alagada na costa, só na maré mais baixa do mês. O teto fica a um palmo da
+água. Solta-se a lanterna e nada-se para o lado de onde vem o sino.
 
-**Vilas.** **Sino Baixo**, sob Marfim: é a primeira parada dos barcos, com um sino para cada
-família. **Veio Quieto**, sob Koryng: vive perto do minério feérico e não deixa criança chegar até
-ele.
+**Vilas.**
+
+- **Sino Baixo** *(sob Marfim, ~550)*: É a primeira parada dos barcos, com um sino para cada
+  família. Quando um barco chega, toca o de quem vai recebê-lo, e a vila inteira fica sabendo quem
+  tem visita.
+  *Vive de:* Reparo de barco, rede e pouso de pescador.
+  *Costume:* Sino de família que acabou continua pendurado, amarrado com pano. Ninguém o toca.
+  *Quem procurar:* **Anacleto Mandíbula**, sineiro. Imita com a boca todos os sinos da vila,
+    inclusive os amarrados.
+- **Veio Quieto** *(sob Koryng, ~200)*: Vive perto do minério feérico e não deixa criança chegar até
+  ele. Há um risco branco no chão, refeito toda manhã: dali em diante só passa adulto, em dupla,
+  amarrado um ao outro.
+  *Vive de:* Horta de musgo e pano. O minério não se vende, por preço nenhum.
+  *Costume:* Ninguém dorme sozinho num quarto, como em Koryng.
+  *Quem procurar:* **Celina Pupila**, professora. Ensina as crianças a reconhecer a cor que não se
+    repete e a voltar correndo.
+
+**Gente.**
 
 - **Capitã Nerine Vau** *(Mestra do porto)*
   *Aparência:* Trinta e seis anos, pele lisa de foca nos braços e nas costas, membranas entre os
@@ -620,10 +943,27 @@ baixa.
 **O lugar.** A **Rua dos Pingos**, com canecas penduradas embaixo de cada goteira, afinadas como
 sinos.
 
-**Entrada.** Uma gruta atrás do templo de Kyrion, coberta na maré alta.
+**Entrada.** Uma gruta atrás do templo de Kyrion, coberta na maré alta. O templo deixa pão na
+entrada toda semana. Se alguém pergunta, diz que é para o mar.
 
-**Vilas.** **Âncora Perdida**, sob Ancoradouro Fundo: vive do que cai no fundo da baía. **Concha**,
-sob Ponta Vaga: escuta a tempestade antes de ela chegar.
+**Vilas.**
+
+- **Âncora Perdida** *(sob Ancoradouro Fundo, ~180)*: Vive do que cai no fundo da baía. No meio da
+  praça há uma âncora de verdade, que furou o teto e ficou presa pela corrente. O buraco foi tampado
+  com breu em volta dela, e ninguém mexe.
+  *Vive de:* Salvado: corrente, louça, prego de cobre, às vezes uma carga inteira.
+  *Costume:* O que traz nome de navio não se vende. Pendura-se na praça.
+  *Quem procurar:* **Porfírio Pulmão-Duplo**, mergulhador. Sabe de um navio inteiro encostado no
+    teto e, por enquanto, só contou o preço.
+- **Concha** *(sob Ponta Vaga, ~150)*: Escuta a tempestade antes de ela chegar. O salão tem forma de
+  caracol: o som do mar entra pela ponta e cresce até o fundo, onde há sempre alguém de ouvido na
+  parede.
+  *Vive de:* Aviso de tempo, vendido a Teto de Mar e a Escora, e coral miúdo.
+  *Costume:* Criança recém-nascida dorme a primeira noite no fundo do caracol.
+  *Quem procurar:* **Otília Cartilagem**, que escuta. Acerta com dois dias de antecedência e está
+    ouvindo uma que ainda não veio.
+
+**Gente.**
 
 - **Tomé Craca** *(Vigia do teto)*
   *Aparência:* Cinquenta e nove anos, casca de craca nos ombros, um olho só, sempre voltado para
@@ -648,8 +988,24 @@ chão até se encontrarem.
 **Entrada.** O oco de uma árvore morta na mata de Växtz. Não se liga à rede da Liga sob Fowr: quem
 cavou evitou aquele lado de propósito e deixou escrito para ninguém tentar.
 
-**Vilas.** **Espiga Branca**, sob Espiga Nova: planta o grão pálido na beira da Mata. **Fibra**, sob
-Fiandeira: tece o pano que veste metade das cidades.
+**Vilas.**
+
+- **Espiga Branca** *(sob Espiga Nova, ~450)*: Planta o grão pálido na beira da Mata. As leiras
+  seguem o Musgo da Colheita, que serve de luz, e param numa linha de estacas. Dali para dentro
+  manda a Mata Pálida: grão plantado depois da linha nasce madeira.
+  *Vive de:* Grão pálido, farinha e o bolo seco que todo viajante do Fio de Resina leva.
+  *Costume:* Não guarda tradição nenhuma. Cada festa é inventada no ano e não se repete.
+  *Quem procurar:* **Lindaura Espádua**, chefe da lavoura. Todo ano recua a linha de estacas um
+    passo, porque a mata andou.
+- **Fibra** *(sob Fiandeira, ~180)*: Tece o pano que veste metade das cidades. A fibra sai da casca
+  das árvores pálidas, é batida na água e fiada em roda, por vinte pessoas que cantam para não
+  perder a conta.
+  *Vive de:* Pano cru, corda fina e rede.
+  *Costume:* Cada peça leva um fio de cor errada, de propósito, que diz quem a teceu.
+  *Quem procurar:* **Marta Seis-Dedos**, mestra de tear. Reconhece o próprio pano em qualquer cidade
+    e pergunta por quem o vestia antes.
+
+**Gente.**
 
 - **Ama Líquen** *(Curandeira)*
   *Aparência:* Idade que ela não sabe, pele com placas de casca, dois dedos que florescem uma vez
@@ -675,9 +1031,26 @@ atravessam o teto, e ninguém as corta.
 **O lugar.** O **Salão das Raízes**, onde as videiras de cima pendem como cortina.
 
 **Entrada.** A última cava de uma adega na encosta norte, atrás de um barril que não tem fundo.
+Entra-se de gatinhas. Na contagem dos barris, falta sempre um, e o dono da adega assina assim mesmo.
 
-**Vilas.** **Borra**, sob Fundo do Vale: faz tinta, remédio e pão com o que sobra do vinho. **Vinha
-Achada**, sob Vinha Perdida: cuida das raízes que em cima deram por mortas.
+**Vilas.**
+
+- **Borra** *(sob Fundo do Vale, ~250)*: Faz tinta, remédio e pão com o que sobra do vinho. Três
+  tonéis do tamanho de casas separam a borra em grossa, fina e clara, e todo mundo tem as mãos roxas
+  até o pulso.
+  *Vive de:* Tinta para Conta Própria, vinagre e pão escuro.
+  *Costume:* Nada se joga fora. Quem joga cozinha para a vila no dia seguinte.
+  *Quem procurar:* **Fulgêncio Palma-Roxa**, tintureiro. Faz uma tinta que some em um ano, e Conta
+    Própria quer saber para quem ele vende.
+- **Vinha Achada** *(sob Vinha Perdida, ~90)*: Cuida das raízes que em cima deram por mortas. Cada
+  raiz tem alguém que a rega por baixo, e toda primavera a ruína de cima amanhece com folha nova sem
+  ninguém entender.
+  *Vive de:* Enxerto, óleo de raiz e licor.
+  *Costume:* Fala-se com a raiz antes de cortar, e espera-se um dia.
+  *Quem procurar:* **Noêmia Veia-Verde**, enxertadora. Achou uma raiz de uva que não existe mais em
+    reino nenhum.
+
+**Gente.**
 
 - **Celestino Rolha** *(Adegueiro)*
   *Aparência:* Quarenta e três anos, focinho curto de texugo, avental manchado, riso fácil.
@@ -698,10 +1071,25 @@ recebe na volta o mesmo peso em ferramenta.
 
 **O lugar.** O **Monte Cego**, uma pilha de espadas sem fio que diminui um pouco por ano.
 
-**Entrada.** Um campo de provas abandonado, no meio das carcaças de ferro.
+**Entrada.** Um campo de provas abandonado, no meio das carcaças de ferro. A passagem é a carcaça
+sem rodas, virada para o norte. Há armadilha velha que ainda fecha: pisa-se só onde o capim é baixo.
 
-**Vilas.** **Água Quente**, sob Água Fria: usa a mesma nascente, do lado que ferve. **Bigorna
-Inteira**, sob Bigorna Quebrada: conserta o que a de cima joga fora.
+**Vilas.**
+
+- **Água Quente** *(sob Água Fria, ~200)*: Usa a mesma nascente, do lado que ferve. Em cima, a água
+  dá têmpera à lâmina. Aqui, ela tira a têmpera das que a cidade vai derreter.
+  *Vive de:* Destempero de aço, lavagem de pano e banho.
+  *Costume:* Fala-se alto, ao contrário da vila de cima. Quem cochicha pode estar escondendo lâmina.
+  *Quem procurar:* **Nuno Bolha**, destemperador. Diz que o chiado conta se a espada já matou, e
+    separa essas.
+- **Bigorna Inteira** *(sob Bigorna Quebrada, ~90)*: Conserta o que a de cima joga fora. A bigorna
+  da praça está inteira porque ninguém bate nela: é de todos, e só todos juntos poderiam dar o
+  primeiro golpe.
+  *Vive de:* Dobradiça, panela e roda de carroça consertadas.
+  *Costume:* Quem traz coisa quebrada ajuda no conserto, mesmo sem saber.
+  *Quem procurar:* **Adelaide Munheca**, que conserta qualquer coisa, menos arma.
+
+**Gente.**
 
 - **Ivone Bigorna** *(Fundidora)*
   *Aparência:* Quarenta e seis anos, ombros de urso, sobrancelhas que nunca voltaram a crescer.
@@ -723,10 +1111,27 @@ amarram nela uma flor de gruta.
 
 **O lugar.** O **Lago do Balde**, com uma coluna de luz no meio, da largura exata da boca do Poço.
 
-**Entrada.** O próprio Poço, para quem tiver coragem e corda.
+**Entrada.** O próprio Poço, para quem tiver coragem e corda. Desce-se de madrugada, antes do
+primeiro balde. Embaixo há barco à espera, porque o fundo é o meio de um lago.
 
-**Vilas.** **Balde Vazio**, sob Poço Seco: espera a água voltar há vinte anos e não se muda. **Marco
-Zero**, sob Marco Vinte: conta os marcos da rota ao contrário.
+**Vilas.**
+
+- **Balde Vazio** *(sob Poço Seco, ~70)*: Espera a água voltar há vinte anos e não se muda. A
+  cisterna está varrida, e as cordas são trocadas todo ano. De noite há quem ouça água do outro lado
+  da parede.
+  *Vive de:* Pouso para quem vem de Mar Guardado e barro cozido.
+  *Costume:* Conta-se em voz alta quantos ficaram, no mesmo dia que a aldeia de cima.
+  *Quem procurar:* **Isidoro Lábio-Seco**, zelador da cisterna. Sabe para onde a água foi e tem medo
+    do que custaria buscá-la.
+- **Marco Zero** *(sob Marco Vinte, ~50)*: Conta os marcos da rota ao contrário. O que em cima é o
+  vigésimo, aqui é o começo, e o caminho até Olho d'Água se mede pelo que falta.
+  *Vive de:* Abrigo, odre e conserto de arreio.
+  *Costume:* A idade também se conta para trás, a partir de cem. Quem chega a zero ganha festa e
+    recomeça.
+  *Quem procurar:* **Teresa Quadril**, guarda do marco. Achou um que não é de rota nenhuma, com um
+    número que não está na conta.
+
+**Gente.**
 
 - **Samira Orvalho** *(Guarda do lago)*
   *Aparência:* Trinta e cinco anos, pele de sapo, sempre úmida, olhos dourados.
@@ -748,10 +1153,27 @@ antes de a tinta secar.
 
 **O lugar.** A **Casa dos Nascidos**, com um livro por ano e uma vela acesa no do ano corrente.
 
-**Entrada.** Um arquivo morto, atrás de uma estante que gira.
+**Entrada.** Um arquivo morto, atrás de uma estante que gira. A estante abre puxando o livro do ano
+1739. Se ele não estiver lá, há gente de baixo na sala.
 
-**Vilas.** **Papel Molhado**, sob Papelaria: faz papel com a polpa que desce pelo rio. **Fio
-Torto**, sob Prumo: mede quanto o teto cede a cada ano.
+**Vilas.**
+
+- **Papel Molhado** *(sob Papelaria, ~250)*: Faz papel com a polpa que desce pelo rio. Os tabuleiros
+  secam sobre o musgo aceso, que dá calor e deixa a folha amarelada. É a folha de todos os livros de
+  Conta Própria.
+  *Vive de:* Papel, cola e caderno.
+  *Costume:* Lava-se a mão para entrar em qualquer casa.
+  *Quem procurar:* **Aristeu Polegar**, mestre de tabuleiro. Põe em cada folha uma marca que só
+    aparece contra a luz.
+- **Fio Torto** *(sob Prumo, ~200)*: Mede quanto o teto cede a cada ano. Um prumo de bronze pende no
+  meio da praça, sobre um risco no chão, e o desvio é anotado toda manhã. Em vinte anos foram três
+  dedos.
+  *Vive de:* Régua, prumo e laudo para quem vai cavar.
+  *Costume:* Discussão se resolve medindo, e quem perde paga a régua.
+  *Quem procurar:* **Ulisses Astrágalo**, medidor. O desvio do último mês foi igual ao de um ano, e
+    ele mediu três vezes antes de contar.
+
+**Gente.**
 
 - **Aurélio Três-Penas** *(Escriba)*
   *Aparência:* Cinquenta e quatro anos, penas de coruja no lugar da barba, das quais ele arranca uma
@@ -835,11 +1257,11 @@ O chão de baixo repete o de cima **virado do avesso**. Quem conhece um mapa se 
 - **Crista Morta** *(sob o Rio Morto)*: linha de pedras altas a sudoeste de Meia Lembrança. Os
   feridos de 1652 a seguiram com a mão na parede para não se perder.
 - **Crista do Canal** *(sob o Canal Mestre)*: corta Seara Escura ao meio. O Rio Mudo corre ao lado
-  dela.
+  dela. De um lado se ouve a água, do outro só a lavoura. Há três portas cavadas nela.
 - **Crista da Colheita** *(sob o Rio da Colheita)*: divide o musgo de Contrapeso do de Raiz Funda, e
   a briga por ela é a mesma que os dois reinos têm em cima.
 - **Crista de Tara** *(sob o Rio de Tara)*: serve de régua. Conta Própria mede distância a partir
-  dela.
+  dela. Tem um risco a cada mil passos, e apagar um deles é ofensa grave.
 
 ### Vãos e valas
 
@@ -866,7 +1288,8 @@ O chão de baixo repete o de cima **virado do avesso**. Quem conhece um mapa se 
   A ponte da Ronda da Taça fica na ponta norte.
 - **Vão de Koryng** *(sob o Monte Koryng)*: perto do minério feérico, a água do fundo tem cor que não
   se repete. Veio Quieto não deixa criança chegar perto.
-- **Vala de Duval** *(sob as Colinas de Duval)*: rasa, com degraus. É a única que se desce sem corda.
+- **Vala de Duval** *(sob as Colinas de Duval)*: rasa, com degraus. É a única que se desce sem
+  corda. As famílias de Meia Lembrança descem nela para colher argila, e o fundo é seco e firme.
 - **Vão dos Mastros** *(sob a Serra dos Mastros)*: o Corredor dos Cascos o cruza numa ponte larga o
   bastante para um barco.
 - **Vazio de Avesso** *(sob a Serra das Seis)*: é sobre ele que se penduram as barracas do Mercado do
@@ -875,9 +1298,10 @@ O chão de baixo repete o de cima **virado do avesso**. Quem conhece um mapa se 
   goteira.
 - **Fenda do Barro** *(sob a Serra de Barro)*: seca, com fundo de areia fina. Areia que engole até o
   joelho, e às vezes mais.
-- **Fenda sem Vento** *(sob a Serra do Vento)*: ar parado. Vela acesa ali não treme.
-- **O Facho** *(sob a Garganta do Diabo)*: a única luz do sol de baixo. Entra por vinte minutos ao
-  dia, e de longe se vê a coluna inteira.
+- **Fenda sem Vento** *(sob a Serra do Vento)*: ar parado. Vela acesa ali não treme. Quem se perde
+  no escuro procura o lugar onde a chama não se mexe, porque dali até Olho d'Água o caminho é reto.
+- **O Facho** *(sob a Garganta do Diabo)*: a maior luz do sol que chega embaixo. Entra por vinte
+  minutos ao dia, e de longe se vê a coluna inteira.
 
 ### Raízes e musgos
 
@@ -887,10 +1311,12 @@ O chão de baixo repete o de cima **virado do avesso**. Quem conhece um mapa se 
   soam como sino.
 - **Raízes da Boiada** *(sob a Mata da Boiada)*: o gado branco de Curral de Dentro se perde nelas, e
   se acha pelo cheiro.
-- **Raízes do Cabo** *(sob a Mata do Cabo)*: pingam água salgada. Vértebra colhe o sal da casca.
+- **Raízes do Cabo** *(sob a Mata do Cabo)*: pingam água salgada. Vértebra colhe o sal da casca. O
+  chão é escorregadio, e anda-se com pano enrolado no pé.
 - **Raízes da Barreira** *(sob a Mata da Barreira)*: roxas, com fruta que se come uma vez por ano.
+  Em Taça Virada, a semana da colheita dessa fruta é a única em que o Salão das Raízes fecha.
 - **Raízes do Alaúde** *(sob o Bosque do Alaúde)*: ocas. Porta do Bardo faz instrumento com as que
-  caem.
+  caem. Com vento de baixo, a mata inteira soa, e quem está perto não consegue conversar.
 - **Raízes de Malhada** *(sob a Mata de Malhada)*: primeiro abrigo dos feridos de 1652. Há nomes
   cortados nos troncos, e não se cortam outros.
 - **Jardim de Cristal** *(sob a Mata das Sete Vilas)*: no lugar de raiz, cristal. Vale embaixo a
@@ -905,23 +1331,32 @@ O chão de baixo repete o de cima **virado do avesso**. Quem conhece um mapa se 
   além da mata que tem em cima.
 - **Campo Aceso** *(sob os Campos de Ager)*: a planície mais clara de baixo. Vê-se uma pessoa a uma
   hora de caminhada, e ela também vê você.
-- **Musgo de Tara** *(sob os Trigais de Tara)*: acende em listras, do jeito que o trigo é plantado em
-  cima.
-- **Musgo da Colheita** *(sob os Campos da Colheita)*: escurece na semana da colheita e volta depois.
-- **Musgo do Alqueire** *(sob os Trigais do Alqueire)*: ralo, com manchas escuras que ninguém semeou.
+- **Musgo de Tara** *(sob os Trigais de Tara)*: acende em listras, do jeito que o trigo é plantado
+  em cima. As listras servem de rua: nas claras se anda, nas escuras se planta.
+- **Musgo da Colheita** *(sob os Campos da Colheita)*: escurece na semana da colheita e volta
+  depois. Nesses dias viaja-se com lamparina própria, porque o caminho some.
+- **Musgo do Alqueire** *(sob os Trigais do Alqueire)*: ralo, com manchas escuras que ninguém
+  semeou. As manchas ficam nos mesmos lugares em que nada cresce na superfície, e ninguém pisa nelas
+  de propósito.
 
 ### Águas guardadas
 
 - **Lago dos Sinos** *(em Maré Cega)*: sobe e desce com a maré de Surass. Cada barco tem seu sino.
-- **Praia de Dentro** *(em Mar Guardado)*: o mar que secou em cima, parado e sem onda.
-- **Lago do Balde** *(em Olho d'Água)*: alimenta o Poço de Waddis. Não se toca na corda.
+  Navega-se de ouvido, e a regra é uma só: se todos os sinos pararem, volta-se para a margem.
+- **Praia de Dentro** *(em Mar Guardado)*: o mar que secou em cima, parado e sem onda. A areia é
+  branca e fria, e a água não tem peixe. Nela se deixam os mortos que Mar Guardado recebe.
+- **Lago do Balde** *(em Olho d'Água)*: alimenta o Poço de Waddis. Não se toca na corda. No meio cai
+  uma coluna de luz, da largura da boca do Poço, e é por ela que se sabe a hora.
 - **Lago Gelado** *(em Costela Grande)*: pesca-se por buraco no gelo, e quem decide o dia é a mestra
   da pesca.
-- **Lago dos Cascos** *(em Nove Quilhas)*: onde se prova todo barco antes de ir para o Rio Mudo.
+- **Lago dos Cascos** *(em Nove Quilhas)*: onde se prova todo barco antes de ir para o Rio Mudo. A
+  água é clara, e no fundo se veem os barcos que não passaram na prova.
 - **Água das Duas Portas** *(em Fundo Falso)*: tem um cais de cada lado, e nem todo mundo conhece os
-  dois.
+  dois. De um se descarrega, do outro se confere. O meio é fundo e tem corrente, e carga que cai ali
+  muda de dono.
 - **Termas do Vapor** *(em Fumaça Mansa)*: água quente no meio do gelo. O vapor sai pela neve de
-  cima.
+  cima. São sete tanques, do morno ao que ninguém aguenta, e quem chega de viagem entra primeiro no
+  terceiro.
 - **Poço da Comporta** *(em Leito Velho)*: o que sobrou do rio antigo. Pelo nível dele se sabe se o
   Leito Seco vai a pé ou de barco.
 - **Poça dos Pingos** *(em Teto de Mar)*: enche de goteira. Baixar é bom, encher depressa é mau

@@ -76,7 +76,7 @@
     function embaixoHtml(c, rs) {
         if (!c) return '';
         const cidade = cidadeSob(rs);
-        const texto = c === cidade ? [c.lugar, c.entrada && `Entrada: ${c.entrada[0].toLowerCase()}${c.entrada.slice(1)}`].filter(Boolean) : [c.texto];
+        const texto = c === cidade ? [c.lugar, c.entrada && `Entrada: ${c.entrada[0].toLowerCase()}${c.entrada.slice(1)}`].filter(Boolean) : [c.texto, `**Vive de:** ${c.vive}`, `**Costume:** ${c.costume}`, `**Quem procurar:** ${c.procurar}`];
         return `<section><h2>Embaixo</h2><div class="embaixo" style="background-image:url(${A.vista(rs, true)})"><h3>${A.esc(c.nome)}</h3>${texto.map(t => `<p>${fmt(t)}</p>`).join('')}
             <div class="acoes"><a class="botao" href="${A.url(c.chave)}">Ver no mapa de baixo</a><a class="botao" href="${A.urlDoc('livros/apendice-mundo-de-baixo.md', cidade.secao)}">Ler no livro</a></div></div></section>`;
     }
