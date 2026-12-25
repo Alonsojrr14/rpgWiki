@@ -1,0 +1,47 @@
+/* O mapa dos planos em 3D, em beta. A moldura é a de css/mapa-3d.css; aqui fica só o que é dos planos. */
+body[data-pagina='planos-3d'] .mundo3d { background: #04070b; }
+body[data-pagina='planos-3d'] #espera { background: radial-gradient(circle at 50% 45%, #251d4a, #05070c 70%); }
+body[data-pagina='planos-3d'] .nivel button { padding: 0 .5rem; white-space: nowrap; }
+.nivel button[data-era='multiverso'][aria-pressed='true'] { color: #fff; background: linear-gradient(#8a63d6, #55379b); }
+
+.plaquinha { position: absolute; left: 0; top: 0; padding-bottom: 9px; white-space: nowrap; opacity: 0; transition: opacity .2s; will-change: transform; }
+.plaquinha.vista { opacity: 1; }
+.plaquinha b { display: block; padding: .12rem .7rem; font: 700 1rem/1.4 var(--ui); color: var(--tinta); background: #0b1319d9; border: 1px solid var(--moldura); border-radius: 99px; }
+.plaquinha.forte b { font: 700 1.12rem/1.35 var(--titulo); color: var(--ouro-claro); }
+.plaquinha.ao-lado { padding: 0; }
+.plaquinha:not(.ao-lado)::after { content: ''; position: absolute; left: 50%; bottom: 0; width: 1px; height: 9px; background: var(--ouro); }
+.plaquinha.ativo b { color: #221503; background: #ffd684; }
+
+.barra-planos { position: absolute; z-index: 2; top: 1rem; right: 1rem; display: flex; padding: .3rem; background: #0b1319e6; border: 1px solid var(--moldura); border-radius: 99px; box-shadow: var(--sombra); }
+.barra-planos button { min-height: 2.75rem; padding: 0 1.05rem; font: 700 1.08rem/1 var(--ui); color: var(--tinta-2); white-space: nowrap; background: none; border: 0; border-radius: 99px; }
+.barra-planos button:hover { color: var(--ouro-claro); }
+.barra-planos button[aria-pressed='true'] { color: #221503; background: linear-gradient(#ffd684, #d99a35); }
+
+.painel .texto-plano { margin-top: .7rem; }
+.texto-plano .de-uma-era { padding-left: .9rem; border-left: 3px solid var(--linha); color: var(--tinta-2); }
+.texto-plano .de-uma-era.agora { border-color: var(--ouro); color: var(--tinta); }
+.painel .lista-planos { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; list-style: none; margin: 0; padding: 0; }
+.painel .lista-planos button { min-height: 2.4rem; width: 100%; font-weight: 700; line-height: 1.2; }
+.painel .acoes .botao { text-align: center; }
+
+#legenda { position: absolute; z-index: 2; left: 50%; bottom: 2rem; transform: translateX(-50%); width: max-content; max-width: min(38rem, calc(100% - 1.6rem)); padding: .9rem 1.4rem 1.05rem; text-align: center; background: #0b1319e6; border: 1px solid var(--moldura); border-radius: 10px; box-shadow: var(--sombra); }
+#legenda[hidden] { display: none; }
+#legenda b { display: block; font: 700 1.7rem/1.15 var(--titulo); color: var(--ouro-claro); }
+#legenda span { font: 400 1.12rem/1.45 var(--texto); color: var(--tinta); }
+.descendo .barra-planos button:not([data-faz='descer']) { display: none; }
+.descendo :is(.lado, .dica3d, .mapa-zoom, .nivel) { visibility: hidden; }
+
+@media (max-width: 62rem) {
+    .barra-planos { top: 4.6rem; right: auto; left: 50%; transform: translateX(-50%); }
+    .barra-planos button { padding: 0 .85rem; font-size: 1.02rem; }
+    body[data-pagina='planos-3d'] .mapa-zoom { top: 8.9rem; }
+    body[data-pagina='planos-3d'] .mundo3d .lado { grid-template-rows: auto minmax(0, 1fr); }
+    .plaquinha.forte b { font-size: 1.02rem; }
+    .plaquinha b { padding: .08rem .55rem; font-size: .95rem; }
+    #legenda { bottom: calc(1.2rem + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 62rem) and (max-height: 30rem) {
+    .barra-planos { top: .7rem; left: .7rem; transform: none; }
+    body[data-pagina='planos-3d'] .mapa-zoom { top: 4.2rem; }
+}
+@media (prefers-reduced-motion: reduce) { .plaquinha { transition: none; } }

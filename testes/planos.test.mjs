@@ -35,3 +35,16 @@ test('os verbetes ligados aos planos existem, e as pinturas também', () => {
     for (const [id, , , verbete] of planos) if (verbete) assert.ok(chaves.has(verbete), `${id}: ${verbete}`);
     for (const f of ['roda', 'mundos', 'aedros']) assert.ok(existe(`assets/planos/${f}.webp`), f);
 });
+
+test('mapa dos planos em 3D: mora no Beta, tem cena para tudo o que está no desenho, e não encosta no mapa de sempre', () => {
+    const cena = ler('js/planos3d-cena.js'), obras = ler('js/planos3d-obras.js'), pagina = ler('planos-3d.html');
+    assert.match(ler('js/casca.js'), /'planos-3d\.html', 'planos-3d'/);
+    assert.doesNotMatch(ler('planos.html'), /planos3d|planos-3d|tres\.js/);
+    for (const [deus] of D.moradas) assert.match(obras, new RegExp(`\\n\\s+${deus}\\(\\) \\{`), `${deus} sem cena`);
+    for (const [mundo] of D.mundos) assert.match(cena, new RegExp(`\\b${mundo}: \\d`), `${mundo} sem pintura`);
+    for (const [id, , nome] of A.PLANOS.find(g => g.grupo === 'Os nove infernos').planos) assert.ok(obras.includes(`// ${nome}:`), `${id} sem cena`);
+    for (const [id] of planos) if (!D.infernos.some(i => i[0] === id) && !planos.find(p => p[0] === id)[3]?.startsWith('deus/') && !A.PLANOS.find(g => g.perdidas).planos.some(p => p[0] === id)) assert.ok(cena.includes(`'${id}'`), `${id} sem lugar`);
+    for (const [, f] of pagina.matchAll(/(?:src|href)="((?:js|css|dados|gerado|assets)\/[^"]+)"/g)) assert.ok(existe(f), f);
+    const pecas = ler('ferramentas/tres.mjs');
+    for (const [, peca] of (cena + obras).matchAll(/\bT\.([A-Z]\w+)/g)) assert.match(pecas, new RegExp(`\\b${peca}\\b`), `${peca} não está em tres.js`);
+});

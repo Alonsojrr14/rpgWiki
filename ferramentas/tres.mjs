@@ -1,10 +1,10 @@
-// O que o mapa em 3D usa da Three.js 0.188 (licença MIT). Para refazer assets/tres/tres.js, numa pasta com three e esbuild instalados:
+// O que os mapas em 3D usam da Three.js 0.188 (licença MIT). Para refazer assets/tres/tres.js, numa pasta com three e esbuild instalados:
 //   npx esbuild CAMINHO/ferramentas/tres.mjs --bundle --minify --format=iife --global-name=TRES --target=safari15 --legal-comments=inline --outfile=CAMINHO/assets/tres/tres.js
 export {
-    AdditiveBlending, BackSide, BoxGeometry, BufferAttribute, BufferGeometry, CanvasTexture, Color, ConeGeometry, CylinderGeometry, DataTexture, DirectionalLight, DoubleSide,
-    DynamicDrawUsage, Fog, Group, HemisphereLight, IcosahedronGeometry, InstancedMesh, InstancedBufferAttribute, LinearFilter, LinearMipmapLinearFilter, Matrix4, Mesh, MeshBasicMaterial, MeshLambertMaterial, MOUSE,
-    ACESFilmicToneMapping, PCFShadowMap, PerspectiveCamera, PlaneGeometry, Points, PointsMaterial, Quaternion, RGBAFormat, Scene, ShaderMaterial, SphereGeometry, Sprite,
-    SpriteMaterial, SRGBColorSpace, Texture, TOUCH, UnsignedByteType, Vector2, Vector3, Vector4, WebGLRenderer
+    AdditiveBlending, BackSide, BoxGeometry, BufferAttribute, BufferGeometry, Camera, CanvasTexture, CatmullRomCurve3, Color, ConeGeometry, CylinderGeometry, DataTexture, DirectionalLight, DoubleSide,
+    CircleGeometry, DynamicDrawUsage, ExtrudeGeometry, Float32BufferAttribute, Fog, Group, HemisphereLight, IcosahedronGeometry, InstancedMesh, InstancedBufferAttribute, LinearFilter, LinearMipmapLinearFilter, Line3, Matrix4, Mesh, MeshBasicMaterial, MeshLambertMaterial, MirroredRepeatWrapping, MOUSE, NoColorSpace, Object3D,
+    ACESFilmicToneMapping, PCFShadowMap, PerspectiveCamera, PlaneGeometry, Points, PointsMaterial, Quaternion, Raycaster, RepeatWrapping, RGBAFormat, RingGeometry, Scene, ShaderMaterial, Shape, Sphere, SphereGeometry, Sprite,
+    SpriteMaterial, SRGBColorSpace, Texture, TextureLoader, TorusGeometry, TOUCH, TubeGeometry, UnsignedByteType, Vector2, Vector3, Vector4, WebGLRenderer, WebGLRenderTarget
 } from 'three';
 export { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 export { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mapa dos planos em 3D | Aedros</title>
+    <meta name="description" content="Os planos de Aedros em 3D, em versão beta: as moradas dos deuses, o rio dos mortos e os nove infernos, com luz e movimento.">
+    <meta name="theme-color" content="#0a1116">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/icone.png">
+    <link rel="preload" href="assets/fontes/almendra.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/mapa.css">
+    <link rel="stylesheet" href="css/mapa-3d.css">
+    <link rel="stylesheet" href="css/planos-3d.css">
+    <script src="js/nucleo.js"></script>
+    <script src="dados/simbolos.js"></script>
+</head>
+<body data-pagina="planos-3d">
+    <main>
+        <h1 class="so-leitor">Mapa dos planos em 3D, versão beta</h1>
+        <div class="mundo3d" id="mundo3d" data-era="unica" data-folha="baixa">
+            <canvas id="tela" tabindex="0" role="application" aria-label="Mapa dos planos em 3D. Setas andam, mais e menos aproximam, Q e E giram, zero mostra tudo. A lista ao lado tem os mesmos planos."></canvas>
+            <div id="letras" aria-hidden="true"></div>
+            <div class="nivel" role="group" aria-label="Era" data-tapa>
+                <button type="button" data-era="multiverso" aria-pressed="false">Multiverso</button>
+                <button type="button" data-era="unica" aria-pressed="true">Realidade Única</button>
+            </div>
+            <div class="barra-planos" role="group" aria-label="Como ver" data-tapa>
+                <button type="button" data-faz="girar" aria-pressed="false">Girar</button>
+                <button type="button" data-faz="nomes" aria-pressed="true">Nomes</button>
+                <button type="button" data-faz="descer" aria-pressed="false">Descer o rio</button>
+            </div>
+            <div class="mapa-zoom" role="group" aria-label="Aproximação" data-tapa><button type="button" data-zoom="mais" aria-label="Aproximar"></button><button type="button" data-zoom="menos" aria-label="Afastar"></button><button type="button" data-zoom="tudo" aria-label="Ver tudo"></button></div>
+            <p class="dica3d" data-tapa><span class="so-dedo">Um dedo anda, dois aproximam e giram. Toque num plano para abrir.</span><span class="so-mouse">Arraste para andar, role para aproximar, botão direito gira. Clique num plano para abrir.</span></p>
+            <div class="lado" id="folha" data-tapa>
+                <button type="button" id="puxador" aria-expanded="false" aria-controls="painel" aria-label="Abrir o painel"></button>
+                <aside class="painel" id="painel" tabindex="-1" aria-label="Detalhes do plano escolhido"></aside>
+            </div>
+            <div id="legenda" role="status" hidden></div>
+            <div id="espera" role="status"><img src="assets/images/icone.png" alt="" width="96" height="96"><p>Abrindo os planos</p></div>
+        </div>
+        <noscript><p>O mapa em 3D precisa de JavaScript. <a href="planos.html">Abrir o mapa dos planos de sempre</a>.</p></noscript>
+    </main>
+    <script src="js/markdown.js"></script>
+    <script src="js/procura.js"></script>
+    <script src="dados/documentos.js"></script>
+    <script src="gerado/indice.js"></script>
+    <script src="js/controles.js"></script>
+    <script src="js/casca.js"></script>
+    <script src="dados/planos.js"></script>
+    <script src="js/pagina-planos-3d.js"></script>
+</body>
+</html>

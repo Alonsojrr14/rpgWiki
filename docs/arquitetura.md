@@ -222,6 +222,14 @@ Plano novo pede seção no apêndice e linha em `PLANOS`; terra perdida nova tro
 - `js/mapa3d-obras.js` ergue as construções de perto, dentro da oficina: a casa comum de cada região (enxaimel, palha, pedra, taipa, mundo de baixo), o que cada tipo de lugar tem de seu (`TIPOS`: templo, forja, farol, arena...), muralha, castelo, praça e cais. O número da `MATERIA` em cada face diz ao material de `js/mapa3d-cidade.js` se ele desenha telha, bloco, viga ou janela. Tipo de lugar novo cai na loja comum até ganhar linha em `TIPOS`.
 - `js/mapa3d-vida.js` dá vida às cidades de `CIDADES_VIVAS` (por enquanto só Lasthope): na oficina escolhe por onde se anda, e na página move gente, carroças, fumaça, fonte e pombos. Ninguém ali tem nome nem é cânone. Para outra cidade, basta pôr a chave dela na lista.
 - `assets/tres/tres.js` é a Three.js (licença MIT) só com o que a página usa. O comando para refazer está em `ferramentas/tres.mjs`.
+
+### Mapa dos planos em 3D (beta)
+
+`planos-3d.html`, também no menu Beta, mostra o mesmo desenho de `planos.html`, com os mesmos dados (`dados/planos.js`), textos (`livros/apendice-planos.md`) e endereços. Não muda nada em `planos.html`.
+
+- `js/planos3d-cena.js` tem mundos, anéis, Astral, rio, céu, câmera, toque e a descida pelo rio; `js/planos3d-obras.js` tem as doze moradas, o Feérico, as Sombras, Caronte e os nove infernos; `js/pagina-planos-3d.js` cuida do painel, dos nomes e dos botões.
+- Deus, inferno ou terra nova em `dados/planos.js` precisa também da sua cena em `planos3d-obras.js` (`CENAS`, `NOINF`) ou da sua pintura em `planos3d-cena.js` (`TIPO`). O teste avisa.
+- O ruído das pinturas vem de uma textura feita na hora. Não troque por conta no shader: em Windows a abertura passa de 3 para 18 segundos.
 - Mudou a pintura do mapa (serra, mata, costa)? Refaça `assets/mapa/3d/` e `gerado/relevo-3d.js` com `python ferramentas/mapa/relevo3d.py cima PASTA`, `baixo PASTA` e `gravar PASTA`. Mudou só texto, estrada ou localidade, não precisa.
 
 ## Citações
@@ -270,6 +278,7 @@ Títulos em Almendra, marca e nomes no mapa em Metamorphous, texto em Literata, 
 | `locais.html` | `?reino=surass`, mais `&em=` (localidade), `&ver=` (lugar ou pessoa), `&aba=gente\|estradas\|saidas\|ganchos`, ou `?q=` para buscar em tudo. O antigo `#Surass` ainda abre. |
 | `mapa.html` | `?reino=`, com `&em=` para a localidade, ou `?lugar=` (fora dos reinos). `?nivel=subterraneo`, com `&cidade=`. `?relevo=`, `?caminho=` e `?entrada=` (com `nivel=subterraneo` para vê-la de baixo). `&ruas=sim` abre a planta da localidade, e `&ver=` um lugar dela. `&lua=` (`nova`, `cheia`, `quarto-minguante`...) escolhe a fase em `?lugar=moon-island`. `&camadas=rotas.original.sem-fronteiras.sem-relevo.sem-entradas`. O antigo `camadas=baixo` abre o subterrâneo. |
 | `mapa-3d.html` | Os mesmos de `mapa.html` (`reino`, `em`, `lugar`, `nivel`, `cidade`, `relevo`, `caminho`, `entrada`, `lua`, `ver`), mais `&hora=amanhecer\|entardecer\|noite`. |
+| `planos-3d.html` | `era=multiverso`, `plano`, iguais aos de `planos.html`. |
 | `planos.html` | `?plano=` (`id` do título no apêndice) e `?era=multiverso`. |
 | `timeline.html` | `?q=`, `#era` e `#era-n` |
 | `ler.html` | `?livro=` (título do Acervo em minúsculas, com hífen) e `#p3` para a página |

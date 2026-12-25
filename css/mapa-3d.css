@@ -1,6 +1,6 @@
 /* O mapa em 3D, em beta. O painel, a busca e os botões são os de css/mapa.css; aqui fica só o que muda. */
-body[data-pagina='mapa-3d'] { display: flex; flex-direction: column; background: #0a1116; overscroll-behavior: none; }
-body[data-pagina='mapa-3d'] .pagina { flex: 1; max-width: none; width: 100%; margin: 0; padding: 0; }
+body:is([data-pagina='mapa-3d'], [data-pagina='planos-3d']) { display: flex; flex-direction: column; background: #0a1116; overscroll-behavior: none; }
+body:is([data-pagina='mapa-3d'], [data-pagina='planos-3d']) .pagina { flex: 1; max-width: none; width: 100%; margin: 0; padding: 0; }
 .mundo3d { position: relative; height: calc(100vh - var(--topo)); height: calc(100dvh - var(--topo)); overflow: hidden; background: #16303d; }
 #tela { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; outline: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 #tela:active { cursor: grabbing; }
