@@ -65,7 +65,7 @@
         const item = (href, id, nome, sub) => `<li><a href="${href}"${id === atual ? ' aria-current="page"' : ''}>${A.esc(nome)}${sub ? ` <small>${A.esc(sub)}</small>` : ''}</a></li>`;
         const aba = (id, n) => n ? item(`locais.html?reino=${rs}&aba=${id}`, id, ESPECIAIS[id], String(n)) : '';
         return `<nav class="reino-menu" aria-label="Dentro de ${A.esc(r.nome)}">
-            <label class="campo">Reino<select id="troca-reino">${[...REINOS].sort((a, b) => a.nome.localeCompare(b.nome, 'pt')).map(k => `<option value="${slugReino(k)}"${k === r ? ' selected' : ''}>${A.esc(k.nome)}</option>`).join('')}</select></label>
+            ${A.escolha({ nome: 'reino', id: 'troca-reino', rotulo: 'Reino', valor: rs, opcoes: [...REINOS].sort((a, b) => a.nome.localeCompare(b.nome, 'pt')).map(k => [slugReino(k), k.nome, A.emblema({ i: `reino/${slugReino(k)}` }, 'mini')]) })}
             <details${matchMedia('(min-width: 68rem)').matches ? ' open' : ''}><summary>Localidades e abas</summary><ul>
                 ${item(`locais.html?reino=${rs}`, 'geral', 'Visão geral', '')}
                 ${aba('gente', r.assentamentos.reduce((n, a) => n + (a.npcs || []).length, 0))}${aba('estradas', (r.rotas || []).length)}${aba('saidas', ligs.length)}${aba('ganchos', (r.ganchos || []).length)}
@@ -130,7 +130,7 @@
     const contar = tipo => territorio.filter(x => x.tipo === tipo).length;
     const abertura = () => `<header class="abertura"><h1>Os 26 reinos de Aedros</h1>
         <p>${A.plural(contar('local'), 'localidade', 'localidades')}, ${A.plural(contar('lugar'), 'lugar', 'lugares')} e ${A.plural(contar('gente'), 'habitante', 'habitantes')} com nome, cada um dentro do seu reino. Cada reino tem também uma cidade espelho no <a href="mapa.html?nivel=subterraneo">mundo de baixo</a>.</p></header>`;
-    const formBusca = q => `<form class="filtros busca-funda" role="search"><label class="campo largo">Buscar no texto de todos os reinos<input type="search" name="q" value="${A.esc(q)}" autocomplete="off" placeholder="ofício, mercadoria, rumor, pessoa…"></label><button class="botao" type="submit">Buscar</button></form>`;
+    const formBusca = q => `<form class="filtros busca-funda" role="search">${A.entrada({ nome: 'q', rotulo: 'Buscar no texto de todos os reinos', valor: q, dica: 'ofício, mercadoria, rumor, pessoa…' })}<button class="botao" type="submit">Buscar</button></form>`;
 
     const inicio = () => `${abertura()}${formBusca('')}${Object.entries(A.EIXOS).map(([e, nome]) => `<section class="grupo"><h2>${nome}</h2><ul class="cartoes">${reinos.filter(x => x.reg.eixo === e).map(x => {
         const v = A.porChave().get(x.chave);

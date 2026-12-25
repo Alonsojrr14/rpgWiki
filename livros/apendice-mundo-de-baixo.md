@@ -5,8 +5,8 @@ os anos, um verdadeiro **espelho do mundo superior**: cidades, lagos, florestas 
 ligam os reinos do continente.
 
 - **Canon do mestre**: quem povoou o subterrâneo, por quê, as duas ondas, e o que existe lá.
-- **✦ novo**: as vinte e seis cidades, as vilas, os costumes, os caminhos, as entradas e a gente
-  deste apêndice foram escritos para dar cara própria ao lugar. Tudo pode ser reescrito.
+- **✦ novo**: as vinte e seis cidades, as vilas, os costumes, os caminhos, as entradas, o relevo
+  e a gente deste apêndice foram escritos para dar cara própria ao lugar. Tudo pode ser reescrito.
 
 ---
 
@@ -784,6 +784,171 @@ Torto**, sob Prumo: mede quanto o teto cede a cada ano.
   travessia do sul, com água racionada a partir da terceira jornada.
 - **A Trilha dos Feridos**: de Meia Lembrança a Maré Cega. Foi por ela que a primeira onda desceu.
 - **O Corredor dos Cascos**: de Nove Quilhas a Raiz Funda, largo o bastante para arrastar um barco.
+
+## O relevo ao contrário ✦
+
+O chão de baixo repete o de cima **virado do avesso**. Quem conhece um mapa se acha no outro:
+
+- **Água em cima, rocha embaixo.** O mar, os lagos e os rios viram muralha, monte e crista. Rocha
+  não se atravessa: contorna-se, ou se usa um caminho cavado.
+- **Serra em cima, vão embaixo.** Onde a montanha sobe, o chão de baixo cai. A água que desce da
+  serra enche o fundo. No eixo do ferro o que enche é brasa.
+- **Mata em cima, raiz embaixo.** As raízes furam o teto e encontram os troncos que sobem do chão.
+- **Lavoura em cima, musgo embaixo.** Onde se planta trigo, o musgo de baixo acende.
+- **A exceção é a água guardada.** Alguns lagos de baixo não têm explicação no relevo de cima, e é
+  em volta deles que as cidades cresceram.
+
+### Muralhas, montes e paredões
+
+- **Muralha do Meio** *(sob o Mar do Meio)*: anel de rocha que cerca Avesso inteiro. Só se passa
+  pelos quatro caminhos que chegam à cidade, e por isso quem manda nas bocas manda no comércio.
+- **Rocha Cega** *(sob o Mar Aberto)*: a rocha de fora, que ninguém cavou até o fim. Toda galeria
+  aberta nela parou por falta de ar.
+- **Muralha Branca** *(sob o Golfo Branco)*: separa o gelo do resto de baixo. A Espinha a atravessa
+  num corredor reto, com vento de frente na ida para o norte.
+- **Muralha do Sal** *(sob o Estreito do Sal)*: rocha branca e seca entre Oitava Vila e Mar
+  Guardado. Não há água nenhuma no trecho, e é ali que a ração começa a contar.
+- **Muralha das Quilhas** *(sob o Braço das Quilhas)*: isola o eixo do ferro. A Volta do Ferro é a
+  única passagem, e uma carroça atravessada fecha o oeste inteiro.
+- **Monte Bravo** *(sob o Lago Manso)*: o maior pico de baixo, tão alto que some no teto. A Volta do
+  Ferro e a Ronda da Taça passam ao pé dele, e serve de marco para as duas.
+- **Monte sem Sol** *(sob o Lago do Solar)*: goteja o ano todo, do lago que tem em cima. A Volta do
+  Ferro passa pelo norte dele.
+- **Monte Inteiro** *(sob o Lago Partido)*: fecha a divisa entre Oitava Vila e Raiz Funda. Não tem
+  passagem: o Fio de Resina passa pelo norte.
+- **Morro do Contrabando** *(sob a Baía de Kahayopan)*: cheio de grutas curtas, todas com fundo
+  falso. É onde Fundo Falso guarda o que ainda não tem dono.
+- **Paredão das Pipas** *(sob o Canal das Pipas)*: parede lisa entre a gente do vinho e a do
+  registro. A Ronda da Taça o fura no meio.
+- **Paredão da Maré Fria** *(sob o Estreito da Maré Fria)*: separa Costela Grande de Meia
+  Lembrança. Encostando o ouvido, ouve-se a maré. O Rio Mudo passa por baixo dele.
+- **Paredão da Barragem** *(sob o Rio da Barragem)*: comprido e sem porta, de Raiz Funda até a ponta
+  sul. É o motivo de não haver caminho direto entre Oitava Vila e Nove Quilhas.
+- **Paredão do Malho** *(sob o Canal do Malho)*: a Brasa o fura no ponto mais estreito. A pedra é
+  morna dos dois lados.
+- **Paredão dos Remos** *(sob o Canal dos Remos)*: o Leito Seco passa por uma garganta que o rio
+  antigo abriu. Em ano de cheia, a garganta enche primeiro.
+- **Paredão da Escória** *(sob a Passagem da Escória)*: último trecho antes de Malho Surdo. O chão
+  range, porque é feito de escória que caiu de cima.
+- **Crista de Dentro** *(sob o Rio de Dentro)*: lombo de rocha baixo entre as raízes e os cristais.
+  Atravessa-se a pé, com corda.
+- **Crista Morta** *(sob o Rio Morto)*: linha de pedras altas a sudoeste de Meia Lembrança. Os
+  feridos de 1652 a seguiram com a mão na parede para não se perder.
+- **Crista do Canal** *(sob o Canal Mestre)*: corta Seara Escura ao meio. O Rio Mudo corre ao lado
+  dela.
+- **Crista da Colheita** *(sob o Rio da Colheita)*: divide o musgo de Contrapeso do de Raiz Funda, e
+  a briga por ela é a mesma que os dois reinos têm em cima.
+- **Crista de Tara** *(sob o Rio de Tara)*: serve de régua. Conta Própria mede distância a partir
+  dela.
+
+### Vãos e valas
+
+- **O Grande Vão** *(sob a Cadeia das Sete Vilas)*: o maior abismo de baixo, com um lago preto no
+  fundo e quatro braços. Oitava Vila fica na beira. O Rumo da Água, o Leito Seco e o Fio de
+  Resina o atravessam por pontes. Quem cai não faz barulho nenhum.
+- **Vão das Bocas** *(sob a Serra das Bocas)*: três braços que se encontram ao lado de Escora. As
+  pontes são de viga, e a data de cada uma está gravada na madeira.
+- **Lago dos Onze** *(sob a Serra dos Onze Abrigos)*: gelo grosso num vão em curva, em volta de
+  Fumaça Mansa. Atravessa-se andando, um de cada vez, com distância.
+- **Vão sem Medida** *(sob a Serra da Vigília)*: o que Vigia Funda vigia. Não tem água, nem eco, nem
+  fundo que alguém tenha visto. O Parapeito Longo o cruza numa ponte só.
+- **Fornalha Funda** *(sob a Serra da Escória)*: brasa viva a poucos passos de Malho Surdo. Dispensa
+  carvão, e queima quem se distrai.
+- **Vala da Brasa** *(sob a Serra da Bigorna)*: corre de Lâmina Cega até perto da ponta leste. É o
+  que mantém a Brasa morna.
+- **Vala de Korgulvar** *(sob a Serra de Korgulvar)*: em meia-lua, a leste de Primeira Descida.
+  Ninguém constrói na beira, porque a beira anda.
+- **Vala Queimada** *(sob a Crista Queimada)*: num salão isolado do extremo oeste. Só se chega pelo
+  sul, dando a volta por Lâmina Cega.
+- **Vão do Assobio** *(sob a Serra do Assobio)*: o vento do fundo sobe em três notas. Os tropeiros de
+  Curral de Dentro sabem o tempo de cima por elas.
+- **Vão da Vinha** *(sob a Serra da Vinha)*: comprido e estreito, entre Conta Própria e Taça Virada.
+  A ponte da Ronda da Taça fica na ponta norte.
+- **Vão de Koryng** *(sob o Monte Koryng)*: perto do minério feérico, a água do fundo tem cor que não
+  se repete. Veio Quieto não deixa criança chegar perto.
+- **Vala de Duval** *(sob as Colinas de Duval)*: rasa, com degraus. É a única que se desce sem corda.
+- **Vão dos Mastros** *(sob a Serra dos Mastros)*: o Corredor dos Cascos o cruza numa ponte larga o
+  bastante para um barco.
+- **Vazio de Avesso** *(sob a Serra das Seis)*: é sobre ele que se penduram as barracas do Mercado do
+  Teto. O que cai não se procura.
+- **Vão do Rol** *(sob o Morro do Rol)*: dois buracos dos lados de Teto de Mar, cheios de água de
+  goteira.
+- **Fenda do Barro** *(sob a Serra de Barro)*: seca, com fundo de areia fina. Areia que engole até o
+  joelho, e às vezes mais.
+- **Fenda sem Vento** *(sob a Serra do Vento)*: ar parado. Vela acesa ali não treme.
+- **O Facho** *(sob a Garganta do Diabo)*: a única luz do sol de baixo. Entra por vinte minutos ao
+  dia, e de longe se vê a coluna inteira.
+
+### Raízes e musgos
+
+- **Raízes da Escarpa** *(sob a Mata da Escarpa)*: cor de cobre, secas, boas de queimar. É daqui que
+  sai a lenha de Escora.
+- **Raízes do Bronze** *(sob a Mata do Bronze)*: entre Conta Própria e a Muralha do Meio. Batidas,
+  soam como sino.
+- **Raízes da Boiada** *(sob a Mata da Boiada)*: o gado branco de Curral de Dentro se perde nelas, e
+  se acha pelo cheiro.
+- **Raízes do Cabo** *(sob a Mata do Cabo)*: pingam água salgada. Vértebra colhe o sal da casca.
+- **Raízes da Barreira** *(sob a Mata da Barreira)*: roxas, com fruta que se come uma vez por ano.
+- **Raízes do Alaúde** *(sob o Bosque do Alaúde)*: ocas. Porta do Bardo faz instrumento com as que
+  caem.
+- **Raízes de Malhada** *(sob a Mata de Malhada)*: primeiro abrigo dos feridos de 1652. Há nomes
+  cortados nos troncos, e não se cortam outros.
+- **Jardim de Cristal** *(sob a Mata das Sete Vilas)*: no lugar de raiz, cristal. Vale embaixo a
+  regra de cima: não se explora, e ninguém de Oitava Vila encosta.
+- **Raízes do Mangue** *(sob a Mata do Mangue)*: a maior mata de baixo, com água até a canela. Mangue
+  Virado cresce no meio dela.
+- **Raízes da Escada** *(sob a Mata de Meia Escada)*: descem em degraus. As crianças de Leito Velho
+  aprendem a subir aqui.
+- **Raízes de Mastro** *(sob o Bosque de Mastro)*: retas e claras. Nove Quilhas escolhe barco andando
+  por elas.
+- **Mata Pálida** *(sob a Mata de Växtz)*: a floresta de Raiz Funda. É a única que se espalhou para
+  além da mata que tem em cima.
+- **Campo Aceso** *(sob os Campos de Ager)*: a planície mais clara de baixo. Vê-se uma pessoa a uma
+  hora de caminhada, e ela também vê você.
+- **Musgo de Tara** *(sob os Trigais de Tara)*: acende em listras, do jeito que o trigo é plantado em
+  cima.
+- **Musgo da Colheita** *(sob os Campos da Colheita)*: escurece na semana da colheita e volta depois.
+- **Musgo do Alqueire** *(sob os Trigais do Alqueire)*: ralo, com manchas escuras que ninguém semeou.
+
+### Águas guardadas
+
+- **Lago dos Sinos** *(em Maré Cega)*: sobe e desce com a maré de Surass. Cada barco tem seu sino.
+- **Praia de Dentro** *(em Mar Guardado)*: o mar que secou em cima, parado e sem onda.
+- **Lago do Balde** *(em Olho d'Água)*: alimenta o Poço de Waddis. Não se toca na corda.
+- **Lago Gelado** *(em Costela Grande)*: pesca-se por buraco no gelo, e quem decide o dia é a mestra
+  da pesca.
+- **Lago dos Cascos** *(em Nove Quilhas)*: onde se prova todo barco antes de ir para o Rio Mudo.
+- **Água das Duas Portas** *(em Fundo Falso)*: tem um cais de cada lado, e nem todo mundo conhece os
+  dois.
+- **Termas do Vapor** *(em Fumaça Mansa)*: água quente no meio do gelo. O vapor sai pela neve de
+  cima.
+- **Poço da Comporta** *(em Leito Velho)*: o que sobrou do rio antigo. Pelo nível dele se sabe se o
+  Leito Seco vai a pé ou de barco.
+- **Poça dos Pingos** *(em Teto de Mar)*: enche de goteira. Baixar é bom, encher depressa é mau
+  sinal.
+
+### Quanto se anda
+
+Uma jornada é o que um grupo faz entre um pouso e outro. A Espinha é reta e calçada, e rende mais do
+que as outras. Pelo Rio Mudo conta-se de barco, descendo; subindo, leva o dobro.
+
+| Caminho | Trechos | Total |
+| --- | --- | --- |
+| **A Espinha** | Fumaça Mansa a Avesso, 4,5; Avesso a Maré Cega, 4,5 | 9 jornadas |
+| **O Rio Mudo** | Seara Escura a Contrapeso, 4,5; Contrapeso a Maré Cega, 2 | 6 jornadas e meia |
+| **A Volta do Ferro** | Primeira Descida a Malho Surdo, 14,5 | 14 jornadas e meia |
+| **O Fio de Resina** | Avesso a Raiz Funda, 4 | 4 jornadas |
+| **A Escada do Céu** | Fumaça Mansa a Céu de Dentro, 2 | 2 jornadas |
+| **O Parapeito Longo** | Céu de Dentro a Vigia Funda, 1,5 | 1 jornada e meia |
+| **A Galeria Escorada** | Arena Muda a Escora, 2,5; Escora a Teto de Mar, 1,5; Teto de Mar a Avesso, 4 | 8 jornadas |
+| **A Ronda da Taça** | Escora a Conta Própria, 3,5; Conta Própria a Taça Virada, 2,5; Taça Virada a Costela Grande, 2; Costela Grande a Curral de Dentro, 2; Curral de Dentro a Seara Escura, 2,5 | 12 jornadas e meia |
+| **A Brasa** | Lâmina Cega a Primeira Descida, 2 | 2 jornadas |
+| **O Leito Seco** | Leito Velho a Fundo Falso, 3; Fundo Falso a Oitava Vila, 2,5 | 5 jornadas e meia |
+| **O Rumo da Água** | Avesso a Oitava Vila, 3; Oitava Vila a Mar Guardado, 3; Mar Guardado a Olho d'Água, 1; Olho d'Água a Luz Contada, 1,5 | 8 jornadas e meia |
+| **A Trilha dos Feridos** | Meia Lembrança a Maré Cega, 2,5 | 2 jornadas e meia |
+| **O Corredor dos Cascos** | Nove Quilhas a Raiz Funda, 3 | 3 jornadas |
+
+---
 
 ## O que os de baixo evitam
 

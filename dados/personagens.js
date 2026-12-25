@@ -105,11 +105,11 @@
                 relacoes: [ONZE, gente('norki-teiko', 'Salvou da decapitação', 'Um dos que o salvaram')]
             }),
         p('alasther', 'Alasther', 'O aprendiz que virou Alaster Crowley', 'Protagonista', [GUERRA, REINADO],
-            'Aprendiz novo de Merlin e um dos onze. Sobreviveu, virou bibliotecário de Surass e escreveu os livros assinados por Alaster Crowley.', {
-                oficio: 'Bibliotecário e autor', reino: 'reino/surass', aliases: ['Alaster Crowley'],
-                ficha: [['Assina como', 'Alaster Crowley'], ['Destino', 'Passou o resto da vida entre livros, em Surass']],
+            'Aprendiz novo de Merlin e um dos onze. Sobreviveu, virou bibliotecário de Surass com o nome de Alaster Crowley e escreveu os livros assinados por A.A. Wolff.', {
+                oficio: 'Bibliotecário e autor', reino: 'reino/surass', aliases: ['Alaster Crowley', 'A.A. Wolff'],
+                ficha: [['Nome que adotou', 'Alaster Crowley'], ['Pseudônimo', 'A.A. Wolff'], ['Obras', ['*Zoe Hurt*', '*Josh Rosfield*']], ['Destino', 'Passou o resto da vida entre livros, em Surass']],
                 trechos: [linha('Alasther'), noLivro('O que foi feito dos que sobraram', 4, 'capitulo-13-o-que-foi-feito-dos-que-sobraram')],
-                relacoes: [ONZE, gente('josh-rosfield', 'Biografou', 'Biógrafo')]
+                relacoes: [ONZE, gente('josh-rosfield', 'Biografou', 'Biógrafo'), gente('zoe-hurt', 'Lutou ao lado e biografou', 'Companheiro de guerra e biógrafo')]
             }),
         p('merlin', 'Merlin', 'O mago que apagou a guerra', 'Protagonista', [GUERRA],
             'O mago mais poderoso do continente, mestre de Edward e de Alasther. Matou o antigo aprendiz e se sacrificou com Wish para esconder o objetivo da guerra.', {
@@ -459,13 +459,6 @@
                 oficio: 'Arqueiro',
                 ficha: [['Destino', '✦ Sobreviveu, voltou ao norte e passou a dormir com a luz acesa']],
                 trechos: [noLivro('Ecos no Milharal', 7, 'capitulo-14-ecos-no-milharal')]
-            }),
-        p('aa-wolff', 'A.A. Wolff', 'O biógrafo de Zoe Hurt', 'Coadjuvante', [],
-            'Autor da biografia de Zoe Hurt guardada no acervo. Existe dentro do mundo, mas a sua identidade continua em aberto.', {
-                oficio: 'Autor',
-                ficha: [['Obra', '*Zoe Hurt*'], ['Identidade', 'Em aberto']],
-                trechos: [linha('A.A. Wolff')],
-                relacoes: [gente('zoe-hurt', 'Biografou', 'Biógrafo')]
             })
     ];
 

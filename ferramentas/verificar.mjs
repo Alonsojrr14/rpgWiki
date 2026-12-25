@@ -61,7 +61,7 @@ export function verificar() {
         if (/lorem ipsum/i.test(html)) falha(pagina, 'texto de preenchimento');
     }
 
-    const simbolos = [...[...chaves].filter(c => !/^(local|lugar|gente|era|documento|baixo)\//.test(c)).map(c => [c, A.SIMBOLOS[c]]), ...Object.entries(A.SIMBOLOS), ...A.SIMBOLO_DO_LUGAR.map(([re, s]) => [String(re), s])];
+    const simbolos = [...[...chaves].filter(c => !/^(local|lugar|gente|era|documento|baixo|relevo|caminho)\//.test(c)).map(c => [c, A.SIMBOLOS[c]]), ...Object.entries(A.SIMBOLOS), ...A.SIMBOLO_DO_LUGAR.map(([re, s]) => [String(re), s])];
     for (const [chave, s] of simbolos) {
         if (!s) falha(chave, 'sem símbolo em dados/simbolos.js');
         else if (!existe(`assets/simbolos/${s.split('/')[1]}.svg`)) falha(chave, `símbolo não baixado: ${s} (rode "node ferramentas/simbolos.mjs")`);
@@ -82,7 +82,18 @@ export function verificar() {
             for (const v of c.vilas) if (!nomes.includes(v.local)) falha(v.chave, `fica sob uma localidade que não existe em ${r.nome}: ${v.sob}`);
         }
     }
+    const nomesDeMarco = embaixo.marcos.map(m => m.chave);
+    for (const n of nomesDeMarco.filter((n, k) => nomesDeMarco.indexOf(n) !== k)) falha(n, 'nome de relevo repetido em dados/relevo.js');
+    for (const m of embaixo.marcos.filter(m => m.embaixo)) {
+        if (!m.texto) falha(m.chave, 'relevo de baixo sem texto no apêndice');
+        const par = embaixo.marcos.find(x => x.chave === m.par);
+        if (par && !m.onde.endsWith(par.nome)) falha(m.chave, `o apêndice diz "${m.onde}" e dados/relevo.js diz "${par.nome}"`);
+    }
+    for (const n of embaixo.descritos) if (!embaixo.marcos.some(m => m.nome === n)) falha(n, 'está no apêndice e falta em dados/relevo.js');
+    for (const c of embaixo.cidades) if (!c.boca) falha(c.chave, 'entrada sem lugar no mapa: ponha em dados/relevo.js');
     for (const c of embaixo.caminhos) {
+        if (c.jornadas.length !== c.reinos.length - 1) falha(c.nome, 'precisa de uma distância por trecho em dados/mapa.js');
+        for (const n of c.passa) if (!embaixo.marcos.some(m => m.nome === n && m.embaixo)) falha(c.nome, `passa por um relevo que não existe: ${n}`);
         if (!c.texto) falha(c.nome, 'caminho de baixo sem texto no apêndice');
         if (!A.TUNEIS[c.nome]) falha(c.nome, 'túnel sem traçado em dados/tuneis.js');
     }

@@ -48,7 +48,7 @@ A filactéria citada aqui é a mesma que Edward colocou no coração de Marcelin
 
 ## Capítulo 3: Zoe Hurt
 
-**Autor:** A.A. Wolff
+**Autor:** A.A. Wolff, pseudônimo de Alaster Crowley
 
 A biografia da psiônica dos Livros IV e VI: a avó, o irmão Zenon, a primeira manifestação dos poderes
 aos três anos, a coruja **Aysha** encontrada ferida sob uma árvore, e a dívida antiga com o rei que a
@@ -61,7 +61,7 @@ leva a servir no lugar da avó doente.
 
 ## Capítulo 4: Josh Rosfield
 
-**Autor:** Alaster Crowley · **PDF:** `assets/books/joshRosfield.pdf`
+**Autor:** A.A. Wolff, pseudônimo de Alaster Crowley · **PDF:** `assets/books/joshRosfield.pdf`
 
 **Josh Rosfield**, mago, segundo filho do rei de **Rosalith**: cidade de **Montehara**, no passado,
 vê a cidade ruir depois de um ataque
@@ -91,11 +91,9 @@ entende de quem é a voz que a chama pelo nome.
   era um mistério proposital, era falta de crédito, e está corrigida.
 - **✦ resolvido**: o **ataque mágico** que derrubou Rosalith foi do **irmão de Josh**, por poder.
   Ver capítulo 4.
-- **✦ resolvido**: **Alaster Crowley e A.A. Wolff são personagens do mundo**, autores de verdade
-  dentro de Aedros, e não nomes decorativos na capa.
-  - **Alaster Crowley** é **Alasther**, o aprendiz novo de Merlin, um dos onze da Guerra Esquecida.
-    Sobreviveu à colina, virou bibliotecário de Surass e passou a escrever. Ver Livro IV, cap. 13.
-    Quem lê a biografia de Josh Rosfield está lendo um sobrevivente escrevendo sobre um mundo que
+- **Resolvido pelo mestre**: **A.A. Wolff é o pseudônimo de Alaster Crowley**, e Alaster Crowley é
+  **Alasther**, o aprendiz novo de Merlin, um dos onze da Guerra Esquecida. Sobreviveu à colina,
+  virou bibliotecário de Surass e passou a escrever. Ver Livro IV, cap. 13.
+  - Quem lê a biografia de Josh Rosfield está lendo um sobrevivente escrevendo sobre um mundo que
     foi proibido de lembrar.
-  - ⚠️ **A.A. Wolff**, autor da biografia de Zoe, continua sem identidade. Que ele exista já está
-    decidido; **quem** ele é, não.
+  - Quem lê a de Zoe está lendo alguém que lutou ao lado dela, e que assinou com outro nome.

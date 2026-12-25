@@ -75,7 +75,7 @@ Aedros.SIMBOLOS = {
     'personagem/amber': 'delapouite/amber-mosquito', 'personagem/dromoka': 'delapouite/blindfold', 'personagem/elira': 'delapouite/dragon-shield', 'personagem/emma': 'lorc/robot-golem',
     'personagem/endrick': 'lorc/angel-wings', 'personagem/james': 'lorc/lyre', 'personagem/khrogan': 'delapouite/viking-head', 'personagem/alain': 'lorc/cloak-dagger',
     'personagem/rudy': 'delapouite/dice-six-faces-six', 'personagem/josh-rosfield': 'lorc/crystal-shine', 'personagem/clive-rosfield': 'lorc/burning-embers', 'personagem/elwin-rosfield': 'lorc/broken-shield',
-    'personagem/emily': 'delapouite/elf-ear', 'personagem/kael': 'delapouite/bow-arrow', 'personagem/aa-wolff': 'lorc/quill-ink', 'personagem/sebastian': 'delapouite/island',
+    'personagem/emily': 'delapouite/elf-ear', 'personagem/kael': 'delapouite/bow-arrow', 'personagem/sebastian': 'delapouite/island',
     'personagem/kaila': 'lorc/cauldron', 'personagem/ananya': 'lorc/crystal-growth', 'personagem/carlisle-al-ghul': 'darkzaitzev/ninja-head', 'personagem/titania': 'lorc/fairy',
     'personagem/morgana': 'lorc/fairy-wand',
     'reino/surass': 'lorc/anchor', 'reino/lasthope': 'delapouite/star-altar', 'reino/ager': 'lorc/wheat', 'reino/agnath': 'delapouite/ship-bow',
@@ -87,7 +87,7 @@ Aedros.SIMBOLOS = {
     'reino/waddis': 'delapouite/well', 'reino/zigwa': 'lorc/scales',
     'tipo/personagem': 'lucasms/cloak', 'tipo/deus': 'lorc/sun', 'tipo/organizacao': 'delapouite/vertical-banner', 'tipo/item': 'lorc/sword-hilt',
     'tipo/criatura': 'lorc/paw', 'tipo/conceito': 'lorc/star-swirl', 'tipo/era': 'lorc/hourglass', 'tipo/documento': 'lorc/book-cover',
-    'tipo/baixo': 'delapouite/cave-entrance', 'tipo/reino': 'lorc/castle', 'tipo/local': 'delapouite/village', 'tipo/lugar': 'delapouite/position-marker',
+    'tipo/baixo': 'delapouite/cave-entrance', 'tipo/relevo': 'caro-asercion/mountain-climbing', 'tipo/caminho': 'delapouite/cave-entrance', 'tipo/entrada': 'delapouite/well', 'tipo/reino': 'lorc/castle', 'tipo/local': 'delapouite/village', 'tipo/lugar': 'delapouite/position-marker',
     'tipo/gente': 'delapouite/person', 'tipo/mapa': 'lorc/treasure-map', 'tipo/livro': 'delapouite/book-pile', 'tipo/acervo': 'delapouite/bookshelf',
     'tipo/sessao': 'delapouite/dice-twenty-faces-twenty', 'tipo/indice': 'delapouite/archive-register'
 };

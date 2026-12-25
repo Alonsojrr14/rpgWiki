@@ -6,7 +6,7 @@
     const nav = document.querySelector('.eras-menu ul');
     const eras = A.CRONOLOGIA.map(e => ({ ...e, id: A.slug(e.title), nome: A.nomeDaEra(e) }));
     const params = new URLSearchParams(location.search);
-    form.q.value = params.get('q') || '';
+    form.innerHTML = A.entrada({ nome: 'q', rotulo: 'Filtrar acontecimentos', valor: params.get('q') || '', dica: 'nome, lugar ou ano' });
 
     nav.innerHTML = eras.map(e => `<li><a href="#${e.id}">${A.esc(e.nome)}</a></li>`).join('');
     alvo.innerHTML = eras.map(e => {

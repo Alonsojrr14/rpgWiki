@@ -5,6 +5,7 @@
     const semMarcas = texto => texto.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*`]/g, '');
 
     const EH_LISTA = /^(\s*)([-*+]|\d+\.)\s+/;
+    const EH_CERCA = /^\s*```/;
     const EH_REGUA = /^\s*(-{3,}|\*{3,})\s*$/;
     const EH_SEPARADOR = /^\s*\|?[-:\s|]+\|[-:\s|]*$/;
 
@@ -44,7 +45,7 @@
 
         function linha(texto) {
             const codigo = [];
-            let s = texto.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+            let s = texto.replace(/\uFE0F/g, '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
             s = s.replace(/`([^`]+)`/g, (_, c) => `\u0000${codigo.push(c) - 1}\u0000`);
             s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, rotulo, href) => {
                 const alvo = /^\s*(javascript|data|vbscript):/i.test(href) ? '#' : destino(href.replace(/&amp;/g, '&'), pasta);
@@ -63,6 +64,12 @@
                 .map(r => `<tr>${r.map(c => `<td>${linha(c)}</td>`).join('')}</tr>`).join('');
             return `<div class="tabela-rola" tabindex="0"><table><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></div>`;
         }
+
+        const galhos = l => {
+            const [, ramo, resto] = l.match(/^([\s\u2500-\u257F]*)(.*)$/);
+            const [nome, nota] = resto.split(/\s{2,}#\s*/);
+            return `${ramo.replace(/\s/g, '\u2007')}${A.esc(nome)}${nota ? ` <small>${A.esc(nota)}</small>` : ''}`;
+        };
 
         function lista(linhas, inicio) {
             const recuo = l => l.match(/^\s*/)[0].length;
@@ -104,7 +111,12 @@
                 const l = linhas[i];
                 if (/^\s*$/.test(l)) { i++; continue; }
                 const h = l.match(/^(#{1,6})\s+(.*)$/);
-                if (h) {
+                if (EH_CERCA.test(l)) {
+                    const bloco = [];
+                    for (i++; i < linhas.length && !EH_CERCA.test(linhas[i]); i++) bloco.push(galhos(linhas[i]));
+                    i++;
+                    html.push(`<pre tabindex="0">${bloco.join('\n')}</pre>`);
+                } else if (h) {
                     const nivel = h[1].length;
                     const texto = h[2].replace(/\s*#+\s*$/, '');
                     const id = idUnico(texto);
@@ -128,7 +140,7 @@
                     i = r.fim;
                 } else {
                     const bloco = [linhas[i++]];
-                    while (i < linhas.length && !/^\s*$/.test(linhas[i]) && !/^(#{1,6}\s|>\s?)/.test(linhas[i]) &&
+                    while (i < linhas.length && !/^\s*$/.test(linhas[i]) && !/^(#{1,6}\s|>\s?)/.test(linhas[i]) && !EH_CERCA.test(linhas[i]) &&
                         !EH_REGUA.test(linhas[i]) && !EH_LISTA.test(linhas[i]) && !tabelaEm(i)) bloco.push(linhas[i++]);
                     html.push(`<p>${linha(bloco.map((t, n) => n && /^\*\*[^*]+:\*\*/.test(t) ? `\u0001${t}` : t).join(' ')).replace(/ \u0001/g, '<br>')}</p>`);
                 }

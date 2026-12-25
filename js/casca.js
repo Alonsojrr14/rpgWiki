@@ -51,8 +51,10 @@
         <footer class="rodape">
             <p>Aedros, continente de RPG de mesa. ZeroByte.</p>
             <p><span aria-hidden="true">✦</span> marca o que foi escrito para preencher o mundo; o resto vem da mesa.</p>
-            <p>Símbolos de <a href="https://game-icons.net">game-icons.net</a> (Lorc, Delapouite <a href="assets/simbolos/CREDITOS.md">e outros</a>), <a href="https://creativecommons.org/licenses/by/3.0/deed.pt-br">CC BY 3.0</a>.</p>
+            <p>Símbolos de <a href="https://game-icons.net">game-icons.net</a> (Lorc, Delapouite <a href="creditos.html">e outros</a>), <a href="https://creativecommons.org/licenses/by/3.0/deed.pt-br">CC BY 3.0</a>.</p>
         </footer>`);
+
+    document.querySelector('.pular').onclick = e => { e.preventDefault(); conteudo.focus(); };
 
     const menu = document.getElementById('menu');
     const abreMenu = document.querySelector('.abre-menu');
@@ -94,7 +96,7 @@
     dialogo.setAttribute('aria-label', 'Buscar em Aedros');
     dialogo.innerHTML = `
         <div class="busca-campo">${A.icone('lupa')}
-            <input type="search" role="combobox" aria-expanded="true" aria-controls="busca-lista" aria-label="Buscar em Aedros" placeholder="Pessoa, lugar, shinju, ofício…" autocomplete="off" spellcheck="false">
+            <span class="entrada"><input type="text" role="combobox" aria-expanded="true" aria-controls="busca-lista" aria-label="Buscar em Aedros" placeholder="Pessoa, lugar, shinju, ofício…" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="search"><button type="button" class="limpa" aria-label="Limpar"></button></span>
             <button class="botao-topo" type="button" aria-label="Fechar busca">${A.icone('fechar')}</button>
         </div>
         <div class="busca-abas" role="group" aria-label="Filtrar por tipo"></div>
@@ -181,7 +183,7 @@
         });
     };
     document.querySelector('.botao-busca').onclick = () => A.abrirBusca();
-    dialogo.querySelector('.busca-campo button').onclick = () => dialogo.close();
+    dialogo.querySelector('.busca-campo .botao-topo').onclick = () => dialogo.close();
     dialogo.onclick = e => { if (e.target === dialogo) dialogo.close(); };
     campo.oninput = () => { if (A.indice && A.indiceLocais) mostrar(); };
     campo.onkeydown = e => {
@@ -197,7 +199,7 @@
             const aberto = suspensos.find(b => b.getAttribute('aria-expanded') === 'true');
             if (aberto && !emGaveta.matches) { abrirSuspenso(null); aberto.focus(); }
         }
-        const digitando = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName);
+        const digitando = document.activeElement.matches('input');
         if ((e.key === 'k' && (e.ctrlKey || e.metaKey)) || (e.key === '/' && !digitando && !e.ctrlKey && !e.metaKey)) {
             e.preventDefault();
             A.abrirBusca();

@@ -27,7 +27,11 @@
         return saida;
     };
 
-    A.subterraneo = (md, reinos, caminhos) => {
+    const ESPECIE = { agua: 'Água', rio: 'Rio', serra: 'Serra', cratera: 'Cratera', mata: 'Mata', campo: 'Lavoura', muralha: 'Rocha', crista: 'Crista', vao: 'Vão com água', gelo: 'Vão gelado',
+        escuro: 'Vão sem fundo', fogo: 'Vão de brasa', areia: 'Vão seco', luz: 'Luz do sol', raiz: 'Mata de raiz', cristal: 'Mata de cristal', musgo: 'Musgo aceso', lago: 'Lago' };
+    const maiuscula = txt => txt.replace(/^./, l => l.toUpperCase());
+
+    A.subterraneo = (md, reinos, caminhos, relevo, entradas) => {
         const corrido = txt => txt.replace(/\s+/g, ' ').trim();
         const cidades = md.split(/^(?=### )/m).map(bloco => {
             const [, nome, reino] = bloco.match(/^### (.+?) · \*sob (.+?)\*/) || [];
@@ -42,12 +46,22 @@
             const [, gente, papel, resto] = texto.match(/^- \*\*(.+?)\*\* \*\((.+?)\)\*\n([\s\S]*)/m);
             const traco = rotulo => corrido((resto.match(new RegExp(`\\*${rotulo}:\\* ([\\s\\S]*?)(?=\\n  \\*|\\n*$)`)) || [])[1] || '');
             return {
-                chave: `baixo/${A.slug(nome)}`, nome, sob: reino, reino: A.slug(reino), secao: A.ancora(`${nome} · sob ${reino}`),
+                chave: `baixo/${A.slug(nome)}`, nome, sob: reino, reino: A.slug(reino), boca: entradas[A.slug(reino)], secao: A.ancora(`${nome} · sob ${reino}`),
                 populacao: partes.População, origem: partes.Origem, economia: partes.Economia, costume: partes.Costume, lugar: partes['O lugar'], entrada: partes.Entrada, vilas,
                 gente: { nome: gente, papel, aparencia: traco('Aparência'), traco: traco('Jeito'), sobre: traco('O que faz'), gancho: traco('Gancho') }
             };
         }).filter(Boolean);
         const relatos = new Map([...md.matchAll(/^- \*\*(.+?)\*\*: ([\s\S]*?)(?=\n- |\n\n)/gm)].map(m => [m[1], corrido(m[2])]));
-        return { cidades, caminhos: caminhos.map(c => ({ ...c, texto: relatos.get(c.nome) || '' })) };
+        const descricoes = new Map([...md.matchAll(/^- \*\*(.+?)\*\* \*\((sob|em) (.+?)\)\*: ([\s\S]*?)(?=\n- |\n\n)/gm)]
+            .map(m => [m[1], { onde: `${m[2]} ${m[3]}`, texto: maiuscula(corrido(m[4])) }]));
+        const chave = nome => `relevo/${A.slug(nome)}`;
+        const marcos = relevo.flatMap(r => [
+            r.cima && { chave: chave(r.cima), nome: r.cima, tipo: r.tipo, especie: ESPECIE[r.tipo], xy: r.la, grande: r.grandeEmCima, par: chave(r.baixo) },
+            { chave: chave(r.baixo), nome: r.baixo, tipo: r.vira, especie: ESPECIE[r.vira], xy: r.aqui, grande: r.grande, par: r.cima && chave(r.cima), embaixo: true, onde: '', texto: '', ...descricoes.get(r.baixo) }
+        ].filter(Boolean));
+        return {
+            cidades, marcos, descritos: [...descricoes.keys()],
+            caminhos: caminhos.map(c => ({ ...c, chave: `caminho/${A.slug(c.nome)}`, texto: maiuscula(relatos.get(c.nome) || '') }))
+        };
     };
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Mapa de Aedros</title>
     <meta name="description" content="Mapa interativo do continente de Aedros: 26 reinos, rotas e o mundo de baixo.">
+    <meta name="theme-color" content="#0a1116">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/icone.png">
     <link rel="preload" href="assets/fontes/almendra.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/componentes.css">
@@ -26,17 +28,19 @@
                 <summary>Camadas e filtros</summary>
                 <form onsubmit="return false">
                     <fieldset class="mapa-camadas"><legend>Mostrar</legend>
-                        <label><input type="checkbox" value="fronteiras" checked>Fronteiras</label>
-                        <label><input type="checkbox" value="rotas">Rotas entre reinos</label>
-                        <label data-so="superficie"><input type="checkbox" value="original">Mapa original</label>
+                        <label class="chave">Fronteiras<input type="checkbox" role="switch" value="fronteiras" checked></label>
+                        <label class="chave">Rotas entre reinos<input type="checkbox" role="switch" value="rotas"></label>
+                        <label class="chave">Nomes do relevo<input type="checkbox" role="switch" value="relevo" checked></label>
+                        <label class="chave">Entradas do mundo de baixo<input type="checkbox" role="switch" value="entradas" checked></label>
+                        <label class="chave" data-so="superficie">Mapa original<input type="checkbox" role="switch" value="original"></label>
                     </fieldset>
-                    <label class="campo">Eixo<select id="filtro-eixo"><option value="">Todos</option></select></label>
-                    <label class="campo">Deus cultuado<select id="filtro-deus"><option value="">Todos</option></select></label>
+                    <div id="filtros-mapa"></div>
                 </form>
             </details>
-            <div class="mapa-zoom" role="group" aria-label="Aproximação"><button type="button" data-zoom="mais" aria-label="Aproximar">+</button><button type="button" data-zoom="menos" aria-label="Afastar">−</button><button type="button" data-zoom="tudo" aria-label="Ver o mapa inteiro">⤢</button></div>
+            <div class="mapa-zoom" role="group" aria-label="Aproximação"><button type="button" data-zoom="mais" aria-label="Aproximar"></button><button type="button" data-zoom="menos" aria-label="Afastar"></button><button type="button" data-zoom="tudo" aria-label="Ver o mapa inteiro"></button></div>
+            <div class="mapa-regua"><svg class="rosa" viewBox="-30 -36 60 66" role="img" aria-label="O norte fica em cima"><path d="M0-20 4.6-4.6 20 0 4.6 4.6 0 20-4.6 4.6-20 0-4.6-4.6z"/><path class="metade" d="M0-20V20L-4.6 4.6 4.6-4.6zM-20 0H20L4.6 4.6-4.6-4.6z"/><path class="norte" d="M0-20 4.6-4.6H-4.6z"/><text y="-23">N</text></svg><span class="escala"><span class="barra"></span><small></small></span></div>
             <div class="lado">
-                <div class="mapa-procura"><label class="so-leitor" for="mapa-busca">Achar no mapa</label><input type="search" id="mapa-busca" autocomplete="off" placeholder="Achar cidade, taverna, pessoa…"><ul class="mapa-achados" id="mapa-achados" hidden></ul></div>
+                <div class="mapa-procura"><label class="so-leitor" for="mapa-busca">Achar no mapa</label><span class="entrada"><input type="text" id="mapa-busca" placeholder="Achar cidade, taverna, pessoa…" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="search"><button type="button" class="limpa" aria-label="Limpar"></button></span><ul class="mapa-achados" id="mapa-achados" hidden></ul></div>
                 <aside class="painel" id="painel" tabindex="-1" aria-label="Detalhes do lugar escolhido"></aside>
             </div>
         </div>
@@ -45,6 +49,7 @@
     <script src="js/procura.js"></script>
     <script src="dados/documentos.js"></script>
     <script src="gerado/indice.js"></script>
+    <script src="js/controles.js"></script>
     <script src="js/casca.js"></script>
     <script src="js/catalogo.js"></script>
     <script src="dados/mapa.js"></script>

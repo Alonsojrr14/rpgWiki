@@ -67,7 +67,8 @@ mestre (`campanha-nova-geracao/`) está fora do Git.
 ## Em aberto, à espera do mestre
 
 - **O que foi inventado no mapa.** As fronteiras, as divisas das vilas, serras e rios fora da imagem original,
-  17 das 26 cidades de baixo e as 50 vilas de baixo.
+  17 das 26 cidades de baixo e as 50 vilas de baixo. Também os nomes do relevo dos dois níveis, o lugar exato
+  de cada entrada e as distâncias em jornadas.
 - **Rota Costeira do Norte.** Passa por Marfim, ao norte de Surass, mas leva a Agnath, que fica ao sul.
 - **Bessemer ao nascer.** Morta, na Sessão final pt 1; doente, nos livros.
 - **Preços de Surass.** Cinco bebidas têm um preço na lista e outro na descrição, e a espada de absorção

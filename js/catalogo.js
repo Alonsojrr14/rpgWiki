@@ -44,9 +44,8 @@
 
         alvo.innerHTML = `
             <form class="filtros" role="search">
-                <label class="campo largo">${A.esc(busca)}<input type="search" name="q" autocomplete="off" value="${A.esc(estado.q)}"></label>
-                ${ativos.map(f => `<label class="campo">${A.esc(f.nome)}<select name="${f.chave}"><option value="">${A.esc(f.todos || 'Todos')}</option>${f.opcoes.map(o =>
-                    `<option${o === estado[f.chave] ? ' selected' : ''}>${A.esc(o)}</option>`).join('')}</select></label>`).join('')}
+                ${A.entrada({ nome: 'q', rotulo: busca, valor: estado.q })}
+                ${ativos.map(f => A.escolha({ nome: f.chave, rotulo: f.nome, valor: estado[f.chave], opcoes: [['', f.todos || 'Todos'], ...f.opcoes.map(o => [o, o])] })).join('')}
             </form>
             <p class="contagem" role="status"></p>
             <div class="catalogo-lista"></div>`;
@@ -68,7 +67,7 @@
             history.replaceState(null, '', `${location.pathname}${url.size ? `?${url}` : ''}${location.hash}`);
             if (!vis.length) {
                 lista.innerHTML = '<div class="vazio"><h2>Nenhum verbete com esses filtros</h2><p>Troque a palavra ou limpe os filtros para ver tudo de novo.</p><button class="botao" type="button">Limpar filtros</button></div>';
-                lista.querySelector('button').onclick = () => { form.reset(); for (const k in estado) estado[k] = ''; for (const c of form.elements) c.value = ''; pintar(); };
+                lista.querySelector('button').onclick = () => { for (const k in estado) estado[k] = ''; form.q.value = ''; for (const f of ativos) A.definirEscolha(form.elements[f.chave], ''); pintar(); };
                 return;
             }
             const grupos = new Map();
@@ -83,7 +82,7 @@
                 ? `<section class="grupo" id="${A.slug(g)}"><h2>${A.esc(g)}</h2><ul class="cartoes">${grupos.get(g).map(cartao).join('')}</ul></section>`
                 : `<section class="grupo-letra" id="letra-${g}"><h2>${g}</h2><ul class="cartoes">${grupos.get(g).map(cartao).join('')}</ul></section>`).join('');
         }
-        form.oninput = form.onchange = e => { estado[e.target.name] = e.target.value === form.elements[e.target.name].options?.[0].text ? '' : e.target.value; pintar(); };
+        form.oninput = form.onchange = e => { estado[e.target.name] = e.target.value; pintar(); };
         form.onsubmit = e => e.preventDefault();
         pintar();
     };

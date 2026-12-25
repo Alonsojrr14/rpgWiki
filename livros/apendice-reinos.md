@@ -11766,8 +11766,8 @@ alto, mais antigo o dinheiro.
   *Gancho:* O registro de saída de madeira dos anos anteriores a 1650 existe, está completo, e a
     origem declarada é sempre a mesma palavra ilegível. ✦
 - **Ala Crowley** *(Biblioteca, Especial)*: ✦ A sala onde **Alasther**, aprendiz de Merlin e
-  sobrevivente da colina, passou o resto da vida escrevendo sob o nome de **Alaster Crowley**. Os
-  manuscritos originais estão aqui, inclusive a biografia de **Josh Rosfield** que o acervo publica.
+  sobrevivente da colina, passou o resto da vida, já como **Alaster Crowley**, escrevendo com o
+  pseudônimo de **A.A. Wolff**. Os manuscritos originais estão aqui, inclusive a biografia de **Josh Rosfield** que o acervo publica.
   Um homem que se lembrava da guerra escrevendo para um mundo proibido de lembrar.
   *Onde fica:* Fundo da Biblioteca, sala com porta própria
   *Quem responde:* ✦ Mantida pelo bibliotecário-chefe, o senhor de samue que administra a casa.

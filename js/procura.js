@@ -1,6 +1,6 @@
 (function (raiz) {
     const A = raiz.Aedros;
-    const PESO = { personagem: 9, deus: 9, reino: 9, organizacao: 7, item: 6, criatura: 6, era: 5, conceito: 5, documento: 4, local: 3, lugar: 2, gente: 2 };
+    const PESO = { personagem: 9, deus: 9, reino: 9, baixo: 8, organizacao: 7, item: 6, criatura: 6, era: 5, conceito: 5, documento: 4, local: 3, relevo: 3, lugar: 2, gente: 2 };
 
     const base = () => [...(A.indice || []), ...(A.indiceLocais || [])];
     let preparada = null;

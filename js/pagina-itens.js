@@ -20,10 +20,11 @@
     const linhas = document.getElementById('linhas-precos');
     const contagem = document.getElementById('contagem-precos');
     const categorias = [...new Set(A.PRECOS.map(p => p.categoria))].sort((a, b) => a.localeCompare(b, 'pt'));
-    form.elements.categoria.insertAdjacentHTML('beforeend', categorias.map(c => `<option>${A.esc(c)}</option>`).join(''));
+    form.insertAdjacentHTML('beforeend', A.entrada({ nome: 'mercadoria', rotulo: 'Procurar mercadoria' }) +
+        A.escolha({ nome: 'categoria', rotulo: 'Categoria', opcoes: [['', 'Todas'], ...categorias.map(c => [c, c])] }));
 
     function pintar() {
-        const nome = A.semAcento(form.elements.nome.value).trim();
+        const nome = A.semAcento(form.elements.mercadoria.value).trim();
         const categoria = form.elements.categoria.value;
         const vis = A.PRECOS.filter(p => A.semAcento(p.nome).includes(nome) && (!categoria || p.categoria === categoria));
         contagem.textContent = vis.length === A.PRECOS.length ? A.plural(vis.length, 'linha', 'linhas') : `${vis.length} de ${A.plural(A.PRECOS.length, 'linha', 'linhas')}`;

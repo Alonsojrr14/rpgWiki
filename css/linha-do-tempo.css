@@ -23,7 +23,7 @@
 @media (max-width: 68rem) {
     .tempo { grid-template-columns: minmax(0, 1fr); }
     .eras-menu { position: static; min-width: 0; padding: .5rem; }
-    .eras-menu ul { display: flex; gap: .3rem; overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--moldura) transparent; }
+    .eras-menu ul { display: flex; gap: .3rem; overflow-x: auto; }
     .eras-menu a { white-space: nowrap; }
 }
 @media (max-width: 42rem) {

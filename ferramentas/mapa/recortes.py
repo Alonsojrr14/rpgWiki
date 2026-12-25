@@ -31,6 +31,21 @@ def principal(nivel):
     print(nivel, len(T['reinos']), 'recortes,', total // 1024, 'KB')
 
 
+LEGENDA = {'muralha': (612, 322), 'vao': (606, 442), 'fogo': (188, 424), 'gelo': (444, 72), 'escuro': (512, 70), 'raiz': (706, 352), 'cristal': (546, 500), 'musgo': (786, 62),
+           'lago': (858, 408), 'trilha': (628, 362), 'ponte': (524, 462), 'parede': (836, 330), 'rio': (752, 300)}
+
+
+def legenda():
+    """Pedaços do mapa pintado, para a legenda mostrar o que a pessoa vê."""
+    mapa = Image.open(RAIZ / 'assets/mapa/subsolo.webp').convert('RGB')
+    e = mapa.width / LARGURA
+    pasta = RAIZ / 'assets/mapa/legenda'
+    pasta.mkdir(parents=True, exist_ok=True)
+    for nome, (x, y) in LEGENDA.items():
+        mapa.crop([int(v * e) for v in (x - 18, y - 12, x + 18, y + 12)]).resize((144, 96), Image.LANCZOS).save(pasta / f'{nome}.webp', quality=80, method=4)
+
+
 if __name__ == '__main__':
     for n in sys.argv[1:] or ['superficie', 'subsolo']:
         principal(n)
+    legenda()

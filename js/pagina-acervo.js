@@ -6,7 +6,7 @@
         <div class="capa" aria-hidden="true"><span>${A.esc(o.titulo)}</span><small>${A.esc(o.autoria)}</small></div>
         <div class="prosa"><h2>${A.esc(o.titulo)}</h2><p class="origem">Por ${A.esc(o.autoria)}</p><div class="texto"><p class="carregando">Abrindo a ficha…</p></div>
             ${o.citacao ? `<blockquote><p>${A.esc(o.citacao)}</p></blockquote>` : ''}
-            ${o.pdf ? `<p><a class="botao forte" href="${o.pdf}">Ler o livro (PDF)</a></p>` : '<p class="origem">O PDF deste livro ainda não foi publicado. A história de Zoe está inteira no <a href="verbete.html?id=personagem/zoe-hurt">verbete dela</a>.</p>'}</div>
+            ${o.pdf ? `<p><a class="botao forte" href="ler.html?livro=${A.slug(o.titulo)}">Ler o livro</a></p>` : '<p class="origem">O PDF deste livro ainda não foi publicado. A história de Zoe está inteira no <a href="verbete.html?id=personagem/zoe-hurt">verbete dela</a>.</p>'}</div>
     </article>`).join('');
     const textos = [...alvo.querySelectorAll('.texto')];
     try {

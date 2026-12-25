@@ -1,4 +1,4 @@
-"""Pinta assets/mapa/superficie.webp e assets/mapa/subsolo.webp a partir do contorno e dos territórios."""
+"""Pinta assets/mapa/superficie.webp a partir do contorno e dos territórios. O mundo de baixo está em subsolo.py."""
 import json
 import sys
 
@@ -9,7 +9,7 @@ from scipy import ndimage
 import base
 from base import ALTURA, LARGURA, RAIZ, distancia, esticar, mascara, terreno
 
-E = int(sys.argv[2]) if len(sys.argv) > 2 else 4
+E = next((int(a) for a in sys.argv[1:] if a.isdigit()), 4)
 FORMA = (ALTURA * E, LARGURA * E)
 DESTINO = RAIZ / 'assets/mapa'
 Z = E / 2
@@ -288,6 +288,24 @@ def contexto():
     return T, t, terra, reinos
 
 
+def cobertura(t, reinos, dentro, n2):
+    """Frio, deserto, serra, lavoura e mata de cima. O subsolo usa os mesmos campos para sair ao contrário."""
+    frio = mapa_de(reinos, {'chammonix': 1, 'aurora': 1, 'argus': 1}, 5)
+    gelo = np.asarray(Image.fromarray(mascara(t['gelo'], 1).astype(np.float32)).resize((FORMA[1], FORMA[0]), Image.BICUBIC))
+    frio = np.clip(np.maximum(suave(gelo, 10 * Z), frio * .55) * 1.25 + (n2 - .5) * .35, 0, 1)
+    seco = suave(mascara(t['areia'], E).astype(np.float32), 9 * Z)
+    pincel = Image.new('L', (LARGURA, ALTURA))
+    for _, largura, pontos in SERRAS:
+        ImageDraw.Draw(pincel).line([tuple(q) for q in curva_suave(pontos)], fill=255, width=int(largura * 1.7))
+    serra_perto = np.asarray(Image.fromarray(ndimage.gaussian_filter(np.asarray(pincel).astype(np.float32) / 255, 7)).resize((FORMA[1], FORMA[0]), Image.BICUBIC))
+    onde = np.clip(serra_perto * 1.5, 0, 1)
+    trigo = mapa_de(reinos, {'ager': 1, 'gawic': .6, 'vaxtz': .75, 'eilimoor': .5, 'zigwa': .5, 'venturielli': .25}, 7)
+    campos = passo_suave(esticar(ruido(FORMA, 95, 19, 3)) + trigo * .42, .82, 1.02) * (1 - onde) * passo_suave(dentro, 2, 7)
+    mata = mapa_de(reinos, {'agnath': 1, 'surass': .75, 'venturielli': .55, 'haubergeron': .5, 'lantbruk': .5, 'montehara': .55, 'zigwa': .4, 'rysengard': .5, 'thalassa': .5,
+                            'hikaan': .55, 'kahayopan': .85, 'persoutez': .35, 'vaxtz': .45, 'gawic': .35, 'eilimoor': .45, 'ager': .2, 'lasthope': .4, 'potamis': .6, 'von-born': .45, 'ambare': .4}, 8)
+    return frio, seco, onde, campos, esticar(ruido(FORMA, 170, 31, 5, .55)) + mata * .42
+
+
 def superficie():
     rng = np.random.default_rng(4)
     T, t, terra, reinos = contexto()
@@ -306,10 +324,7 @@ def superficie():
     mar *= (.9 + .2 * fino)[..., None]
     mar = misturar(mar, cor('#a9dcd6'), np.exp(-fora / 1.7) * .62)
 
-    frio = mapa_de(reinos, {'chammonix': 1, 'aurora': 1, 'argus': 1}, 5)
-    gelo = np.asarray(Image.fromarray(mascara(t['gelo'], 1).astype(np.float32)).resize((FORMA[1], FORMA[0]), Image.BICUBIC))
-    frio = np.clip(np.maximum(suave(gelo, 10 * Z), frio * .55) * 1.25 + (n2 - .5) * .35, 0, 1)
-    seco = suave(mascara(t['areia'], E).astype(np.float32), 9 * Z)
+    frio, seco, onde, campos, arvoredo = cobertura(t, reinos, dentro, n2)
     sal = mapa_de(reinos, {'salar': 1}, 6) * seco
     monte = mapa_de(reinos, {'montehara': 1, 'rysengard': .95, 'chammonix': .85, 'argus': .5, 'aurora': .45, 'von-born': .55, 'haubergeron': .5, 'ambare': .45,
                              'eilimoor': .3, 'surass': .38, 'venturielli': .34, 'zigwa': .22, 'agnath': .16, 'lantbruk': .32, 'hikaan': .28, 'thalassa': .3,
@@ -319,11 +334,6 @@ def superficie():
     rio = tracar_rios(terra, rng)
     molhado = rio
     dist_rio = distancia(~rio) / E
-    pincel = Image.new('L', (LARGURA, ALTURA))
-    for _, largura, pontos in SERRAS:
-        ImageDraw.Draw(pincel).line([tuple(q) for q in curva_suave(pontos)], fill=255, width=int(largura * 1.7))
-    serra_perto = np.asarray(Image.fromarray(ndimage.gaussian_filter(np.asarray(pincel).astype(np.float32) / 255, 7)).resize((FORMA[1], FORMA[0]), Image.BICUBIC))
-    onde = np.clip(serra_perto * 1.5, 0, 1)
     altura = cadeia * onde * miolo * .42
     colina = ruido(FORMA, 130, 77, 6, .5)
     duna = np.sin((ruido(FORMA, 340, 88, 3) * 60 + np.mgrid[0:FORMA[0], 0:FORMA[1]][1] * .035 / Z)) * .5 + .5
@@ -332,8 +342,6 @@ def superficie():
     sombra = suave(np.clip(1 - luz, 0, 1), 9 * Z)
 
     grama = rampa(np.clip(n2 * .62 + n1 * .42, 0, 1), (0, '#48622f'), (.35, '#657f38'), (.62, '#839447'), (.85, '#a3a457'), (1, '#b9ab68'))
-    trigo = mapa_de(reinos, {'ager': 1, 'gawic': .6, 'vaxtz': .75, 'eilimoor': .5, 'zigwa': .5, 'venturielli': .25}, 7)
-    campos = passo_suave(esticar(ruido(FORMA, 95, 19, 3)) + trigo * .42, .82, 1.02) * (1 - onde) * passo_suave(dentro, 2, 7)
     sulco = np.sin((np.mgrid[0:FORMA[0], 0:FORMA[1]][0] * .55 / Z + np.mgrid[0:FORMA[0], 0:FORMA[1]][1] * .32 / Z) + ruido(FORMA, 200, 21, 2) * 26) * .5 + .5
     ouro = rampa(np.clip(sulco * .45 + n2 * .55, 0, 1), (0, '#a4892f'), (.5, '#c9a742'), (1, '#e3c766'))
     chao = misturar(grama, ouro, campos * .8)
@@ -354,9 +362,7 @@ def superficie():
     aro = np.exp(-((raio - 1.0) / .1) ** 2).astype(np.float32)
     chao = misturar(chao, cor('#f0c083'), aro * .6)
 
-    mata = mapa_de(reinos, {'agnath': 1, 'surass': .75, 'venturielli': .55, 'haubergeron': .5, 'lantbruk': .5, 'montehara': .55, 'zigwa': .4, 'rysengard': .5, 'thalassa': .5,
-                            'hikaan': .55, 'kahayopan': .85, 'persoutez': .35, 'vaxtz': .45, 'gawic': .35, 'eilimoor': .45, 'ager': .2, 'lasthope': .4, 'potamis': .6, 'von-born': .45, 'ambare': .4}, 8)
-    mata_base = passo_suave(esticar(ruido(FORMA, 170, 31, 5, .55)) + mata * .42, .8, 1.0) * (1 - np.clip(seco * 2, 0, 1)) * (1 - passo_suave(frio, .3, .6)) * (1 - campos)
+    mata_base = passo_suave(arvoredo, .8, 1.0) * (1 - np.clip(seco * 2, 0, 1)) * (1 - passo_suave(frio, .3, .6)) * (1 - campos)
     chao = misturar(chao, rampa(fino, (0, '#2c3f1d'), (1, '#4c6630')), mata_base * .78)
     quente = np.where(luz[..., None] > 1, cor('#fff2cf') / 255 * 1.04, 1)
     chao = chao * (.42 + .58 * luz)[..., None] * quente
@@ -413,7 +419,7 @@ def superficie():
                 coisas.append((y * E, x * E, (nome, 'colina', j), familia[j], tam * E // 4 * 4))
                 ocupado[int(y), int(x)] = False
     livre = (np.asarray(Image.fromarray(distancia(ocupado)).resize((FORMA[1], FORMA[0]), Image.BILINEAR)) > 4.6) & ~molhado
-    bosque = passo_suave(esticar(ruido(FORMA, 170, 31, 5, .55)) + mata * .42, .86, 1.0)
+    bosque = passo_suave(arvoredo, .86, 1.0)
     dens = bosque * livre * (1 - np.clip(seco * 2, 0, 1)) * (1 - passo_suave(frio, .3, .6)) * passo_suave(dentro, 1.6, 3) * (1 - campos) * terra
     pinhal = passo_suave(frio, .3, .6) * livre * passo_suave(esticar(ruido(FORMA, 120, 33, 4)), .5, .7) * passo_suave(dentro, 1.8, 3.4) * terra
     folhas = [((48, 74, 30, 255), (104, 134, 52, 255)), ((40, 66, 34, 255), (84, 120, 54, 255)), ((60, 80, 28, 255), (132, 146, 56, 255))]
@@ -430,205 +436,12 @@ def superficie():
     print(len(picos), 'montanhas,', len(coisas), 'desenhos')
 
 
-def desenho_cogumelo(rng, cor_chapeu):
-    im = Image.new('RGBA', (150, 170))
-    d = ImageDraw.Draw(im)
-    r, g, b = cor_chapeu
-    d.ellipse((20, 132, 140, 166), fill=(4, 4, 10, 120))
-    for x, topo, w, h in ((78, 26, 62, 46), (40, 70, 34, 26), (114, 82, 28, 22)):
-        d.polygon([(x - w * .13, topo + h * .7), (x + w * .13, topo + h * .7), (x + w * .2, 150), (x - w * .2, 150)], fill=(178, 170, 178, 255))
-        d.pieslice((x - w, topo, x + w, topo + h * 2), 180, 360, fill=(r // 2, g // 2, b // 2, 255))
-        d.pieslice((x - w * .92, topo + 3, x + w * .7, topo + h * 1.8), 180, 360, fill=(r, g, b, 255))
-        d.ellipse((x - w * .5, topo + h * .25, x - w * .16, topo + h * .55), fill=(255, 255, 255, 170))
-        d.ellipse((x - w, topo + h * .82, x + w, topo + h * 1.18), fill=(int(r * .7), int(g * .7), int(b * .7), 255))
-    return im
-
-
-def desenho_cristal(rng, base_cor):
-    im = Image.new('RGBA', (150, 170))
-    d = ImageDraw.Draw(im)
-    r, g, b = base_cor
-    for x, topo, w, tomba in ((74, 14, 22, 0), (42, 62, 16, -14), (108, 54, 17, 14), (92, 92, 12, 6)):
-        ponta, meio = (x + tomba, topo), topo + w * 1.3
-        d.polygon([ponta, (x + tomba - w, meio), (x - w * .8, 154), (x, 158), (x + tomba * .6, meio + 6)], fill=(min(255, r + 70), min(255, g + 70), min(255, b + 70), 255))
-        d.polygon([ponta, (x + tomba + w, meio), (x + w * .8, 154), (x, 158), (x + tomba * .6, meio + 6)], fill=(int(r * .62), int(g * .62), int(b * .62), 255))
-    return im
-
-
-CORES_DE_BAIXO = {
-    'ager': '#e2b64a', 'gawic': '#d99a4a', 'lasthope': '#e6a05a', 'vaxtz': '#cfe3c0', 'montehara': '#a06ae0', 'rysengard': '#d08a55', 'ambare': '#ff7a3a', 'von-born': '#ff8a4a',
-    'haubergeron': '#c9705c', 'surass': '#4ad0d0', 'thalassa': '#4aa8e0', 'hikaan': '#8fc8f0', 'chammonix': '#9fd8f0', 'aurora': '#a8a0ff', 'argus': '#90a8d0', 'potamis': '#5ac0b0',
-    'kahayopan': '#6ad08a', 'agnath': '#5ab8a0', 'eilimoor': '#c88ad0', 'zigwa': '#e0c070', 'venturielli': '#c0609a', 'lantbruk': '#a8d070', 'persoutez': '#e0b070',
-    'salar': '#d8e8f0', 'waddis': '#50c8e0', 'edimos': '#f0d080'}
-LAGOS = {'surass': 13, 'hikaan': 9, 'thalassa': 9, 'salar': 9, 'waddis': 8, 'potamis': 8, 'agnath': 9, 'kahayopan': 9, 'chammonix': 6}
-
-
-def subsolo(so_tuneis=False):
-    rng = np.random.default_rng(77)
-    T, t, terra, reinos = contexto()
-    texto = (RAIZ / 'gerado/subterraneo.js').read_text(encoding='utf8')
-    S = json.loads(texto[texto.index('{'):texto.rindex(';')])
-    onde = {c['reino']: next(iter(T['reinos'][c['reino']]['locais'].values()))[:2] for c in S['cidades']}
-    vilas = {c['reino']: [T['reinos'][c['reino']]['locais'][v['local']][:2] for v in c['vilas']] for c in S['cidades']}
-
-    def torto(a, b, desvio, n=5):
-        pts = [np.array(a, float), np.array(b, float)]
-        for _ in range(n):
-            novos = [pts[0]]
-            for p, q in zip(pts, pts[1:]):
-                v = q - p
-                m = (p + q) / 2 + np.array([-v[1], v[0]]) * rng.normal(0, desvio)
-                novos += [m, q]
-            pts = novos
-        return pts
-
-    def tracar(linhas):
-        im = Image.new('1', (LARGURA * 2, ALTURA * 2), 1)
-        d = ImageDraw.Draw(im)
-        for l in linhas:
-            d.line([tuple(p * 2) for p in l], fill=0, width=1)
-        return distancia(np.asarray(im)) / 2
-
-    grandes, medios, finos, rio, tuneis = [], [], [], [], {}
-    for c in S['caminhos']:
-        for a, b in zip(c['reinos'], c['reinos'][1:]):
-            l = torto(onde[a], onde[b], .11)
-            grandes.append(l)
-            tuneis.setdefault(c['nome'], []).append('M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in l))
-            if c.get('agua'):
-                rio.append(l)
-    (RAIZ / 'dados/tuneis.js').write_text('Aedros.TUNEIS = ' + json.dumps({n: ''.join(d) for n, d in tuneis.items()}, ensure_ascii=False, indent=4) + ';\n', encoding='utf8', newline='\n')
-    if so_tuneis:
-        return
-    for r, vs in vilas.items():
-        medios += [torto(onde[r], v, .16) for v in vs]
-    fins = []
-    camaras = []
-    for r, p in onde.items():
-        raio = float(np.clip(.4 * np.sqrt(reinos[r].sum() / np.pi), 11, 27))
-        camaras.append((p, raio))
-        for _ in range(6 if raio > 15 else 4):
-            for _ in range(30):
-                ang, d_ = rng.uniform(0, 6.28), raio * rng.uniform(.9, 2.1)
-                q = np.array(p) + d_ * np.array([np.cos(ang) * 1.2, np.sin(ang)])
-                if 8 < q[0] < LARGURA - 8 and 8 < q[1] < ALTURA - 8 and reinos[r][int(q[1]), int(q[0])]:
-                    camaras.append((q, raio * rng.uniform(.3, .62)))
-                    medios.append(torto(p, q, .14))
-                    break
-    troncos = grandes + medios
-    pesos = np.array([len(l) for l in troncos], float)
-    for _ in range(300):
-        origem = troncos[rng.choice(len(troncos), p=pesos / pesos.sum())] if rng.random() < .62 or not finos else finos[rng.integers(len(finos))]
-        p = origem[rng.integers(len(origem))]
-        ang, tam = rng.uniform(0, 2 * np.pi), rng.uniform(9, 38)
-        fim = np.clip(p + tam * np.array([np.cos(ang), np.sin(ang)]), 6, [LARGURA - 6, ALTURA - 6])
-        finos.append(torto(p, fim, .17, 4))
-        fins.append((fim, rng.uniform(2.2, 5.5)))
-
-    def salas(lista):
-        yy, xx = np.mgrid[0:ALTURA * 2, 0:LARGURA * 2].astype(np.float32) / 2
-        campo = np.full(yy.shape, -9., np.float32)
-        for (x, y), r in lista:
-            y0, y1, x0, x1 = [int(v) for v in (max(0, (y - r * 3) * 2), (y + r * 3) * 2, max(0, (x - r * 3) * 2), (x + r * 3) * 2)]
-            j = (slice(y0, y1), slice(x0, x1))
-            campo[j] = np.maximum(campo[j], 1 - np.hypot((xx[j] - x) / 1.18, yy[j] - y) / r)
-        return campo
-
-    lagos = [(np.array(onde[r]) + [raio * 1.35, raio * .5], raio * 1.25) for r, raio in LAGOS.items()]
-    lagos += [(p + rng.normal(0, 2, 2), r * rng.uniform(.35, .6)) for p, r in camaras[1:] if r < 14 and rng.random() < .22]
-    campo = np.maximum.reduce([1 - tracar(grandes) / 4.2, 1 - tracar(medios) / 2.7, 1 - tracar(finos) / 1.35,
-                               salas(camaras + [(v, 7.5) for vs in vilas.values() for v in vs] + fins + [(p, r * 1.35) for p, r in lagos])])
-    agua = np.maximum(salas(lagos), (1 - tracar(rio) / 1.15) * .7)
-    del grandes, medios, finos
-    subir = lambda a: np.asarray(Image.fromarray(np.clip(a, -2, 1)).resize((FORMA[1], FORMA[0]), Image.BICUBIC))
-    aspero = (ruido(FORMA, 58, 5, 6, .6) - .5) * 1.35
-    chao = subir(campo) + aspero * 1.15 > .02
-    molhado = (subir(agua) + aspero * .85 > .12) & chao
-    dentro = distancia(chao) / E
-    fora = distancia(~chao) / E
-    n1 = esticar(ruido(FORMA, 300, 21, 5))
-    fino = esticar(ruido(FORMA, 14, 22, 4, .6))
-    costa = np.minimum(distancia(terra), distancia(~terra)) / E
-    miolo = passo_suave(distancia(terra) / E, 0, 14)
-
-    pedra = cristas(FORMA, 95, 60, 6)
-    luz = relevo(ndimage.gaussian_filter(pedra * 46 * Z + fino * 3 * Z, .8), .5 / Z)
-    rocha = rampa(np.clip(pedra * .55 + n1 * .45, 0, 1), (0, '#251d28'), (.45, '#43353f'), (.8, '#5f4c50'), (1, '#7a6460'))
-    fundo_mar = rampa(np.clip(pedra * .5 + n1 * .5, 0, 1), (0, '#0c1520'), (.5, '#16283a'), (1, '#264257'))
-    tela = misturar(fundo_mar, rocha, miolo * .95 + .02)
-    tela *= (.3 + .7 * luz)[..., None]
-    tela = misturar(tela, cor('#9fb6c4'), np.exp(-(costa / .55) ** 2) * .42)
-    tela = misturar(tela, cor('#050409'), np.exp(-fora / 5.5) * .5)
-    tela = misturar(tela, cor('#a48b84'), np.exp(-((fora - .5) / .5) ** 2) * .55 * np.clip(luz, .4, 1.3))
-    piso = rampa(np.clip(fino * .4 + n1 * .6, 0, 1), (0, '#4d4350'), (.5, '#72626a'), (1, '#96837f'))
-    piso *= (.72 + .28 * relevo(fino * 3 * Z, .5 / Z))[..., None]
-    lago = rampa(np.clip(distancia(molhado) / E / 7, 0, 1), (0, '#4fb0b4'), (.25, '#1f6d80'), (1, '#0c3348'))
-    piso = np.where(molhado[..., None], lago, piso)
-    piso = misturar(piso, cor('#b9ece4'), (np.exp(-((distancia(molhado) / E - .5) / .35) ** 2) * molhado) * .7)
-    parede = np.zeros(FORMA, np.float32)
-    alto = int(3.4 * E)
-    for k in range(alto):
-        acima = np.zeros(FORMA, bool)
-        acima[k + 1:] = ~chao[:-(k + 1)]
-        parede = np.maximum(parede, acima * (1 - k / alto))
-    piso = misturar(piso, cor('#0b0810'), np.clip(parede * 1.05, 0, .92) * .85)
-    piso = misturar(piso, cor('#0b0810'), np.exp(-dentro / .7) * .5)
-    tela = np.where(chao[..., None], piso, tela)
-    del piso, rocha, fundo_mar, lago
-
-    brilho = np.zeros((ALTURA, LARGURA, 3), np.float32)
-
-    def acender(x, y, raio, tom, forca):
-        x0, x1, y0, y1 = [int(v) for v in (max(0, x - raio * 3), min(LARGURA, x + raio * 3), max(0, y - raio * 3), min(ALTURA, y + raio * 3))]
-        yy, xx = np.mgrid[y0:y1, x0:x1].astype(np.float32)
-        brilho[y0:y1, x0:x1] += (np.exp(-((xx - x) ** 2 + (yy - y) ** 2) / raio ** 2) * forca)[..., None] * cor(tom)
-    for r, (x, y) in onde.items():
-        acender(x, y, 34, CORES_DE_BAIXO[r], .5)
-        acender(x, y, 8, '#ffcf90', .55)
-    for r, vs in vilas.items():
-        for x, y in vs:
-            acender(x, y, 9, '#ffc98a', .55)
-
-    coisas = []
-    cogumelos = {k: desenho_cogumelo(rng, c) for k, c in {'azul': (86, 214, 224), 'roxo': (178, 116, 240), 'verde': (136, 226, 128), 'ambar': (244, 178, 84)}.items()}
-    cristais = {k: desenho_cristal(rng, c) for k, c in {'roxo': (150, 84, 224), 'azul': (84, 140, 232), 'claro': (190, 214, 232)}.items()}
-    pedras = [desenho_montanha(rng, ((116, 100, 108, 255), (84, 72, 82, 255), (48, 40, 52, 255), (32, 27, 38, 255), False)) for _ in range(6)]
-    livre = np.ones(FORMA, bool)
-    for x, y in list(onde.values()) + [v for vs in vilas.values() for v in vs]:
-        livre[int((y - 4.5) * E):int((y + 4) * E), int((x - 5) * E):int((x + 5) * E)] = False
-    bosque = passo_suave(esticar(ruido(FORMA, 120, 91, 4)), .42, .6)
-    grupo = esticar(ruido(FORMA, 210, 92, 2))
-    frio = mapa_de(reinos, {'chammonix': 1, 'aurora': 1, 'argus': 1, 'hikaan': .8, 'salar': 1}, 6)
-    cristalino = mapa_de(reinos, {'montehara': 1, 'rysengard': .4}, 6)
-    for x, y in semear((bosque * .5 + .012) * chao * ~molhado * livre * (dentro > .8), 200000, 3.1 * E, rng):
-        if cristalino[y, x] > .5 and rng.random() < .55 or frio[y, x] > .5 and rng.random() < .7:
-            tom = 'claro' if frio[y, x] > .5 else ('roxo' if rng.random() < .65 else 'azul')
-            coisas.append((y, x, ('c', tom), cristais[tom], E * rng.choice([3.4, 4.4, 5.6, 7.4], p=[.4, .3, .2, .1])))
-            acender(x / E, y / E, 5, {'claro': '#a8d0f0', 'roxo': '#9a5af0', 'azul': '#4a80f0'}[tom], .13)
-        else:
-            tom = ('azul', 'verde', 'roxo', 'ambar')[min(3, int(grupo[y, x] * 4))]
-            coisas.append((y, x, ('g', tom), cogumelos[tom], E * rng.choice([3, 4, 5.2, 7], p=[.42, .3, .2, .08])))
-            acender(x / E, y / E, 5.5, {'azul': '#38c0d0', 'verde': '#58c060', 'roxo': '#9050e0', 'ambar': '#e09030'}[tom], .12)
-    for x, y in semear((fora > 1.2) * (fora < 9) * .35 * miolo, 60000, 8.5 * E, rng):
-        k = int(rng.integers(6))
-        coisas.append((y, x, ('r', k), pedras[k], E * rng.uniform(5, 11)))
-    brilho = 255 * (1 - np.exp(-brilho / 255 * 1.15))
-    brilho = np.stack([np.asarray(Image.fromarray(brilho[..., k]).resize((FORMA[1], FORMA[0]), Image.BICUBIC)) for k in range(3)], -1)
-    peso = np.where(chao, 1., .5).astype(np.float32)[..., None]
-    tela = tela * (.6 + brilho / 255 * 1.35 * peso) + brilho * .11 * peso
-    quadro = Image.fromarray(np.clip(tela, 0, 255).astype(np.uint8))
-    del tela
-    carimbar(quadro, coisas)
-    salvar(quadro, 'subsolo')
-    print(len(coisas), 'cogumelos, cristais e pedras')
-
-
-def salvar(quadro, nome):
+def salvar(quadro, nome, leve=80):
     DESTINO.mkdir(parents=True, exist_ok=True)
     quadro.save(DESTINO / f'{nome}.webp', quality=80, method=4)
-    quadro.resize((LARGURA * 2, ALTURA * 2), Image.LANCZOS).save(DESTINO / f'{nome}-p.webp', quality=80, method=4)
+    quadro.resize((LARGURA * 2, ALTURA * 2), Image.LANCZOS).save(DESTINO / f'{nome}-p.webp', quality=leve, method=4)
     print([(p.name, p.stat().st_size // 1024) for p in sorted(DESTINO.glob(f'{nome}*'))])
 
 
 if __name__ == '__main__':
-    {'superficie': superficie, 'subsolo': subsolo}[sys.argv[1]]()
+    superficie()

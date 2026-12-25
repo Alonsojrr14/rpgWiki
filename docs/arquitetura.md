@@ -33,7 +33,7 @@ Cada arquivo de `dados/` chama `Aedros.registrar(tipo, [ ... ])`. Tipos: `person
 
 | Campo | Obrigatório | Para que serve |
 |-------|-------------|----------------|
-| `id` | sim | Letras minúsculas, números e hífen. Não mude depois de publicado. |
+| `id` | sim | Letras minúsculas, números e hífen. Não mude depois de publicado; se um verbete sair ou mudar de `id`, ponha o antigo em `MUDARAM`, em `js/verbete.js`. |
 | `nome`, `epiteto`, `resumo` | sim | Epíteto: uma linha curta. Resumo: uma ou duas frases, até 220 letras. |
 | `aliases` | não | Outros nomes. Viram link e entram na busca. Não podem repetir nome de outro verbete. |
 | `mencoes` | não | Troca a lista de nomes procurados nos textos, quando o nome é palavra comum. |
@@ -61,16 +61,34 @@ cada reino usa, no formato `autor/desenho`. Verbete novo precisa de uma linha al
 `node ferramentas/simbolos.mjs`: ele baixa o que falta, apaga o que sobrou e refaz `assets/simbolos/CREDITOS.md`.
 O crédito no rodapé é exigência da licença.
 
+## Componentes
+
+Nada na tela é componente pronto do navegador ou do celular. O que existe é nosso, em `js/controles.js` e
+`css/componentes.css`, e um teste falha se um `<select>`, uma dica `title` ou um link direto para PDF voltar.
+
+| Em vez de | Use |
+|-----------|-----|
+| `<select>` | `A.escolha({ nome, rotulo, opcoes: [[valor, texto, emblema]], valor, id })`. O valor fica num campo escondido, que dispara `input` e `change`. `A.definirEscolha(campo, valor)` troca por código. |
+| `<input type="search">` | `A.entrada({ nome, rotulo, valor, dica })` |
+| `<input type="checkbox">` | `<label class="chave">Texto<input type="checkbox" role="switch"></label>` |
+| `title="..."` | `data-dica="..."` |
+| link para PDF | `ler.html?livro=`, com as páginas feitas por `ferramentas/paginas.py` |
+
+Os sinais `✦`, `⚠`, as setas e os traços de árvore vêm da fonte `sinais.woff2`, desenhada em `ferramentas/sinais.py`.
+Sinal novo que as letras do site não tenham precisa entrar ali, senão cada aparelho mostra o seu.
+
 ## Mapa
 
 | Arquivo | O que tem |
 |---------|-----------|
-| `dados/mapa.js` | Contorno do continente, lugares fora dos reinos e por quais reinos passa cada túnel |
+| `dados/mapa.js` | Contorno do continente, lugares fora dos reinos e, de cada túnel, os reinos (`reinos`), as jornadas por trecho (`jornadas`) e o relevo que atravessa (`passa`) |
+| `dados/relevo.js` | Nome e ponto de cada mar, serra, rio e mata, com o que ele vira embaixo, e as 26 entradas (`ENTRADAS`) |
 | `dados/territorios.js` | Fronteira de cada reino, ponto e divisa de cada localidade |
 | `dados/tuneis.js` | Traçado dos túneis |
 | `assets/mapa/superficie.webp`, `subsolo.webp` | Os dois mapas pintados. Os `-p` são a versão leve, trocada pela grande ao aproximar |
 | `assets/mapa/fronteiras.webp` | A faixa de cor que acompanha as fronteiras |
 | `assets/mapa/reinos/` | Vista de cada reino, por cima e por baixo |
+| `assets/mapa/legenda/` | Pedaços da pintura usados na legenda do subterrâneo |
 
 Quando uma localidade muda de nome, entra ou sai de `locais.js`, refaça na pasta `ferramentas/mapa`, nesta ordem
 (precisa de Python com numpy, scipy, contourpy e Pillow; leva uns seis minutos):
@@ -78,8 +96,8 @@ Quando uma localidade muda de nome, entra ou sai de `locais.js`, refaça na past
 ```
 python territorios.py
 python fronteiras.py
-python pintar.py superficie 4
-python pintar.py subsolo 4
+python pintar.py 4
+python subsolo.py 4
 python recortes.py
 ```
 
@@ -89,13 +107,20 @@ A posição de cada localidade sai do texto de `regiao`. Serras, rios e lagos es
 As cidades de baixo são lidas de `livros/apendice-mundo-de-baixo.md`: título `### Nome · sob Reino`, os campos em
 negrito e a linha `**Vilas.**`. Túnel novo entra em `caminhosDeBaixo`, em `dados/mapa.js`, e no apêndice.
 
+O chão de baixo é o de cima virado do avesso. `subsolo.py` lê as serras, os rios, as matas e o mar de `pintar.py` e
+troca cada um: água vira rocha, serra vira vão, mata vira raiz, lavoura vira musgo. Os lagos que já estavam escritos
+no apêndice são exceção e ficam em `LAGOS`. O nome de cada par está em `dados/relevo.js` e o texto do lado de baixo,
+no apêndice, em "O relevo ao contrário". `verificar.mjs` acusa nome sem texto, texto sem nome e túnel sem distância.
+
+A régua do mapa usa 45 unidades por dia a pé na superfície e 60 por jornada embaixo (`DIA`, em `pagina-mapa.js`).
+
 Linha do tempo, livros em que aparece, menções nos reinos e "Leia também" são calculados pelo gerador a
 partir do nome e dos aliases.
 
 ## Código
 
 Scripts clássicos no objeto global `Aedros`, na ordem: `nucleo.js` (no `<head>`), `markdown.js`,
-`procura.js`, `dados/documentos.js`, `gerado/indice.js`, `casca.js` (cabeçalho, menu, busca, rodapé) e
+`procura.js`, `dados/documentos.js`, `gerado/indice.js`, `controles.js`, `casca.js` (cabeçalho, menu, busca, rodapé) e
 o script da página. `ferramentas/carregar.mjs` carrega os mesmos arquivos no Node.
 
 | Função | Uso |
@@ -129,6 +154,7 @@ Títulos em Almendra, marca e nomes no mapa em Metamorphous, texto em Literata, 
 |--------|------------|
 | `verbete.html` | `?id=tipo/id` |
 | `locais.html` | `?reino=surass`, mais `&em=` (localidade), `&ver=` (lugar ou pessoa), `&aba=gente\|estradas\|saidas\|ganchos`, ou `?q=` para buscar em tudo. O antigo `#Surass` ainda abre. |
-| `mapa.html` | `?reino=`, com `&em=` para a localidade, ou `?lugar=` (fora dos reinos). `?nivel=subterraneo`, com `&cidade=`. `&camadas=rotas.original.sem-fronteiras`. O antigo `camadas=baixo` abre o subterrâneo. |
+| `mapa.html` | `?reino=`, com `&em=` para a localidade, ou `?lugar=` (fora dos reinos). `?nivel=subterraneo`, com `&cidade=`. `?relevo=`, `?caminho=` e `?entrada=` (com `nivel=subterraneo` para vê-la de baixo). `&camadas=rotas.original.sem-fronteiras.sem-relevo.sem-entradas`. O antigo `camadas=baixo` abre o subterrâneo. |
 | `timeline.html` | `?q=`, `#era` e `#era-n` |
+| `ler.html` | `?livro=` (título do Acervo em minúsculas, com hífen) e `#p3` para a página |
 | `livros.html` | `?doc=caminho/do/arquivo.md#secao` |

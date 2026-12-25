@@ -5,7 +5,10 @@
         item: ['dados/itens.js', 'dados/shinjus.js'], criatura: ['dados/criaturas.js'], conceito: ['dados/conceitos.js']
     };
     const raiz = document.querySelector('main');
-    const chave = new URLSearchParams(location.search).get('id') || '';
+    const MUDARAM = { 'personagem/aa-wolff': 'personagem/alasther' };
+    const pedido = new URLSearchParams(location.search).get('id') || '';
+    const chave = MUDARAM[pedido] || pedido;
+    if (chave !== pedido) history.replaceState(null, '', A.url(chave));
     const tipo = chave.split('/')[0];
 
     const naoAchei = () => {

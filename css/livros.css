@@ -22,8 +22,8 @@
 
 .leitura { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: var(--e6) var(--e7); align-items: start; }
 .leitura .prosa { max-width: 46rem; margin: 0 auto; font-size: 1.12rem; line-height: 1.75; }
-.sumario { position: sticky; top: calc(var(--topo) + 1.25rem); max-height: calc(100vh - var(--topo) - 2.5rem); overflow-y: auto; padding: 1rem; background: #0b1319b3; border: 1px solid var(--linha); border-radius: 10px; font: 400 1.03rem/1.35 var(--ui); scrollbar-width: thin; scrollbar-color: var(--moldura) transparent; }
-.sumario summary { cursor: pointer; font: 700 1.25rem/1.3 var(--titulo); color: var(--ouro); margin-bottom: .4rem; }
+.sumario { position: sticky; top: calc(var(--topo) + 1.25rem); max-height: calc(100vh - var(--topo) - 2.5rem); overflow-y: auto; padding: 1rem; background: #0b1319b3; border: 1px solid var(--linha); border-radius: 10px; font: 400 1.03rem/1.35 var(--ui); }
+.sumario summary { font: 700 1.25rem/1.3 var(--titulo); color: var(--ouro); margin-bottom: .4rem; }
 .sumario ul { list-style: none; margin: 0; padding: 0; }
 .sumario a { display: block; padding: .35rem .6rem; border-radius: 4px; color: var(--tinta-2); text-decoration: none; }
 .sumario .n3 a { padding-left: 1.4rem; }
@@ -63,3 +63,13 @@
     .sessoes li { grid-template-columns: minmax(0, 1fr) auto; }
     .sessoes li span { grid-column: 1; }
 }
+
+.ler-capa { text-align: center; margin-bottom: var(--e5); }
+.ler-capa p { margin: .5rem 0 0; color: var(--tinta-2); font: 400 1.15rem/1.4 var(--ui); }
+.folhas { display: grid; gap: 1.4rem; max-width: 54rem; margin: 0 auto; }
+.folha { margin: 0; padding: .5rem; scroll-margin-top: calc(var(--topo) + .8rem); background: linear-gradient(#2a3b46, #16222b); border: 1px solid var(--moldura); border-radius: 8px; box-shadow: var(--sombra); }
+.folha img { display: block; width: 100%; height: auto; border-radius: 3px; background: #f5f0e4; }
+.vira { position: sticky; bottom: calc(1rem + env(safe-area-inset-bottom)); z-index: 5; display: flex; align-items: center; gap: .3rem; width: max-content; margin: 1.5rem auto 0; padding: .3rem; background: #0b1319f2; border: 1px solid var(--moldura); border-radius: 99px; box-shadow: var(--sombra); }
+.vira span { min-width: 5.5rem; text-align: center; font: 700 1.08rem/1 var(--ui); }
+.vira button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; background: none; border: 0; border-radius: 50%; color: var(--ouro-claro); font-size: 1.15rem; }
+.vira button:hover:not(:disabled) { background: var(--vinco); }

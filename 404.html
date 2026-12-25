@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <base href="/">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Página não encontrada | Aedros</title>
+    <meta name="description" content="Este endereço não existe na wiki de Aedros.">
+    <meta name="theme-color" content="#0a1116">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/icone.png">
+    <link rel="preload" href="assets/fontes/almendra.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <script src="js/nucleo.js"></script>
+    <script src="dados/simbolos.js"></script>
+</head>
+<body data-pagina="erro">
+    <main>
+        <div class="vazio perdido"><span class="medalha grande" aria-hidden="true"><span class="simbolo" style="-webkit-mask-image:url(assets/simbolos/treasure-map.svg);mask-image:url(assets/simbolos/treasure-map.svg)"></span></span>
+            <h1>Este caminho não está no mapa</h1>
+            <p>O endereço mudou ou nunca existiu. Procure pelo nome, ou volte para onde a estrada é conhecida.</p>
+            <div class="acoes"><a class="botao forte" href="mapa.html">Abrir o mapa</a> <button class="botao" type="button" id="abre-busca">Buscar um nome</button> <a class="botao" href="index.html">Início</a></div></div>
+    </main>
+    <script src="js/markdown.js"></script>
+    <script src="js/procura.js"></script>
+    <script src="dados/documentos.js"></script>
+    <script src="gerado/indice.js"></script>
+    <script src="js/controles.js"></script>
+    <script src="js/casca.js"></script>
+    <script>document.getElementById('abre-busca').onclick = () => Aedros.abrirBusca();</script>
+</body>
+</html>

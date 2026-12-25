@@ -202,9 +202,9 @@ ninguém sabe: **Atreus Endrick**. ⚠️ A coincidência com o nome do paladino
 registrada de propósito, e não foi explicada em mesa.
 
 **Alasther virou bibliotecário de Surass**, e autor. O aprendiz novo de Merlin passou o resto da
-vida entre livros e escreveu os que hoje estão no acervo: é o **Alaster Crowley** que aparece como
-autor in-universe, o mesmo homem, e é por isso que só o acervo o menciona. Quem lê a biblioteca de
-Surass está lendo um sobrevivente da guerra que o mundo esqueceu, escrevendo para um mundo que não
+vida entre livros, com o nome de **Alaster Crowley**, e assinava o que escrevia como
+**A.A. Wolff**. São dele as biografias de Zoe Hurt, que lutou ao lado dele na colina, e de Josh
+Rosfield. Quem lê a biblioteca de Surass está lendo um sobrevivente da guerra que o mundo esqueceu, escrevendo para um mundo que não
 podia lembrar.
 
 **Aurora virou dona de armas em Surass.** A guerreira rúnica que arrancou o cristal do peito de

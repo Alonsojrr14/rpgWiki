@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Linha do tempo | Aedros</title>
     <meta name="description" content="Os acontecimentos de Aedros em ordem, do Nada à Realidade Única.">
+    <meta name="theme-color" content="#0a1116">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/icone.png">
     <link rel="preload" href="assets/fontes/almendra.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/componentes.css">
@@ -16,7 +18,7 @@
 <body data-pagina="timeline">
     <main>
         <header class="abertura"><h1>Linha do tempo</h1><p>Do Nada até a Realidade Única. Clique numa data para ter o endereço dela na barra do navegador.</p></header>
-        <form class="filtros" role="search"><label class="campo largo">Filtrar acontecimentos<input type="search" name="q" autocomplete="off" placeholder="nome, lugar ou ano"></label></form>
+        <form class="filtros" role="search"></form>
         <p class="contagem" role="status"></p>
         <div class="tempo"><nav class="eras-menu" aria-label="Eras"><ul></ul></nav>
             <div><div id="linha"></div><div class="vazio" id="sem-resultado" hidden><h2>Nenhum acontecimento com essa palavra</h2><p>Tente um nome só, ou o ano sem o "EC".</p></div></div></div>
@@ -25,6 +27,7 @@
     <script src="js/procura.js"></script>
     <script src="dados/documentos.js"></script>
     <script src="gerado/indice.js"></script>
+    <script src="js/controles.js"></script>
     <script src="js/casca.js"></script>
     <script src="js/catalogo.js"></script>
     <script src="dados/cronologia.js"></script>

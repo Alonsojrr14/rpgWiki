@@ -157,8 +157,8 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | 32 | Origem das duplicatas | **Evento Fundador (−913 EC)**, como contrapeso à imortalidade de Sebastian e Ananya. O projeto de Marceline (1740) usa o mecanismo, não o cria. |
 | 33 | Cristal Preto e Cristal Cinza | **Existem.** Nunca entraram em cena. |
 | 34 | Maldição dos Viajantes | Foram **condenados a nunca mais se reunir**. As técnicas de passageiros são a contramedida deliberada contra isso, não um efeito colateral. **Kaila conta como Viajante.** |
-| 35 | Sobreviventes da Guerra Esquecida | **Hendrick** virou pirata e capitão de navio; o nome verdadeiro dele é **Atreus Endrick**. **Alasther** virou bibliotecário de Surass e autor, e é o **Alaster Crowley** do acervo. **Aurora** virou dona de armas em Surass. |
-| 36 | Autores in-universe | **Alaster Crowley** e **A.A. Wolff** são personagens do mundo. Crowley é Alasther. ⚠️ Quem é Wolff continua em aberto. |
+| 35 | Sobreviventes da Guerra Esquecida | **Hendrick** virou pirata e capitão de navio; o nome verdadeiro dele é **Atreus Endrick**. **Alasther** virou bibliotecário de Surass e autor: é **Alaster Crowley**, o **A.A. Wolff** do acervo. **Aurora** virou dona de armas em Surass. |
+| 36 | Autores in-universe | São um homem só. **Alasther** adotou o nome **Alaster Crowley** e assinava os livros como **A.A. Wolff**. |
 | 37 | Diário de Marceline | A autoria é de **Marceline**. O "desconhecida" do acervo era falta de crédito, não mistério. |
 | 38 | Queda de Rosalith | Ataque mágico do **irmão de Josh Rosfield**, o filho mais velho do rei, atrás de poder. Ele desapareceu **depois** do ataque, não nele. |
 | 39 | Lorian × Lorian Prime | **A mesma pessoa**, em cópias: ao saltar no Ponto de Fuga, Lorian passou a existir em vários tempos e várias linhas do multiverso. *Prime* é o que a Saga encontra. |
@@ -262,10 +262,10 @@ propósito**, por decisão do mestre: não é pendência de escrita, é um nome 
 | **Talbot** | **É o sobrenome de Edward.** O nome completo do antagonista é **Edward Talbot**, e os experimentos que formaram a horda de 1652 eram obra dele mesmo, não de um terceiro. |
 | **Talewdbardot** | Nome sob o qual Edward Talbot opera, e **anagrama de "Edward Talbot"**. É o nome que batiza a cosmologia do submundo: os 9 Infernos de Talewdbardot. |
 | **Hendrick** / **Atreus Endrick** | O comandante de campo da Guerra Esquecida. Depois dela virou **pirata e capitão de navio**, e é por esse nome de mar que o continente o conhece; **Atreus Endrick** é o nome verdadeiro, que quase ninguém sabe. É na cabine dele que a Era da Redenção começa. ⚠️ A coincidência com o nome do paladino **Endrick** nunca foi explicada em mesa. |
-| **Alasther** / **Alaster Crowley** | Aprendiz novo de Merlin e um dos onze de 1652. Sobreviveu, virou **bibliotecário de Surass** e **autor**: os livros assinados por *Alaster Crowley* no acervo são dele. |
+| **Alasther** / **Alaster Crowley** | Aprendiz novo de Merlin e um dos onze de 1652. Sobreviveu, virou **bibliotecário de Surass** e **autor**, com o pseudônimo de **A.A. Wolff**: as biografias de Zoe Hurt e de Josh Rosfield são dele. |
 | **Aurora Astrid** | Guerreira rúnica dos onze; arrancou o cristal do peito de Edward. Depois da guerra virou **dona de armas em Surass**. |
 | **Rudy** | **Sexto protagonista** da Saga das Duplicatas. |
 | **Ushgar** | ✦ Aldeia agrícola do vale baixo de **Haubergeron**, onde fica a biblioteca de quarenta livros em que **Edward Talbot**, ainda estudioso de caravana, conversava com a órfã **Dalila Moira**. O nome é meu; o material só dizia "uma aldeia de Haubergeron". |
 | **Murcus** | Líder do **povo do mar**, aliada de Norki. Entregou ao grupo a pedra talhada e o saquinho na Sessão 2. |
 | **Carlisle** (de Surass) | Pai de **Lis** e autor dos assassinatos do porto, por um trato que dava audição à filha. Não confundir com **Carlisle Al-Ghul**, fundador da Liga das Sombras. |
-| **A.A. Wolff** | Autor in-universe da biografia de Zoe Hurt. É personagem do mundo. ⚠️ Quem ele é, em aberto. |
+| **A.A. Wolff** | Pseudônimo de **Alaster Crowley**, que é **Alasther**. Assina as biografias de Zoe Hurt e de Josh Rosfield. |

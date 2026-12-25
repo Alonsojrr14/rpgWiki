@@ -1,3 +1,4 @@
+import { readdirSync } from 'node:fs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { carregar, ler } from '../ferramentas/carregar.mjs';
@@ -73,7 +74,7 @@ test('são 26 reinos e nenhuma chave se repete', () => {
 
 test('todo lugar e habitante de locais.js entra no índice', () => {
     const total = A.REINOS.reduce((n, r) => n + r.lugares.length + r.assentamentos.length + r.assentamentos.reduce((m, a) => m + (a.npcs || []).length, 0), 0);
-    assert.equal(principal.filter(v => ['local', 'lugar', 'gente'].includes(v.t)).length + locais.filter(v => v.t !== 'baixo').length, total);
+    assert.equal(principal.filter(v => ['local', 'lugar', 'gente'].includes(v.t)).length + locais.filter(v => v.t !== 'baixo' && v.t !== 'relevo').length, total);
 });
 
 test('cada reino tem a sua cidade embaixo, e ela aparece na busca e no mapa', () => {
@@ -83,10 +84,64 @@ test('cada reino tem a sua cidade embaixo, e ela aparece na busca e no mapa', ()
     assert.ok(embaixo.cidades.flatMap(c => c.vilas).every(v => v.existe && v.texto));
 });
 
+test('busca sem filtro põe a cidade de baixo e o relevo pelo nome exato', () => {
+    const tipos = ['reino', 'local', 'lugar', 'gente', 'baixo', 'relevo'];
+    for (const c of embaixo.cidades) assert.equal(A.procurar(c.nome, { tipos })[0].n, c.nome);
+    for (const m of embaixo.marcos) assert.equal(A.procurar(m.nome, { tipos })[0].n, m.nome);
+});
+
+test('relevo de cima e de baixo apontam um para o outro', () => {
+    const marcos = new Map(embaixo.marcos.map(m => [m.chave, m]));
+    for (const m of embaixo.marcos) {
+        assert.ok(m.xy[0] > 0 && m.xy[0] < A.MAPA.largura && m.xy[1] > 0 && m.xy[1] < A.MAPA.altura, m.nome);
+        if (m.par) {
+            assert.equal(marcos.get(m.par).par, m.chave, m.nome);
+            assert.notEqual(Boolean(marcos.get(m.par).embaixo), Boolean(m.embaixo), m.nome);
+        } else assert.ok(m.embaixo, `${m.nome} não tem par`);
+    }
+    assert.equal(A.url('relevo/o-grande-vao'), 'mapa.html?relevo=o-grande-vao');
+    assert.equal(A.url('caminho/a-espinha'), 'mapa.html?caminho=a-espinha');
+});
+
+test('distância de cada trecho no mapa é a que está no apêndice', () => {
+    const tabela = A.trecho(ler('livros/apendice-mundo-de-baixo.md'), 'quanto-se-anda');
+    for (const c of embaixo.caminhos) {
+        const linha = tabela.split('\n').find(l => l.startsWith(`| **${c.nome}** |`));
+        assert.ok(linha, c.nome);
+        const trechos = linha.split('|')[2].split(';').map(t => t.trim().match(/^(.+) a (.+), ([\d,]+)$/).slice(1));
+        const cidades = c.reinos.map(r => embaixo.cidades.find(x => x.reino === r).nome);
+        assert.deepEqual(trechos, [...c.jornadas].map((j, i) => [cidades[i], cidades[i + 1], String(j).replace('.', ',')]), c.nome);
+    }
+});
+
 test('toda localidade tem ponto no mapa, dentro da caixa do reino', () => {
     for (const [slug, r] of Object.entries(A.TERRITORIOS.reinos)) {
         const [a, b, c, d] = r.caixa;
         for (const [nome, [x, y]] of Object.entries(r.locais)) assert.ok(x >= a && x <= c && y >= b && y <= d, `${slug}/${nome}`);
+    }
+});
+
+test('nenhuma página usa componente pronto do navegador', () => {
+    const arquivos = [...readdirSync('.').filter(f => f.endsWith('.html')), ...readdirSync('js').map(f => `js/${f}`)];
+    const proibido = /<(select|textarea|datalist|progress|meter|iframe|embed|object|video|audio)\b|type="(?!text|hidden|checkbox|button|submit|font|image)[a-z]+"|\stitle="|<path[^>]*><title>|\b(alert|confirm|prompt)\(|href="[^"?]*\.(pdf|md)"/;
+    for (const f of arquivos) assert.doesNotMatch(ler(f), proibido, f);
+    for (const f of arquivos.filter(f => f.endsWith('.html'))) assert.match(ler(f), /js\/controles\.js/, f);
+});
+
+test('cerca de código vira árvore, com a nota separada do nome', () => {
+    const { html } = A.markdown('```\n├── a.js   # Nota\n│   └── b\n```\n\nfim');
+    assert.equal(html, '<pre tabindex="0">├──\u2007a.js <small>Nota</small>\n│\u2007\u2007\u2007└──\u2007b</pre>\n<p>fim</p>');
+});
+
+test('aviso sai sem a marca que o transforma em emoji', () => {
+    assert.ok(!A.linhaMd('⚠\uFE0F fonte').includes('\uFE0F') && !A.esc('⚠\uFE0F').includes('\uFE0F'));
+});
+
+test('cada livro do Acervo tem as páginas prontas para o leitor', () => {
+    for (const o of A.ACERVO.filter(o => o.pdf)) {
+        const pasta = o.pdf.replace(/\.pdf$/, '');
+        const paginas = JSON.parse(ler(`${pasta}/paginas.json`));
+        assert.equal(readdirSync(pasta).filter(f => f.endsWith('.webp')).length, paginas.length, o.titulo);
     }
 });
 

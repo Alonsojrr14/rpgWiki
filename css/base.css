@@ -9,6 +9,11 @@
 @font-face { font-family: 'Alegreya Sans'; font-weight: 400; src: url('../assets/fontes/alegreya-sans-400-ext.woff2') format('woff2'); font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+1EF2-1EFF; }
 @font-face { font-family: 'Alegreya Sans'; font-weight: 700; src: url('../assets/fontes/alegreya-sans-700.woff2') format('woff2'); font-display: swap; }
 @font-face { font-family: 'Alegreya Sans'; font-weight: 700; src: url('../assets/fontes/alegreya-sans-700-ext.woff2') format('woff2'); font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+1EF2-1EFF; }
+@font-face { font-family: 'Aedros Sinais'; src: url('../assets/fontes/sinais.woff2') format('woff2'); font-display: swap; unicode-range: U+2007, U+2190-2193, U+2500, U+2502, U+2514, U+251C, U+26A0, U+2726, U+27F7; }
+@font-face { font-family: 'Literata'; font-weight: 400 700; src: url('../assets/fontes/literata-viet.woff2') format('woff2'); font-display: swap; unicode-range: U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF1, U+20AB; }
+@font-face { font-family: 'Literata'; font-style: italic; font-weight: 400 700; src: url('../assets/fontes/literata-italico-ext.woff2') format('woff2'); font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+1EF2-1EFF; }
+@font-face { font-family: 'Alegreya Sans'; font-weight: 400; src: url('../assets/fontes/alegreya-sans-400-viet.woff2') format('woff2'); font-display: swap; unicode-range: U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF1, U+20AB; }
+@font-face { font-family: 'Alegreya Sans'; font-weight: 700; src: url('../assets/fontes/alegreya-sans-700-viet.woff2') format('woff2'); font-display: swap; unicode-range: U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF1, U+20AB; }
 
 :root {
     color-scheme: dark;
@@ -33,10 +38,10 @@
     --c-conceito: #9fb4ff;
     --c-documento: #d8c39a;
     --c-baixo: #b594ff;
-    --marca: 'Metamorphous', 'Uncial Antiqua', Georgia, serif;
-    --titulo: 'Almendra', 'Metamorphous', Georgia, serif;
-    --texto: 'Literata', Georgia, 'Times New Roman', serif;
-    --ui: 'Alegreya Sans', 'Segoe UI', Roboto, sans-serif;
+    --marca: 'Aedros Sinais', 'Metamorphous', 'Literata', Georgia, serif;
+    --titulo: 'Aedros Sinais', 'Almendra', 'Metamorphous', 'Literata', Georgia, serif;
+    --texto: 'Aedros Sinais', 'Literata', Georgia, 'Times New Roman', serif;
+    --ui: 'Aedros Sinais', 'Alegreya Sans', 'Literata', sans-serif;
     --e1: .25rem; --e2: .5rem; --e3: .75rem; --e4: 1rem; --e5: 1.5rem; --e6: 2rem; --e7: 3rem; --e8: 5rem;
     --raio: 6px;
     --topo: 4.25rem;
@@ -46,7 +51,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-padding-top: calc(var(--topo) + 1rem); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--papel); }
+html { scroll-padding-top: calc(var(--topo) + 1rem); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--papel); -webkit-tap-highlight-color: transparent; }
 body {
     margin: 0; min-height: 100vh; overflow-x: clip; color: var(--tinta); font: 400 1.0625rem/1.68 var(--texto); font-optical-sizing: auto;
     background: radial-gradient(110rem 46rem at 50% -14rem, #24424f 0, #15242e 45%, transparent 72%) no-repeat, var(--papel);
@@ -61,9 +66,19 @@ a { color: var(--ouro); text-decoration-thickness: 1px; text-underline-offset: .
 a:hover { color: var(--ouro-claro); }
 strong { font-weight: 650; color: #fff6e0; }
 img { max-width: 100%; }
-button, input, select { font: inherit; color: inherit; }
-button { cursor: pointer; }
-code { font-size: .88em; background: var(--vinco); padding: .1em .35em; border-radius: var(--raio); overflow-wrap: anywhere; }
+button, input { -webkit-appearance: none; appearance: none; margin: 0; border-radius: 0; font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; }
+button:disabled { opacity: .35; cursor: default; }
+input { caret-color: var(--ouro-claro); }
+input:-webkit-autofill { -webkit-text-fill-color: var(--tinta); box-shadow: inset 0 0 0 50rem var(--folha-2); }
+summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: .8rem; }
+summary::-webkit-details-marker { display: none; }
+summary::after, .escolha > button::after { content: ''; flex: none; width: .5rem; height: .5rem; margin: 0 .2rem; border: solid var(--ouro); border-width: 0 2px 2px 0; transform: translateY(-.12rem) rotate(45deg); transition: transform .15s; }
+[open] > summary::after, .escolha > button[aria-expanded='true']::after { transform: translateY(.12rem) rotate(-135deg); }
+code, kbd, pre { font-family: var(--ui); }
+pre { margin: 1.4em 0; padding: 1rem 1.2rem; overflow-x: auto; background: var(--noite); border: 1px solid var(--linha); border-radius: 8px; font-size: 1rem; line-height: 1.5; }
+pre small { margin-left: .8rem; font-size: 1em; color: var(--tinta-2); }
+code { font-size: .94em; background: var(--vinco); padding: .1em .35em; border-radius: var(--raio); overflow-wrap: anywhere; }
 hr { border: 0; height: 1.1rem; margin: var(--e6) 0; background: linear-gradient(90deg, transparent, var(--moldura) 30%, var(--moldura) 70%, transparent) center / 100% 1px no-repeat; position: relative; }
 hr::after { content: ''; position: absolute; left: 50%; top: 50%; width: .7rem; height: .7rem; background: var(--papel); border: 1px solid var(--ouro); transform: translate(-50%, -50%) rotate(45deg); }
 blockquote { margin: 1.4em 0; padding: 1rem 1.4rem; border-left: 3px solid var(--ouro); background: linear-gradient(90deg, #eab75414, transparent); color: var(--tinta); font-style: italic; }
@@ -71,6 +86,15 @@ blockquote > :last-child { margin-bottom: 0; }
 [hidden] { display: none !important; }
 :focus-visible { outline: 2px solid var(--ouro-claro); outline-offset: 3px; border-radius: 3px; }
 ::selection { background: var(--ouro); color: var(--noite); }
+a:active { color: #fff4d6; }
+
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track { background: var(--noite); }
+::-webkit-scrollbar-thumb { background: linear-gradient(#a8874b, #6b5430); border: 3px solid var(--noite); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ouro); }
+::-webkit-scrollbar-corner { background: var(--noite); }
+@supports not selector(::-webkit-scrollbar) { * { scrollbar-color: var(--moldura) var(--noite); scrollbar-width: thin; } }
+@media (pointer: coarse) { body ::-webkit-scrollbar { display: none; } }
 
 .icone { width: 1.25em; height: 1.25em; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; vertical-align: -.25em; }
 .simbolo { display: inline-block; width: 1.3em; height: 1.3em; flex: none; vertical-align: -.28em; background: currentColor; -webkit-mask: center / contain no-repeat; mask: center / contain no-repeat; }

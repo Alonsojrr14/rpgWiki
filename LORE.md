@@ -141,7 +141,7 @@ sobrinho de Örm; e o **sangue feérico** de Khaleesi está na origem de todas a
 - **Melinda**: Guerreira de duas espadas; luta ao lado de Timonthe na batalha final, onde morre.
 - **Ishtar**: Curandeira do grupo; é ela quem tenta, sem sucesso, fechar a ferida necrótica de Norki. Último dos onze a morrer, pela mão de Edward.
 - **Hendrick**: Comandante de fato no campo: organiza quem socorre quem. Sobrevive; depois da guerra vira **pirata e capitão de navio**, e é assim que o continente passa a conhecê-lo. Nome verdadeiro, que quase ninguém sabe: **Atreus Endrick**. Reaparece na Era da Redenção contando a história inteira ao novo grupo, na cabine do próprio navio.
-- **Alasther**: Discípulo de Merlin, o aprendiz novo. Sobrevive; vira **bibliotecário de Surass** e **autor**, e é ele o **Alaster Crowley** que assina livros do acervo. Anos depois ajuda a organizar os registros das shinjus na biblioteca.
+- **Alasther**: Discípulo de Merlin, o aprendiz novo. Sobrevive; vira **bibliotecário de Surass** e **autor**, com o nome de **Alaster Crowley** e o pseudônimo de **A.A. Wolff**, que assina livros do acervo. Anos depois ajuda a organizar os registros das shinjus na biblioteca.
 - **Merlin**: Mago mestre, o mais poderoso do continente e antigo mestre de Edward. Executa Edward e se sacrifica com *Wish*.
 
 - **Zoe Hurt**: Psiônica, 18 anos. Órfã da guerra (pais mortos em emboscada de Edward), criada pela avó com o irmão Zenon. Primeira manifestação dos poderes aos 3 anos. Ligada à coruja **Aysha** (“a que vive”). Entra na jornada para servir no lugar da avó doente (dívida antiga ao rei). Na batalha final, enfrenta Edward e transmite a todos a informação do cristal; vinga os pais.
@@ -355,13 +355,13 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 - **Temas**: Solidão divina, fragilidade da alma, limites da magia, empatia, transformação pela dor, criação, fracasso, novos começos. **Örm** aparece como figura familiar (vovó) e como força que intervém no ritual.
 
 ### Zoe Hurt
-- **Autor**: A.A. Wolff.
+- **Autor**: A.A. Wolff, pseudônimo de Alaster Crowley.
 - **Sinopse**: Zoe Hurt, psiônica de 18 anos, vive com a avó e o irmão Zenon após perder os pais na guerra. Treinada para se defender, tem ligação com a natureza e com a coruja Aysha. Quando a avó adoece, Zoe assume o dever de servir ao reino, enfrentando dívida antiga e desafios de poder, família e autodescoberta.
 - **Temas**: Herança psíquica, amor familiar, sacrifício, crescimento, opressão social, conexão com a natureza.
 - **Citação**: *"O que está escondido nem sempre escolheu isso, muitas vezes está apenas esperando ser encontrado para mostrar o caminho que foi perdido."*
 
 ### Josh Rosfield
-- **Autor**: Alaster Crowley.
+- **Autor**: A.A. Wolff, pseudônimo de Alaster Crowley.
 - **Sinopse**: Josh Rosfield, mago e segundo filho do rei de **Rosalith** (cidade de Montehara, no passado), vê a cidade ruir após o ataque mágico do **próprio irmão**, o filho mais velho, que mata o pai deles e some depois do ataque. Parte em segredo pelo plano material em busca de justiça, respostas e restauração de Rosalith.
 - **Temas**: Herança, dever e honra; luto e reconstrução; magia ancestral; traição e justiça; jornada do herói em mundo fragmentado.
 
@@ -401,8 +401,7 @@ rpgWiki/
 ├── locais.html                # Reinos, Surass, lojas
 ├── sessoes.html               # Sessões da campanha (links para .docx)
 ├── acervo.html                # Acervo e biblioteca (livros do universo)
-├── script.js                  # Dados da timeline e lógica dos modais
-├── style.css                  # Estilos globais
+├── js/, css/, dados/, gerado/ # Código, estilos e dados do portal (ver docs/arquitetura.md)
 │
 ├── assets/
 │   ├── books/                 # PDFs do acervo
@@ -473,7 +472,7 @@ rpgWiki/
 | Pasta / arquivo | Conteúdo |
 |-----------------|----------|
 | **LORE.md** | Lore única: mundo, panteão, criação, eras, guerreiros, Saga das Duplicatas, acervo, resumo. |
-| **\*.html + script.js + style.css** | Portal web (timeline, deuses, personagens, locais, sessões, acervo). |
+| **\*.html + js/ + css/ + dados/** | Portal web: mapa, reinos, verbetes, linha do tempo, livros, acervo e sessões. |
 | **assets/books/** | PDFs: Diário de Marceline, Manual M01 (Emma), Josh Rosfield. |
 | **livros/** | 8 livros + interlúdio, glossário (decisões canônicas e nomes) e apêndice dos reinos. |
 | **Livros - Deuses/** | 13 arquivos .md (um por deus) + README; história do panteão. |
