@@ -104,6 +104,29 @@
         b.ponto('salao', 'A porta do salão', 'Volta para o salão da Ordem, dentro do monte.', 0, 1.9, M - .3, 0, -2, ['surass/koryng/entrada-da-flor-de-lis', 'Voltar ao salão']);
     };
 
+    // ---------- o quarto de Emma, na sede da Ordem
+    SALAS.emma = (b, e, op) => {
+        const l = 6.6, p = 7, h = 3.5, ROXO = '#5b3f73', AZUL = '#4b6a9a';
+        comum(b, { parede: ['#a79c8c', X.bloco], piso: ['#7a5a3c', X.tabua], teto: ['#6a4a2e', X.tabua], vigas: '#4a2f1c' }, l, p, h, {}, { clima: { amb: .6, ceu: '#b9b6d8', chao: '#6a5244' } });
+        L.tapete(b, 3, 2.4, ROXO, OURO);
+        b.em({ x: -2.35, z: -2.3 }, () => L.cama(b, AZUL)); b.em({ x: -2.6, z: .5, g: PI / 2 }, () => L.bau(b));
+        // A mesa, com os cristais que ela estuda.
+        b.em({ x: .2, z: -2.95 }, () => { L.mesa(b, 1.6, .75); b.em({ y: .79 }, () => { for (const [x, a, c] of [[-.5, .3, '#7ad0ff'], [-.36, .44, '#a9e2ff'], [-.22, .26, '#5ab4f0']]) b.em({ x, r: x * .4 }, () => b.torno([[0, 0], [.05, .02], [.045, a * .7], [0, a]], 6, c, X.luz)); b.caixa(.3, .05, .22, '#6b2b25', X.livro, .3); b.caixa(.26, .04, .2, '#28483d', X.livro, .32, .05); L.vela(b, .65, 0, 0, .16); }); b.fogo(-.36, 1.05, 0, .5, 2, [.15, .32, .5]); b.em({ z: .8, g: PI }, () => L.cadeira(b, '#5a3a22', 1.1, ROXO)); });
+        b.em({ x: 2.2, z: -p / 2 }, () => L.estante(b, 1.7, 2.3, ['livros', 'pocoes'])); b.em({ z: -p / 2, x: .2 }, () => L.estandarte(b, op.simbolo, '#3d2a5e', .9, 1.3, 1.75, '#f0c25a'));
+        // Emma, com o cristal no peito, e o espectro de Josh.
+        b.em({ x: -.75, z: -.35, g: .75 }, () => { L.gente(b, { roupa: '#3f5f4a', longo: true, cabelo: '#7a4f2a', faz: 'solta' }); b.em({ y: 1.24, z: .19 }, () => b.torno([[0, -.1], [.06, 0], [.045, .06], [0, .12]], 6, '#8adcff', X.luz)); });
+        b.em({ x: .75, z: -.7, g: -.35 }, () => { b.gente++; const c = [38, 104, 168]; b.balanca(() => { b.torno([[.02, .25], [.16, .55], [.2, 1.1], [.22, 1.35], [.06, 1.5]], 14, c, X.luz, 0, 0, 0, true); b.bola(.11, c, X.luz, 0, 1.64, 0, [.9, 1.1, 1]); for (const x of [-1, 1]) b.cano([[x * .18, 1.36, 0], [x * .27, 1.1, .05], [x * .22, .88, .14]], [.06, .05, .03], c, X.luz); }); b.fogo(0, 1.1, .2, 1.4, 2, [.08, .2, .34]); b.barra(.5, .5); });
+        // James, de visita.
+        b.em({ x: 2.35, z: .75, g: -PI / 2 - .35 }, () => { L.cadeira(b, '#5a3a22', 1.1, ROXO); L.gente(b, { pose: 'senta', faz: 'mesa', roupa: '#7a3f35', cabelo: '#2a1d17' }); });
+        b.em({ x: l / 2, z: -.9, g: -PI / 2 }, () => L.lampiao(b, 2.1, true, 6)); b.em({ x: -l / 2, z: -.7, g: PI / 2 }, () => L.lampiao(b, 2.1, true, 6));
+        b.luz(0, 2.9, .6, '#ffd2a0', 13, { alcance: 11, treme: .2, sombra: true }); b.luz(.5, 1.7, -.2, '#8fd0ff', 5, { alcance: 5, treme: .4 });
+        b.olha = [0, 1.45, -1.4]; b.entrada = [.2, p / 2 - .8];
+        b.ponto('emma', 'Emma', 'Leva no peito um cristal enorme: é **Josh**. Ezio a mandou para a Ordem quando a magia dele começou a sair por ela.', -.75, 1.95, -.35, .5, 1.9);
+        b.ponto('josh', 'O espectro de Josh', 'Marceline salvou a vida de Josh transformando-o no cristal que Emma leva no peito. Passados alguns meses, ele achou um jeito de se materializar como espectro, ao custo de um pouco da energia dela a cada vez.', .75, 2.05, -.7, -.3, 2);
+        b.ponto('james', 'James', 'Algumas semanas depois da chegada de Emma, James apareceu neste dormitório, contando que esteve com Desty. A amizade dos dois cresceu ao longo dos meses.', 2.35, 1.6, .75, -1.6, .6);
+        b.ponto('salao', 'A porta do salão', 'Volta para o salão da Ordem.', 0, 1.9, p / 2 - .15, 0, -1.6, ['surass/koryng/entrada-da-flor-de-lis', 'Voltar ao salão']);
+    };
+
     // ---------- Pé do Gigante, em Erebor: a taverna das apostas
     SALAS['pe-do-gigante'] = (b, e, op) => {
         const l = 16, p = 17, h = 6.4, PEDRA = '#8f8a80', s = 1;

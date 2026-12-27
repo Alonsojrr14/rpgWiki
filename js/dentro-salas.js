@@ -339,7 +339,7 @@
         function pos(q) { return { x: q[0], z: q[2] }; }
         // A rocha é torta: o que encosta nela recua até o ponto mais saliente do trecho.
         function rente(t, l, y0, y1) { let r = 99; for (let y = y0; y <= y1 + .01; y += .4) for (let k = -4; k <= 4; k++) { const a = t + k / 4 * l / R; r = min(r, raio(a, y) * cos(a - t)); } return pos(polar(t, 0, r)); }
-        for (const i of [3, 5, 7, 9]) { const t = i * PI / 6; b.em({ ...rente(t, .8, 0, 3.4), g: t + PI }, () => L.estandarte(b, op.simbolo, roxo, 1.2, 2.1, 1.1, '#f0c25a')); }
+        for (const i of [5, 7, 9]) { const t = i * PI / 6; b.em({ ...rente(t, .8, 0, 3.4), g: t + PI }, () => L.estandarte(b, op.simbolo, roxo, 1.2, 2.1, 1.1, '#f0c25a')); }
         // O corredor de Koryng: a fenda e a parede de escoras.
         for (const s of [-1, 1]) for (let j = 0; j < 8; j++) { const z0 = R - .9 + j * 1.1, z1 = z0 + 1.1, f = z => s * (1.55 + .16 * sin(z * 2.3 + s)), q = [[f(z0), 0, z0], [f(z1), 0, z1], [f(z1) * .82, 3.2, z1], [f(z0) * .82, 3.2, z0]]; s < 0 ? b.face(q[1], q[0], q[3], q[2], ROCHA, X.rocha, false, [-z1, 0]) : b.face(q[0], q[1], q[2], q[3], ROCHA, X.rocha, false, [z0, 0]); }
         b.face([-1.7, 0, tunel.z], [1.7, 0, tunel.z], [1.7, 0, R - 1], [-1.7, 0, R - 1], '#6d6257', X.terra); b.noTeto(() => b.face([-1.6, 3.15, R - 1], [1.6, 3.15, R - 1], [1.6, 3.15, tunel.z], [-1.6, 3.15, tunel.z], '#5a5450', X.rocha));
@@ -356,25 +356,16 @@
             b.em({ z: -2.75, y: .17, x: .75, g: -.15 }, () => L.gente(b, { veste: true, roupa: '#2b2440', longo: true, cabelo: '#3a241c', faz: 'solta', s: 1.02 }));
         });
         b.luz(0, 2.4, -6.4, '#8fc8ff', 11, { alcance: 9, treme: .4 });
-        // À esquerda, quem não conjura como os outros.
+        // À esquerda, quem não conjura como os outros, de conversa.
         b.em({ x: -6.4, z: .6 }, () => {
-            b.torno([[2.2, .016], [0.001, .016]], 40, '#b59a6a', X.terra); b.torno([[2.3, 0], [2.3, .07], [2.14, .07], [2.14, .01]], 40, '#8f8578', X.marmore);
-            b.em({ x: -.7, z: -1.1 }, () => { b.rolo(.05, 1.7, '#523420', X.madeira); b.torno([[.1, .75], [.26, .95], [.28, 1.35], [.16, 1.6]], 12, '#c4a468', X.palha, 0, 0, 0, true); b.bola(.15, '#c4a468', X.palha, 0, 1.78); b.caixa(1.15, .09, .09, '#523420', X.madeira, 0, 1.42); b.barra(.6, .6); });
             b.em({ x: .15, z: -.1, g: PI + .62 }, () => L.gente(b, { faz: 'punhos', roupa: '#7a3f35', s: 1.04, pele: '#a86f4a' }));
         });
         b.em({ x: -4.5, z: -3.6, g: .9 }, () => L.gato(b)); b.em({ x: -3.9, z: 3.7, g: -2.3 }, () => L.gente(b, { veste: true, roupa: '#4a5f3e', faz: 'conjura', longo: true })); b.fogo(-4.05, 1.55, 3.3, .5, 2, [.5, 1, .4]);
         b.luz(-5.6, 3.3, 1, '#8fb4ff', 9, { alcance: 8, treme: .5 });
-        // À direita, o dormitório de Emma, aberto para o salão.
-        b.em({ x: 7.2, z: .4, g: -PI / 2 }, () => {
-            L.tapete(b, 2.6, 2, '#5b3f73', LIS); b.em({ x: -1.35, z: -1.1 }, () => L.cama(b, '#4b6a9a')); b.em({ x: 1.45, z: -1.1 }, () => L.cama(b, '#7a4a6a'));
-            b.em({ x: .05, z: -1.7 }, () => { L.mesa(b, .9, .6); b.em({ y: .79 }, () => { for (const [x, a, c] of [[-.2, .3, '#7ad0ff'], [-.08, .42, '#a9e2ff'], [.05, .26, '#5ab4f0']]) b.em({ x, r: x }, () => b.torno([[0, 0], [.05, .02], [.045, a * .7], [0, a]], 6, c, X.luz)); b.caixa(.24, .04, .18, '#6b2b25', X.livro, .28); }); b.fogo(-.08, 1.05, 0, .6, 2, [.3, .65, 1]); });
-            b.em({ x: -1.35, z: .55 }, () => L.bau(b)); b.em({ x: 2.75, z: -.3, g: -PI / 2 }, () => L.estante(b, 1.7, 1.9, ['livros', 'pocoes']));
-            for (const x of [-2.6, 0.05, 2.65]) b.cano([[x, 0, -2.2], [x, 3, -2.2]], .05, '#4a2f1c', X.madeira, 6); b.cano([[-2.7, 2.95, -2.2], [2.75, 2.95, -2.2]], .04, LIS, X.ouro, 6);
-            // O espectro de Josh, feito da energia dela.
-            b.em({ x: .55, z: -.35, g: .3 }, () => { b.gente++; const c = [38, 104, 168]; b.balanca(() => { b.torno([[.02, .25], [.16, .55], [.2, 1.1], [.22, 1.35], [.06, 1.5]], 14, c, X.luz, 0, 0, 0, true); b.bola(.11, c, X.luz, 0, 1.64, 0, [.9, 1.1, 1]); for (const x of [-1, 1]) b.cano([[x * .18, 1.36, 0], [x * .27, 1.1, .05], [x * .22, .88, .14]], [.06, .05, .03], c, X.luz); }); b.fogo(0, 1.1, 0, 1.5, 2, [.12, .32, .55]); });
-            b.em({ x: -.45, z: .35, g: .9 }, () => { L.gente(b, { roupa: '#3f5f4a', longo: true, cabelo: '#7a4f2a', faz: 'solta' }); b.em({ y: 1.24, z: .19 }, () => b.torno([[0, -.1], [.06, 0], [.045, .06], [0, .12]], 6, '#8adcff', X.luz)); });
-            b.luz(0, 2.1, -.6, '#8fd0ff', 9, { alcance: 7, treme: .4 });
-        });
+        // À direita, a porta que leva aos quartos, e um canto para sentar.
+        b.em({ ...rente(PI / 2, 1, 0, 3), g: -PI / 2 }, () => { b.caixa(1.5, 2.45, .14, '#5c3a20', X.tabua); b.caixa(2, .24, .3, '#8f8578', X.marmore, 0, 2.45); for (const x of [-.87, .87]) b.caixa(.24, 2.45, .3, '#8f8578', X.marmore, x); for (const y of [.5, 1.95]) b.caixa(1.3, .07, .04, '#3a3a3e', X.metal, 0, y, .08); b.bola(.055, LIS, X.ouro, .55, 1.1, .12); b.marca(op.simbolo, 0, 1.55, .09, .5, '#e8bd58', .4); b.ponto('quartos', 'A porta dos quartos', 'Leva aos dormitórios de quem vive na Ordem. O de **Emma** é um deles.', 0, 2.2, .2, 0, 1.9, ['surass/koryng/entrada-da-flor-de-lis/quarto-de-emma', 'Entrar no quarto de Emma']); });
+        b.em({ x: 6, z: 3.1, g: -2.1 }, () => { L.tapete(b, 2.6, 2.4, '#5b3f73', LIS); L.mesaRedonda(b, .5); L.vela(b, 0, .79, 0, .16); for (const [g, o] of [[.6, { faz: 'livro', longo: true }], [2.9, { faz: 'mesa', veste: true, longo: true }], [4.7, null]]) b.em({ x: sin(g) * .95, z: cos(g) * .95, g: g + PI }, () => { L.cadeira(b, '#5a3a22', 1.2, roxo); if (o) L.gente(b, { pose: 'senta', ...o }); }); });
+        b.luz(6, 3, 1.6, '#ffc890', 9, { alcance: 8, treme: .4 });
         // A porta que dá para fora, onde fica a árvore.
         b.em({ ...rente(-PI * .72, 1.25, 0, 3), g: PI * .28 }, () => { const tela = (z, c, pts) => b.leque(pts.map(([x, y]) => [x, y, z]), c, X.luz);
             tela(.05, '#6f9cc6', [[-1.05, 0], [1.05, 0], [1.05, 2.7], [-1.05, 2.7]]); tela(.06, '#857c6b', [[-1.05, 0], [1.05, 0], [1.05, 1.45], [-1.05, 1.45]]); for (const x of [-.85, -.5, .5, .85]) tela(.065, '#4f4030', [[x - .1, .55], [x + .1, .55], [x + .1, .95], [x, 1.06], [x - .1, .95]]); tela(.07, '#a0957f', [[-1.05, 0], [1.05, 0], [.8, .5], [-.8, .5]]);
@@ -396,8 +387,6 @@
         b.ponto('adalind', 'Adalind Evans II', 'Neta de Adam, criada para herdar a Liga das Sombras. Em 1746 lidera também a Ordem da Flor de Lis. ✦ É ela quem muda a ordem das batidas a cada estação, e só a informa pessoalmente.', .75, 2.35, -9.35, 1.6, 2.6);
         b.ponto('gato', 'O gato bípede', 'Um dos que têm magia fora do comum: um gato que anda em dois pés e conjura.', -4.5, 1.65, -3.6, 1.5, 1.3);
         b.ponto('punhos', 'O humano dos punhos', 'Só conjura pelos punhos, como forma de ataque. Aprende aqui, com uma classe inteira de gente com magia fora do comum.', -6.2, 2.1, .5, 1.9, -1.7);
-        b.ponto('emma', 'O dormitório de Emma', 'Ezio mandou Emma para cá quando a magia de Josh começou a sair por ela. Algumas semanas depois James apareceu neste dormitório, contando que esteve com Desty, e a amizade dos dois cresceu ao longo dos meses.', 6.9, 2, -.05, -2.9, -1.3);
-        b.ponto('josh', 'O espectro de Josh', 'Marceline salvou a vida de Josh transformando-o no cristal que Emma leva no peito. Passados alguns meses, ele achou um jeito de se materializar como espectro, ao custo de um pouco da energia dela a cada vez.', 7.5, 2.15, .95, -2.2, .6);
         b.ponto('outras', 'As outras entradas', 'Há entradas escondidas espalhadas pelo continente. Os livros só dizem onde fica a de Koryng.', sin(PI * .72) * (R - .6), 2.2, cos(PI * .72) * (R - .6), -1.8, 1.4);
     };
 

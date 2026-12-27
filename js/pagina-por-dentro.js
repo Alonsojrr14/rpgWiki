@@ -10,8 +10,8 @@
         const ESPECIAIS = [['gawic/gawic/templo-de-laxus', 'O templo que Ezio ergueu com os fiéis'], ['surass/koryng/entrada-da-flor-de-lis', 'A sede, pela entrada de Koryng', 'Ordem da Flor de Lis'], ['surass/koryng/entrada-da-flor-de-lis/patio', 'A árvore gigante, do lado de fora da Ordem'], ['montehara/erebor/taverna-pe-do-gigante', 'Aposta e jogo rolando sempre, em Erebor'], ['surass/surass/taverna-espadas-e-javalis', 'A casa de Timonthe, em Surass'], ['surass/cais-velho/taverna-casa-do-bill', 'Onde Carlisle bebia'],
             ['lasthope/lasthope/torres-do-ceu', 'A lente dos astrólogos'], ['lasthope/lasthope/grande-templo-de-wisz', 'O maior templo de Aedros'], ['edimos/edimos/boca-dos-portais', 'No fundo da cratera de Edimos'], ['persoutez/persoutez/arena-maior', 'Paga-se, luta-se'], ['surass/surass/casa-do-parlamento', 'Vinte e um assentos'], ['salar/salar/os-bem-guardados', 'Os mortos deitados no sal']];
         const L = A.interiores.map(([c, nome, tipo, onde]) => ({ c, nome, tipo, onde, busca: A.semAcento(`${nome} ${tipo} ${onde}`) })), por = new Map(L.map(v => [v.c, v]));
-        for (const [c, a] of Object.entries(A.SALAS_ANEXAS)) por.set(c, { c, nome: a.nome, tipo: 'Pátio', onde: a.sub });
-        const simbolo = v => A.simbolo(v.c === ESPECIAIS[1][0] ? 'delapouite/fleur-de-lys' : A.SALAS_ANEXAS[v.c] ? 'lorc/oak' : v.c === ESPECIAIS[0][0] ? 'lorc/lightning-storm' : A.simboloDoServico(v.tipo));
+        for (const [c, a] of Object.entries(A.SALAS_ANEXAS)) por.set(c, { c, nome: a.nome, tipo: a.tipo || 'Pátio', onde: a.sub });
+        const simbolo = v => A.simbolo(v.c === ESPECIAIS[1][0] ? 'delapouite/fleur-de-lys' : A.SALAS_ANEXAS[v.c]?.sala === 'patio' ? 'lorc/oak' : A.SALAS_ANEXAS[v.c] ? 'delapouite/fleur-de-lys' : v.c === ESPECIAIS[0][0] ? 'lorc/lightning-storm' : A.simboloDoServico(v.tipo));
         const cartao = (v, sub, nome) => `<li><a href="${A.urlDeDentro(v.c)}">${simbolo(v)}<b>${A.esc(nome || v.nome)}</b><small>${A.esc(sub || `${v.tipo}, ${v.onde}`)}</small></a></li>`;
         const tipos = [...new Set(L.map(v => v.tipo))].sort((a, b) => a.localeCompare(b, 'pt'));
         portas.hidden = false;
