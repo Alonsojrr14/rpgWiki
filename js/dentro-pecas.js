@@ -16,7 +16,7 @@
         // copa: o que some de cima, como o teto, mas faz sombra no chão.
         const malhas = { fixo: nova(), teto: nova(), copa: nova() };
         let G = malhas.fixo, viva = 0, m = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0];
-        const b = { malhas, acaso, entre: (a, c) => a + (c - a) * acaso(), um: l => l[floor(acaso() * l.length)], luzes: [], fogos: [], feixes: [], marcas: [], aguas: [], barras: [], pisos: [], pontos: [], chuva: null, gente: 0 };
+        const b = { malhas, acaso, entre: (a, c) => a + (c - a) * acaso(), um: l => l[floor(acaso() * l.length)], luzes: [], fogos: [], feixes: [], marcas: [], aguas: [], barras: [], pisos: [], pontos: [], chuva: null, gente: 0, modelos: [], pessoas: [] };
 
         // ---------- posição
         const ponto = b.onde = (x, y, z) => [m[0] * x + m[1] * y + m[2] * z + m[3], m[4] * x + m[5] * y + m[6] * z + m[7], m[8] * x + m[9] * y + m[10] * z + m[11]];
@@ -107,6 +107,22 @@
             return b.bola(raio(pts.length - 1), c, mat, ...pts[pts.length - 1], [1, 1, 1], 6);
         };
 
+        // Um modelo pronto (js/modelos.js), de base no chão e centro em x, z. l, a e p pedem o tamanho em metros; o que falta segue o que foi pedido.
+        // cru: fica na origem que veio com ele. lava: tira a cor de fábrica. Devolve onde ficam os pavios, ou null se o modelo não veio.
+        b.modelo = (nome, o = {}) => {
+            const mo = A.modelo?.(nome);
+            if (!mo) return null;
+            const [x0, y0, z0, x1, y1, z1] = mo.b, l = o.l && o.l / (x1 - x0), a = o.a && o.a / (y1 - y0), p = o.p && o.p / (z1 - z0), e = l || a || p || 1, [sx, sy, sz] = [l || e, a || e, p || e];
+            let pavios = [];
+            b.em(o, () => {
+                const c = o.cru ? [0, 0, 0] : [-(x0 + x1) / 2 * sx, -y0 * sy, -(z0 + z1) / 2 * sz], M = vezes(m, [sx, 0, 0, c[0], 0, sy, 0, c[1], 0, 0, sz, c[2]]);
+                b.modelos.push({ nome, m: M, cor: o.cor ? rgb(o.cor) : /Vine/.test(nome) ? [92, 134, 58] : null, lava: o.lava || 0, viva, grupo: G === malhas.teto ? 'teto' : G === malhas.copa ? 'copa' : 'fixo', livre: Boolean(o.livre), so: o.so || null, caixa: mo.b });
+                pavios = (mo.pavios || []).map(q => [q[0] * sx + c[0], q[1] * sy + c[1], q[2] * sz + c[2]]);
+                if (o.aceso) for (const q of pavios) b.fogo(q[0], q[1] + .045, q[2], .1);
+            });
+            return pavios;
+        };
+
         // ---------- o que não é malha
         b.luz = (x, y, z, cor, f, o = {}) => { const [px, py, pz] = ponto(x, y, z); b.luzes.push({ x: px, y: py, z: pz, cor, f, alcance: o.alcance || 14, treme: o.treme ?? 1, sombra: Boolean(o.sombra), nome: o.nome, queda: o.queda }); return b; };
         // tipo: 0 chama, 1 vapor, 2 magia.
@@ -140,11 +156,13 @@
             for (let i = 1; i < volta.length; i++) { const [p, q] = [volta[i - 1], volta[i]]; if (hypot(p[0] - q[0], p[1] - q[1]) > 1e-3) b.face([...q, 0], [...q, -F], [...p, -F], [...p, 0], moldura, mat); }
             b.face([u0, y0, 0], [u1, y0, 0], [u1, y0, -F], [u0, y0, -F], moldura, mat);
             if (v.tipo === 'porta') {
+                if (L.folhaDaPorta?.(b, v, F)) { u = u1; continue; }
                 b.caixa(v.l, v.a, .08, v.cor || '#5c3a20', X.tabua, v.u, y0, -F + .04);
                 for (const y of [.35, v.a - (v.arco ? r + .1 : .4)]) b.caixa(v.l * .92, .09, .03, '#2e2c2b', X.metal, v.u, y0 + y, -F + .09);
                 b.bola(.045, '#c69a4a', X.ouro, v.u + v.l * .36, y0 + 1.02, -F + .13);
             } else if (v.tipo !== 'vazio') {
                 b.face([u0, y0, -F + .02], [u1, y0, -F + .02], [u1, y1, -F + .02], [u0, y1, -F + .02], v.cor || '#cfe2ee', X.vidro);
+                if (L.folhaDaJanela?.(b, v, F)) { u = u1; continue; }
                 for (const k of v.l > 1.1 ? [-.17, .17] : [0]) b.caixa(.05, v.a, .06, '#3c2c1e', X.madeira, v.u + k * v.l, y0, -F + .06);
                 for (let y = .7; y < v.a - .2; y += .7) b.caixa(v.l, .05, .06, '#3c2c1e', X.madeira, v.u, y0 + y, -F + .06);
                 if (!v.arco) b.caixa(v.l + .3, .07, .3, '#6a4a2c', X.madeira, v.u, y0 - .07, .02);

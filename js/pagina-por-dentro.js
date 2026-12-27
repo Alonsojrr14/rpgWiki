@@ -44,10 +44,14 @@
     document.getElementById('sair').href = sair;
     if (anexa) document.getElementById('sair').textContent = anexa.volta;
     const falhar = (titulo, texto) => { espera.innerHTML = `<h2>${titulo}</h2><p>${texto}</p><a class="botao forte" href="${A.url(`lugar/${caminho}`)}">Ler sobre o lugar</a>`; espera.classList.add('erro'); espera.classList.remove('saiu'); pagina.classList.remove('pronto'); };
+    let texturas = null;
     try {
         await Promise.all(['assets/tres/tres.js', 'js/dentro-pecas.js', `gerado/ruas/${slug}.js`].map(A.script));
-        await Promise.all(['js/dentro-salas.js', 'js/dentro-cena.js'].map(A.script));
-        await A.script('js/dentro-feitas.js');
+        await Promise.all(['js/dentro-salas.js', 'js/dentro-cena.js', 'js/modelos.js'].map(A.script));
+        // Os modelos prontos: se não vierem, a sala usa a mobília desenhada.
+        const comModelos = A.trazerModelos(['moveis', 'natureza', 'gente']).catch(() => false), chao = A.trazerChao().catch(() => null);
+        await Promise.all(['js/dentro-feitas.js', 'js/dentro-mobilia.js', 'js/dentro-gente.js'].map(A.script));
+        if (await comModelos) texturas = A.pelesDosModelos(await chao); else for (const k of Object.keys(A.MODELOS)) delete A.MODELOS[k];
     } catch { return falhar('A porta não abriu', 'Verifique a conexão e recarregue a página.'); }
     const cidade = A.PLANTA_DE[slug].locais[id], lugar = cidade?.lugares.find(l => l.id === qual), qualSala = lugar && A.salaDe(caminho, lugar, cidade.tipo);
     if (!qualSala) { pagina.hidden = true; document.body.classList.remove('na-sala'); return mostrarPortas(lugar ? `${A.esc(lugar.nome)} não tem sala para entrar. Escolha outra porta.` : 'Esse lugar não existe. Escolha outra porta.'); }
@@ -68,7 +72,7 @@
     const eixo = Object.keys(A.EIXOS).find(e => A.reinoDoEixo(e) === A.porChave().get(`reino/${slug}`).s);
     const S = A.erguerSala(qualSala, caminho, lugar, eixo, simbolo);
     await Promise.all([...new Set(S.marcas.map(m => m.simbolo))].map(trazer));
-    const C = A.cenaDeDentro({ tela, calmo, leve, sala: S, imagem });
+    const C = A.cenaDeDentro({ tela, calmo, leve, sala: S, imagem, texturas });
     if (!C) return falhar('Este aparelho não abre salas em 3D', 'O navegador está sem WebGL. O texto do lugar está inteiro na wiki.');
     C.ao.perder = () => falhar('A sala em 3D parou', 'O aparelho ficou sem memória de vídeo. Recarregue a página para continuar.');
     A.salaAberta = { S, C };

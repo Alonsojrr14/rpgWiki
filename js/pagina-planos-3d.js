@@ -9,7 +9,7 @@
 
     try {
         await Promise.all(['assets/tres/tres.js', 'js/planos3d-obras.js', 'js/planos3d-cena.js'].map(A.script));
-        await document.fonts.ready;
+        await Promise.all([document.fonts.ready, A.script('js/modelos.js').then(() => A.trazerMapa()).catch(() => null)]);
     } catch { return falhar('O mapa não carregou', 'Verifique a conexão e recarregue a página.'); }
     // Deixa o "abrindo" aparecer antes da conta pesada.
     await new Promise(f => setTimeout(f, 30));

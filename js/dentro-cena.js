@@ -24,6 +24,25 @@
         float mat=floor(vC.a+.5),alt=0.,brilha=.06,aceso=0.;vec2 q=vJ;
         float pm=max(max(fwidth(q.x),fwidth(q.y)),.0002),perto=1.-smoothstep(.01,.05,pm),meio=1.-smoothstep(.05,.22,pm);
         vec3 c=diffuseColor.rgb;
+        // Com as texturas prontas, a face escolhe um quadro da tira; o desenho feito em conta fica para o que ela não tem.
+        #ifdef TEXTURAS
+        float quadro=-1.;vec2 uT=q,gx=dFdx(q),gy=dFdy(q);float esc=.5;
+        if(mat>.5&&mat<1.5){quadro=0.;esc=.55;uT=q+vec2(0.,.37);}
+        else if(mat>13.5&&mat<14.5){float fi=floor(q.y/.19),fy=fract(q.y/.19),s=hh(vec2(fi,3.1)),u=q.x+s*7.,comp=2.3+s,ci=floor(u/comp),fu=fract(u/comp)*comp,t=hh(vec2(fi,ci));
+            quadro=0.;esc=.55;uT=vec2(q.x+t*5.,q.y+t*3.);float j=max(smoothstep(.05+pm*4.,.0,min(fy,1.-fy)),smoothstep(.01+pm,0.,min(fu,comp-fu)));c*=(.78+.44*t)*(1.-.68*j*meio);alt=-.006*j;}
+        else if(mat>1.5&&mat<2.5)quadro=1.;
+        else if(mat>4.5&&mat<5.5){quadro=2.;esc=.42;}
+        else if(mat>2.5&&mat<3.5){quadro=3.;esc=.33;}
+        else if(mat>3.5&&mat<4.5){quadro=4.;esc=.5;}
+        else if(mat>11.5&&mat<12.5){quadro=5.;esc=.4;c*=.75+.5*nuv(q*2.);}
+        else if(mat>6.5&&mat<7.5){float n=nuv(q*1.1),m=nuv(q*4.3+n*2.);quadro=6.;esc=.3;c*=.55+.5*n+.4*m;alt=n*.1+m*.022;}
+        else if(mat>19.5){quadro=7.;esc=.36;c=mix(c,vec3(.13,.2,.06),smoothstep(.6,.85,nuv(q*.9+9.))*.45);}
+        if(quadro>=0.){vec3 tx=textureGrad(tCor,vec3(uT*esc,quadro),gx*esc,gy*esc).rgb;c*=mix(vec3(1.),pow(tx,vec3(2.2))/medias[int(quadro)],.92);brilha=quadro==4.?.4:quadro==0.?.14:.06;
+            vec2 nt=textureGrad(tRel,vec3(uT*esc,quadro),gx*esc,gy*esc).xy*2.-1.;relevo=vec4(nt,gx.x*gy.y-gx.y*gy.x,1.);
+            // De longe a repetição do quadro some num sombreado largo.
+            c*=.86+.28*nuv(q*.23+quadro*3.);}
+        else
+        #endif
         if(mat<.5){c*=.95+.1*nuv(q*9.);}
         else if(mat<1.5||(mat>13.5&&mat<14.5)){
             float L=mat>10.?.19:9.,fi=floor(q.y/L),fy=fract(q.y/L),s=hh(vec2(fi,3.1));
@@ -43,7 +62,7 @@
         else if(mat<7.5){float n=nuv(q*1.1),m=nuv(q*4.3+n*2.),o=nuv(q*15.);c*=.5+.5*n+.42*m+.18*o*meio;c=mix(c,c*vec3(1.12,1.,.82),smoothstep(.5,.75,n));alt=n*.1+m*.022+o*.0022;brilha=.05;}
         else if(mat<8.5){float n=nuv(vec2(q.x*3.,q.y*40.));c*=.85+.3*n;brilha=.85;}
         else if(mat<9.5){float n=nuv(q*7.+vec2(0.,tempo*.12)),m=nuv(q*3.-tempo*.05);float b=smoothstep(.34,.72,n*.6+m*.5);c=mix(vec3(.05,.012,.006),vec3(1.,.24,.03),b)+vec3(1.,.7,.2)*smoothstep(.62,.85,n)*b;aceso=1.;}
-        else if(mat<10.5){vec2 g=q/.23;g.x+=mod(floor(g.y),2.)*.5;vec2 f=fract(g);float j=smoothstep(.09,.03,min(min(f.x,1.-f.x),min(f.y,1.-f.y)));c*=(.72+.4*hh(floor(g)))*(1.-.6*j*meio);aceso=.95;brilha=.5;}
+        else if(mat<10.5){vec2 g=vec2(q.x+q.y*.62,q.x-q.y*.62)/.2;vec2 f=fract(g);float j=smoothstep(.07,.02,min(min(f.x,1.-f.x),min(f.y,1.-f.y)));c*=(.72+.4*hh(floor(g)))*(1.-.6*j*meio);aceso=.95;brilha=.5;}
         else if(mat<11.5){float r=sin(q.x*31.)*sin(q.x*13.+1.);c*=.86+.2*nuv(q*30.);c=mix(c,vec3(.55,.36,.1),smoothstep(.9,.97,r)*.6*meio);brilha=.12;}
         else if(mat<12.5){float n=nuv(q*2.),m=nuv(q*13.);c*=.62+.4*n+.34*m;alt=n*.02+m*.012;brilha=.02;}
         else if(mat<13.5){vec2 g=q/.3,i=floor(g),f=fract(g);vec2 d=min(f,1.-f)*.3;float j=smoothstep(.009,.002,min(d.x,d.y));float e=mod(i.x+i.y,2.);c*=.86+.2*hh(i)-.1*e;float fl=length(f-.5);c=mix(c,c*vec3(.55,.72,.78),smoothstep(.03,.0,abs(fl-.3)-.02)*.45*meio);c=mix(c,vec3(.5,.47,.42),j*.6*meio);alt=-j*.005;brilha=.5;}
@@ -59,7 +78,7 @@
         else if(aceso<.1&&abs(nm.y)<.7)c*=mix(.6,1.,smoothstep(-.1,.9,vM.y));
         diffuseColor.rgb=c;`;
 
-    A.cenaDeDentro = ({ tela, calmo, leve, sala: b, imagem }) => {
+    A.cenaDeDentro = ({ tela, calmo, leve, sala: b, imagem, texturas = null }) => {
         let R;
         try { R = new T.WebGLRenderer({ canvas: tela, antialias: true, powerPreference: 'high-performance' }); } catch { return null; }
         R.shadowMap.enabled = true;
@@ -74,16 +93,24 @@
         const U = { tNuv: { value: texturaDeRuido() }, tempo: { value: 0 }, caixa: { value: new T.Vector3(b.sala.l / 2, b.chuva ? 0 : b.sala.h, b.sala.p / 2) }, molhado: { value: 0 }, relampago: { value: 0 } };
         if (b.sala.livre) U.caixa.value.set(0, 0, 0);
 
+        // ---------- as texturas de parede e chão, uma tira só para a cor e outra para o relevo
+        const chao = texturas?.chao;
+        if (chao) {
+            const tira = (fotos, lado) => A.tiraDeFotos(fotos, lado, leve ? 4 : 8);
+            U.tCor = { value: tira(chao.cor, leve ? 512 : 1024) }; U.tRel = { value: tira(chao.relevo, 512) };
+            U.medias = { value: chao.medias.map(m => new T.Vector3(...m.map(v => v ** 2.2))) };
+        }
+
         // ---------- a malha
         const material = new T.MeshPhongMaterial({ specular: '#ffffff', shininess: 46 });
         material.onBeforeCompile = s => {
             Object.assign(s.uniforms, U);
             s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 cor;attribute vec2 jan;attribute float viva;varying vec4 vC;varying vec2 vJ;varying vec3 vM,vN;uniform float tempo;')
                 .replace('#include <begin_vertex>', '#include <begin_vertex>\nvC=vec4(cor.rgb/255.,cor.a);vJ=jan;vN=normal;if(viva>0.){float k=max(0.,transformed.y-.5);transformed.x+=sin(tempo*1.1+viva*9.)*.012*k;transformed.z+=cos(tempo*.8+viva*7.)*.01*k;transformed.y+=sin(tempo*1.7+viva*5.)*.003*k;}vM=transformed;');
-            s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>\nvarying vec4 vC;varying vec2 vJ;varying vec3 vM,vN;uniform float tempo,molhado,relampago;uniform vec3 caixa;${RUIDO}`)
+            s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>\nvarying vec4 vC;varying vec2 vJ;varying vec3 vM,vN;uniform float tempo,molhado,relampago;uniform vec3 caixa;${RUIDO}\nvec4 relevo=vec4(0.);${chao ? '\n#define TEXTURAS\nuniform mediump sampler2DArray tCor,tRel;uniform vec3 medias[8];' : ''}`)
                 .replace('#include <color_fragment>', PINTAR)
                 .replace('#include <specularmap_fragment>', 'float specularStrength=brilha*(1.+molhado);')
-                .replace('#include <normal_fragment_maps>', `{vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition);vec3 r1=cross(sy,normal),r2=cross(normal,sx);float dt=dot(sx,r1);vec2 dh=vec2(dFdx(alt),dFdy(alt))*(1.-smoothstep(.012,.07,pm));vec3 gr=sign(dt)*(dh.x*r1+dh.y*r2);normal=normalize(abs(dt)*normal-gr);}`)
+                .replace('#include <normal_fragment_maps>', `{vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition);vec3 r1=cross(sy,normal),r2=cross(normal,sx);float dt=dot(sx,r1);vec2 dh=vec2(dFdx(alt),dFdy(alt))*(1.-smoothstep(.012,.07,pm));vec3 gr=sign(dt)*(dh.x*r1+dh.y*r2);normal=normalize(abs(dt)*normal-gr);if(relevo.w>.5){vec2 gx=dFdx(vJ),gy=dFdy(vJ);vec3 T=r1*gx.x+r2*gy.x,B=r1*gx.y+r2*gy.y;float k=inversesqrt(max(dot(T,T),dot(B,B))+1e-20);normal=normalize(T*k*relevo.x*sign(dt)+B*k*relevo.y*sign(dt)+normal*1.1);}}`)
                 .replace('#include <emissivemap_fragment>', `totalEmissiveRadiance+=diffuseColor.rgb*aceso*(mat>17.5?1.7:mat>16.5?1.3:mat>9.5?1.15:2.1);if(aceso>.1)diffuseColor.rgb*=.2;
                     // Metal, ouro e pedra polida devolvem um pouco do que há em volta.
                     if(brilha>.3&&aceso<.1){vec3 v=normalize(vViewPosition);float fr=pow(1.-max(0.,dot(v,normal)),4.);vec3 rf=reflect(-v,normal);float ceu=smoothstep(-.4,.9,rf.y)*.5+.5*nuv(rf.xy*2.+3.);totalEmissiveRadiance+=(mat>7.5&&mat<8.5||mat>15.5?diffuseColor.rgb*.5*ceu:vec3(0.))+vec3(.5,.42,.34)*fr*.22*min(brilha,1.)*ceu;}
@@ -108,7 +135,90 @@
             o.frustumCulled = false;
             (nome === 'fixo' ? cena : grupoTeto).add(o);
         }
-        const chao = b.malhas.fixo;
+        const solido = b.malhas.fixo;
+
+        // ---------- os modelos prontos
+        const CLAREIA = { coisa: 1.7, movel: 1.15 }, peles = new Map(), CLARO = 'vColor=vec4(pow(color.rgb,vec3(2.2)),1.);';
+        const peleDe = (familia, nome, foto = nome) => {
+            const k = `${familia}|${foto}`;
+            if (peles.has(k)) return peles.get(k);
+            const o = A.MODELOS[familia].peles[nome] || { aspero: .92, dupla: nome === 'pano' }, m = new T.MeshStandardMaterial({ color: new T.Color().setScalar(CLAREIA[nome] || 1), map: nome === 'pano' ? null : texturas.pele(foto), normalMap: o.normal ? texturas.pele(`${nome}-n`) : null, roughness: o.aspero ?? .8, metalness: o.metal || 0, vertexColors: true, alphaTest: o.furo || 0, side: o.dupla ? T.DoubleSide : T.FrontSide });
+            m.onBeforeCompile = s => {
+                Object.assign(s.uniforms, { tempo: U.tempo, relampago: U.relampago });
+                s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute float viva;uniform float tempo;').replace('#include <color_vertex>', CLARO)
+                    .replace('#include <begin_vertex>', `#include <begin_vertex>\n${o.vento ? 'float vt=sin(tempo*.9+position.x*.7+position.z*.9)+.5*sin(tempo*2.3+position.x*2.1);transformed.x+=vt*.012*min(position.y,4.);transformed.z+=vt*.008*min(position.y,4.);' : 'if(viva>0.){float k=max(0.,transformed.y-.5);transformed.x+=sin(tempo*1.1+viva*9.)*.012*k;}'}`);
+                s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nuniform float relampago;').replace('#include <emissivemap_fragment>', `totalEmissiveRadiance+=diffuseColor.rgb*(relampago*vec3(.55,.65,.9)${o.vento ? '+.07' : ''});`);
+                if (o.dupla) s.fragmentShader = s.fragmentShader.replace('#include <normal_fragment_begin>', 'float faceDirection=1.;vec3 normal=normalize(vNormal);vec3 nonPerturbedNormal=normal;');
+            };
+            m.customProgramCacheKey = () => `pele-${Boolean(o.vento)}-${Boolean(o.dupla)}`;
+            peles.set(k, m);
+            return m;
+        };
+        const malhaDe = q => { const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(q.pos, 3)); g.setAttribute('normal', new T.BufferAttribute(q.nor, 4, true)); g.setAttribute('uv', new T.BufferAttribute(q.uv, 2)); g.setAttribute('color', new T.BufferAttribute(q.cor, 4, true)); if (q.viva) g.setAttribute('viva', new T.BufferAttribute(q.viva, 1)); g.setIndex(new T.BufferAttribute(q.idx, 1)); return g; };
+        let gente = null, tOssos = null;
+        const nasMaos = [];
+        if (texturas) {
+            for (const q of A.fundirModelos(b.modelos)) { const o = new T.Mesh(malhaDe(q), peleDe(q.familia, q.pele)); o.receiveShadow = true; o.castShadow = q.grupo !== 'teto'; o.frustumCulled = false; (q.grupo === 'fixo' ? cena : grupoTeto).add(o); }
+            gente = A.juntarGente?.(b.pessoas);
+        }
+        if (gente) {
+            tOssos = new T.DataTexture(gente.tabela, gente.ossos * 3, gente.pessoas.length, T.RGBAFormat, 1015); tOssos.needsUpdate = true;
+            const FOTOS = { campones: ['campones', 'campones', 'campones-3'], ranger: ['ranger', 'ranger', 'ranger-3'] };
+            for (const q of gente.malhas) {
+                const base = peleDe('gente', q.pele, FOTOS[q.pele]?.[0]), m = base.clone(), ehPele = q.pele.startsWith('pele'), antes = base.onBeforeCompile;
+                m.onBeforeCompile = s => {
+                    antes(s);
+                    s.uniforms.tOssos = { value: tOssos };
+                    s.vertexShader = s.vertexShader.replace('attribute float viva;', `attribute vec4 osso,peso;attribute float dono;uniform highp sampler2D tOssos;
+                        mat4 umOsso(float i){int x=int(i+.5)*3,y=int(dono+.5);return transpose(mat4(texelFetch(tOssos,ivec2(x,y),0),texelFetch(tOssos,ivec2(x+1,y),0),texelFetch(tOssos,ivec2(x+2,y),0),vec4(0.,0.,0.,1.)));}`)
+                        .replace('#include <beginnormal_vertex>', 'mat4 mO=umOsso(osso.x)*peso.x+umOsso(osso.y)*peso.y+umOsso(osso.z)*peso.z+umOsso(osso.w)*peso.w;mO/=max(.01,mO[3][3]);vec3 objectNormal=normalize(mat3(mO)*normal);')
+                        .replace(/#include <begin_vertex>[^\n]*\n[^\n]*/, 'vec3 transformed=(mO*vec4(position,1.)).xyz;');
+                    // A cor pedida entra só no pano claro da roupa: couro, cinto e bota ficam como vieram.
+                    s.fragmentShader = s.fragmentShader.replace('#include <color_fragment>', ehPele ? 'diffuseColor.rgb*=vColor.rgb/vec3(.71,.44,.26);' : q.pele === 'campones' ? 'float lu=dot(diffuseColor.rgb,vec3(.3,.55,.15)),pn=smoothstep(.2,.38,lu)*smoothstep(.75,.45,(diffuseColor.r-diffuseColor.b)/max(.01,diffuseColor.r));diffuseColor.rgb=mix(diffuseColor.rgb*(.55+.9*vColor.rgb),vColor.rgb*lu*2.1,pn);' : q.pele === 'ranger' ? 'float vd=smoothstep(.0,.35,(diffuseColor.g-diffuseColor.r)/max(.004,diffuseColor.g)),lu=dot(diffuseColor.rgb,vec3(.3,.55,.15));diffuseColor.rgb=mix(diffuseColor.rgb,vColor.rgb*(.25+lu*4.2),vd);' : q.pele === 'olho' ? '' : q.pele === 'pano' ? 'diffuseColor.rgb=vColor.rgb*(.8+.2*vNormal.y+.12*abs(vNormal.z));' : 'diffuseColor.rgb=vColor.rgb*(.35+1.15*dot(diffuseColor.rgb,vec3(.33)));');
+                };
+                m.customProgramCacheKey = () => `gente-${q.pele}`;
+                const g = malhaDe(q); g.setAttribute('osso', new T.BufferAttribute(q.osso, 4)); g.setAttribute('peso', new T.BufferAttribute(q.peso, 4, true)); g.setAttribute('dono', new T.BufferAttribute(q.dono, 1));
+                const o = new T.Mesh(g, m); o.frustumCulled = false; o.receiveShadow = true; cena.add(o);
+            }
+            const s = gente.sombra(), g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(s.pos, 3)); g.setIndex(new T.BufferAttribute(s.idx, 1));
+            const o = new T.Mesh(g, new T.MeshBasicMaterial({ colorWrite: false, depthWrite: false })); o.castShadow = true; o.frustumCulled = false; cena.add(o);
+            // O que cada um traz na mão direita acompanha a mão.
+            for (const p of gente.pessoas) if (p.traz) {
+                const [nome, tam] = p.traz, grupo = new T.Group(), I = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0], peca = (n, m, x = {}) => { for (const q of A.fundirModelos([{ nome: n, m, cor: x.cor || null, lava: x.lava || 0, viva: 0, grupo: 'fixo' }])) { const o = new T.Mesh(malhaDe(q), peleDe(q.familia, q.pele)); o.receiveShadow = true; o.frustumCulled = false; grupo.add(o); } };
+                if (nome === 'martelo') { const cabo = new T.Mesh(new T.CylinderGeometry(.016, .018, .36, 7).translate(0, .1, 0), new T.MeshStandardMaterial({ color: '#7a5230', roughness: .7 })), ferro = new T.Mesh(new T.BoxGeometry(.075, .085, .17).translate(0, .27, 0), new T.MeshStandardMaterial({ color: '#6b6d75', roughness: .4, metalness: .8 })); grupo.add(cabo, ferro); }
+                else if (nome === 'Sword_Bronze') peca(nome, I, { lava: 1.9, cor: [223, 228, 234] }); else if (nome === 'Mug') peca(nome, [.72, 0, 0, 0, 0, .72, 0, -.06, 0, 0, .72, 0]); else peca(nome, I);
+                grupo.matrixAutoUpdate = false; cena.add(grupo); nasMaos.push({ p, grupo, nome });
+            }
+        }
+        const mPessoa = new T.Matrix4(), mMao = new T.Matrix4(), mJeito = new T.Matrix4(), qMao = new T.Quaternion(), UM = new T.Vector3(1, 1, 1), tMao = new T.Vector3();
+        const PEGA = A.PEGA_DA_MAO = { Mug: [[0, .09, .035], [0, 0, 0]], martelo: [[0, .085, .03], [0, 0, 0]], Sword_Bronze: [[0, .085, .03], [0, 0, 0]], Book_7: [[0, .1, .06], [0, 0, 0]] };
+        function moverGente(t) {
+            if (!gente) return;
+            gente.mover(t);
+            tOssos.needsUpdate = true;
+            for (const { p, grupo, nome } of nasMaos) {
+                const [d, r] = PEGA[nome], m = p.m;
+                mPessoa.set(...m, 0, 0, 0, 1);
+                mMao.compose(tMao.set(...p.mao.t), qMao.set(...p.mao.q), UM);
+                mJeito.makeRotationFromEuler(new T.Euler(...r)).setPosition(...d);
+                grupo.matrix.copy(mPessoa).multiply(mMao).multiply(mJeito);
+                // A caneca fica em pé, com a mão onde estiver.
+                if (nome === 'Mug') { const [x, y, z] = grupo.matrix.elements.slice(12, 15); grupo.matrix.copy(mPessoa).setPosition(x, y - .02, z); }
+            }
+        }
+        moverGente(0);
+        // O que o metal reflete: o alto e o baixo da sala com as luzes dela, em conta. Fotografar a sala dobrava a espera.
+        if (texturas) {
+            const L = 64, H = 32, d = new Float32Array(L * H * 4), [ex, ez] = b.entrada, ox = ex * .4, oz = ez * .4, cor = c => { const q = new T.Color(c); return [q.r, q.g, q.b]; }, alto = cor(clima.ceu), baixo = cor(clima.chao);
+            const focos = b.luzes.filter(l => l.f > 0).map(l => { const v = [l.x - ox, l.y - 1.6, l.z - oz], r = hypot(...v) || 1; return [v.map(q => q / r), cor(l.cor), min(7, l.f * .9 / (1 + r * r * .05))]; });
+            for (let j = 0; j < H; j++) for (let i = 0; i < L; i++) {
+                const f = ((i + .5) / L - .5) * 2 * PI, t = ((j + .5) / H - .5) * PI, v = [cos(t) * cos(f), sin(t), cos(t) * sin(f)], k = v[1] * .5 + .5, o = (j * L + i) * 4;
+                for (let c = 0; c < 3; c++) { let x = (baixo[c] * (1 - k) + alto[c] * k) * clima.amb * .34; for (const [u, q, e] of focos) { const g = max(0, u[0] * v[0] + u[1] * v[1] + u[2] * v[2]); x += q[c] * (e * g ** 90 + .05 * e * g ** 3); } d[o + c] = x; }
+                d[o + 3] = 1;
+            }
+            const foto = new T.DataTexture(d, L, H, T.RGBAFormat, 1015), pm = new T.PMREMGenerator(R); foto.needsUpdate = true;
+            cena.environment = pm.fromEquirectangular(foto).texture; cena.environmentIntensity = .7; pm.dispose(); foto.dispose();
+        }
 
         // ---------- luz
         const meia = new T.HemisphereLight(clima.ceu, clima.chao, clima.amb * 2.1);
@@ -255,7 +365,9 @@
         const V = new T.Vector3(), V2 = new T.Vector2(), mirada = new T.Raycaster();
 
         // Raio contra a malha, em caixotes de um metro: uma conta por toque, sem a Three.js percorrer tudo.
-        const GRADE = 1.5, casas = new Map(), P = chao.pos, I = chao.idx;
+        const GRADE = 1.5, casas = new Map(), P = [...solido.pos], I = [...solido.idx];
+        // Dos modelos basta a caixa de cada um: o toque e o que tapa um ponto não precisam de mais.
+        for (const o of b.modelos) { const [x0, y0, z0, x1, y1, z1] = o.caixa, m = o.m; if (o.grupo !== 'fixo' || o.livre || hypot(x1 - x0, y1 - y0, z1 - z0) * hypot(m[0], m[4], m[8]) < .3) continue; const k = P.length / 3; for (let i = 0; i < 8; i++) { const [x, y, z] = [i & 1 ? x1 : x0, i & 2 ? y1 : y0, i & 4 ? z1 : z0]; P.push(m[0] * x + m[1] * y + m[2] * z + m[3], m[4] * x + m[5] * y + m[6] * z + m[7], m[8] * x + m[9] * y + m[10] * z + m[11]); } for (const [a, c, d] of [[0, 2, 1], [1, 2, 3], [4, 5, 6], [5, 7, 6], [0, 1, 4], [1, 5, 4], [2, 6, 3], [3, 6, 7], [0, 4, 2], [2, 4, 6], [1, 3, 5], [3, 7, 5]]) I.push(k + a, k + c, k + d); }
         for (let t = 0; t < I.length; t += 3) { const [a, c, d] = [I[t] * 3, I[t + 1] * 3, I[t + 2] * 3], x0 = floor(min(P[a], P[c], P[d]) / GRADE), x1 = floor(max(P[a], P[c], P[d]) / GRADE), z0 = floor(min(P[a + 2], P[c + 2], P[d + 2]) / GRADE), z1 = floor(max(P[a + 2], P[c + 2], P[d + 2]) / GRADE); for (let i = x0; i <= x1; i++) for (let j = z0; j <= z1; j++) { const k = i * 4096 + j; let l = casas.get(k); if (!l) casas.set(k, l = []); l.push(t); } }
         function acertar({ origin: o, direction: d }, ate = 80) {
             let perto = ate, achou = null, visto = -1;
@@ -324,6 +436,7 @@
                 meia.intensity = clima.amb * 2.1 * (1 - temporal * .62);
                 for (const q of luzes) if (q.l.nome === 'ceu') { q.o.intensity = q.l.f * (1 - temporal * .8 + pisca * 3.2); q.o.color.setStyle(temporal > .5 ? '#a9c0ff' : '#dfe9ff'); }
             }
+            if (!calmo) moverGente(t);
             R.render(cena, cam);
         }
         let antes = 0, vivo = true, soma = 0, conta = 0;
@@ -338,7 +451,10 @@
             ao.quadro?.(dt);
         }
         tela.addEventListener('webglcontextlost', e => { e.preventDefault(); vivo = false; ao.perder?.(); });
-        C.comecar = async () => { medir(true); await R.compileAsync(cena, cam).catch(() => null); quadro1(0); requestAnimationFrame(t => { antes = t; laco(t); }); };
+        C.comecar = async () => {
+            medir(true);
+            if (texturas) await texturas.prontas();
+            await R.compileAsync(cena, cam).catch(() => null); quadro1(0); requestAnimationFrame(t => { antes = t; laco(t); }); };
         return C;
     };
 })();

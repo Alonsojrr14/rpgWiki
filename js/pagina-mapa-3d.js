@@ -12,7 +12,10 @@
 
     try {
         await Promise.all(['assets/tres/tres.js', 'js/mapa3d-forma.js', 'gerado/indice-locais.js', 'gerado/mapa-reinos.js', 'gerado/subterraneo.js', 'gerado/relevo-3d.js', 'dados/territorios.js', 'dados/tuneis.js', 'dados/fundos.js', 'dados/estradas.js', 'js/dentro-quais.js'].map(A.script));
+        // Árvores e coberturas prontas. Sem elas o mapa usa as desenhadas.
+        const fotos = A.script('js/modelos.js').then(() => A.trazerMapa()).catch(() => null);
         await Promise.all(['js/mapa3d-pecas.js', 'js/mapa3d-vida.js'].map(A.script));
+        await fotos;
         await Promise.all(['js/mapa3d-cena.js', 'js/mapa3d-mundo.js', 'js/mapa3d-cidade.js'].map(A.script));
     } catch { return falhar('O mapa não carregou', 'Verifique a conexão e recarregue a página.'); }
 

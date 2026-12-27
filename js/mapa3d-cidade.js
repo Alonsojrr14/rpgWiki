@@ -17,11 +17,19 @@
         varying vec4 vC;varying vec2 vJ;uniform float noite;
         float hh(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x*7.13);}
         float caixa(vec2 p,vec2 c,vec2 m,float b){vec2 d=abs(p-c)-m;return smoothstep(b,-b,max(d.x,d.y));}
-        float fresta(float x,float l,float b){float f=abs(fract(x)-.5);return smoothstep(.5-l-b,.5-l+b,f);}`;
+        float fresta(float x,float l,float b){float f=abs(fract(x)-.5);return smoothstep(.5-l-b,.5-l+b,f);}
+        #ifdef FOTOS
+        // A foto entra como variação em volta da cor da casa: dividida pela média, não muda o tom.
+        uniform mediump sampler2DArray tCasas;uniform vec3 medias[5];vec2 gx_,gy_;
+        vec3 foto(float q,vec2 p,float m,float f){vec3 c=textureGrad(tCasas,vec3(p/m,q),gx_/m,gy_/m).rgb;return mix(vec3(1.),pow(c,vec3(2.2))/medias[int(q)],f);}
+        #endif`;
     const PINTAR = `
         diffuseColor.rgb=pow(vC.rgb,vec3(2.2));
         float mat=floor(vC.a*255.+.5),acesa=0.,parede=0.,pm=max(max(fwidth(vJ.x),fwidth(vJ.y)),.0001);
         vec3 cor=diffuseColor.rgb;
+        #ifdef FOTOS
+        gx_=dFdx(vJ);gy_=dFdy(vJ);
+        #endif
         if(mat>.5&&mat<200.5){
             parede=1.;float feitio=floor((mat-1.)/50.),marca=(mat-1.-feitio*50.)/50.,perto=1.-smoothstep(.12,.45,pm),meio=1.-smoothstep(.5,1.5,pm);
             float alto=vJ.y<2.6?vJ.y/2.6:1.+(vJ.y-2.6)/3.;vec2 g=vec2(vJ.x/2.9,alto),c=floor(g),f=fract(g);float b=max(pm/2.9,.012);
@@ -43,6 +51,10 @@
                 vec2 q=vec2(vJ.x/1.25+floor(vJ.y/.58)*.5,vJ.y/.58);
                 cor*=(.86+.26*hh(floor(q))*perto)*(1.-.34*max(fresta(q.x,.035,pm*.8),fresta(q.y,.06,pm*1.7))*perto);
             }else cor=mix(cor,pau,caixa(vec2(fract(vJ.x/.97),f.y),vec2(.5,.9),vec2(.1,.045),b*3.)*step(.5,c.y+marca)*perto);
+            #ifdef FOTOS
+            // Pedra onde é pedra, reboco no resto.
+            cor*=(feitio>.5&&feitio<1.5)||feitio>2.5||(feitio<.5&&vJ.y<2.55&&marca>=.3)?foto(2.,vJ,4.2,.85):foto(3.,vJ,6.,.8);
+            #endif
             vec3 tinta=marca<.25?vec3(.07,.13,.12):marca<.5?vec3(.2,.05,.035):marca<.75?vec3(.05,.1,.19):vec3(.14,.08,.04);
             cor=mix(cor,tinta,folha*tem*step(.62,hh(c*2.3+marca))*step(feitio,1.5)*meio);
             cor=mix(cor,feitio<.5?pau:pedra*1.35,max(moldura,umbral)*meio);
@@ -59,19 +71,26 @@
             cor*=1.+(hh(vec2(floor(vJ.x/2.3),floor(vJ.y/1.5)))-.5)*.16*longe;
             cor*=mix(1.,mat<201.5?.72+.34*sin(fract(u)*3.1416):1.-.3*fresta(u,.05,pm),perto);
             cor*=mix(1.,1.-(mat>201.5&&mat<202.5?.16:.4)*smoothstep(.3,0.,fy),1.-smoothstep(.2,.8,pm));
+            #ifdef FOTOS
+            if(mat<201.5)cor*=foto(0.,vJ,4.6,.8);else if(mat>202.5)cor*=foto(1.,vJ,5.,.9);
+            #endif
             cor*=mix(.84,1.,smoothstep(0.,1.1,vJ.y));
         }else if(mat>203.5&&mat<204.5)cor*=.94+.1*hh(floor(vJ/1.4))*(1.-smoothstep(.2,.8,pm));
         else if(mat>204.5&&mat<205.5){float p=1.-smoothstep(.12,.5,pm);cor=mix(cor*.8,vec3(.17,.098,.052)*(.8+.4*hh(vec2(floor(vJ.x/.4),2.))),.72*p+.2)*(1.-.35*fresta(vJ.x/.4,.06,pm*2.5)*p);}
         else if(mat>209.5&&mat<210.5){vec2 q=vec2(vJ.x/1.5+floor(vJ.y/.72)*.5,vJ.y/.72);float p=1.-smoothstep(.16,.6,pm);cor*=(1.+(hh(floor(q))-.5)*.3*p)*(1.-.36*max(fresta(q.x,.03,pm*.7),fresta(q.y,.05,pm*1.4))*p);cor*=mix(.72,1.,smoothstep(-1.,2.5,vJ.y));}
         else if(mat>210.5&&mat<211.5){float p=1.-smoothstep(.1,.42,pm);cor*=(1.+(hh(vec2(floor(vJ.x/.38),1.))-.5)*.4*p)*(1.-.45*fresta(vJ.x/.38,.06,pm*2.6)*p);}
         else if(mat>211.5&&mat<212.5)cor*=mix(1.,mix(1.,1.7,step(.5,fract(vJ.x/1.1))),.55*(1.-smoothstep(.3,1.,pm)));
+        #ifdef FOTOS
+        if(mat>203.5&&mat<204.5)cor*=foto(3.,vJ,6.,.7);else if((mat>204.5&&mat<205.5)||(mat>210.5&&mat<211.5))cor*=foto(4.,vJ,3.2,.8);else if(mat>209.5&&mat<210.5)cor*=foto(2.,vJ,4.6,.85);
+        #endif
         // Vidro e fresta: escuros de dia, acesos de noite.
         else if(mat>219.5&&mat<220.5)cor=mix(vec3(.05,.052,.06),cor,smoothstep(.05,.6,noite));
         diffuseColor.rgb=cor;`;
-    const daCasa = U => {
-        const m = new T.MeshLambertMaterial();
+    const daCasa = (U, leve) => {
+        const m = new T.MeshLambertMaterial(), F = A.FOTOS_DO_MAPA, fotos = F && { tCasas: { value: A.tiraDeFotos(F.casas, leve ? 256 : 512, leve ? 2 : 8) }, medias: { value: F.medias.map(q => new T.Vector3(...q.map(v => v ** 2.2))) } };
+        if (F) m.defines = { FOTOS: 1 };
         m.onBeforeCompile = s => {
-            Object.assign(s.uniforms, { noite: U.noite, tempo: U.tempo });
+            Object.assign(s.uniforms, { noite: U.noite, tempo: U.tempo }, fotos);
             s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 cor;attribute vec2 jan;varying vec4 vC;varying vec2 vJ;uniform float tempo;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvC=cor;vJ=jan;if(abs(cor.a*255.-213.)<.5)transformed+=normal*(jan.y*.001*jan.x*.3*sin(tempo*4.6-jan.x*.8+position.x*31.));');
             s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>${MATERIA}`).replace('#include <color_fragment>', PINTAR)
                 .replace('#include <emissivemap_fragment>', `float escuro=smoothstep(.1,1.,noite);
@@ -91,7 +110,7 @@
     };
 
     A.cidades3D = (C, { pedir, leve, calmo }) => {
-        const material = daCasa(C.U), vida = A.vida3D(C, { leve }), prontas = new Map(), pedidas = new Map();
+        const material = daCasa(C.U, leve), vida = A.vida3D(C, { leve }), prontas = new Map(), pedidas = new Map();
         const LIMITE = min(C.FUROS, leve ? 2 : 3);
         const vagas = Array(C.FUROS).fill(null);
 
@@ -179,9 +198,10 @@
             const adiante = (p, a, c) => [p[0] + cos(a) * c, p[1] + sin(a) * c];
             const barcos = d.piers.map(p => { const q = adiante(p.p, p.a, p.c * .7); return { x: l.x + (q[0] - sin(p.a) * 6) * d.s, y: l.y + (q[1] + cos(p.a) * 6) * d.s, h: l.h - 1.6 * d.s, t: 7 * d.s, giro: -p.a }; });
             if (barcos.length) C.repetir(P.andante('barco'), barcos, { pai: g });
+            const tipoDaArvore = d.baixo ? l.mato || 'cogumelo-ambar' : d.solo === 'neve' ? 'pinheiro' : 'arvore';
             const arvores = d.arvores.filter(a => hypot(a[0], a[1]) * d.s < l.r * 1.3).map(([x, y, r], i) => ({ x: l.x + x * d.s, y: l.y + y * d.s, t: r * d.s * 1.9, giro: i * 2.4, h: 0 }));
             for (const a of arvores) { const f = encosta(d, l, (a.x - l.x) / d.s, (a.y - l.y) / d.s); a.h = l.h * (1 - f) + C.alturaEm(a.x, a.y) * f; }
-            if (arvores.length) C.repetir(P.mato(d.baixo ? l.mato || 'cogumelo-ambar' : d.solo === 'neve' ? 'pinheiro' : 'arvore'), arvores, { pai: g });
+            if (arvores.length) C.repetir((arvores.length < (leve ? 160 : 420) && P.perto(tipoDaArvore)) || P.mato(tipoDaArvore), arvores, { pai: g });
 
             const pontos = d.pinos.map(p => ({ ...p, x: l.x + p.p[0] * d.s, y: l.y + p.p[1] * d.s, h: (hypot(p.p[0], p.p[1]) * d.s > l.r * 1.2 ? C.alturaEm(l.x + p.p[0] * d.s, l.y + p.p[1] * d.s) : l.h) + max(5, p.topo) * d.s }));
             const bairros = d.bairros.map(b => ({ ...b, x: l.x + b.c[0] * d.s, y: l.y + b.c[1] * d.s, h: l.h + 14 * d.s }));

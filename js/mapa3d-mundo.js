@@ -44,7 +44,7 @@
         }
         const matas = [];
         C.passos.push(() => {
-            for (const m of matas) if (m.I.parent.visible) { const perto = m.c.distanceTo(C.cam.position) - m.r < (leve ? 130 : 230), n = perto ? m.tudo : m.longe, g = perto ? m.fina : m.larga; if (m.I.count !== n) m.I.count = n; if (m.I.geometry !== g) m.I.geometry = g; }
+            for (const m of matas) if (m.I.parent.visible) { const d = m.c.distanceTo(C.cam.position) - m.r, perto = d < (leve ? 130 : 230), n = perto ? m.tudo : m.longe, g = d < (leve ? 34 : 230) ? m.fina : m.larga; if (m.I.count !== n) m.I.count = n; if (m.I.geometry !== g) m.I.geometry = g; }
         });
 
         // ---------- marcas dos lugares

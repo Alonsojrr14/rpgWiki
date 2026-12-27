@@ -219,12 +219,15 @@
             return m;
         };
         const daPeca = LUZES(new T.MeshLambertMaterial({ vertexColors: true }));
+        // As folhas das árvores prontas: a mesma luz dos dois lados, senão metade da copa fica preta.
+        const daFolha = A.FOTOS_DO_MAPA ? LUZES(new T.MeshLambertMaterial({ vertexColors: true, map: A.FOTOS_DO_MAPA.folhas, alphaTest: .35, side: T.DoubleSide })) : daPeca;
+        if (A.FOTOS_DO_MAPA) { const antes = daFolha.onBeforeCompile; daFolha.onBeforeCompile = s => { antes(s); s.fragmentShader = s.fragmentShader.replace('#include <normal_fragment_begin>', 'float faceDirection=1.;vec3 normal=normalize(vNormal);vec3 nonPerturbedNormal=normal;'); }; daFolha.customProgramCacheKey = () => 'folha'; }
         const daMarca = new T.MeshLambertMaterial({ vertexColors: true });
         daMarca.userData.cresce = true;
         LUZES(daMarca);
         const O = { m: new T.Matrix4(), p: new T.Vector3(), q: new T.Quaternion(), s: new T.Vector3(), y: new T.Vector3(0, 1, 0), c: new T.Color() };
         const postar = (I, i, x, y, z, giro, sx, sy = sx) => { O.m.compose(O.p.set(x, y, z), O.q.setFromAxisAngle(O.y, giro), O.s.set(sx, sy, sx)); I.setMatrixAt(i, O.m); };
-        const repetir = (geometria, lista, { material = daPeca, pai, sombra = true, tom } = {}) => {
+        const repetir = (geometria, lista, { material = geometria.userData.folha ? daFolha : daPeca, pai, sombra = true, tom } = {}) => {
             const I = new T.InstancedMesh(geometria, material, lista.length);
             lista.forEach((c, i) => { postar(I, i, c.x - MX, c.h, c.y - MZ, c.giro || 0, c.t, c.alto || c.t); if (tom) I.setColorAt(i, tom(c, O.c)); });
             I.castShadow = sombra;

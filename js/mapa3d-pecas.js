@@ -144,13 +144,16 @@
     const tufo = c => { const o = obra(); for (const [x, z, r] of [[0, 0, .3], [.34, .1, .2], [-.28, .2, .22], [.08, -.3, .2]]) o.por(new T.IcosahedronGeometry(r, 0).scale(1, .6, 1), c, x, r * .3, z, x * 3, .6); return o.pronta(); };
 
     // De longe cada árvore é um tufo só: a mata inteira cabe na conta.
+    // Com as árvores prontas (js/modelos.js), a de longe divide o material com elas: aponta para o quadro branco da textura.
+    const branca = g => { if (A.FOTOS_DO_MAPA) { const n = g.attributes.position.count, uv = new Float32Array(n * 2); for (let i = 0; i < n; i++) uv.set([.625, .5], i * 2); g.setAttribute('uv', new T.BufferAttribute(uv, 2)); g.userData.folha = true; } return g; };
+    const pronta = nome => A.FOTOS_DO_MAPA && A.arvoreDoMapa(nome);
     const LONGE = {
-        arvore: () => obra().por(new T.IcosahedronGeometry(.5, 0).scale(1, 1.1, 1), '#557f30', 0, .68, 0).pronta(),
-        pinheiro: () => obra().cone('#5c8480', 0, .15, 0, .44, 1.2, 5).pronta()
+        arvore: () => branca(obra().por(new T.IcosahedronGeometry(.5, 0).scale(1, 1.1, 1), '#557f30', 0, .68, 0).pronta()),
+        pinheiro: () => branca(obra().cone('#5c8480', 0, .15, 0, .44, 1.2, 5).pronta())
     };
     const MATO = {
-        arvore: () => copa('#4f7a2c', '#6d963a', '#5b4026'),
-        pinheiro: () => { const o = obra().cil('#4b3a2a', 0, -.1, 0, .08, .07, .4, 5); return o.cone('#3f6660', 0, .2, 0, .44, .8, 6).cone('#5f8a86', 0, .66, 0, .32, .72, 6, .5).cone('#e3eef0', 0, 1.1, 0, .17, .36, 6).pronta(); },
+        arvore: () => pronta('arvore') || copa('#4f7a2c', '#6d963a', '#5b4026'),
+        pinheiro: () => pronta('pinheiro') || (() => { const o = obra().cil('#4b3a2a', 0, -.1, 0, .08, .07, .4, 5); return o.cone('#3f6660', 0, .2, 0, .44, .8, 6).cone('#5f8a86', 0, .66, 0, .32, .72, 6, .5).cone('#e3eef0', 0, 1.1, 0, .17, .36, 6).pronta(); })(),
         'cogumelo-azul': () => cogumelo('#56d6e0'), 'cogumelo-verde': () => cogumelo('#88e280'), 'cogumelo-ambar': () => cogumelo('#f4b254'), 'cogumelo-rubro': () => cogumelo('#ec6040'), 'cogumelo-rosa': () => cogumelo('#e87cc4'),
         'cristal-roxo': () => cristal('#9654e0', .7), 'cristal-azul': () => cristal('#548ce8', .7), 'cristal-claro': () => cristal('#bed6e8', .3), 'cristal-brasa': () => cristal('#e25c2c', .8),
         'raiz-palida': () => raiz('#b8b4a4', '#d6f0ce'), 'raiz-ouro': () => raiz('#8a6844', '#ecba5c'), 'raiz-roxa': () => raiz('#7d5474', '#e284ce'), 'raiz-agua': () => raiz('#6a8880', '#6cdece'),
@@ -181,5 +184,5 @@
     const feitas = new Map();
     const buscar = caderno => nome => { const k = nome; if (!feitas.has(k)) feitas.set(k, (caderno[nome] || caderno.aldeia || caderno.arvore)()); return feitas.get(k); };
     const distantes = new Map(), buscarLonge = nome => { if (!distantes.has(nome)) distantes.set(nome, LONGE[nome]()); return distantes.get(nome); };
-    A.PECAS_3D = { marca: buscar(MARCAS), mato: buscar(MATO), longe: nome => LONGE[nome] && buscarLonge(nome), andante: buscar(ANDANTES), ponte, marcas: Object.keys(MARCAS), matos: Object.keys(MATO), obra };
+    A.PECAS_3D = { marca: buscar(MARCAS), mato: buscar(MATO), perto: nome => /^(arvore|pinheiro)$/.test(nome) && A.FOTOS_DO_MAPA ? buscar({ [`${nome}-perto`]: () => pronta(`${nome}-perto`) })(`${nome}-perto`) : null, longe: nome => LONGE[nome] && buscarLonge(nome), andante: buscar(ANDANTES), ponte, marcas: Object.keys(MARCAS), matos: Object.keys(MATO), obra };
 })();

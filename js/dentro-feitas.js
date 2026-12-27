@@ -67,14 +67,25 @@
         for (let i = 0; i < 11; i++) { const g = .45 + i * (2 * PI - .9) / 10, r = b.entre(2.7, 3.15), d = b.entre(-.25, .25); b.cano([[sin(g) * 1.5, .62, cos(g) * 1.5], [sin(g + d * .5) * 2.1, .3, cos(g + d * .5) * 2.1], [sin(g + d) * r, .06, cos(g + d) * r]], [.34, .24, .1], CASCA, X.casca, 8); }
         b.torno([[1.72, 8.6], [1.45, 8.62], [1.4, 8.6], [.9, 8.62], [.85, 8.6], [.001, 8.62]], 30, '#c9a26a', X.madeira);
         b.barra(4.1, 4.1); b.barra(3.1, 5.1); b.barra(5.1, 3.1);
+        // Com os modelos prontos, a copa é de folha mesmo, e o canteiro e os muros ganham mato, flor e trepadeira.
+        const MATO = Boolean(A.modelo?.('CommonTree_1')), moita = (x, y, z, s) => { const q = b.um(['CommonTree_1', 'CommonTree_2', 'CommonTree_5']), e = s / 2.15; b.modelo(q, { x, y: y - 4.9 * e, z, g: b.acaso() * 6, s: e, cru: true, so: 'copa', livre: true, cor: b.um(['#ffffff', '#e8f0c8', '#d0e8c8', '#f4ecb8']) }); };
+        if (MATO) {
+            for (let i = 0; i < 64; i++) { const g = .5 + b.acaso() * (2 * PI - 1), r = b.entre(2.05, 3.05); b.modelo(b.um(['Grass_Common_Short', 'Grass_Wispy_Short', 'Grass_Common_Tall', 'Clover_1', 'Clover_2', 'Fern_1', 'Flower_3_Group', 'Flower_4_Group', 'Mushroom_Common']), { x: sin(g) * r, y: .1, z: cos(g) * r, a: b.entre(.22, .5), g: b.acaso() * 6, livre: true }); }
+            for (const [x, z, s] of [[-2.6, 1.9, .7], [2.75, -1.6, .8], [-.6, -3, .6]]) b.modelo(b.um(['Rock_Medium_1', 'Rock_Medium_2', 'Rock_Medium_3']), { x, y: .02, z, l: s, g: b.acaso() * 6, livre: true });
+            for (const [x, z, g] of [[0, -M, 0], [-M, 0, PI / 2], [M, 0, -PI / 2], [0, M, PI]]) for (const u of [-11.4, -6.9, -2.35, 2.35, 7.2, 11.6]) if (b.acaso() < .8) b.em({ x, z, g }, () => b.modelo(b.um(['Prop_Vine1', 'Prop_Vine2', 'Prop_Vine5', 'Prop_Vine6']), { x: u, y: b.entre(5.2, 6.7), z: .05, s: b.entre(.9, 1.3), cru: true, livre: true }));
+            for (const s of [-1, 1]) for (const z of [-7.4, -4.1, -.8, 2.5, 5.8, 9.1]) if (b.acaso() < .85) b.em({ x: s * (B - .02), z, g: -s * PI / 2 }, () => b.modelo(b.um(['Prop_Vine1', 'Prop_Vine2', 'Prop_Vine6']), { y: Y - .1, z: .05, s: b.entre(.7, 1), cru: true, livre: true }));
+            for (const u of [-3.4, -.6, 2.6]) b.em({ x: u, z: -B }, () => b.modelo('Prop_Vine1', { y: Y - .1, z: .05, s: b.entre(.7, 1), cru: true, livre: true }));
+        }
         const VERDES = ['#4f7a34', '#5f8a3c', '#3f6a30', '#6f9a44', '#577f30', '#86a04a'];
         b.naCopa(() => {
             for (let i = 0; i < 9; i++) {
                 const g = i * 2 * PI / 9 + b.entre(-.15, .15), r = b.entre(6, 9), y = b.entre(10.4, 13), q = [[sin(g) * .7, 7.6, cos(g) * .7], [sin(g + .1) * r * .42, 9.3, cos(g + .1) * r * .42], [sin(g) * r * .78, y - .5, cos(g) * r * .78], [sin(g - .1) * r, y + .5, cos(g - .1) * r]];
                 b.cano(q, [.8, .52, .3, .12], CASCA, X.casca, 8);
-                for (let k = 0; k < 9; k++) { const w = k < 3 ? .62 : b.entre(.75, 1.12), h = g + b.entre(-.42, .42), s = b.entre(1.2, 2.1); b.balanca(() => b.bola(s, b.um(VERDES), X.folha, sin(h) * r * w, y + b.entre(-.7, 1.9), cos(h) * r * w, [1.25, .7, 1.25], 11)); }
+                if (MATO) for (let k = 0; k < 3; k++) { const h = g + b.entre(-.3, .3), w = [.55, .85, 1.08][k]; moita(sin(h) * r * w, y + b.entre(0, 1.4), cos(h) * r * w, b.entre(2.4, 3.1)); }
+                else for (let k = 0; k < 9; k++) { const w = k < 3 ? .62 : b.entre(.75, 1.12), h = g + b.entre(-.42, .42), s = b.entre(1.2, 2.1); b.balanca(() => b.bola(s, b.um(VERDES), X.folha, sin(h) * r * w, y + b.entre(-.7, 1.9), cos(h) * r * w, [1.25, .7, 1.25], 11)); }
             }
-            for (let k = 0; k < 16; k++) { const h = b.acaso() * 2 * PI, r = b.entre(0, 4.6); b.balanca(() => b.bola(b.entre(1.5, 2.3), b.um(VERDES), X.folha, sin(h) * r, b.entre(12.2, 14.6), cos(h) * r, [1.25, .75, 1.25], 11)); }
+            if (MATO) for (let k = 0; k < 8; k++) { const h = k * 2.4, r = 1.2 + k * .5; moita(sin(h) * r, b.entre(12.4, 14.4), cos(h) * r, b.entre(2.7, 3.4)); }
+            else for (let k = 0; k < 16; k++) { const h = b.acaso() * 2 * PI, r = b.entre(0, 4.6); b.balanca(() => b.bola(b.entre(1.5, 2.3), b.um(VERDES), X.folha, sin(h) * r, b.entre(12.2, 14.6), cos(h) * r, [1.25, .75, 1.25], 11)); }
         });
         // A passagem no tronco, e quem acaba de chegar por ela.
         b.em({ z: 2.05 }, () => {

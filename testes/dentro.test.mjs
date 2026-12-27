@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
-import { readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { RAIZ, existe, ler } from '../ferramentas/carregar.mjs';
 
 const w = { console };
@@ -65,4 +65,27 @@ test('por dentro: a página carrega só arquivos que existem', () => {
     for (const [, f] of html.matchAll(/(?:src|href)="([^"#?:]+\.(?:js|css|html))"/g)) assert.ok(existe(f), `${f} não existe`);
     for (const [, f] of js.matchAll(/'((?:js|dados|gerado|assets)\/[\w/-]+\.js)'/g)) assert.ok(existe(f), `${f} não existe`);
     assert.match(ler('js/casca.js'), /'por-dentro\.html'/);
+});
+
+test('modelos prontos: tudo o que as páginas pedem existe e abre', async () => {
+    const { gunzipSync } = await import('node:zlib'), P = `${RAIZ}/assets/modelos`, w = {};
+    w.window = w;
+    const c = vm.createContext(Object.assign(w, { console, TextDecoder }));
+    for (const f of ['js/nucleo.js', 'js/modelos.js']) vm.runInContext(ler(f), c);
+    const M = {};
+    for (const f of ['moveis', 'natureza', 'gente', 'mapa']) {
+        const b = gunzipSync(readFileSync(`${P}/${f}.gz`));
+        const q = M[f] = w.Aedros.lerModelos(f, b.buffer.slice(b.byteOffset, b.byteOffset + b.length));
+        for (const [nome, m] of Object.entries(q.modelos)) for (const [pele, o] of m.m) {
+            assert.ok(q.peles[pele], `${nome}: falta a pele ${pele}`);
+            assert.ok(existsSync(`${P}/${pele}.webp`), `${pele}.webp`);
+            if (q.peles[pele].normal) assert.ok(existsSync(`${P}/${pele}-n.webp`), `${pele}-n.webp`);
+            const malha = q.malha(o);
+            assert.ok(malha.pos.every(Number.isFinite) && malha.idx.every(i => i < malha.n), `${nome}: malha quebrada`);
+        }
+    }
+    const usados = ['js/dentro-mobilia.js', 'js/dentro-feitas.js', 'js/dentro-gente.js'].map(ler).join('\n');
+    for (const [, n] of usados.matchAll(/'([A-Z][A-Za-z]+(?:_[A-Za-z0-9]+)+)'/g)) assert.ok(M.moveis.modelos[n] || M.natureza.modelos[n], `modelo ${n} não existe`);
+    for (const [, n] of ler('js/dentro-gente.js').matchAll(/\['([a-z-]+)', '[a-z-]+'(?:, [\d.]+)?\]/g)) if (n !== 'martelo' || M.gente.clipes[n]) assert.ok(M.gente.clipes[n], `movimento ${n} não existe`);
+    assert.ok(readFileSync(`${P}/CREDITOS.md`, 'utf8').includes('CC0'));
 });

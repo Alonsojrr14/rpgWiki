@@ -223,6 +223,15 @@ Plano novo pede seção no apêndice e linha em `PLANOS`; terra perdida nova tro
 - `js/mapa3d-vida.js` dá vida a todas as localidades, em cima e embaixo: na oficina escolhe por onde se anda, navega e pasta; na página move gente, carroças, barcos, rebanhos, fumaça, fonte e pássaros. A quantidade segue o tamanho do lugar. `Ruína` e `Cidade perdida` ficam vazias. Ninguém ali tem nome nem é cânone.
 - `assets/tres/tres.js` é a Three.js (licença MIT) só com o que a página usa. O comando para refazer está em `ferramentas/tres.mjs`.
 
+### Modelos prontos
+
+Móveis, gente, árvores e texturas das cenas em 3D vêm de `assets/modelos/`, feitos por Quaternius (CC0, créditos em `assets/modelos/CREDITOS.md`). Antes de desenhar peça nova à mão, procure um modelo pronto de licença livre.
+
+- `ferramentas/modelos.mjs` converte os pacotes baixados: reduz a malha, junta tudo em `*.gz` e faz as texturas em webp. Modelo novo entra na lista de lá, e só o que é usado fica no repositório.
+- `js/modelos.js` lê os arquivos. Se não vierem (rede fora, navegador sem `DecompressionStream`), tudo volta às peças desenhadas em código: elas continuam valendo e são as que os testes erguem.
+- Nos interiores, `js/dentro-mobilia.js` troca cada móvel de `L` pelo modelo no mesmo lugar e com a mesma barreira, e `js/dentro-gente.js` veste, junta e move as pessoas. `b.modelo(nome, { l, a, p, cor })` põe um modelo solto numa sala. Ninguém ali é cânone.
+- Nos mapas, `A.trazerMapa()` traz as árvores e a tira que cobre as casas. A distância em que a folha detalhada aparece fica em `js/mapa3d-mundo.js`, menor no celular.
+
 ### Mapa dos planos em 3D (beta)
 
 `planos-3d.html`, também no menu Beta, mostra o mesmo desenho de `planos.html`, com os mesmos dados (`dados/planos.js`), textos (`livros/apendice-planos.md`) e endereços. Não muda nada em `planos.html`.

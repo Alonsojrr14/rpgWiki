@@ -81,7 +81,19 @@
             por(new T.CylinderGeometry(r, r * 0.97, 7, 40, 3), cor, 0, -26, 0, { am, p: 17 });
             por(new T.CylinderGeometry(r * 0.97, 4, 42, 18, 5), rocha, 0, -49, 0, { am: 20, p: 14, lado: 1 });
         };
-        const arvore = (x, z, h, c1, c2 = '#4a3322', y = -22) => {
+        // As árvores prontas (js/modelos.js) vão repetidas numa malha à parte, cada uma com a sua cor na folha. Sem elas, ficam as desenhadas.
+        const ARVORES = [];
+        const arvore = (x, z, h, c1, c2 = '#4a3322', y = -22, gorda = 1) => {
+            if (A.FOTOS_DO_MAPA) {
+                X.position.set(x, y, z);
+                X.rotation.set(0, x * 7 + z, 0);
+                X.scale.set((h * gorda) / 1.35, h / 1.35, (h * gorda) / 1.35);
+                X.updateMatrix();
+                ARVORES.push({ m: X.matrix.clone().premultiply(M), c: new T.Color(c1), grande: h > 40 });
+                X.rotation.set(0, 0, 0);
+                X.scale.set(1, 1, 1);
+                return;
+            }
             por(cil(h * 0.05, h * 0.09, h * 0.5, 6), c2, x, y + h * 0.25, z);
             por(ico(h * 0.32), c1, x, y + h * 0.68, z, { flat: 1 });
             por(ico(h * 0.22), c1, x + h * 0.2, y + h * 0.55, z + h * 0.05, { flat: 1 });
@@ -263,8 +275,9 @@
             },
             tyrier() {
                 chao('#3f7d38', '#4a3826', 8);
-                por(cil(4, 8, 52, 10), '#5a3d24', 0, 0, 0, { am: 4, p: 9 });
-                for (let i = 0; i < 16; i++) {
+                if (A.FOTOS_DO_MAPA) arvore(0, 0, 84, '#5fbf4a', undefined, -23, 1.3);
+                else por(cil(4, 8, 52, 10), '#5a3d24', 0, 0, 0, { am: 4, p: 9 });
+                for (let i = 0; i < (A.FOTOS_DO_MAPA ? 0 : 16); i++) {
                     const a = i * 2.4,
                         r = 8 + i * 1.35;
                     por(ico(10 + rnd() * 5), ['#5fbf4a', '#7dd35c', '#43993a'][i % 3], cos(a) * r, 24 + (16 - i) * 1.3 + rnd() * 5, sin(a) * r, { flat: 1 });
@@ -788,6 +801,27 @@ bool l=vN.y<.5;if(l){c*=.32;e*=.35;}gl_FragColor=vec4(c*(.45+.75*max(dot(vN,sol)
         INF.forEach((q, i) => brilho(0, q.y + 8, OZ, q.r * 3.2, COR[i], 0.17));
 
         assentar(false);
+        if (ARVORES.length) {
+            const folha = new T.MeshLambertMaterial({ vertexColors: true, map: A.FOTOS_DO_MAPA.folhas, alphaTest: 0.35, side: T.DoubleSide });
+            folha.onBeforeCompile = s => {
+                s.fragmentShader = s.fragmentShader
+                    .replace('#include <color_fragment>', 'if(vMapUv.x<.5)diffuseColor.rgb=vColor.rgb*(.35+3.2*dot(diffuseColor.rgb,vec3(.3,.55,.15)));else diffuseColor.rgb=vec3(.12,.07,.04)+vColor.rgb*.12;')
+                    .replace('#include <normal_fragment_begin>', 'float faceDirection=1.;vec3 normal=normalize(vNormal);vec3 nonPerturbedNormal=normal;')
+                    .replace('#include <emissivemap_fragment>', 'totalEmissiveRadiance+=diffuseColor.rgb*.12;');
+            };
+            folha.customProgramCacheKey = () => 'folha-dos-planos';
+            for (const grande of [true, false]) {
+                const l = ARVORES.filter(q => q.grande === grande);
+                if (!l.length) continue;
+                const I = new T.InstancedMesh(A.arvoreDoMapa(grande ? 'arvore-perto' : 'arvore'), folha, l.length);
+                l.forEach((q, i) => {
+                    I.setMatrixAt(i, q.m);
+                    I.setColorAt(i, q.c);
+                });
+                I.frustumCulled = false;
+                cena.add(I);
+            }
+        }
 
         const pose = new T.Object3D();
         const mexer = t => {
