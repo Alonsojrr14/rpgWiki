@@ -57,17 +57,73 @@
         for (const a of lugares) {
             let d = 99;
             for (const b of lugares) if (a !== b) d = min(d, hypot(a.x - b.x, a.y - b.y));
-            a.r = min(TAMANHO[a.desenho] || 1.6, d * .44);
+            a.r = min((F.SUSPENSOS[a.chave] !== undefined && PORTE_SUSPENSO[a.desenho]) || TAMANHO[a.desenho] || 1.6, d * .44);
         }
         return lugares;
     };
 
-    // Edimos fica dentro da cratera, "do primeiro ao quarto nível": quatro degraus de cidade até o fundo.
-    const CRATERA = F.CRATERA = { x: 465, y: 733, rx: 27, ry: 15, fundo: -7.5 };
-    F.naCratera = (x, y) => hypot((x - CRATERA.x) / CRATERA.rx, (y - CRATERA.y) / CRATERA.ry) + (ruido(x / 7, y / 7) - .5) * .1;
-    const degrau = r => {
-        const t = max(0, min(1, (1 - r) / .74)) * 4, i = min(3, floor(t));
-        return t >= 4 ? 1 : (i + liso(.62, .98, t - i)) / 4;
+    // Edimos não pisa no chão: fica suspensa dentro da cratera, entre a borda e um fundo que a luz não alcança.
+    // beira é o contorno do vão no mapa. Mais fundo, o mesmo contorno encolhe para perto do meio.
+    const CRATERA = F.CRATERA = {
+        x: 458, y: 726, borda: 2.9, fundo: -46,
+        beira: [441, 700, 445, 694.5, 451, 693, 455, 690.8, 460, 689.6, 465, 690.8, 467.5, 695, 469.4, 699.5, 470.5, 704, 476, 707, 482, 709.5, 488, 713.5, 493, 718.5, 498, 719, 502, 721, 503, 726, 502.5, 731, 503.5, 736, 499.5, 738.6, 495.6, 736.4,
+            493.4, 731.6, 489, 729.6, 484.6, 730.6, 482.6, 734, 483.2, 739.5, 486, 745, 487, 750, 483, 752.5, 477.5, 752.8, 475.6, 756.8, 472, 758.2, 468.4, 756.8, 467, 753, 460, 752, 452, 752.6, 444, 751.4, 437, 749, 431.8, 745.6, 429.4, 741, 430.2, 735, 429.6, 729, 431, 722, 430.4, 715, 432, 709, 436, 704]
+    };
+    // A que altura fica cada lugar da cratera. A borda está em 2,9, e cada nível desce uns 2,4. Quem não está aqui pisa na terra em volta.
+    F.SUSPENSOS = Object.fromEntries(Object.entries({
+        'edimos': -5.2, 'patamar-um': -1.5, 'patamar-dois': -4, 'patamar-tres': -6.6, 'patamar-quatro': -8.8, 'fundo-baixo': -11.4, 'poco-fundo': -14, 'ponte-do-vao': -7.2, 'nivel-dos-toldos': -6.4,
+        'vao-norte': -2.6, 'escada-norte': -4.6, 'corda-longa': -3.2, 'cisterna-nova': -5.4, 'boca-velha': -5
+    }).map(([k, h]) => [`local/edimos/${k}`, h]));
+    const PORTE_SUSPENSO = { capital: 5, distrito: 2.8, vila: 2.6, aldeia: 2.1 };
+
+    // Contorno liso e depois quebrado como rocha, em pontos de meio em meio.
+    let contorno = null;
+    F.beiraDaCratera = () => {
+        if (contorno) return contorno;
+        let p = [];
+        for (let i = 0; i < CRATERA.beira.length; i += 2) p.push([CRATERA.beira[i], CRATERA.beira[i + 1]]);
+        for (let v = 0; v < 2; v++) p = p.flatMap((a, i) => { const b = p[(i + 1) % p.length]; return [[a[0] * .75 + b[0] * .25, a[1] * .75 + b[1] * .25], [a[0] * .25 + b[0] * .75, a[1] * .25 + b[1] * .75]]; });
+        const q = [];
+        p.forEach((a, i) => { const b = p[(i + 1) % p.length], n = max(1, Math.round(hypot(b[0] - a[0], b[1] - a[1]) / .5)); for (let k = 0; k < n; k++) q.push([a[0] + (b[0] - a[0]) * k / n, a[1] + (b[1] - a[1]) * k / n]); });
+        return contorno = q.map((a, i) => {
+            const u = q[(i + q.length - 2) % q.length], w = q[(i + 2) % q.length], l = hypot(w[0] - u[0], w[1] - u[1]) || 1, d = (ruido(a[0] / 3.4 + 5, a[1] / 3.4) - .5) * 1.7 + (ruido(a[0] / 1.1, a[1] / 1.1 + 9) - .5) * .7;
+            return [a[0] - (w[1] - u[1]) / l * d, a[1] + (w[0] - u[0]) / l * d];
+        });
+    };
+    // Quanto um ponto está para dentro do vão: positivo lá dentro, negativo na terra em volta. Vale até oito de distância.
+    const VAO = F.VAO = { x: 418, y: 678, w: 100, h: 90, n: 4, longe: 8 };
+    let vao = null;
+    F.gradeDoVao = () => {
+        if (vao) return vao;
+        const { x, y, w, h, n, longe } = VAO, lx = w * n + 1, ly = h * n + 1, d = new Float32Array(lx * ly).fill(longe), p = F.beiraDaCratera();
+        const dentro = new Uint8Array(lx * ly);
+        for (let j = 0; j < ly; j++) {
+            const yy = y + j / n + .0003, c = [];
+            p.forEach((a, i) => { const b = p[(i + 1) % p.length]; if ((a[1] > yy) !== (b[1] > yy)) c.push(a[0] + (b[0] - a[0]) * (yy - a[1]) / (b[1] - a[1])); });
+            c.sort((a, b) => a - b);
+            for (let k = 0; k + 1 < c.length; k += 2) for (let i = max(0, Math.ceil((c[k] - x) * n)); i < lx && x + i / n <= c[k + 1]; i++) dentro[j * lx + i] = 1;
+        }
+        p.forEach((a, k) => {
+            const b = p[(k + 1) % p.length], dx = b[0] - a[0], dy = b[1] - a[1], q = dx * dx + dy * dy || 1;
+            for (let j = max(0, floor((min(a[1], b[1]) - longe - y) * n)); j < min(ly, (max(a[1], b[1]) + longe - y) * n); j++) for (let i = max(0, floor((min(a[0], b[0]) - longe - x) * n)); i < min(lx, (max(a[0], b[0]) + longe - x) * n); i++) {
+                const X = x + i / n, Y = y + j / n, t = max(0, min(1, ((X - a[0]) * dx + (Y - a[1]) * dy) / q)), v = hypot(a[0] + dx * t - X, a[1] + dy * t - Y), o = j * lx + i;
+                if (v < d[o]) d[o] = v;
+            }
+        });
+        for (let o = 0; o < d.length; o++) if (!dentro[o]) d[o] = -d[o];
+        return vao = { d, lx, ly };
+    };
+    F.vao = (x, y) => {
+        const a = (x - VAO.x) * VAO.n, b = (y - VAO.y) * VAO.n;
+        if (!(a >= 0 && b >= 0 && a < VAO.w * VAO.n && b < VAO.h * VAO.n)) return -VAO.longe;
+        const { d, lx } = F.gradeDoVao(), i = floor(a), j = floor(b), u = a - i, v = b - j, o = j * lx + i;
+        return (d[o] * (1 - u) + d[o + 1] * u) * (1 - v) + (d[o + lx] * (1 - u) + d[o + lx + 1] * u) * v;
+    };
+    // O ponto k do contorno visto na altura h: a parede vai fechando para o fundo, em camadas de rocha.
+    F.parede = (k, h) => {
+        const p = F.beiraDaCratera(), a = p[((k % p.length) + p.length) % p.length], f = max(0, CRATERA.borda - h), t = f / (CRATERA.borda - CRATERA.fundo), camada = f / 2.4, i = floor(camada);
+        const s = .012 + .2 * t + .1 * t * t + .016 * (i + liso(.55, .9, camada - i) - camada) + ((ruido(a[0] / 2.3 + a[1] * .3, h / 1.7 + 20) - .5) * .034 + (ruido(a[0] / 6 + 3, a[1] / 6 + h / 7) - .5) * .06) * min(1, f / 1.5);
+        return [a[0] + (CRATERA.x - a[0]) * s, a[1] + (CRATERA.y - a[1]) * s];
     };
 
     // Alisa o chão onde há lugar e deixa a subida em volta, sem mexer no mar.
@@ -78,10 +134,14 @@
             for (let y = floor(l.y - R); y <= l.y + R + 1; y++) for (let x = floor(l.x - R); x <= l.x + R + 1; x++) if (x >= 0 && y >= 0 && x < W && y < N && (!sd || sd[y * W + x] > .4)) { soma += H[y * W + x]; n++; }
             l.h = max(chaoMinimo(l), n ? soma / n : 0);
             // Porto fica no nível do mar, mesmo com a serra encostada nas costas.
-            if (sd && F.naCratera(l.x, l.y) > 1.2) l.h = min(l.h, .4 + max(0, F.em(sd, l.x, l.y) - 6) * .7);
+            const solto = sd ? F.SUSPENSOS[l.chave] : undefined, beira = sd ? F.vao(l.x, l.y) : -9;
+            if (solto !== undefined) l.h = solto;
+            else if (sd && beira < -7) l.h = min(l.h, .4 + max(0, F.em(sd, l.x, l.y) - 6) * .7);
             for (let y = max(0, floor(l.y - longe)); y <= min(C, l.y + longe); y++) for (let x = max(0, floor(l.x - longe)); x <= min(L, l.x + longe); x++) {
                 const o = y * W + x, fora = max(0, hypot(x - l.x, y - l.y) - R) * .95;
                 if (sd && sd[o] <= 0) continue;
+                // Lugar da borda não desce para dentro do vão, e lugar do vão não rebaixa a borda.
+                if (sd && (solto === undefined ? beira > -7 && F.vao(x, y) > 1.8 : F.vao(x, y) < 1.8)) continue;
                 H[o] = min(max(H[o], l.h - fora), l.h + fora);
             }
         }
@@ -138,10 +198,11 @@
             const longe = liso(2, 26, d);
             H[o] = .42 * (1 - exp(-d / 1.3)) + .75 * (1 - exp(-max(0, d - 1.5) / 14)) + (fbm(x / 34, y / 34) - .42) * 2.3 * longe + (fbm(x / 9 + 40, y / 9) - .5) * .5 * longe + monte[o] * liso(0, 5, d);
             H[o] = max(H[o], min(.3, d * .3));
-            const r = F.naCratera(x, y);
-            if (r < 1.5) {
-                const borda = 2.6 * exp(-(((r - 1.06) / .16) ** 2));
-                H[o] = r < 1 ? 2.4 + (CRATERA.fundo - 2.4) * degrau(r) + borda * .15 : H[o] * (1 - .6 * exp(-((r - 1) / .2))) + borda * .8 + .6 * exp(-((r - 1) / .2));
+            // Em volta do vão a terra sobe até a borda. Lá dentro esta altura é só onde a vista pousa: quem desenha a cratera é js/mapa3d-edimos.js.
+            const v = F.vao(x, y);
+            if (v > -7.9) {
+                const borda = min(CRATERA.borda + (ruido(x / 4, y / 4) - .5) * .7, d * 1.1);
+                H[o] = v < 1.8 ? H[o] + (borda - H[o]) * liso(7.8, .8, -v) : max(-13, borda - 2 - (v - 1.8) * 1.1);
             }
         }
         assentar(H, sd, lugares, () => .34);

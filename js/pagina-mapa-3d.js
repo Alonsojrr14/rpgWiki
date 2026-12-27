@@ -16,7 +16,7 @@
         const fotos = A.script('js/modelos.js').then(() => A.trazerMapa()).catch(() => null);
         await Promise.all(['js/mapa3d-pecas.js', 'js/mapa3d-vida.js'].map(A.script));
         await fotos;
-        await Promise.all(['js/mapa3d-cena.js', 'js/mapa3d-mundo.js', 'js/mapa3d-cidade.js'].map(A.script));
+        await Promise.all(['js/mapa3d-cena.js', 'js/mapa3d-mundo.js', 'js/mapa3d-cidade.js', 'js/mapa3d-edimos.js'].map(A.script));
     } catch { return falhar('O mapa não carregou', 'Verifique a conexão e recarregue a página.'); }
 
     const C = A.cena3D({ tela, calmo, leve });
@@ -136,7 +136,9 @@
     const paraCaber = (w, h) => { const [a, b] = meiaTela(); return max(w / 2 / a, h / 2 / b * .82); };
     const ajustar = () => { if (estreito.matches) C.dar(0, pagina.dataset.folha === 'alta' ? tela.clientHeight * .21 : 0); else C.dar(-(folha.offsetWidth + 16) / 2, 0); };
     const verTudo = tempo => C.voar({ x: M.largura / 2, y: M.altura / 2 + 26, d: min(1560, paraCaber(M.largura, M.altura * 1.16)), az: NORTE, el: 1.05 }, tempo);
-    const focar = (x, y, d, el = .72, sobe = 0) => C.voar(C.vistaLivre(x, y, d, C.olho().az, el, sobe));
+    const focar = (x, y, d, el = .72, sobe = 0, az = C.olho().az) => C.voar(C.vistaLivre(x, y, d, az, el, sobe));
+    // Lugar pendurado na parede da cratera se vê do meio do vão.
+    const doVao = l => { const F = A.FORMA_3D; return l.chave in F.SUSPENSOS && F.vao(l.x, l.y) < 8 ? Math.atan2(F.CRATERA.y - l.y, F.CRATERA.x - l.x) : undefined; };
     const enquadrar = slug => { const [a, b, c, d] = T.reinos[slug].caixa; C.voar({ x: (a + c) / 2, y: (b + d) / 2, d: max(60, min(700, paraCaber(c - a, d - b) * 1.12)), el: .85 }); };
 
     // De perto, o lugar mais próximo do meio da tela vira cidade de verdade.
@@ -273,7 +275,7 @@
         else if (aberto.tipo === 'entrada') focar(...cidadeSob(p[1]).boca, 26, .65);
         else if (aberto.tipo === 'caminho') { const l = A.linhasDoTunel(caminhos.get(chave).nome).flat(), xs = l.map(q => q[0]), ys = l.map(q => q[1]), c = [min(...xs), min(...ys), max(...xs), max(...ys)]; C.voar({ x: (c[0] + c[2]) / 2, y: (c[1] + c[3]) / 2, d: max(90, min(1300, paraCaber(c[2] - c[0] + 40, c[3] - c[1] + 40))), el: .95 }); }
     }
-    function descer(l, el = .62) { focar(l.x, l.y, l.r * (tela.clientWidth < tela.clientHeight ? 7 : 5.4), el); chamar(l); }
+    function descer(l, el = .62) { focar(l.x, l.y, l.r * (tela.clientWidth < tela.clientHeight ? 7 : 5.4), el, 0, doVao(l)); chamar(l); }
     async function verRuas(chave, ver) {
         const alvo = lugarDe(chave), minha = vez;
         descer(alvo, .55);

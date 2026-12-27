@@ -77,7 +77,7 @@
             solo: juntar(planta.solos.map(s => s.p)), quadras: juntar(planta.quarteiroes),
             campos: porTom(campos, cor.campo), sulcos: sulcar([...campos, ...(planta.quintais || [])]), quintais: porTom(planta.quintais || [], cor.quintal),
             corDaAgua: planta.baixo ? cor.agua : '#4a8791', agua: aguas.length && juntar(aguas), costa: juntar(costas, false), rio: planta.rio && juntar([planta.rio.linha], false),
-            muros: juntar(planta.muros, false), gruta: planta.gruta && juntar([planta.gruta]),
+            muros: juntar(planta.muros, false), gruta: planta.gruta && juntar([planta.gruta]), tabuleiro: planta.tabuleiro && juntar(planta.tabuleiro),
             vias: planta.vias.map(v => ({ v, c: tracar(new Path2D(), cidade && v.classe !== 'praca' ? v.linha : G.suavizar(v.linha, 1), v.classe === 'praca') }))
         };
         const copas = cor.copa.map(() => new Path2D()), luz = new Path2D();
@@ -95,7 +95,7 @@
     // Tamanho de cada lugar no mapa, em unidades: bem maior que o real, como nos mapas antigos.
     const espaco = (planta, folga) => min(1.1 + 1.9 * max(0, min(1, (planta.L - 190) / 1300)), folga * .46);
 
-    A.telaDaPlanta = ({ tela, camada, camera, chao, escolher, topo, vizinhos, ligacoes, tracado, lua }) => {
+    A.telaDaPlanta = ({ tela, camada, camera, chao, escolher, topo, vizinhos, ligacoes, tracado, lua, vao }) => {
         const daTela = tela.getContext('2d');
         let x = daTela;
         const SOBRA = 260;
@@ -142,6 +142,7 @@
             const it = { chave, planta: nova, xy, nivel, visto: 0 };
             it.U = espaco(nova, folga);
             it.s = it.U / nova.L;
+            if (nova.tabuleiro) { it.s = nova.raio / nova.R; it.U = it.s * nova.L; }
             if (!nova.baixo && nova.costas.length && nova.mar !== null) {
                 const praia = chao.atePraia(xy, nova.mar);
                 if (nova.ilha) {
@@ -203,12 +204,12 @@
             const cima = nivel === 'superficie', comCosta = lista.filter(it => it.costa);
             const riachos = [...feitas.values()].filter(it => it.riacho).map(it => it.riacho), cortes = cima ? [...chao.leitos, ...comCosta.map(it => it.costa.mar), ...riachos] : [];
             aVista = chao.recortar([c[0] - 3, c[1] - 3, c[2] + 3, c[3] + 3], e, cortes, comCosta.map(it => it.costa.cabo));
-            chao.pintar(x, c, e, nivel, { lua: lua(), vista: aVista, chaos: () => { for (const it of lista) chaoDe(it, nivel); }, livre: p => !perto.some(([o, r]) => (p[0] - o[0]) ** 2 + (p[1] - o[1]) ** 2 < r) });
+            chao.pintar(x, c, e, nivel, { lua: lua(), vista: aVista, vao: vao(), chaos: () => { for (const it of lista) chaoDe(it, nivel); }, livre: p => !perto.some(([o, r]) => (p[0] - o[0]) ** 2 + (p[1] - o[1]) ** 2 < r) });
             mundo();
             const barcos = estradasDoMundo(c, lista, nivel, { rios: [...chao.leitos, ...riachos], mares: comCosta.map(it => it.costa.mar), cabos: comCosta.map(it => it.costa.cabo) });
             for (const it of lista) comPlanta(it, () => {
                 const px = noLugar(it, d);
-                if (it.planta.casas.length < 500 || parado && px / medir.dpr < 2 * FOLHA * it.planta.L / LADO) { terreno(px, it); construcoes(px, it); return; }
+                if (it.planta.casas.length < 500 || parado && px / medir.dpr < 2 * FOLHA * it.planta.L / LADO) { inteira(px, it); return; }
                 const l = it.planta.L * FOLHA;
                 x.drawImage(retrato(it), -l, -l, 2 * l, 2 * l);
             });
@@ -232,8 +233,7 @@
             x = c.getContext('2d');
             x.setTransform(k, 0, 0, k, LADO / 2, LADO / 2);
             x.lineJoin = x.lineCap = 'round';
-            terreno(1 / k, it);
-            construcoes(1 / k, it);
+            inteira(1 / k, it);
             x = daTela;
             retratos.set(it.chave, c);
             if (retratos.size > 6) retratos.delete(retratos.keys().next().value);
@@ -249,7 +249,7 @@
         };
         function chaoDe(it, nivel) {
             const l = chao.liso(nivel);
-            if (!l || it.ilha) return;
+            if (!l || it.ilha || it.planta.tabuleiro) return;
             x.fillStyle = tinta(it, chao.corEm(l.terra, it.xy));
             x.beginPath();
             x.arc(...it.xy, it.U * 1.15, 0, PI * 2);
@@ -345,8 +345,11 @@
                 });
             }
             const cor = PAPEIS[nivel === 'superficie' ? 'cima' : 'baixo'];
+            const semVao = nivel === 'superficie' && vao?.().beira;
             const traco = (forma, tinta, larg, tracejado = []) => { x.strokeStyle = tinta; x.lineWidth = larg; x.setLineDash(tracejado); x.stroke(forma); };
             x.save();
+            // Dentro da cratera de Edimos o caminho é a ponte do retrato, não a estrada riscada.
+            if (semVao) { const p = new Path2D(); p.rect(c[0], c[1], c[2] - c[0], c[3] - c[1]); p.addPath(semVao); x.clip(p, 'evenodd'); }
             x.lineCap = 'butt';
             traco(canal, '#2f5f6c', max(10 * px, .1));
             traco(canal, '#5f9fb0', max(8 * px, .085));
@@ -403,6 +406,28 @@
             x.textAlign = 'start';
         }
         const naRocha = it => { const l = chao.liso(it.nivel); return l ? `rgb(${chao.corEm(l.terra, it.xy).map((v, i) => round(v * .6 + [44, 49, 54][i] * .4))})` : null; };
+        // Cidade suspensa só existe em cima das plataformas: em volta, vê-se o vão.
+        function inteira(px, it) {
+            if (!f.tabuleiro) { terreno(px, it); construcoes(px, it); return; }
+            x.save();
+            x.translate(planta.R * .012, planta.R * .02);
+            x.fillStyle = '#0a0705b0';
+            x.fill(f.tabuleiro, 'evenodd');
+            x.restore();
+            x.fillStyle = f.cor.rua;
+            x.fill(f.tabuleiro, 'evenodd');
+            x.save();
+            x.clip(f.tabuleiro, 'evenodd');
+            terreno(px, it);
+            construcoes(px, it);
+            x.restore();
+            x.strokeStyle = f.cor.tinta;
+            x.lineWidth = max(2.2, px * 1.1);
+            x.stroke(f.tabuleiro);
+            x.strokeStyle = f.cor.muro || f.cor.via;
+            x.lineWidth = max(1.1, px * .5);
+            x.stroke(f.tabuleiro);
+        }
         function terreno(px, it) {
             const { cor } = f, grosso = v => max(v, px * .7);
             if (planta.baixo) {

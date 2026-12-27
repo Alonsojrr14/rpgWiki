@@ -24,7 +24,7 @@
         cena.add(emCima, embaixo);
         const U = {
             tempo: { value: 0 }, noite: { value: 0 }, esc: { value: 1 }, dist: { value: 900 }, sol: { value: new T.Color() }, dir: { value: new T.Vector3(0, 1, 0) }, ceu: { value: new T.Color() }, nevoa: { value: new T.Color() },
-            pertoNevoa: { value: 900 }, longeNevoa: { value: 4200 }, faixas: { value: 0 }, tFaixas: { value: null }, tEscolha: { value: null }, escolha: { value: 0 },
+            pertoNevoa: { value: 900 }, longeNevoa: { value: 4200 }, faixas: { value: 0 }, tFaixas: { value: null }, tVao: { value: null }, vao: { value: new T.Vector4(0, 0, 1, 1) }, tEscolha: { value: null }, escolha: { value: 0 },
             furos: { value: Array.from({ length: FUROS }, () => new T.Vector3(0, 0, 0)) }
         };
         const mundo = { superficie: null, subterraneo: null };
@@ -57,6 +57,7 @@
                 vec3 pr=pd.rgb*pd.rgb*(.62+.62*rr(vec2(q.x*.8+q.y*.5,vM.y*2.6+r1*2.)))*mix(.92,.8+.4*r2,perto);
                 c=mix(c,pr,pd.a*smoothstep(.02,.17,ladeira+(r1-.5)*.1));
                 c=mix(c,vec3(.80,.86,.93),forma.a*smoothstep(.62,.3,ladeira+(r1-.5)*.2));
+                float rocha=smoothstep(-6.5,-2.5,noVao+(r1-.5)*2.6);c=mix(c,mix(vec3(.47,.24,.1),vec3(.66,.4,.19),rr(q*.7)*.6+r2*.4),rocha);
                 vec4 fx=texture2D(tFaixas,uv);c=mix(c,fx.rgb,fx.a*.62*faixas);
                 float nuvem=smoothstep(.42,.72,rr(q/118.+vec2(tempo*.014,tempo*.005))*.62+rr(q/43.+vec2(tempo*.02,3.))*.38);
                 c*=1.-.24*nuvem*(1.-noite)*smoothstep(8.,60.,dist);`,
@@ -77,10 +78,11 @@
                 Object.assign(s.uniforms, U, proprios);
                 s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vM;').replace('#include <beginnormal_vertex>', 'vec3 objectNormal=vec3(0.,1.,0.);').replace('#include <begin_vertex>', '#include <begin_vertex>\nvM=position;');
                 s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>
-                    varying vec3 vM;uniform sampler2D tChao,tForma,tPedra,tFaixas,tEscolha,tPlanta;uniform float tempo,noite,faixas,escolha,dist;uniform vec3 furos[${FUROS}];uniform vec4 onde;${RUIDO}`)
+                    varying vec3 vM;uniform sampler2D tChao,tForma,tPedra,tFaixas,tEscolha,tPlanta,tVao;uniform vec4 vao;uniform float tempo,noite,faixas,escolha,dist;uniform vec3 furos[${FUROS}];uniform vec4 onde;${RUIDO}`)
                     .replace('#include <map_fragment>', `
                     vec2 q=vM.xz,uv=(q+vec2(${MX}.,${MZ}.))/vec2(${L}.,${C}.),uG=(q+vec2(${MX}.5,${MZ}.5))/vec2(${W}.,${N}.);
                     ${planta ? '' : `for(int i=0;i<${FUROS};i++)if(distance(q,furos[i].xy)<furos[i].z)discard;`}
+                    ${qual === 'superficie' ? `vec2 uv2=(q+vec2(${MX}.,${MZ}.)-vao.xy)/vao.zw;float noVao=uv2.x>0.&&uv2.y>0.&&uv2.x<1.&&uv2.y<1.?(texture2D(tVao,uv2).r*255.-128.)/15.:-9.;if(noVao>0.)discard;` : ''}
                     float px=length(fwidth(q));float perto=smoothstep(1.1,.12,px);
                     float r1=rr(q*1.9),r2=mix(.5,rr(q*7.3),smoothstep(.4,.05,px));float r3=mix(.5,rr(q*31.)*.6+rr(q*83.)*.4,smoothstep(.06,.008,px));
                     vec4 forma=texture2D(tForma,uG);
@@ -100,16 +102,16 @@
         }
 
         // O chão em quadros de 128: serra em malha fina, planície em malha larga, e tudo pela metade quando longe.
-        function malhaDoChao(H, material, pai, serve, passoDe) {
+        function malhaDoChao(H, material, pai, serve, passoDe, fura) {
             const quadros = [], TILE = 32, GRUPO = 128;
             for (let gy = 0; gy < C; gy += GRUPO) for (let gx = 0; gx < L; gx += GRUPO) {
                 const pos = [], fino = [], largo = [];
                 let alto = 0;
                 for (let ty = gy; ty < gy + GRUPO; ty += TILE) for (let tx = gx; tx < gx + GRUPO; tx += TILE) {
                     if (!serve(tx, ty, TILE)) continue;
-                    const p = passoDe(tx, ty, TILE), n = TILE / p, base = pos.length / 3, em = (i, j) => base + j * (n + 1) + i;
+                    const p = passoDe(tx, ty, TILE), n = TILE / p, base = pos.length / 3, em = (i, j) => base + j * (n + 1) + i, oco = (i, j) => fura && fura(tx + i * p, ty + j * p);
                     for (let j = 0; j <= n; j++) for (let i = 0; i <= n; i++) { const x = tx + i * p, y = ty + j * p, h = H[y * W + x]; alto = max(alto, h); pos.push(x - MX, h, y - MZ); }
-                    const tecer = (idx, k) => { for (let j = 0; j < n; j += k) for (let i = 0; i < n; i += k) { const [a, b, c, d] = [em(i, j), em(i + k, j), em(i, j + k), em(i + k, j + k)]; if ((i / k + j / k) % 2) idx.push(a, c, b, b, c, d); else idx.push(a, c, d, a, d, b); } };
+                    const tecer = (idx, k) => { for (let j = 0; j < n; j += k) for (let i = 0; i < n; i += k) { if (oco(i, j) && oco(i + k, j) && oco(i, j + k) && oco(i + k, j + k)) continue; const [a, b, c, d] = [em(i, j), em(i + k, j), em(i, j + k), em(i + k, j + k)]; if ((i / k + j / k) % 2) idx.push(a, c, b, b, c, d); else idx.push(a, c, d, a, d, b); } };
                     tecer(fino, 1);
                     tecer(largo, n >= 16 ? 2 : 1);
                     // Barra que desce na beira de cada quadro, para a emenda entre malhas diferentes não abrir fresta.
@@ -330,7 +332,13 @@
         });
         for (const n of ['pointerup', 'pointercancel']) window.addEventListener(n, e => { dedos.delete(e.pointerId); torcao = null; });
 
-        const alturaEm = (x, y) => { const m = mundo[nivel]; return m && x > 0 && y > 0 && x < L && y < C ? max(nivel === 'superficie' && F.em(m.sd, x, y) <= 0 ? 0 : -20, F.em(m.H, x, y)) : 0; };
+        // No vão de Edimos o chão é a plataforma, e perto dela a câmera pousa na altura dela, não na borda.
+        const suspensos = [];
+        const alturaEm = (x, y) => {
+            if (nivel === 'superficie' && suspensos.length && F.vao(x, y) > 0) for (const l of suspensos) { const d = hypot(x - l.x, y - l.y) / l.r; if (d < 1.4) return l.h + (doChao(x, y) - l.h) * F.liso(1, 1.4, d); }
+            return doChao(x, y);
+        };
+        const doChao = (x, y) => { const m = mundo[nivel]; return m && x > 0 && y > 0 && x < L && y < C ? max(nivel === 'superficie' && F.em(m.sd, x, y) <= 0 ? 0 : -20, F.em(m.H, x, y)) : 0; };
         let voo = null, usou = 0;
         const olho = () => { const d = cam.position.clone().sub(ctl.target), r = d.length() || 1; return { x: ctl.target.x + MX, y: ctl.target.z + MZ, d: r, az: atan2(d.z, d.x), el: Math.asin(max(-1, min(1, d.y / r))) }; };
         const pousar = o => { const h = alturaEm(o.x, o.y) + (o.sobe || 0); ctl.target.set(o.x - MX, h, o.y - MZ); cam.position.set(o.x - MX + cos(o.el) * cos(o.az) * o.d, h + sin(o.el) * o.d, o.y - MZ + cos(o.el) * sin(o.az) * o.d); };
@@ -464,7 +472,7 @@
         return {
             T, U, R, cena, cam, ctl, emCima, embaixo, mundo, ao, passos, medidas, MX, MZ,
             doMapa, deDados, virar, materialDoChao, malhaDoChao, marinho, fita, repetir, postar, daPeca, daMarca, LUZES, O,
-            alturaEm, voar, vistaLivre, olho, pousar, chaoEm, projetar, medir, dar, mudarHora,
+            alturaEm, suspensos, piso: alturaEm, voar, vistaLivre, olho, pousar, chaoEm, projetar, medir, dar, mudarHora,
             voando: () => Boolean(voo), parar: () => { voo = null; }, chegarJa: () => { if (voo) { voo.t = .9999; passarVoo(.1); } if (passagem < 1) { passagem = .999; passarHora(.1); } }, hora: () => hora, sujar: () => { sombra.suja = true; },
             furar: (i, x, y, r) => { U.furos.value[i].set(x - MX, y - MZ, r); }, FUROS, luaNoCeu: idade => uCeu.lua.value.set(idade, nivel === 'superficie' ? 1 : 0, 0),
             nivel: () => nivel, trocarNivel(n) { nivel = n; emCima.visible = n === 'superficie'; embaixo.visible = n !== 'superficie'; uCeu.lua.value.y = n === 'superficie' ? 1 : 0; mudarHora(null, true); },

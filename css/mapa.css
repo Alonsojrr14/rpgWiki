@@ -171,7 +171,8 @@ svg:not(.perto) .m-marca:not(:hover, :focus-visible, .ativo) .m-sub { display: n
 .legenda .risco:has(.de-barco) { background: #2f6a80; }
 
 .m-lua { position: absolute; width: 60px; height: 60px; pointer-events: none; transition: opacity .5s; }
-.mundo[data-nivel='subterraneo'] .m-lua, .com-original .m-lua { opacity: 0; }
+.m-vao { position: absolute; max-width: none; pointer-events: none; transition: opacity .5s; }
+.mundo[data-nivel='subterraneo'] :is(.m-lua, .m-vao), .com-original :is(.m-lua, .m-vao) { opacity: 0; }
 .luas { display: grid; grid-template-columns: repeat(8, 1fr); gap: .15rem; margin: .3rem 0 .6rem; }
 .painel .luas button { display: grid; place-items: center; min-height: 2.75rem; padding: 0; border: 1px solid transparent; border-radius: 7px; }
 .painel .luas button:hover { border-color: var(--moldura); }

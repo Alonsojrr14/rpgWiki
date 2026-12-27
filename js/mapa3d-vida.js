@@ -20,7 +20,7 @@
         const naPonte = p => planta.pontes.some(o => { const x = p[0] - o.p[0], y = p[1] - o.p[1]; return abs(x * cos(o.a) + y * sin(o.a)) < o.c / 2 + 3 && abs(-x * sin(o.a) + y * cos(o.a)) < o.larg / 2 + 1; });
         const noRio = p => Boolean(planta.rio) && G.naLinha(p, planta.rio.linha).d < planta.rio.larg / 2 + .6;
         const noMar = p => planta.aguas.some(a => G.dentro(a, p)), tapado = p => feito.tapumes.some(t => hypot(t[0] - p[0], t[1] - p[1]) < t[2]);
-        const livre = p => hypot(p[0], p[1]) < LIMITE && !tapado(p) && !noMar(p) && !emCasa(p) && (!noRio(p) || naPonte(p));
+        const livre = p => hypot(p[0], p[1]) < LIMITE && (!planta.noTabuleiro || planta.noTabuleiro(p)) && !tapado(p) && !noMar(p) && !emCasa(p) && (!noRio(p) || naPonte(p));
         const trechos = [];
         for (const v of planta.vias) if (v.classe !== 'praca') {
             let t = [];
@@ -257,6 +257,7 @@
             // Dentro dos muros o chão é liso. Dali para fora ele desce até o do mapa, como em js/mapa3d-cidade.js.
             const chao = (px, py) => {
                 const q = hypot(px, py) * s, x = l.x + px * s, y = l.y + py * s;
+                if (d.relevo) return l.h + (d.altura(px, py) + .5) * s;
                 if (q < l.r * 1.02) return l.h + .03 * s;
                 const f = A.encostaDaCidade(d, l, px, py);
                 return l.h * (1 - f) + (C.alturaEm(x, y) + .02) * f + .03 * s;

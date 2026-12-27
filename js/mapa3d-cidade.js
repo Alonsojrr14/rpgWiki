@@ -90,6 +90,7 @@
         const m = new T.MeshLambertMaterial(), F = A.FOTOS_DO_MAPA, fotos = F && { tCasas: { value: A.tiraDeFotos(F.casas, leve ? 256 : 512, leve ? 2 : 8) }, medias: { value: F.medias.map(q => new T.Vector3(...q.map(v => v ** 2.2))) } };
         if (F) m.defines = { FOTOS: 1 };
         m.onBeforeCompile = s => {
+            A.comAbismo(s, U);
             Object.assign(s.uniforms, { noite: U.noite, tempo: U.tempo }, fotos);
             s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 cor;attribute vec2 jan;varying vec4 vC;varying vec2 vJ;uniform float tempo;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvC=cor;vJ=jan;if(abs(cor.a*255.-213.)<.5)transformed+=normal*(jan.y*.001*jan.x*.3*sin(tempo*4.6-jan.x*.8+position.x*31.));');
             s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>${MATERIA}`).replace('#include <color_fragment>', PINTAR)
@@ -110,7 +111,7 @@
     };
 
     A.cidades3D = (C, { pedir, leve, calmo }) => {
-        const material = daCasa(C.U, leve), vida = A.vida3D(C, { leve }), prontas = new Map(), pedidas = new Map();
+        const material = C.daCasa = daCasa(C.U, leve), vida = A.vida3D(C, { leve }), prontas = new Map(), pedidas = new Map();
         const LIMITE = min(C.FUROS, leve ? 2 : 3);
         const vagas = Array(C.FUROS).fill(null);
 
@@ -179,9 +180,35 @@
             return Rp;
         }
 
+        // Cidade suspensa: as ruas são pintadas em cima das plataformas, que já vieram com a cratera.
+        function pisoSuspenso(d, l, tex, pai) {
+            const { n, meia, z, chao } = d.relevo, k = 2 * meia / n, m = n + 1, pos = new Float32Array(m * m * 3), uv = new Float32Array(m * m * 2), idx = [], Rp = l.r * 1.42 / d.s;
+            for (let j = 0; j < m; j++) for (let i = 0; i < m; i++) { const o = j * m + i, x = i * k - meia, y = j * k - meia; pos.set([l.x + x * d.s - C.MX, l.h + (z[o] + .3) * d.s, l.y + y * d.s - C.MZ], o * 3); uv.set([x / Rp * .5 + .5, y / Rp * .5 + .5], o * 2); if (i && j && max(chao[o], chao[o - 1], chao[o - m], chao[o - m - 1]) > 0) idx.push(o - m - 1, o - 1, o - m, o - m, o - 1, o); }
+            const g = new T.BufferGeometry(), mat = new T.MeshLambertMaterial();
+            for (const [nome, v, q] of [['position', pos, 3], ['uv', uv, 2], ['chao', chao, 1]]) g.setAttribute(nome, new T.BufferAttribute(v, q));
+            g.setIndex(idx);
+            g.computeVertexNormals();
+            mat.userData.uniformes = { tPlanta: { value: tex } };
+            mat.onBeforeCompile = s => {
+                A.comAbismo(s, C.U);
+                s.uniforms.tPlanta = mat.userData.uniformes.tPlanta;
+                s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute float chao;varying float vChao;varying vec2 vU;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvChao=chao;vU=uv;');
+                s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vChao;varying vec2 vU;uniform sampler2D tPlanta;')
+                    .replace('#include <color_fragment>', `if(vChao<${(k * .17).toFixed(2)})discard;vec4 pt=texture2D(tPlanta,vU);vec2 lj=vU*${(Rp * 2 / 1.6).toFixed(1)};lj.x+=step(1.,mod(lj.y,2.))*.5;vec2 fj=abs(fract(lj)-.5);float dj=max(fwidth(lj.x),fwidth(lj.y)),junta=smoothstep(.5-.05-dj,.5,max(fj.x,fj.y))*(1.-smoothstep(.2,.8,dj));diffuseColor.rgb=mix(vec3(.47,.32,.155),pt.rgb,pt.a)*(1.-.28*junta);`);
+            };
+            const malha = new T.Mesh(g, mat);
+            malha.receiveShadow = true;
+            pai.add(malha);
+        }
+
         function levantar(d, l) {
             const g = new T.Group(), Rp = l.r * 1.42, tex = pintar(d, l, Rp);
-            chaoDaCidade(d, l, tex, g);
+            if (d.relevo) {
+                const { n, meia, z } = d.relevo, k = 2 * meia / n;
+                d.altura = (x, y) => { const a = max(0, min(n - .001, (x + meia) / k)), b = max(0, min(n - .001, (y + meia) / k)), i = Math.floor(a), j = Math.floor(b), u = a - i, v = b - j, o = j * (n + 1) + i; return (z[o] * (1 - u) + z[o + 1] * u) * (1 - v) + (z[o + n + 1] * (1 - u) + z[o + n + 2] * u) * v; };
+                pisoSuspenso(d, l, tex, g);
+            } else chaoDaCidade(d, l, tex, g);
+            const sobe = d.altura || (() => 0);
             const erguer = (c, x, h, y) => {
                 const casas = new T.BufferGeometry();
                 for (const [n, v, k, norma] of [['position', c.pos, 3], ['normal', c.nor, 4, true], ['cor', c.cor, 4, true]]) casas.setAttribute(n, new T.BufferAttribute(v, k, norma));
@@ -200,11 +227,11 @@
             if (barcos.length) C.repetir(P.andante('barco'), barcos, { pai: g });
             const tipoDaArvore = d.baixo ? l.mato || 'cogumelo-ambar' : d.solo === 'neve' ? 'pinheiro' : 'arvore';
             const arvores = d.arvores.filter(a => hypot(a[0], a[1]) * d.s < l.r * 1.3).map(([x, y, r], i) => ({ x: l.x + x * d.s, y: l.y + y * d.s, t: r * d.s * 1.9, giro: i * 2.4, h: 0 }));
-            for (const a of arvores) { const f = encosta(d, l, (a.x - l.x) / d.s, (a.y - l.y) / d.s); a.h = l.h * (1 - f) + C.alturaEm(a.x, a.y) * f; }
+            for (const a of arvores) { if (d.relevo) { a.h = l.h + sobe((a.x - l.x) / d.s, (a.y - l.y) / d.s) * d.s; continue; } const f = encosta(d, l, (a.x - l.x) / d.s, (a.y - l.y) / d.s); a.h = l.h * (1 - f) + C.alturaEm(a.x, a.y) * f; }
             if (arvores.length) C.repetir((arvores.length < (leve ? 160 : 420) && P.perto(tipoDaArvore)) || P.mato(tipoDaArvore), arvores, { pai: g });
 
-            const pontos = d.pinos.map(p => ({ ...p, x: l.x + p.p[0] * d.s, y: l.y + p.p[1] * d.s, h: (hypot(p.p[0], p.p[1]) * d.s > l.r * 1.2 ? C.alturaEm(l.x + p.p[0] * d.s, l.y + p.p[1] * d.s) : l.h) + max(5, p.topo) * d.s }));
-            const bairros = d.bairros.map(b => ({ ...b, x: l.x + b.c[0] * d.s, y: l.y + b.c[1] * d.s, h: l.h + 14 * d.s }));
+            const pontos = d.pinos.map(p => ({ ...p, x: l.x + p.p[0] * d.s, y: l.y + p.p[1] * d.s, h: (d.relevo ? l.h + sobe(...p.p) * d.s : hypot(p.p[0], p.p[1]) * d.s > l.r * 1.2 ? C.alturaEm(l.x + p.p[0] * d.s, l.y + p.p[1] * d.s) : l.h) + max(5, p.topo) * d.s }));
+            const bairros = d.bairros.map(b => ({ ...b, x: l.x + b.c[0] * d.s, y: l.y + b.c[1] * d.s, h: l.h + (sobe(...b.c) + 14) * d.s }));
             return { lugar: l, grupo: g, dados: d, vida: vida.criar(d, l, g), pontos, bairros, Rp, usada: performance.now() };
         }
 
@@ -216,6 +243,7 @@
             if (i >= 0) { vagas[i] = null; C.furar(i, 1e5, 1e5, 0); }
             prontas.delete(c.lugar.chave);
             c.lugar.sumir?.(false);
+            c.lugar.perto3d = false;
         }
 
         async function chamar(l) {
@@ -227,9 +255,10 @@
                 if (prontas.size >= LIMITE || vaga < 0) { derrubar([...prontas.values()].sort((a, b) => a.usada - b.usada)[0]); vaga = vagas.indexOf(null); }
                 vagas[vaga] = c;
                 (d.baixo ? C.embaixo : C.emCima).add(c.grupo);
-                C.furar(vaga, l.x, l.y, l.r * 1.37);
+                if (!d.relevo) C.furar(vaga, l.x, l.y, l.r * 1.37);
                 prontas.set(l.chave, c);
                 l.sumir?.(true);
+                l.perto3d = true;
                 C.sujar();
                 return c;
             }).finally(() => pedidas.delete(l.chave)));

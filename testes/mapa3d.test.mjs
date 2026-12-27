@@ -24,8 +24,32 @@ test('mapa em 3D: toda localidade fica em terra e no lugar em que o mapa a põe'
     for (const l of cima.lugares) {
         assert.ok(F.em(cima.sd, l.x, l.y) > 0, `${l.chave} no mar`);
         assert.ok(l.r > .5 && Number.isFinite(l.h), `${l.chave} sem chão`);
-        assert.ok(Math.abs(F.em(cima.H, l.x, l.y) - l.h) < 2.5, `${l.chave} fora da altura do chão`);
+        if (!(l.chave in F.SUSPENSOS)) assert.ok(Math.abs(F.em(cima.H, l.x, l.y) - l.h) < 2.5, `${l.chave} fora da altura do chão`);
     }
+});
+
+test('Edimos fica pendurada dentro da cratera, em alturas diferentes, com o vão por baixo', () => {
+    const daqui = cima.lugares.filter(l => l.chave in F.SUSPENSOS), K = F.CRATERA;
+    assert.equal(daqui.length, Object.keys(F.SUSPENSOS).length);
+    for (const l of daqui) {
+        assert.ok(F.vao(l.x, l.y) > 0, `${l.chave} fora do vão`);
+        assert.ok(l.h < K.borda && l.h > K.fundo + 20, `${l.chave} encostada no fundo ou acima da borda`);
+    }
+    assert.ok(new Set(daqui.map(l => l.h)).size >= 10);
+    for (const l of cima.lugares) if (l.chave.startsWith('local/edimos/') && !(l.chave in F.SUSPENSOS)) assert.ok(F.vao(l.x, l.y) <= 0, `${l.chave} está no ar sem plataforma`);
+    // O arquivo pronto e o contorno do mapa comum saem da mesma ferramenta: mudou um lugar, rode node ferramentas/edimos-3d.mjs.
+    const caixa = { Aedros: {} };
+    vm.runInNewContext(ler('gerado/edimos-tabuleiros.js'), caixa);
+    const { TABULEIROS, VAO } = caixa.Aedros, volta = l => l.reduce((n, _, i) => i % 2 ? n : n + l[i] * l[(i + 3) % l.length] - l[(i + 2) % l.length] * l[i + 1], 0) / 2;
+    assert.deepEqual([...VAO.beira], [...K.beira]);
+    assert.deepEqual(Object.keys(TABULEIROS).sort(), Object.keys(F.SUSPENSOS).sort());
+    for (const l of daqui) {
+        const t = TABULEIROS[l.chave];
+        assert.ok(Math.abs(t.r - l.r) < .01, `${l.chave} mudou de tamanho: refaça edimos.gz`);
+        assert.ok(t.beira.reduce((n, a) => n + volta(a), 0) < -1000, `${l.chave} com plataforma aberta`);
+    }
+    assert.ok(statSync(`${RAIZ}/assets/mapa/3d/edimos.gz`).size < 2.6 * 1024 * 1024);
+    assert.ok(statSync(`${RAIZ}/assets/mapa/edimos.webp`).size < 400 * 1024);
 });
 
 test('mapa em 3D: rio nenhum sobe, e as serras são as mais altas', () => {
@@ -102,7 +126,7 @@ test('mapa em 3D: todo lugar habitado tem vida, e ninguém atravessa casa, rio o
 test('mapa em 3D: mora na seção Beta e não entra no mapa nem nos planos', () => {
     assert.match(ler('js/casca.js'), /\['Beta', \[\s*\['mapa-3d\.html'/);
     for (const p of ['mapa.html', 'planos.html']) assert.doesNotMatch(ler(p), /mapa3d|mapa-3d|tres\.js/, p);
-    for (const f of ['pagina-mapa-3d.js', 'mapa3d-cena.js', 'mapa3d-mundo.js', 'mapa3d-cidade.js', 'mapa3d-oficina.js', 'mapa3d-obras.js', 'mapa3d-vida.js']) for (const [, caminho] of ler(`js/${f}`).matchAll(/'((?:\.\.\/)?(?:assets|js|gerado|dados)\/[\w./-]+\.\w+)'/g)) assert.ok(existsSync(`${RAIZ}/${caminho.replace('../', '')}`), `${f}: ${caminho}`);
+    for (const f of ['pagina-mapa-3d.js', 'mapa3d-cena.js', 'mapa3d-mundo.js', 'mapa3d-cidade.js', 'mapa3d-oficina.js', 'mapa3d-obras.js', 'mapa3d-vida.js', 'mapa3d-edimos.js', 'mapa3d-suspensa.js']) for (const [, caminho] of ler(`js/${f}`).matchAll(/'((?:\.\.\/)?(?:assets|js|gerado|dados)\/[\w./-]+\.\w+)'/g)) assert.ok(existsSync(`${RAIZ}/${caminho.replace('../', '')}`), `${f}: ${caminho}`);
 });
 
 test('mapa em 3D: cabe no celular', () => {

@@ -11,7 +11,7 @@
     const TITULO = document.title;
 
     try {
-        await Promise.all(['gerado/indice-locais.js', 'gerado/mapa-reinos.js', 'gerado/subterraneo.js', 'dados/territorios.js', 'dados/tuneis.js', 'dados/fundos.js', 'dados/estradas.js'].map(A.script));
+        await Promise.all(['gerado/indice-locais.js', 'gerado/mapa-reinos.js', 'gerado/subterraneo.js', 'dados/territorios.js', 'dados/tuneis.js', 'dados/fundos.js', 'dados/estradas.js', 'gerado/edimos-tabuleiros.js'].map(A.script));
     } catch {
         painel.innerHTML = '<h2>O mapa não carregou</h2><p>Verifique a conexão e recarregue a página.</p>';
         return;
@@ -78,6 +78,8 @@
         .map(m => letreiro({ chave: m.chave, href: A.url(m.chave), nome: m.nome, xy: m.xy, classe: `relevo ${m.tipo}${m.grande ? ' grande' : ''}`, rotulo: `${m.nome}, ${m.especie}` })).join('');
     const bocas = () => S.cidades.map(c => marca({ chave: `entrada/${c.reino}`, href: `mapa.html?entrada=${c.reino}`, desenho: 'boca', nome: `Entrada de ${c.nome}`, xy: c.boca, classe: 'boca', rotulo: `Entrada de ${c.nome}, em ${c.sob}`, y: 19 })).join('');
 
+    // O retrato da cratera de Edimos, tirado de cima do mapa em 3D: ferramentas/mapa/edimos.py.
+    const VAO = A.VAO.caixa;
     const costa = `${M.terreno.terra}${T.ilhotas}`;
     const daLuaMesma = t => { const [x, y] = t.match(/-?[\d.]+/g).map(Number); return Math.hypot(x - A.LUA.ilha.centro[0], y - A.LUA.ilha.centro[1]) < 30; };
     const costaDePerto = costa.split('M').filter(t => t && !daLuaMesma(t)).map(t => `M${t}`).join('');
@@ -85,21 +87,22 @@
         <div class="m-fundos" style="width:${M.largura}px;height:${M.altura}px">
             <img class="m-fundo" data-de="superficie" src="assets/mapa/superficie-p.webp" alt="" draggable="false">
             <img class="m-fundo" data-de="subterraneo" alt="" draggable="false">
+            <img class="m-vao" src="assets/mapa/edimos.webp" alt="" draggable="false" style="left:${VAO[0]}px;top:${VAO[1]}px;width:${VAO[2]}px;height:${VAO[3]}px">
             <canvas class="m-lua" data-de="superficie" width="480" height="480" style="left:${A.LUA.ilha.centro[0] - 30}px;top:${A.LUA.ilha.centro[1] - 30}px"></canvas>
             <img class="m-fundo m-original" alt="" draggable="false" hidden>
             <img class="m-fundo m-faixas" src="assets/mapa/fronteiras.webp" alt="" draggable="false">
         </div>
         <canvas class="m-ruas" aria-hidden="true"></canvas>
         <svg role="group" aria-label="Aedros">
-            <defs><clipPath id="costa"><path d="${costa}" clip-rule="evenodd"/></clipPath>${A.desenhosDoMapa()}</defs>
+            <defs><mask id="sem-vao" maskUnits="userSpaceOnUse" x="0" y="0" width="${M.largura}" height="${M.altura}"><path fill="#fff" d="M0 0H${M.largura}V${M.altura}H0Z"/><polygon points="${A.VAO.beira.join(' ')}"/></mask><clipPath id="costa"><path d="${costa}" clip-rule="evenodd"/></clipPath>${A.desenhosDoMapa()}</defs>
             <path class="m-costa" d="${costa}"/>
             <g class="m-fronteiras" clip-path="url(#costa)">
                 <g class="m-divisas"></g>
                 ${Object.entries(T.reinos).map(([s, r]) => `<path class="m-reino" data-reino="${s}" d="${r.borda}"/>`).join('')}
             </g>
-            <g class="m-estradas"></g>
+            <g mask="url(#sem-vao)"><g class="m-estradas"></g></g>
             <g class="m-tuneis">${S.caminhos.map((c, i) => `<path class="m-tunel${c.agua ? ' de-agua' : ''}" data-tunel="${i}" data-dica="${A.esc(`${c.nome}: ${aPe(c)}`)}" d="${A.linhasDoTunel(c.nome).map(l => linhaDe(c.agua ? l : A.contornarLagos(l).map(p => p.map(v => Number(v.toFixed(1)))))).join('')}"/>`).join('')}</g>
-            <g class="m-rotas" hidden>${D.rotas.map((r, i) => {
+            <g mask="url(#sem-vao)"><g class="m-rotas" hidden>${D.rotas.map((r, i) => {
                 const [a, ...outras] = r.pontas.map(p => p[0]);
                 return `<g data-rota="${i}">${outras.map(b => trechosDaEstrada(A.estrada('rotas', `${A.slug(r.nome)}:${a}|${b}`), r.nome)).join('')}</g>`;
             }).join('')}</g>
@@ -743,9 +746,9 @@
     const ligacoes = ([a, b, c, d]) => nivel === 'subterraneo' ? [] : Object.entries(T.reinos).filter(([, r]) => r.caixa[0] < c && r.caixa[2] > a && r.caixa[1] < d && r.caixa[3] > b)
         .flatMap(([s]) => D.reinos[s].estradas.flatMap(([, paradas, agua]) => paradas.slice(1).map((p, i) => [...[paradas[i], p].map(id => ({ chave: `local/${s}/${id}`, xy: ponto(s, id) })), agua ? 'mar' : 'terra'])));
     const tracado = (de, ate, grupo) => nivel === 'subterraneo' ? A.tunelEntre(S, de, ate)?.partes || null : A.estradaEntre(de, ate, grupo);
-    const telaDaLua = quadro.querySelector('.m-lua');
+    const telaDaLua = quadro.querySelector('.m-lua'), retratoDoVao = quadro.querySelector('.m-vao'), beiraDoVao = new Path2D(`M${A.VAO.beira.join(' ')}Z`);
     const guia = A.guiaDaPlanta({
-        mapa: { quadro, tela: telaDasRuas, camada: quadro.querySelector('.p-pinos'), camera, chao: chaoDePerto, vizinhos: xyDe, ligacoes, tracado, lua: () => nivel === 'superficie' && { tela: telaDaLua, x: A.LUA.ilha.centro[0] - 30, y: A.LUA.ilha.centro[1] - 30, lado: 60 } },
+        mapa: { quadro, tela: telaDasRuas, camada: quadro.querySelector('.p-pinos'), camera, chao: chaoDePerto, vizinhos: xyDe, ligacoes, tracado, lua: () => nivel === 'superficie' && { tela: telaDaLua, x: A.LUA.ilha.centro[0] - 30, y: A.LUA.ilha.centro[1] - 30, lado: 60 }, vao: () => nivel === 'superficie' && { img: retratoDoVao, caixa: VAO, beira: beiraDoVao } },
         fichas: document.querySelector('.fichas'), painel, dadosDe: dadosDasRuas, gravar, trocarDeLugar: chave => verRuas(chave),
         sair: () => { const p = xyDe(guia.aberta().chave); fecharRuas(); mostrar(aberto, false); irPara(p, 5 / area.base); }
     });

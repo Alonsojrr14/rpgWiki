@@ -48,6 +48,8 @@
 
     // O canteiro põe peças em volta de um ponto da planta, com a frente (z) virada para o rumo a.
     function canteiro(M, [cx, cy], a, F, e = 1, chao = 0) {
+        // Em cidade suspensa, cada construção pisa na altura da plataforma dela.
+        if (M.altura) chao += M.altura([cx, cy]);
         const S = sin(a), C = cos(a), em = (x, y, z) => [cx + (x * S + z * C) * e, chao + y * e, cy + (-x * C + z * S) * e];
         const janela = F.base + 1 + floor(acaso(cx, cy) * 50);
         const anotar = (lista, x, y, z, ...mais) => { const q = em(x, y, z); M.vida?.[lista].push([q[0], q[2], ...mais]); return o; };
@@ -368,15 +370,15 @@
         let p = c.p;
         if (G.area(p) < 0) p = [...p].reverse();
         const n = p.length, sorte = acaso(c.c[0], c.c[1]), outra = acaso(c.c[0], c.c[1], 1), parede = tinta(F.paredes[floor(sorte * 97) % F.paredes.length]), teto = tinta(F.tetos[(c.tom ?? 0) * 7 % F.tetos.length + (outra > .8 ? 1 : 0)] || F.tetos[floor(outra * F.tetos.length)]);
-        const marca = F.base + 1 + floor(sorte * 49.9), lados = p.map((q, i) => G.dist(q, p[(i + 1) % n])), curto = min(...lados), pinado = c.pino && !c.pino.comum;
+        const marca = F.base + 1 + floor(sorte * 49.9), lados = p.map((q, i) => G.dist(q, p[(i + 1) % n])), curto = min(...lados), pinado = c.pino && !c.pino.comum, z = M.altura ? M.altura(c.c) : 0, por = (x, y, ...mais) => M.por(x, y + z, ...mais);
         const andares = 1 + floor(sorte * 1.9 + (lados[0] > 13 ? .5 : 0) + (pinado ? .8 : 0)), h = 2.6 + andares * 3 + outra * .7;
         const N3 = (a, b, l) => [(b[1] - a[1]) / l, 0, -(b[0] - a[0]) / l];
         for (let i = 0; i < n; i++) {
             const a = p[i], b = p[(i + 1) % n], l = lados[i];
             if (l < .05) continue;
             const N = N3(a, b, l), u = max(1, round(l / 2.9)) * 2.9, m = l < 2 ? MATERIA.liso : marca;
-            const k = M.por(a[0], -1.5, a[1], N, parede, m, 0, -1.5);
-            M.por(b[0], -1.5, b[1], N, parede, m, u, -1.5); M.por(b[0], h, b[1], N, parede, m, u, h); M.por(a[0], h, a[1], N, parede, m, 0, h);
+            const k = por(a[0], -1.5, a[1], N, parede, m, 0, -1.5);
+            por(b[0], -1.5, b[1], N, parede, m, u, -1.5); por(b[0], h, b[1], N, parede, m, u, h); por(a[0], h, a[1], N, parede, m, 0, h);
             M.tri(k, k + 2, k + 1); M.tri(k, k + 3, k + 2);
         }
         c.topo = h;
@@ -384,10 +386,10 @@
         const g = c.c, fora = (q, d) => { const l = G.dist(q, g) || 1; return [q[0] + (q[0] - g[0]) / l * d, q[1] + (q[1] - g[1]) / l * d]; };
         const chamine = (x, z, y, cor = '#8d7f74') => { const o = canteiro(M, [x, z], atan2(p[1][1] - p[0][1], p[1][0] - p[0][0]), F); o.caixa(cor, MATERIA.pedra, 0, y - 2.4, 0, .95, 4, .8).caixa('#4c423c', 0, 0, y + 1.6, 0, 1.15, .22, 1); if (acaso(x, z, 8) < .4) o.fumo(0, y + 1.8, 0, .8 + acaso(z, x) * .5); };
         if (feitio === 'taipa' || n > 6) {
-            const teia = p.map(q => M.por(q[0], h - .5, q[1], [0, 1, 0], teto, MATERIA.terraco, q[0], q[1]));
+            const teia = p.map(q => por(q[0], h - .5, q[1], [0, 1, 0], teto, MATERIA.terraco, q[0], q[1]));
             for (let i = 1; i < n - 1; i++) M.tri(teia[0], teia[i + 1], teia[i]);
             // Parapeito: a face de dentro do muro que passa do terraço.
-            for (let i = 0; i < n; i++) { const a = p[i], b = p[(i + 1) % n]; if (lados[i] < .05) continue; const N = N3(b, a, lados[i]), d = G.entre(a, g, .06), e = G.entre(b, g, .06); const k = M.por(d[0], h - .5, d[1], N, parede, 0, 0, 0); M.por(e[0], h - .5, e[1], N, parede, 0, 0, 0); M.por(e[0], h, e[1], N, parede, 0, 0, 0); M.por(d[0], h, d[1], N, parede, 0, 0, 0); M.tri(k, k + 1, k + 2); M.tri(k, k + 2, k + 3); const t = M.por(a[0], h, a[1], [0, 1, 0], parede, 0, 0, 0); M.por(b[0], h, b[1], [0, 1, 0], parede, 0, 0, 0); M.por(e[0], h, e[1], [0, 1, 0], parede, 0, 0, 0); M.por(d[0], h, d[1], [0, 1, 0], parede, 0, 0, 0); M.tri(t, t + 2, t + 1); M.tri(t, t + 3, t + 2); }
+            for (let i = 0; i < n; i++) { const a = p[i], b = p[(i + 1) % n]; if (lados[i] < .05) continue; const N = N3(b, a, lados[i]), d = G.entre(a, g, .06), e = G.entre(b, g, .06); const k = por(d[0], h - .5, d[1], N, parede, 0, 0, 0); por(e[0], h - .5, e[1], N, parede, 0, 0, 0); por(e[0], h, e[1], N, parede, 0, 0, 0); por(d[0], h, d[1], N, parede, 0, 0, 0); M.tri(k, k + 1, k + 2); M.tri(k, k + 2, k + 3); const t = por(a[0], h, a[1], [0, 1, 0], parede, 0, 0, 0); por(b[0], h, b[1], [0, 1, 0], parede, 0, 0, 0); por(e[0], h, e[1], [0, 1, 0], parede, 0, 0, 0); por(d[0], h, d[1], [0, 1, 0], parede, 0, 0, 0); M.tri(t, t + 2, t + 1); M.tri(t, t + 3, t + 2); }
             if (curto > 5 && sorte * 5 % 1 < fartura) { const o = canteiro(M, g, atan2(p[1][1] - p[0][1], p[1][0] - p[0][0]), F, 1, h - .5); if (outra < .24) o.cupula(outra < .06 ? '#4f9a94' : F.parede, 0, 0, 0, 0, min(2.4, curto * .32), .9, 9); else if (outra < .5) o.caixa(parede, 0, curto * .18, 0, 0, 2.2, 2.1, 2).caixa('#5a3c24', 0, curto * .18, 0, 1, .9, 1.6, .1); else if (outra > .82) { o.face([[-1.8, 1.7, 1.3], [1.8, 1.7, 1.3], [1.8, 2.2, -1.3], [-1.8, 2.2, -1.3]], PANOS[floor(sorte * 6)], MATERIA.pano, [[0, 0], [3.6, 0], [3.6, 2.6], [0, 2.6]]); for (const x of [-1.6, 1.6]) for (const z of [-1.1, 1.1]) o.caixa(F.pau, 0, x, 0, z, .12, z > 0 ? 1.7 : 2.1, .12); } }
             return;
         }
@@ -398,16 +400,16 @@
             const cai = beira * .9;
             for (const [i, x, y] of [[k + 1, x1, x2], [k + 3, x2, x1]]) {
                 const a = fora(p[i % 4], beira), b = fora(p[(i + 1) % 4], beira), q = G.dist(a, b) || 1, meia = G.projetar(x, a, b).d || 1, l = hypot(sobe + cai, meia), N = [(b[1] - a[1]) / q * (sobe + cai) / l, meia / l, -(b[0] - a[0]) / q * (sobe + cai) / l], y0 = h - cai;
-                const e = M.por(a[0], y0, a[1], N, teto, F.teto, 0, 0);
-                M.por(b[0], y0, b[1], N, teto, F.teto, q, 0); M.por(y[0], topo, y[1], N, teto, F.teto, q, l); M.por(x[0], topo, x[1], N, teto, F.teto, 0, l);
+                const e = por(a[0], y0, a[1], N, teto, F.teto, 0, 0);
+                por(b[0], y0, b[1], N, teto, F.teto, q, 0); por(y[0], topo, y[1], N, teto, F.teto, q, l); por(x[0], topo, x[1], N, teto, F.teto, 0, l);
                 M.tri(e, e + 2, e + 1); M.tri(e, e + 3, e + 2);
                 // Água-furtada: uma janela no meio do telhado grande.
                 if (i === k + 1 && outra > 1 - .38 * fartura && meia > 3.4 && q > 9 && feitio !== 'palha') { const f = G.entre(G.entre(a, b, .5), G.entre(x, y, .5), .34), o = canteiro(M, f, atan2(N[2], N[0]), F, 1, y0 + (sobe + cai) * .34); o.caixa(parede, 0, 0, -.6, -.8, 1.5, 1.9, 1.8).telhado(teto, F.teto, 0, 1.3, -.8, 1.5, 1.9, .8, { beira: .2, oitao: parede, empena: 0 }).caixa('#e7b978', MATERIA.noturna, 0, .1, .12, .8, .9, .06); }
             }
             for (const [i, x] of [[k, c1], [k + 2, c2]]) {
                 const a = p[i % 4], b = p[(i + 1) % 4], q = G.dist(a, b) || 1, N = N3(a, b, q), mat = F.base ? 0 : MATERIA.oitao;
-                const e = M.por(a[0], h, a[1], N, parede, mat, 0, 0);
-                M.por(b[0], h, b[1], N, parede, mat, q, 0); M.por(x[0], topo, x[1], N, parede, mat, q / 2, sobe);
+                const e = por(a[0], h, a[1], N, parede, mat, 0, 0);
+                por(b[0], h, b[1], N, parede, mat, q, 0); por(x[0], topo, x[1], N, parede, mat, q / 2, sobe);
                 M.tri(e, e + 2, e + 1);
             }
             if (sorte * 7 % 1 < .55 * fartura && curto > 3) { const f = G.entre(c1, c2, .22 + outra * .2); chamine(f[0], f[1], topo); }
@@ -416,8 +418,8 @@
             const topo = h + min(4.6, curto * .5);
             for (let i = 0; i < n; i++) {
                 const a = fora(p[i], beira), b = fora(p[(i + 1) % n], beira), q = G.dist(a, b) || 1, meia = G.projetar(g, a, b).d || 1, alto = topo - h + beira * .8, l = hypot(alto, meia), N = [(b[1] - a[1]) / q * alto / l, meia / l, -(b[0] - a[0]) / q * alto / l];
-                const e = M.por(a[0], h - beira * .8, a[1], N, teto, F.teto, 0, 0);
-                M.por(b[0], h - beira * .8, b[1], N, teto, F.teto, q, 0); M.por(g[0], topo, g[1], N, teto, F.teto, q / 2, l);
+                const e = por(a[0], h - beira * .8, a[1], N, teto, F.teto, 0, 0);
+                por(b[0], h - beira * .8, b[1], N, teto, F.teto, q, 0); por(g[0], topo, g[1], N, teto, F.teto, q / 2, l);
                 M.tri(e, e + 2, e + 1);
             }
             if (sorte < .4 * fartura) chamine(g[0], g[1], topo - .6);
@@ -427,14 +429,17 @@
 
     A.obras3D = (planta, s, viva) => {
         const feitio = feitioDe(planta), F = FEITIOS[feitio], vida = viva ? { gente: [], fumo: [], fontes: [], tapumes: [] } : null, M = malha(s, vida), { saem, feitas } = reservar(planta), P = MATERIA;
+        M.altura = planta.altura;
+        // A casa inteira fica na altura do meio dela, mesmo em ladeira.
+        const naAlturaDe = (p, faz) => { const de = M.altura, z = de && de(p); if (de) M.altura = () => z; faz(); M.altura = de; };
         // Cidade grande demais põe chaminé e janela de telhado em menos casas: a conta de triângulos tem de caber no celular.
         const fartura = min(1, 3200 / planta.casas.length);
         for (const c of planta.casas) {
             // Casa de beira de estrada, longe da cidade, fica fora: o chão alisado não chega lá.
             if (hypot(c.c[0], c.c[1]) > planta.R * 1.28 || saem.has(c)) continue;
-            casaComum(M, c, F, feitio, fartura);
+            naAlturaDe(c.c, () => casaComum(M, c, F, feitio, fartura));
         }
-        const longe = p => hypot(p[0], p[1]) > planta.R * 1.2, distantes = [];
+        const longe = p => !planta.altura && hypot(p[0], p[1]) > planta.R * 1.2, distantes = [];
         for (const f of feitas) {
             if (f.obra) {
                 if (longe(f.p)) { distantes.push({ ...f, pino: f.pino.id, nome: f.obra }); continue; }
@@ -449,7 +454,7 @@
                 if (!melhor || longe(melhor.m)) continue;
                 if (G.dist(G.polar(1, melhor.a, melhor.m), f.casa.c) < G.dist(melhor.m, f.casa.c)) melhor.a += PI;
                 const faz = typeof f.enfeite === 'string' ? ENFEITES[f.enfeite] : f.enfeite;
-                faz(canteiro(M, melhor.m, melhor.a, F), melhor.l, f.k);
+                naAlturaDe(f.casa.c, () => faz(canteiro(M, melhor.m, melhor.a, F), melhor.l, f.k));
             }
         }
 
@@ -523,6 +528,7 @@
         return { casas: M.pronta(), vida, soltas, postes, erguidas: feitas.filter(f => f.obra).map(f => f.obra), enfeitadas: feitas.filter(f => f.casa).length };
     };
     A.obras3D.OBRAS = Object.keys(OBRAS);
+    A.obras3D.pecas = { malha, canteiro, FEITIOS, MATERIA, tinta, acaso };
     A.obras3D.deQue = tipo => TIPOS.find(t => t[0].test(tipo)).slice(1);
     A.obras3D.provar = (nome, feitio = 'barro') => { const M = malha(1), faz = OBRAS[nome]?.faz || ((o, k) => ENFEITES[nome](o, 9, k)); faz(canteiro(M, [0, 0], PI / 2, FEITIOS[feitio]), .4); return M.pronta(); };
 })();

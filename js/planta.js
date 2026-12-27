@@ -842,6 +842,15 @@
         }
     }
 
+    // Edimos é suspensa: no mapa comum a planta só vale em cima das plataformas, com o mesmo contorno do mapa em 3D.
+    function pendurar(planta, { r, beira, pinos }) {
+        const aneis = beira.map(l => Array.from({ length: l.length / 2 }, (_, i) => [l[i * 2], l[i * 2 + 1]]));
+        const noChao = p => aneis.reduce((n, a) => n + G.dentro(a, p), 0) % 2 === 1;
+        Object.assign(planta, { tabuleiro: aneis, raio: r, muros: [], torres: [], aguas: [], costas: [], pontes: [], piers: [], campos: [], quintais: [], rio: null, arvores: planta.arvores.filter(noChao), casas: planta.casas.filter(c => c.pino || noChao(c.c)) });
+        for (const p of planta.pinos) if (pinos[p.id]) { p.p = pinos[p.id]; p.frente = p.p.map(v => v * .94); }
+        for (const v of planta.vias) if (v.classe === 'estrada') { const l = v.linha.filter(p => G.dist(p, [0, 0]) < planta.R * 1.16); if (l.length > 1) v.linha = l; }
+    }
+
     A.planta = ctx => {
         const rng = G.sorte(ctx.chave);
         const planta = ctx.pop >= 1000 ? cidade(ctx, rng) : povoado(ctx, rng);
@@ -853,6 +862,7 @@
         porLugares(planta, ctx, G.sorte(`${ctx.chave}/lugares`));
         if (ctx.baixo) cavar(planta, ctx, rng);
         plantarMato(planta, ctx, G.sorte(`${ctx.chave}/mato`));
+        if (A.TABULEIROS?.[ctx.chave]) pendurar(planta, A.TABULEIROS[ctx.chave]);
         return planta;
     };
 

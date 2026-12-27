@@ -14,10 +14,17 @@ def principal(nivel):
     texto = (RAIZ / 'dados/territorios.js').read_text(encoding='utf8')
     T = json.loads(texto[texto.index('{'):texto.rindex(';')])
     mapa = Image.open(RAIZ / f'assets/mapa/{nivel}.webp').convert('RGB')
+    if nivel == 'superficie':
+        vao = Image.open(RAIZ / 'assets/mapa/edimos.webp').convert('RGBA').resize((400, 336), Image.LANCZOS)
+        mapa.paste(vao, (418 * 4, 680 * 4), vao)
+    recortar(mapa, nivel, T['reinos'])
+
+
+def recortar(mapa, nivel, reinos):
     e = mapa.width / LARGURA
     PASTA.mkdir(parents=True, exist_ok=True)
     total = 0
-    for slug, r in T['reinos'].items():
+    for slug, r in reinos.items():
         x0, y0, x1, y1 = r['caixa']
         cx, cy = next(iter(r['locais'].values()))[:2]
         cx, cy = (cx * 2 + (x0 + x1) / 2) / 3, (cy * 2 + (y0 + y1) / 2) / 3
@@ -28,7 +35,7 @@ def principal(nivel):
         destino = PASTA / f"{slug}{'-baixo' if nivel == 'subsolo' else ''}.webp"
         mapa.crop([int(v * e) for v in (x, y, x + w, y + h)]).resize((L, A), Image.LANCZOS).save(destino, quality=74, method=4)
         total += destino.stat().st_size
-    print(nivel, len(T['reinos']), 'recortes,', total // 1024, 'KB')
+    print(nivel, len(reinos), 'recortes,', total // 1024, 'KB')
 
 
 LEGENDA = {'muralha': (612, 322), 'vao': (606, 442), 'fogo': (188, 424), 'gelo': (444, 72), 'escuro': (512, 70), 'raiz': (706, 352), 'cristal': (546, 500), 'musgo': (786, 62),

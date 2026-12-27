@@ -325,7 +325,7 @@
                 }
                 return partes;
             },
-            pintar(x, c, e, nivel, { livre, lua, vista, chaos }) {
+            pintar(x, c, e, nivel, { livre, lua, vista, chaos, vao }) {
                 const px = 1 / e, cima = nivel === 'superficie';
                 // A pintura some aos poucos: longe ela dá o detalhe, de perto só borraria.
                 const pintura = imagem(nivel), sobra = 1 - max(0, min(1, Math.log(e / 13) / Math.log(3.2)));
@@ -346,8 +346,9 @@
                 x.globalAlpha = 1 - sobra * .8;
                 if (e > 16) {
                     manchas(x, c, e, nivel);
-                    mato(x, c, e, nivel, p => livre(p) && !(vista.agua && em(vista.agua, p)));
+                    mato(x, c, e, nivel, p => livre(p) && !(vista.agua && em(vista.agua, p)) && !(cima && vao && em(vao.beira, p)));
                 }
+                if (cima && vao?.img.complete && vao.img.naturalWidth) x.drawImage(vao.img, ...vao.caixa);
                 x.restore();
                 if (!cima) return;
                 if (vista.cabos) {

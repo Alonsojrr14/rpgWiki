@@ -80,11 +80,18 @@
                 }
                 const linha = letra === 't' ? semPontas(denso(p, .8), a, b) : p;
                 if (linha.length < 2) continue;
+                // Dentro da cratera a estrada é a própria ponte: a fita só vai até a borda.
+                if (letra === 't' && linha.some(q => F.vao(...q) > -.4)) {
+                    let fora = [];
+                    for (const q of [...denso(linha, .3), null]) if (q && F.vao(...q) < -.4) fora.push(q); else { if (fora.length > 1) saida.terra.push(fora); fora = []; }
+                    saida.vao.push(linha);
+                    continue;
+                }
                 if (letra === 'c') saida.canal.push(linha);
                 saida[letra === 't' ? 'terra' : 'barco'].push(linha);
             }
         }
-        const novas = () => ({ terra: [], ponte: [], barco: [], canal: [] });
+        const novas = () => ({ vao: [], terra: [], ponte: [], barco: [], canal: [] });
         function calcar(s, pai, { terra, barco, longe = 0 }) {
             const h = (x, y) => max(0, C.alturaEm(x, y));
             pai.add(C.fita(s.canal, { cor: '#3a8296', larg: .55, longe, ordem: 1 }, h, .04), C.fita(s.terra, { ...terra, longe, ordem: 2 }, h, .06), C.fita(s.barco, { ...barco, longe, ordem: 2 }, h, .06));
@@ -107,7 +114,7 @@
                 const pontos = [];
                 let linha = [];
                 for (let i = 0; i < p.length; i += 2) pontos.push([p[i], p[i + 1]]);
-                for (const q of denso([...pontos, pontos[0]], 1.2)) if (F.em(sd, ...q) > folga) linha.push(q); else { if (linha.length > 1) saida.push(linha); linha = []; }
+                for (const q of denso([...pontos, pontos[0]], 1.2)) if (F.em(sd, ...q) > folga && !(C.nivel() === 'superficie' && F.vao(...q) > 0)) linha.push(q); else { if (linha.length > 1) saida.push(linha); linha = []; }
                 if (linha.length > 1) saida.push(linha);
             }
             return saida;
@@ -127,7 +134,9 @@
             const alto = (x, y, t) => { let v = 0; for (let j = y; j < y + t; j += 2) for (let i = x; i < x + t; i += 2) v = max(v, Math.abs(r.H[j * W + i] - (r.H[j * W + min(L, i + 4)] + r.H[min(ALT, j + 4) * W + i]) / 2)); return v; };
             const temLugar = (x, y, t) => lugares.some(l => l.x > x - 6 && l.x < x + t + 6 && l.y > y - 6 && l.y < y + t + 6);
             const passo = (x, y, t) => alto(x, y, t) > .8 || temLugar(x, y, t) || maior(r.sd, x, y, t) < 20 ? 1 : 2;
-            m.quadros = C.malhaDoChao(r.H, C.materialDoChao('superficie', m.tex), C.emCima, (x, y, t) => maior(r.sd, x, y, t) > -2, passo);
+            const doVao = A.texturaDoVao();
+            C.U.tVao.value = doVao.t; C.U.vao.value.copy(doVao.onde);
+            m.quadros = C.malhaDoChao(r.H, C.materialDoChao('superficie', m.tex), C.emCima, (x, y, t) => maior(r.sd, x, y, t) > -2, passo, (x, y) => F.vao(x, y) > 1.7);
             await respiro();
 
             const beira = new Uint8Array(W * N * 4);
@@ -141,8 +150,10 @@
             await respiro();
             const R = A.RELEVO_3D;
             C.praPlantar = (x, y) => F.em(r.sd, x, y) > .5;
-            matas.push(...plantar(F.coisas(R.mata.pontos, R.mata.tipos).filter(a => F.em(r.sd, a.x, a.y) > .4 && F.naCratera(a.x, a.y) > 1.1), lugares, C.alturaEm, C.emCima, () => leve ? 1 : 2, () => .42));
+            matas.push(...plantar(F.coisas(R.mata.pontos, R.mata.tipos).filter(a => F.em(r.sd, a.x, a.y) > .4 && F.vao(a.x, a.y) < -1), lugares, C.alturaEm, C.emCima, () => leve ? 1 : 2, () => .42));
+            C.suspensos.push(...lugares.filter(l => l.chave in F.SUSPENSOS));
             marcar(lugares, C.emCima);
+            A.edimos3D(C, { leve, material: C.daCasa, espera: A.trazerEdimos(), lugares });
             C.repetir(P.marca('boca'), S.cidades.map(c => ({ x: c.boca[0], y: c.boca[1], h: C.alturaEm(...c.boca), t: .95 })), { material: C.daMarca, pai: camadas.entradas }).frustumCulled = false;
 
             avisar('Abrindo as estradas');
@@ -214,7 +225,7 @@
         function viajar(grandes, local) {
             const medida = p => { let t = 0; return p.map((q, i) => { if (i) t += hypot(q[0] - p[i - 1][0], q[1] - p[i - 1][1]); return [q[0], q[1], t]; }); };
             const maiores = (l, n, m) => l.map(p => medida(denso(p, 2))).filter(p => p[p.length - 1][2] > m).sort((a, b) => b[b.length - 1][2] - a[a.length - 1][2]).slice(0, n);
-            const turmas = [['carroca', maiores(grandes.terra, leve ? 14 : 26, 18), .42, 1.1], ['barco', maiores([...grandes.barco, ...local.barco], leve ? 12 : 22, 12), .62, 1.7]].map(([tipo, linhas, t, v]) => {
+            const turmas = [['carroca', maiores([...grandes.terra, ...grandes.vao], leve ? 14 : 26, 18), .42, 1.1], ['barco', maiores([...grandes.barco, ...local.barco], leve ? 12 : 22, 12), .62, 1.7]].map(([tipo, linhas, t, v]) => {
                 const I = new T.InstancedMesh(P.andante(tipo), C.daMarca, max(1, linhas.length));
                 I.instanceMatrix.setUsage(T.DynamicDrawUsage);
                 I.frustumCulled = false;
@@ -231,7 +242,7 @@
                         let k = 1;
                         while (k < p.length - 1 && p[k][2] < d) k++;
                         const a = p[k - 1], b = p[k], f = (d - a[2]) / (b[2] - a[2] || 1), x = a[0] + (b[0] - a[0]) * f, y = a[1] + (b[1] - a[1]) * f;
-                        C.postar(g.I, i, x - C.MX, max(0, C.alturaEm(x, y)) + .04, y - C.MZ, -atan2(b[1] - a[1], b[0] - a[0]) + (volta ? PI : 0), g.t);
+                        C.postar(g.I, i, x - C.MX, (F.vao(x, y) > 0 ? C.piso(x, y) : max(0, C.alturaEm(x, y))) + .04, y - C.MZ, -atan2(b[1] - a[1], b[0] - a[0]) + (volta ? PI : 0), g.t);
                     });
                     g.I.instanceMatrix.needsUpdate = true;
                 }
