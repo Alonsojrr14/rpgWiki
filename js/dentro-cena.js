@@ -25,22 +25,32 @@
         float pm=max(max(fwidth(q.x),fwidth(q.y)),.0002),perto=1.-smoothstep(.01,.05,pm),meio=1.-smoothstep(.05,.22,pm);
         vec3 c=diffuseColor.rgb;
         // Com as texturas prontas, a face escolhe um quadro da tira; o desenho feito em conta fica para o que ela não tem.
+        float aspero=-1.,metalico=0.;
         #ifdef TEXTURAS
-        float quadro=-1.;vec2 uT=q,gx=dFdx(q),gy=dFdy(q);float esc=.5;
-        if(mat>.5&&mat<1.5){quadro=0.;esc=.55;uT=q+vec2(0.,.37);}
-        else if(mat>13.5&&mat<14.5){float fi=floor(q.y/.19),fy=fract(q.y/.19),s=hh(vec2(fi,3.1)),u=q.x+s*7.,comp=2.3+s,ci=floor(u/comp),fu=fract(u/comp)*comp,t=hh(vec2(fi,ci));
-            quadro=0.;esc=.55;uT=vec2(q.x+t*5.,q.y+t*3.);float j=max(smoothstep(.05+pm*4.,.0,min(fy,1.-fy)),smoothstep(.01+pm,0.,min(fu,comp-fu)));c*=(.78+.44*t)*(1.-.68*j*meio);alt=-.006*j;}
-        else if(mat>1.5&&mat<2.5)quadro=1.;
-        else if(mat>4.5&&mat<5.5){quadro=2.;esc=.42;}
-        else if(mat>2.5&&mat<3.5){quadro=3.;esc=.33;}
-        else if(mat>3.5&&mat<4.5){quadro=4.;esc=.5;}
-        else if(mat>11.5&&mat<12.5){quadro=5.;esc=.4;c*=.75+.5*nuv(q*2.);}
-        else if(mat>6.5&&mat<7.5){float n=nuv(q*1.1),m=nuv(q*4.3+n*2.);quadro=6.;esc=.3;c*=.55+.5*n+.4*m;alt=n*.1+m*.022;}
-        else if(mat>19.5){quadro=7.;esc=.36;c=mix(c,vec3(.13,.2,.06),smoothstep(.6,.85,nuv(q*.9+9.))*.45);}
-        if(quadro>=0.){vec3 tx=textureGrad(tCor,vec3(uT*esc,quadro),gx*esc,gy*esc).rgb;c*=mix(vec3(1.),pow(tx,vec3(2.2))/medias[int(quadro)],.92);brilha=quadro==4.?.4:quadro==0.?.14:.06;
-            vec2 nt=textureGrad(tRel,vec3(uT*esc,quadro),gx*esc,gy*esc).xy*2.-1.;relevo=vec4(nt,gx.x*gy.y-gx.y*gy.x,1.);
-            // De longe a repetição do quadro some num sombreado largo.
-            c*=.86+.28*nuv(q*.23+quadro*3.);}
+        int qual=quadros[int(mat)];
+        if(qual>=0){
+            float esc=1./lados[qual];vec2 uT=q,gx=dFdx(q)*esc,gy=dFdy(q)*esc;
+            // Olhar de raspão mostra a pedra mais alta na frente da junta: o quadro escorrega conforme a altura.
+            float fundo=mat>1.5&&mat<2.5?.05:mat>4.5&&mat<5.5?.03:mat>6.5&&mat<7.5?.09:mat>11.5&&mat<12.5?.04:mat>19.5?.07:0.;
+            #if PASSOS>0
+            if(fundo>0.&&pm<.03){vec3 sx=dFdx(vM),sy=dFdy(vM),nn=normalize(vN),r1=cross(sy,nn),r2=cross(nn,sx),olha=normalize(cameraPosition-vM);vec2 jx=dFdx(vJ),jy=dFdy(vJ);
+                vec3 Tt=r1*jx.x+r2*jy.x,Bt=r1*jx.y+r2*jy.y;float kk=inversesqrt(max(dot(Tt,Tt),dot(Bt,Bt))+1e-20)*sign(dot(sx,r1));
+                vec2 vai=-vec2(dot(olha,Tt),dot(olha,Bt))*kk/max(.28,dot(olha,nn))*fundo*(1.-smoothstep(.012,.03,pm))/float(PASSOS);float h=1.,passo=1./float(PASSOS),alta=1.,nitido=log2(max(length(gx),length(gy))*768.);vec2 u=uT;float antesH=0.;
+                for(int i=0;i<PASSOS;i++){alta=textureLod(tRel,vec3(u*esc,qual),nitido).a;if(alta>=h)break;antesH=h-alta;u+=vai;h-=passo;}
+                float dep=alta-h,w=clamp(dep/max(1e-3,dep+antesH),0.,1.);uT=h<1.?u-vai*w:u;}
+            #endif
+            vec3 tx=textureGrad(tCor,vec3(uT*esc,qual),gx,gy).rgb;tx=pow(tx,vec3(2.2));vec4 re=textureGrad(tRel,vec3(uT*esc,qual),gx,gy);
+            // Morro visto de longe: a mesma foto outra vez, bem maior, para a repetição não aparecer.
+            if(mat>6.5&&mat<7.5&&pm>.01){vec3 g=textureGrad(tCor,vec3(q*esc*.13+.3,qual),gx*.13,gy*.13).rgb;tx=mix(tx,pow(g,vec3(2.2)),smoothstep(.01,.04,pm)*.75);}
+            // A cor da sala manda no pano; na pedra e na madeira a foto fala mais alto.
+            float lum=dot(c,vec3(.3,.58,.12)),lm=dot(medias[qual],vec3(.3,.58,.12));bool tinge=mat>5.5&&mat<6.5;
+            vec3 alvo=tinge?c:mix(c,medias[qual]*clamp(lum/lm,.45,1.9),.62);
+            c=alvo*tx/medias[qual];c=min(c,vec3(.92));
+            c*=.84+.32*nuv(q*.21+float(qual)*3.);
+            aspero=re.b;relevo=vec4(re.xy*2.-1.,gx.x*gy.y-gx.y*gy.x,1.);if(tinge){relevo.xy*=.8;c*=.8+.4*nuv(q*3.1);}
+            brilha=.05;if(mat>7.5&&mat<8.5){metalico=.85;c=max(c,vec3(.12));aspero=clamp(aspero*.8,.25,.75);}
+            if(mat>19.5)c=mix(c,vec3(.13,.2,.06),smoothstep(.6,.85,nuv(q*.9+9.))*.4);
+        }
         else
         #endif
         if(mat<.5){c*=.95+.1*nuv(q*9.);}
@@ -90,30 +100,29 @@
         cena.background = new T.Color('#0b0a0c');
         const nevoa = clima.neblina ? new T.Fog(clima.neblina[0], clima.neblina[1], clima.neblina[2]) : null;
         cena.fog = nevoa;
+        let lente = texturas && !new URLSearchParams(location.search).has('sem-lente') ? A.lenteDeDentro(R, { leve }) : null;
         const U = { tNuv: { value: texturaDeRuido() }, tempo: { value: 0 }, caixa: { value: new T.Vector3(b.sala.l / 2, b.chuva ? 0 : b.sala.h, b.sala.p / 2) }, molhado: { value: 0 }, relampago: { value: 0 } };
         if (b.sala.livre) U.caixa.value.set(0, 0, 0);
 
         // ---------- as texturas de parede e chão, uma tira só para a cor e outra para o relevo
         const chao = texturas?.chao;
         if (chao) {
-            const tira = (fotos, lado) => A.tiraDeFotos(fotos, lado, leve ? 4 : 8);
-            U.tCor = { value: tira(chao.cor, leve ? 512 : 1024) }; U.tRel = { value: tira(chao.relevo, 512) };
-            U.medias = { value: chao.medias.map(m => new T.Vector3(...m.map(v => v ** 2.2))) };
+            U.tCor = { value: A.tiraDeFotos(chao.cor, leve ? 768 : 1024, leve ? 4 : 8) }; U.tRel = { value: A.tiraDeRelevo(chao.relevo, leve ? 512 : 768, leve ? 2 : 8) };
+            U.medias = { value: chao.medias.map(m => new T.Vector3(...m)) }; U.lados = { value: chao.lados }; U.quadros = { value: chao.quadros };
         }
 
         // ---------- a malha
-        const material = new T.MeshPhongMaterial({ specular: '#ffffff', shininess: 46 });
+        const material = new T.MeshStandardMaterial({ roughness: .9, metalness: 0 });
         material.onBeforeCompile = s => {
             Object.assign(s.uniforms, U);
             s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 cor;attribute vec2 jan;attribute float viva;varying vec4 vC;varying vec2 vJ;varying vec3 vM,vN;uniform float tempo;')
                 .replace('#include <begin_vertex>', '#include <begin_vertex>\nvC=vec4(cor.rgb/255.,cor.a);vJ=jan;vN=normal;if(viva>0.){float k=max(0.,transformed.y-.5);transformed.x+=sin(tempo*1.1+viva*9.)*.012*k;transformed.z+=cos(tempo*.8+viva*7.)*.01*k;transformed.y+=sin(tempo*1.7+viva*5.)*.003*k;}vM=transformed;');
-            s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>\nvarying vec4 vC;varying vec2 vJ;varying vec3 vM,vN;uniform float tempo,molhado,relampago;uniform vec3 caixa;${RUIDO}\nvec4 relevo=vec4(0.);${chao ? '\n#define TEXTURAS\nuniform mediump sampler2DArray tCor,tRel;uniform vec3 medias[8];' : ''}`)
+            s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>\nvarying vec4 vC;varying vec2 vJ;varying vec3 vM,vN;uniform float tempo,molhado,relampago;uniform vec3 caixa;${RUIDO}\nvec4 relevo=vec4(0.);${chao ? `\n#define TEXTURAS\n#define PASSOS ${leve ? 0 : 10}\nuniform mediump sampler2DArray tCor,tRel;uniform vec3 medias[${chao.lados.length}];uniform float lados[${chao.lados.length}];uniform int quadros[24];` : ''}`)
                 .replace('#include <color_fragment>', PINTAR)
-                .replace('#include <specularmap_fragment>', 'float specularStrength=brilha*(1.+molhado);')
-                .replace('#include <normal_fragment_maps>', `{vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition);vec3 r1=cross(sy,normal),r2=cross(normal,sx);float dt=dot(sx,r1);vec2 dh=vec2(dFdx(alt),dFdy(alt))*(1.-smoothstep(.012,.07,pm));vec3 gr=sign(dt)*(dh.x*r1+dh.y*r2);normal=normalize(abs(dt)*normal-gr);if(relevo.w>.5){vec2 gx=dFdx(vJ),gy=dFdy(vJ);vec3 T=r1*gx.x+r2*gy.x,B=r1*gx.y+r2*gy.y;float k=inversesqrt(max(dot(T,T),dot(B,B))+1e-20);normal=normalize(T*k*relevo.x*sign(dt)+B*k*relevo.y*sign(dt)+normal*1.1);}}`)
+                .replace('#include <roughnessmap_fragment>', 'float roughnessFactor=aspero>=0.?aspero:mat>15.5&&mat<16.5?.28:mix(.92,.3,clamp(brilha,0.,1.));roughnessFactor=mix(roughnessFactor,.16,molhado*.7*step(.5,normalize(vN).y));')
+                .replace('#include <metalnessmap_fragment>', 'float metalnessFactor=mat>15.5&&mat<16.5?.95:mat>7.5&&mat<8.5?max(metalico,.7):metalico;')
+                .replace('#include <normal_fragment_maps>', `{vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition);vec3 r1=cross(sy,normal),r2=cross(normal,sx);float dt=dot(sx,r1);vec2 dh=vec2(dFdx(alt),dFdy(alt))*(1.-smoothstep(.012,.07,pm));vec3 gr=sign(dt)*(dh.x*r1+dh.y*r2);normal=normalize(abs(dt)*normal-gr);if(relevo.w>.5){vec2 gx=dFdx(vJ),gy=dFdy(vJ);vec3 T=r1*gx.x+r2*gy.x,B=r1*gx.y+r2*gy.y;float k=inversesqrt(max(dot(T,T),dot(B,B))+1e-20);normal=normalize(T*k*relevo.x*sign(dt)+B*k*relevo.y*sign(dt)+normal*.8);}}`)
                 .replace('#include <emissivemap_fragment>', `totalEmissiveRadiance+=diffuseColor.rgb*aceso*(mat>17.5?1.7:mat>16.5?1.3:mat>9.5?1.15:2.1);if(aceso>.1)diffuseColor.rgb*=.2;
-                    // Metal, ouro e pedra polida devolvem um pouco do que há em volta.
-                    if(brilha>.3&&aceso<.1){vec3 v=normalize(vViewPosition);float fr=pow(1.-max(0.,dot(v,normal)),4.);vec3 rf=reflect(-v,normal);float ceu=smoothstep(-.4,.9,rf.y)*.5+.5*nuv(rf.xy*2.+3.);totalEmissiveRadiance+=(mat>7.5&&mat<8.5||mat>15.5?diffuseColor.rgb*.5*ceu:vec3(0.))+vec3(.5,.42,.34)*fr*.22*min(brilha,1.)*ceu;}
                     totalEmissiveRadiance+=diffuseColor.rgb*relampago*vec3(.55,.65,.9);`);
         };
         // De três em três bytes a placa lê torto: a normal vai de quatro em quatro.
@@ -142,15 +151,15 @@
         const peleDe = (familia, nome, foto = nome) => {
             const k = `${familia}|${foto}`;
             if (peles.has(k)) return peles.get(k);
-            const o = A.MODELOS[familia].peles[nome] || { aspero: .92, dupla: nome === 'pano' }, m = new T.MeshStandardMaterial({ color: new T.Color().setScalar(CLAREIA[nome] || 1), map: nome === 'pano' ? null : texturas.pele(foto), normalMap: o.normal ? texturas.pele(`${nome}-n`) : null, roughness: o.aspero ?? .8, metalness: o.metal || 0, vertexColors: true, alphaTest: o.furo || 0, side: o.dupla ? T.DoubleSide : T.FrontSide });
+            const o = A.MODELOS[familia].peles[nome] || { aspero: .92, dupla: nome === 'pano' }, m = new T.MeshStandardMaterial({ color: new T.Color().setScalar(CLAREIA[nome] || 1), map: nome === 'pano' || nome === 'espectro' ? null : texturas.pele(foto), normalMap: o.normal ? texturas.pele(`${nome}-n`) : null, roughness: o.aspero ?? .8, metalness: o.metal || 0, vertexColors: true, alphaTest: o.furo || 0, ...(o.arm && { roughnessMap: texturas.pele(`${nome}-a`), metalnessMap: texturas.pele(`${nome}-a`), aoMap: texturas.pele(`${nome}-a`), roughness: 1, metalness: 1 }), side: o.dupla ? T.DoubleSide : T.FrontSide });
             m.onBeforeCompile = s => {
                 Object.assign(s.uniforms, { tempo: U.tempo, relampago: U.relampago });
                 s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute float viva;uniform float tempo;').replace('#include <color_vertex>', CLARO)
                     .replace('#include <begin_vertex>', `#include <begin_vertex>\n${o.vento ? 'float vt=sin(tempo*.9+position.x*.7+position.z*.9)+.5*sin(tempo*2.3+position.x*2.1);transformed.x+=vt*.012*min(position.y,4.);transformed.z+=vt*.008*min(position.y,4.);' : 'if(viva>0.){float k=max(0.,transformed.y-.5);transformed.x+=sin(tempo*1.1+viva*9.)*.012*k;}'}`);
                 s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nuniform float relampago;').replace('#include <emissivemap_fragment>', `totalEmissiveRadiance+=diffuseColor.rgb*(relampago*vec3(.55,.65,.9)${o.vento ? '+.07' : ''});`);
-                if (o.dupla) s.fragmentShader = s.fragmentShader.replace('#include <normal_fragment_begin>', 'float faceDirection=1.;vec3 normal=normalize(vNormal);vec3 nonPerturbedNormal=normal;');
+                if (o.vento && !o.normal) s.fragmentShader = s.fragmentShader.replace('#include <normal_fragment_begin>', 'float faceDirection=1.;vec3 normal=normalize(vNormal);vec3 nonPerturbedNormal=normal;');
             };
-            m.customProgramCacheKey = () => `pele-${Boolean(o.vento)}-${Boolean(o.dupla)}`;
+            m.customProgramCacheKey = () => `pele-${Boolean(o.vento)}-${Boolean(o.dupla)}-${o.normal || 0}`;
             peles.set(k, m);
             return m;
         };
@@ -163,9 +172,8 @@
         }
         if (gente) {
             tOssos = new T.DataTexture(gente.tabela, gente.ossos * 3, gente.pessoas.length, T.RGBAFormat, 1015); tOssos.needsUpdate = true;
-            const FOTOS = { campones: ['campones', 'campones', 'campones-3'], ranger: ['ranger', 'ranger', 'ranger-3'] };
             for (const q of gente.malhas) {
-                const base = peleDe('gente', q.pele, FOTOS[q.pele]?.[0]), m = base.clone(), ehPele = q.pele.startsWith('pele'), antes = base.onBeforeCompile;
+                const base = peleDe('gente', q.pele), m = base.clone(), ehPele = q.pele.startsWith('pele'), ehFio = /^(fio|sobrancelha|cilio)/.test(q.pele), antes = base.onBeforeCompile;
                 m.onBeforeCompile = s => {
                     antes(s);
                     s.uniforms.tOssos = { value: tOssos };
@@ -173,9 +181,13 @@
                         mat4 umOsso(float i){int x=int(i+.5)*3,y=int(dono+.5);return transpose(mat4(texelFetch(tOssos,ivec2(x,y),0),texelFetch(tOssos,ivec2(x+1,y),0),texelFetch(tOssos,ivec2(x+2,y),0),vec4(0.,0.,0.,1.)));}`)
                         .replace('#include <beginnormal_vertex>', 'mat4 mO=umOsso(osso.x)*peso.x+umOsso(osso.y)*peso.y+umOsso(osso.z)*peso.z+umOsso(osso.w)*peso.w;mO/=max(.01,mO[3][3]);vec3 objectNormal=normalize(mat3(mO)*normal);')
                         .replace(/#include <begin_vertex>[^\n]*\n[^\n]*/, 'vec3 transformed=(mO*vec4(position,1.)).xyz;');
-                    // A cor pedida entra só no pano claro da roupa: couro, cinto e bota ficam como vieram.
-                    s.fragmentShader = s.fragmentShader.replace('#include <color_fragment>', ehPele ? 'diffuseColor.rgb*=vColor.rgb/vec3(.71,.44,.26);' : q.pele === 'campones' ? 'float lu=dot(diffuseColor.rgb,vec3(.3,.55,.15)),pn=smoothstep(.2,.38,lu)*smoothstep(.75,.45,(diffuseColor.r-diffuseColor.b)/max(.01,diffuseColor.r));diffuseColor.rgb=mix(diffuseColor.rgb*(.55+.9*vColor.rgb),vColor.rgb*lu*2.1,pn);' : q.pele === 'ranger' ? 'float vd=smoothstep(.0,.35,(diffuseColor.g-diffuseColor.r)/max(.004,diffuseColor.g)),lu=dot(diffuseColor.rgb,vec3(.3,.55,.15));diffuseColor.rgb=mix(diffuseColor.rgb,vColor.rgb*(.25+lu*4.2),vd);' : q.pele === 'olho' ? '' : q.pele === 'pano' ? 'diffuseColor.rgb=vColor.rgb*(.8+.2*vNormal.y+.12*abs(vNormal.z));' : 'diffuseColor.rgb=vColor.rgb*(.35+1.15*dot(diffuseColor.rgb,vec3(.33)));');
+                    // A cor pedida entra só onde a foto é cinza: corda, couro e galão ficam como vieram.
+                    s.fragmentShader = s.fragmentShader.replace('#include <color_fragment>', q.pele === 'pano' ? 'diffuseColor.rgb=vColor.rgb*(.8+.2*vNormal.y+.12*abs(vNormal.z));' : ehFio ? 'diffuseColor.rgb=vColor.rgb*diffuseColor.rgb*2.6;' : q.pele === 'espectro' ? 'diffuseColor=vec4(.01,.03,.06,.6);' : ehPele ? 'diffuseColor.rgb*=vColor.rgb;' : q.pele.startsWith('olho') ? '' : /^(habito|la|vestido)$/.test(q.pele) ? 'float mx=max(diffuseColor.r,max(diffuseColor.g,diffuseColor.b)),mn=min(diffuseColor.r,min(diffuseColor.g,diffuseColor.b));diffuseColor.rgb=mix(vColor.rgb*diffuseColor.r*4.2,diffuseColor.rgb,smoothstep(.12,.35,(mx-mn)/max(.004,mx)));' : 'diffuseColor.rgb*=1.25;');
+                    // A luz atravessa um pouco a pele: a beirada da sombra puxa para o vermelho.
+                    if (q.pele === 'espectro') s.fragmentShader = s.fragmentShader.replace('#include <emissivemap_fragment>', 'float bd=1.-abs(dot(normal,normalize(vViewPosition)));totalEmissiveRadiance+=vec3(.12,.42,.95)*(.42+3.2*bd*bd)*(.8+.2*sin(vViewPosition.y*26.+tempo*3.));').replace('uniform float relampago;', 'uniform float relampago,tempo;');
+                    if (ehPele) s.fragmentShader = s.fragmentShader.replace('#include <lights_fragment_end>', '#include <lights_fragment_end>\nreflectedLight.directDiffuse+=diffuseColor.rgb*vec3(.09,.03,.015)*smoothstep(0.,.5,dot(reflectedLight.directDiffuse,vec3(1.)));');
                 };
+                if (ehFio) m.alphaToCoverage = true; if (q.pele === 'espectro') { m.transparent = true; m.roughness = 1; }
                 m.customProgramCacheKey = () => `gente-${q.pele}`;
                 const g = malhaDe(q); g.setAttribute('osso', new T.BufferAttribute(q.osso, 4)); g.setAttribute('peso', new T.BufferAttribute(q.peso, 4, true)); g.setAttribute('dono', new T.BufferAttribute(q.dono, 1));
                 const o = new T.Mesh(g, m); o.frustumCulled = false; o.receiveShadow = true; cena.add(o);
@@ -221,13 +233,14 @@
         }
 
         // ---------- luz
-        const meia = new T.HemisphereLight(clima.ceu, clima.chao, clima.amb * 2.1);
+        const AMB = texturas ? 1.5 : 2.1;
+        const meia = new T.HemisphereLight(clima.ceu, clima.chao, clima.amb * AMB);
         cena.add(meia);
         // As mais fortes primeiro: cada luz custa em todo ponto da tela.
         const luzes = [...b.luzes].filter(l => l.f > 0).sort((p, q) => q.sombra - p.sombra || q.f - p.f).slice(0, leve ? 5 : 7).map(l => {
             const o = new T.PointLight(l.cor, l.f, l.alcance, l.queda ?? 1.75);
             o.position.set(l.x, l.y, l.z);
-            if (l.sombra) { o.castShadow = true; o.shadow.mapSize.set(leve ? 512 : 1024, leve ? 512 : 1024); o.shadow.camera.near = .12; o.shadow.camera.far = l.alcance * 1.4; o.shadow.bias = -.004; o.shadow.normalBias = .03; o.shadow.radius = 3; o.shadow.intensity = .85; }
+            if (l.sombra) { o.castShadow = true; o.shadow.mapSize.set(leve ? 512 : 2048, leve ? 512 : 2048); o.shadow.camera.near = .12; o.shadow.camera.far = l.alcance * 1.4; o.shadow.bias = -.004; o.shadow.normalBias = .03; o.shadow.radius = 3; o.shadow.intensity = .85; }
             cena.add(o);
             return { o, l, fase: b.acaso() * 90 };
         });
@@ -273,7 +286,7 @@
             for (const f of b.feixes) for (let i = 0; i < 4; i++) { const j = (i + 1) % 4, n = pos.length / 3; pos.push(...f.de[i], ...f.de[j], ...f.ate[j], ...f.ate[i]); uv.push(0, 0, 1, 0, 1, 1, 0, 1); for (let k = 0; k < 4; k++) cor.push(...f.cor, f.f); idx.push(n, n + 1, n + 2, n, n + 2, n + 3); }
             const g = new T.BufferGeometry();
             g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new T.Float32BufferAttribute(uv, 2)); g.setAttribute('cor', new T.Float32BufferAttribute(cor, 4)); g.setIndex(idx);
-            const o = new T.Mesh(g, new T.ShaderMaterial({ transparent: true, depthWrite: false, side: T.DoubleSide, blending: T.AdditiveBlending, uniforms: { tNuv: U.tNuv, tempo: U.tempo, molhado: U.molhado }, vertexShader: 'attribute vec4 cor;varying vec2 vU;varying vec4 vC;varying vec3 vM;varying float vD;void main(){vU=uv;vC=cor;vM=position;vec4 m=modelViewMatrix*vec4(position,1.);vD=-m.z;gl_Position=projectionMatrix*m;}', fragmentShader: `varying vec2 vU;varying vec4 vC;varying vec3 vM;varying float vD;uniform float tempo,molhado;${RUIDO}void main(){float a=vC.a*pow(1.-vU.y,1.1)*smoothstep(0.,.12,vU.x)*smoothstep(1.,.88,vU.x)*(.65+.6*nuv(vM.xz*1.4+vec2(tempo*.05,vM.y)))*smoothstep(.2,2.2,vD)*(1.-molhado*.75);gl_FragColor=vec4(vC.rgb*a,1.);}` }));
+            const o = new T.Mesh(g, new T.ShaderMaterial({ transparent: true, depthWrite: false, side: T.DoubleSide, blending: T.AdditiveBlending, uniforms: { tNuv: U.tNuv, tempo: U.tempo, molhado: U.molhado }, vertexShader: 'attribute vec4 cor;varying vec2 vU;varying vec4 vC;varying vec3 vM;varying float vD;void main(){vU=uv;vC=cor;vM=position;vec4 m=modelViewMatrix*vec4(position,1.);vD=-m.z;gl_Position=projectionMatrix*m;}', fragmentShader: `varying vec2 vU;varying vec4 vC;varying vec3 vM;varying float vD;uniform float tempo,molhado;${RUIDO}void main(){float a=vC.a*pow(max(0.,1.-vU.y),1.1)*smoothstep(0.,.12,vU.x)*smoothstep(1.,.88,vU.x)*(.65+.6*nuv(vM.xz*1.4+vec2(tempo*.05,vM.y)))*smoothstep(.2,2.2,vD)*(1.-molhado*.75);gl_FragColor=vec4(vC.rgb*a,1.);}` }));
             o.renderOrder = 5; cena.add(o);
         }
         const quadro = new T.PlaneGeometry(1, 1), solto = (dados, n) => { const g = quadro.clone(); for (const [nome, k, l] of dados) g.setAttribute(nome, new T.InstancedBufferAttribute(new Float32Array(l), k)); return (mt, ordem) => { const o = new T.InstancedMesh(g, mt, n); const I = new T.Matrix4(); for (let i = 0; i < n; i++) o.setMatrixAt(i, I); o.frustumCulled = false; o.renderOrder = ordem; cena.add(o); return o; }; };
@@ -396,12 +409,12 @@
         }
 
         // ---------- tamanho, com a nitidez que o aparelho aguenta
-        let nitidez = min(window.devicePixelRatio || 1, 2), larg = 0, alto = 0;
+        let nitidez = min(window.devicePixelRatio || 1, leve ? 1.75 : 2), larg = 0, alto = 0;
         function medir(forca) {
             const l = tela.clientWidth, a = tela.clientHeight;
             if (!l || !a || !forca && l === larg && a === alto) return;
             larg = l; alto = a;
-            R.setPixelRatio(nitidez); R.setSize(l, a, false);
+            R.setPixelRatio(nitidez); R.setSize(l, a, false); lente?.medir(floor(l * nitidez), floor(a * nitidez));
             cam.aspect = l / a; cam.fov = l < a ? 74 : 62;
             if (meioPainel[0] || meioPainel[1]) cam.setViewOffset(l, a, meioPainel[0], meioPainel[1], l, a); else cam.clearViewOffset();
             cam.updateProjectionMatrix();
@@ -433,11 +446,11 @@
                 U.molhado.value = temporal; clarao = max(0, clarao - dt * 2.6);
                 if (querTemporal && (proximo -= dt) < 0) cairRaio();
                 const pisca = calmo ? clarao * .3 : clarao * (.55 + .45 * sin(t * 60)); U.relampago.value = pisca * .9; raio.visible = clarao > .45; raio.material.opacity = min(1, clarao * 1.3);
-                meia.intensity = clima.amb * 2.1 * (1 - temporal * .62);
+                meia.intensity = clima.amb * AMB * (1 - temporal * .62);
                 for (const q of luzes) if (q.l.nome === 'ceu') { q.o.intensity = q.l.f * (1 - temporal * .8 + pisca * 3.2); q.o.color.setStyle(temporal > .5 ? '#a9c0ff' : '#dfe9ff'); }
             }
             if (!calmo) moverGente(t);
-            R.render(cena, cam);
+            if (!lente?.tirar(cena, cam, t)) { lente = null; R.setRenderTarget(null); R.render(cena, cam); }
         }
         let antes = 0, vivo = true, soma = 0, conta = 0;
         function laco(agora) {
@@ -454,6 +467,7 @@
         C.comecar = async () => {
             medir(true);
             if (texturas) await texturas.prontas();
+            if (lente) R.setRenderTarget(lente.alvo);
             await R.compileAsync(cena, cam).catch(() => null); quadro1(0); requestAnimationFrame(t => { antes = t; laco(t); }); };
         return C;
     };

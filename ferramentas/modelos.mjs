@@ -1,6 +1,6 @@
 // Converte os modelos prontos (CC0, de Quaternius) no que as salas e os mapas em 3D usam: assets/modelos/*.gz e as texturas em webp.
 // Só roda quando a lista muda. Numa pasta com @gltf-transform/core, @gltf-transform/extensions, meshoptimizer e sharp instalados:
-//   node CAMINHO/ferramentas/modelos.mjs PASTA_DOS_PACOTES CAMINHO/assets/modelos [moveis natureza gente chao mapa]
+//   node CAMINHO/ferramentas/modelos.mjs PASTA_DOS_PACOTES CAMINHO/assets/modelos [moveis natureza reais gente chao mapa]
 // A pasta dos pacotes tem: fantasy-props, medieval-village, stylized-nature, outfits, base-characters, ual1, ual2 e downtown (as "Standard", gratuitas, de quaternius.com).
 import { createRequire } from 'node:module';
 import { gzipSync } from 'node:zlib';
@@ -147,6 +147,46 @@ if (quer('moveis')) await familia('moveis', [
     hera: { de: ['MI_Vine'], cor: V('T_VineLeaf.png'), lado: 512, o: { aspero: .8, furo: .4, dupla: 1 } }
 }, (n, q) => /^(Scroll|Bottle|Candle_|Potion|SmallBottle|Vase_4|Coin|Chalice|Table_)/.test(n) ? { fica: .38, erro: /Scroll/.test(n) ? .025 : .05, solto: true } : ({ fica: q.pos.length / 3 > 900 ? .5 : q.pos.length / 3 > 350 ? .7 : 1, erro: .006, folhas: /Vine|Banner/.test(q.material) }));
 
+// Móveis e objetos escaneados de Poly Haven (CC0), em DE/polyhaven/mod/<id>/m.gltf. Cada um vai num arquivo, com as fotos dele, e a sala só pede os que usa.
+// nome: [id, triângulos, lado da foto de cor, só os nós que casam]
+const REAIS = {
+    mesa: ['WoodenTable_01', 900, 1024], 'mesa-redonda': ['round_wooden_table_01', 3000, 1024], 'mesa-baixa': ['gothic_coffee_table', 4000, 1024], cadeira: ['gallinera_chair', 2600, 1024], poltrona: ['ArmChair_01', 3400, 1024], trono: ['WoodenChair_01', 6000, 1024],
+    banqueta: ['wooden_stool_01', 1500, 512], banco: ['painted_wooden_bench', 630, 1024], barril: ['wine_barrel_01', 2600, 1024], caixote: ['wooden_crate_01', 1600, 1024], bau: ['treasure_chest', 5200, 1024], cama: ['GothicBed_01', 6500, 1024],
+    armario: ['GothicCabinet_01', 5000, 1024], comoda: ['GothicCommode_01', 3000, 1024], vitrine: ['vintage_cabinet_01', 9000, 1024], relogio: ['vintage_grandfather_clock_01', 4500, 1024], livros: ['book_encyclopedia_set_01', 420, 1024],
+    taca: ['brass_goblets', 900, 512, 0], 'taca-2': ['brass_goblets', 900, 512, 1], prato: ['carved_wooden_plate', 500, 512], tigela: ['wooden_bowl_01', 700, 512], jarro: ['metal_jug', 1100, 512], panela: ['brass_pot_01', 900, 512], frigideira: ['brass_pan_01', 700, 512],
+    'vaso-1': ['brass_vase_02', 900, 512], 'vaso-2': ['ceramic_vase_01', 1100, 512], 'vaso-3': ['ceramic_vase_02', 1100, 512], 'vaso-4': ['antique_ceramic_vase_01', 1300, 512], 'vaso-de-barro': ['planter_pot_clay', 800, 512], samambaia: ['fern_02', 9e9, 1024, 0], 'samambaia-2': ['fern_02', 9e9, 1024, 2], folhosa: ['calathea_orbifolia_01', 9e9, 1024, 1], 'folhosa-2': ['calathea_orbifolia_01', 9e9, 1024, 3], arbusto: ['shrub_02', 9e9, 1024, 0], 'arbusto-2': ['shrub_02', 9e9, 1024, 2], mato: ['shrub_03', 9e9, 1024, 0], 'mato-2': ['shrub_03', 9e9, 1024, 2], urtiga: ['nettle_plant', 9e9, 1024, 0],
+    balde: ['wooden_bucket_01', 1500, 512], tina: ['wooden_bucket_02', 1800, 512], cesto: ['wicker_basket_01', 2400, 512], 'cesto-2': ['wicker_basket_02', 2200, 512], vassoura: ['wooden_broom', 1200, 512], roca: ['spinning_wheel_01', 6000, 1024], xadrez: ['chess_set', 9000, 1024],
+    pao: ['croissant', 500, 256], maca: ['food_apple_01', 400, 256], batata: ['sweet_potato', 400, 256], limao: ['lemon', 400, 256], cebola: ['yellow_onion', 400, 256], busto: ['marble_bust_01', 4000, 1024], estatua: ['gothic_statue', 9000, 1024], cavalinho: ['horse_statue_01', 2500, 512],
+    'cabeca-de-touro': ['bull_head', 3500, 512], leao: ['lion_head', 4500, 512], quadro: ['fancy_picture_frame_02', 2500, 512], pedra: ['boulder_01', 1800, 1024], 'pedras-com-musgo': ['rock_moss_set_01', 6000, 1024], toco: ['tree_stump_01', 3000, 1024], fogueira: ['stone_fire_pit', 2600, 1024],
+    rato: ['street_rat', 2200, 512], martelo: ['cross_pein_hammer', 700, 512], machado: ['wooden_axe', 800, 512], maca_de_guerra: ['ornate_medieval_mace', 2400, 512], 'martelo-de-guerra': ['ornate_war_hammer', 1700, 512], adaga: ['ornate_medieval_dagger', 1300, 512], estoque: ['antique_estoc', 2200, 512], lanterna: ['wooden_lantern_01', 2600, 512]
+};
+const comRecorte = async (cor, recorte) => { const l = 1024, c = await sharp(cor).removeAlpha().resize(l, l).raw().toBuffer(), a = await sharp(recorte).toColourspace('b-w').resize(l, l).raw({ depth: 'uchar' }).toBuffer(), k = a.length / (l * l), d = Buffer.alloc(l * l * 4); for (let i = 0; i < l * l; i++) { d[i * 4] = c[i * 3]; d[i * 4 + 1] = c[i * 3 + 1]; d[i * 4 + 2] = c[i * 3 + 2]; d[i * 4 + 3] = a[i * k]; } return sharp(d, { raw: { width: l, height: l, channels: 4 } }).png().toBuffer(); };
+if (quer('reais')) {
+    const indice = { modelos: {}, peles: {} };
+    mkdirSync(join(PARA, 'real'), { recursive: true });
+    for (const [nome, [id, tri, lado, so]] of Object.entries(REAIS)) {
+        const pasta = join(DE, 'polyhaven/mod', id), j = JSON.parse(readFileSync(join(pasta, 'm.gltf'), 'utf8')), doc = await abrir(join(pasta, 'm.gltf'));
+        if (so !== undefined) { let n = 0; for (const no of doc.getRoot().listNodes()) if (no.getMesh() && n++ !== so) no.setMesh(null); }
+        const cru = partes(doc), total = conta(cru)[1], c = caderno(), ps = cru.map(q => enxugar(q, { fica: Math.min(1, tri / total), erro: .03, solto: tri / total < .3 }));
+        const m = []; c.indice.modelos = { [nome]: { m } };
+        for (const q of ps) {
+            const mat = j.materials.find(x => x.name === q.material) || j.materials[0], r = mat.pbrMetallicRoughness || {}, img = t => t && join(pasta, decodeURIComponent(j.images[j.textures[t.index].source].uri)), cor = img(r.baseColorTexture), k = `real/${id}-${j.materials.indexOf(mat)}`.toLowerCase();
+            if (!cor || /glass/i.test(mat.name)) { console.log('  sem foto', nome, mat.name); continue; }
+            m.push([k, c.malha({ ...q, temCor: false })]);
+            if (indice.peles[k]) continue;
+            const furo = Boolean(mat.alphaMode && mat.alphaMode !== 'OPAQUE'), arm = img(r.metallicRoughnessTexture), nor = img(mat.normalTexture);
+            // Nas plantas, o recorte da folha vem numa foto à parte.
+            const recorte = join(pasta, 'textures', 'alpha.png'), vazado = furo && existsSync(recorte) ? await comRecorte(cor, recorte) : null;
+            indice.peles[k] = { normal: nor ? 1 : 0, arm: arm ? 1 : 0, ...(furo && { furo: .4, dupla: 1, vento: 1 }) };
+            await Promise.all([pele(vazado || cor, k, lado, { alfa: furo, q: 80 }), nor && pele(nor, `${k}-n`, Math.min(512, lado), { q: 82 }), arm && pele(arm, `${k}-a`, Math.min(512, lado) / 2, { q: 78 })]);
+        }
+        c.gravar(`real/${nome}`);
+        indice.modelos[nome] = { b: caixaDe(ps) };
+        console.log(`  ${total} -> ${conta(ps)[1]}`);
+    }
+    writeFileSync(join(PARA, 'real.json'), JSON.stringify(indice));
+}
+
 if (quer('natureza')) await familia('natureza', [['stylized-nature', lista(`Clover_1 Clover_2 CommonTree_1 CommonTree_2 CommonTree_5 Fern_1 Flower_3_Group Flower_4_Group Grass_Common_Short Grass_Common_Tall Grass_Wispy_Short Mushroom_Common Plant_1 Plant_1_Big Rock_Medium_1 Rock_Medium_2 Rock_Medium_3`)]], {
     tronco: { de: ['Bark_NormalTree'], cor: Na('Bark_NormalTree.png'), normal: Na('Bark_NormalTree_Normal.png'), lado: 512, o: { aspero: .9 } },
     'tronco-torto': { de: ['Bark_TwistedTree'], cor: Na('Bark_TwistedTree.png'), normal: Na('Bark_TwistedTree_Normal.png'), o: { aspero: .9 } },
@@ -162,25 +202,29 @@ if (quer('natureza')) await familia('natureza', [['stylized-nature', lista(`Clov
     seixo: { de: ['PathRocks'], cor: Na('PathRocks_Diffuse.png'), lado: 512, o: { aspero: .9 } }
 }, (n, q) => ({ fica: /Bark/.test(q.material) ? .45 : /RockPath|Mushroom/.test(n) ? .5 : 1, erro: .01, folhas: /Leaves|Grass|Flowers/.test(q.material) }));
 
-// ---------- o que cobre parede e chão: uma tira de quadros iguais, cor em cima e relevo embaixo
+// ---------- o que cobre parede e chão: fotos de Poly Haven. Cada uma dá a cor (com a sombra das frestas) e uma tira de três quadros: relevo, aspereza e altura.
 if (quer('chao')) {
-    const L = 1024, tiras = [['madeira', V('T_WoodTrim_BaseColor.png'), V('T_WoodTrim_Normal.png')], ['bloco', V('T_Brick_BaseColor.png'), V('T_Brick_Normal.png')], ['laje', V('T_UnevenBrick_BaseColor.png'), V('T_UnevenBrick_Normal.png')], ['reboco', V('T_Plaster_BaseColor.png'), V('T_Plaster_Normal.png')],
-        ['marmore', achar('downtown', 'T_MarbleFloor_BaseColor.png'), achar('downtown', 'T_MarbleFloor_Normal.png')], ['terra', achar('downtown', 'T_Dirt_BaseColor.png'), achar('downtown', 'T_Dirt_Normal.png')], ['rocha', achar('downtown', 'T_Concrete_BaseColor.png'), achar('downtown', 'T_Concrete_Normal.png')], ['casca', Na('Bark_TwistedTree.png'), Na('Bark_TwistedTree_Normal.png')]];
-    const medias = [];
-    for (const [k, [nome, cor, rel]] of tiras.entries()) for (const [suf, f] of [['', cor], ['-n', rel]]) {
-        // Da folha de madeira só serve a faixa de cima, clara; espelhada, ela emenda com ela mesma.
-        let s = sharp(f).removeAlpha();
-        if (nome === 'madeira') { const { width: w, height: h } = await sharp(f).metadata(), faixa = await sharp(f).removeAlpha().extract({ left: 0, top: Math.round(h * .015), width: w, height: Math.round(h * .235) }).resize(L, L / 2, { fit: 'fill' }).png().toBuffer(); s = sharp({ create: { width: L, height: L, channels: 3, background: '#000' } }).composite([{ input: faixa, top: 0, left: 0 }, { input: await sharp(faixa).flip().png().toBuffer(), top: L / 2, left: 0 }]); s = sharp(await s.png().toBuffer()); }
-        const img = await s.resize(suf ? L / 2 : L, suf ? L / 2 : L, { fit: 'fill' }).png().toBuffer();
-        if (!suf) { const { channels } = await sharp(img).stats(); medias[k] = channels.slice(0, 3).map(c => +(c.mean / 255).toFixed(3)); }
-        await sharp(img).webp({ quality: suf ? 86 : 80, effort: 6, smartSubsample: true }).toFile(join(PARA, `chao-${nome}${suf}.webp`));
-    }
-    writeFileSync(join(PARA, 'chao.json'), JSON.stringify({ nomes: tiras.map(t => t[0]), medias }));
-    console.log('chao', medias.length, 'quadros');
+    const L = 1024, QUAIS = { madeira: ['wood_table_worn', 1.1], 'bloco-1': ['medieval_blocks_03', 2], 'bloco-2': ['castle_wall_slates', 2.5], 'bloco-3': ['rock_wall_08', 1.8], 'laje-1': ['monastery_stone_floor', 2.2], 'laje-2': ['rock_tile_floor', 2], 'laje-3': ['cobblestone_floor_13', 2], reboco: ['plaster_grey_04', 2.6], marmore: ['marble_01', 1.9], terra: ['brown_mud_dry', 1.8], rocha: ['rock_face_03', 3], casca: ['bark_brown_02', 1.4], 'tabua-1': ['weathered_brown_planks', 1.8], 'tabua-2': ['dark_wooden_planks', 2], 'tabua-3': ['old_wood_floor', 3], pano: ['rough_linen', .5], livro: ['brown_leather', .5], palha: ['thatch_roof_angled', .8], metal: ['metal_plate_02', 1.6], tijolo: ['red_brick_03', 1.2] };
+    const chao = {};
+    await Promise.all(Object.entries(QUAIS).map(async ([nome, [foto, lado]]) => {
+        const f = s => join(DE, 'polyhaven', 'tex', foto, `${s}.jpg`), cru = (a, n) => sharp(a).removeAlpha().resize(n, n, { fit: 'fill' }).raw().toBuffer();
+        const cor = await cru(f('cor'), L), arm = await cru(f('arm'), L), rel = await cru(f('rel'), L), alt = await sharp(f('alt')).removeAlpha().toColourspace('b-w').resize(L, L, { fit: 'fill' }).normalise().raw().toBuffer(), nAlt = alt.length / (L * L);
+        const soma = [0, 0, 0];
+        for (let i = 0; i < L * L; i++) { const ao = .35 + .65 * arm[i * 3] / 255; for (let k = 0; k < 3; k++) { const v = cor[i * 3 + k] * ao ** (1 / 2.2); cor[i * 3 + k] = v; soma[k] += (v / 255) ** 2.2; } }
+        const tira = Buffer.alloc(L * L * 3 * 3);
+        for (let i = 0; i < L * L; i++) { tira[i * 3] = rel[i * 3]; tira[i * 3 + 1] = rel[i * 3 + 1]; tira[i * 3 + 2] = 255; const a = L * L * 3 + i * 3, h = a + L * L * 3; tira[a] = tira[a + 1] = tira[a + 2] = arm[i * 3 + 1]; tira[h] = tira[h + 1] = tira[h + 2] = alt[i * nAlt]; }
+        await sharp(cor, { raw: { width: L, height: L, channels: 3 } }).webp({ quality: 80, effort: 6, smartSubsample: true }).toFile(join(PARA, `chao-${nome}.webp`));
+        await sharp(tira, { raw: { width: L, height: L * 3, channels: 3 } }).resize(L * .75, L * 2.25).webp({ quality: 74, effort: 6, smartSubsample: true }).toFile(join(PARA, `chao-${nome}-r.webp`));
+        chao[nome] = { lado, media: soma.map(v => +(v / (L * L)).toFixed(4)) };
+    }));
+    writeFileSync(join(PARA, 'chao.json'), JSON.stringify(Object.fromEntries(Object.keys(QUAIS).map(n => [n, chao[n]]))));
+    console.log('chao', Object.keys(chao).length, 'fotos');
 }
 
 // ---------- gente: corpo, roupa e cabelo com o mesmo esqueleto, e os movimentos como giros de cada osso
 if (quer('gente')) {
+    mkdirSync(join(PARA, 'gente'), { recursive: true });
+    const { abrirGente, FOLHA_DA_PELE } = await import('./gente.mjs'), MH = join(DE, 'makehuman'), pessoa = abrirGente(MH);
     const c = caderno(), Q = { mul: ([a, b, c, d], [e, f, g, h]) => [d * e + a * h + b * g - c * f, d * f - a * g + b * h + c * e, d * g + a * f - b * e + c * h, d * h - a * e - b * f - c * g], gira: ([x, y, z, w], [a, b, c]) => { const t = [2 * (y * c - z * b), 2 * (z * a - x * c), 2 * (x * b - y * a)]; return [a + w * t[0] + y * t[2] - z * t[1], b + w * t[1] + z * t[0] - x * t[2], c + w * t[2] + x * t[1] - y * t[0]]; }, inv: ([x, y, z, w]) => [-x, -y, -z, w] };
     const entre = (a, b) => { const [p, q] = [unir(a), unir(b)], w = 1 + p[0] * q[0] + p[1] * q[1] + p[2] * q[2]; return unir([p[1] * q[2] - p[2] * q[1], p[2] * q[0] - p[0] * q[2], p[0] * q[1] - p[1] * q[0], w]); };
     const fBase = n => abrir(achar('base-characters', n)), fRoupa = n => abrir(achar('outfits', n));
@@ -190,30 +234,33 @@ if (quer('gente')) {
     const mesmos = { indexOf: n => ossos.indexOf(n?.replace(/_04_leaf/, '_03').replace(/^ball_leaf/, 'ball')) };
     const pais = ossos.map(n => ossos.indexOf(paiDe(nosDe(corpoM).get(n))?.getName()));
     c.indice.ossos = ossos; c.indice.pais = pais; c.indice.modelos = {};
-    const guardar = (nome, ps) => { ps = ps.filter(q => q.idx.length); c.indice.modelos[nome] = { b: caixaDe(ps), m: ps.map(q => [q.pele, c.malha(q)]) }; console.log(' ', nome, ...conta(ps)); };
+    const guardar = (nome, ps) => { ps = ps.filter(q => q.idx.length); const d = caderno(); d.indice.modelos = { [nome]: { m: ps.map(q => [q.pele, d.malha(q)]) } }; d.gravar(`gente/${nome}`); c.indice.modelos[nome] = {}; };
     const recorte = (q, serve) => { const s = Array.from({ length: q.pos.length / 3 }, (_, i) => { let m = 0; for (let j = 1; j < 4; j++) if (q.peso[i * 4 + j] > q.peso[i * 4 + m]) m = j; return serve(ossos[q.osso[i * 4 + m]], q.pos[i * 3], q.pos[i * 3 + 1]); }), idx = []; for (let i = 0; i < q.idx.length; i += 3) if (s[q.idx[i]] || s[q.idx[i + 1]] || s[q.idx[i + 2]]) idx.push(q.idx[i], q.idx[i + 1], q.idx[i + 2]); return { ...q, idx }; };
     for (const [s, corpo, S] of [['m', corpoM, 'Male'], ['f', await fBase('Superhero_Female_FullBody.gltf'), 'Female']]) {
         // Em descanso: onde cada osso fica em relação ao pai, e o giro dele.
         const nos = nosDe(corpo), giro = [], onde = [], G = [];
         ossos.forEach((n, i) => { const j = nos.get(n); giro.push(j.getRotation()); onde.push(j.getTranslation()); const p = pais[i]; G.push(p < 0 ? { q: giro[i], t: onde[i] } : { q: Q.mul(G[p].q, giro[i]), t: Q.gira(G[p].q, onde[i]).map((v, k) => v + G[p].t[k]) }); });
         c.indice[s] = { giro: giro.flat().map(v => +v.toFixed(5)), onde: onde.flat().map(v => +v.toFixed(5)) };
-        const pescoco = G[ossos.indexOf('neck_01')].t[1], cotovelo = Math.abs(G[ossos.indexOf('lowerarm_l')].t[0]);
-        const P = partes(corpo, { ossos: mesmos }), peleDe = q => /Eye/.test(q.material) ? 'olho' : /Hair/.test(q.material) ? 'cabelo' : `pele-${s}`;
-        // Por baixo da roupa a pele recolhe, para não furar o pano.
-        const recolhe = (q, quanto) => { const pos = [...q.pos]; for (let i = 0; i < pos.length / 3; i++) { const e = quanto(pos[i * 3], pos[i * 3 + 1], ossos[q.osso[i * 4]]); for (let k = 0; k < 3; k++) pos[i * 3 + k] -= q.nor[i * 3 + k] * e; } return { ...q, pos }; }, rampa = (a, z, v) => { const t = Math.max(0, Math.min(1, (v - a) / (z - a))); return t * t * (3 - 2 * t); };
-        for (const q of P) if (/Superhero/.test(q.material)) Object.assign(q, recolhe(q, (x, y) => Math.abs(x) < .3 ? .035 * rampa(pescoco + .035, pescoco - .05, y) : .02 * rampa(cotovelo + .09, cotovelo + .02, Math.abs(x))));
-        const cabeca = P.map(q => enxugar(recorte({ ...q, pele: peleDe(q) }, (o, x, y) => o === 'Head' || o === 'neck_01' || (y > pescoco - .07 && Math.abs(x) < .13)), { fica: .48, erro: .008 }));
-        guardar(`cabeca-${s}`, cabeca);
-        guardar(`maos-${s}`, P.filter(q => /Superhero/.test(q.material)).map(q => enxugar(recorte({ ...q, pele: `pele-${s}` }, (o, x) => /^(hand|index|middle|ring|pinky|thumb)/.test(o) || /^lowerarm/.test(o)), { fica: .5, erro: .004 })));
-        const veste = async (nome, arqs, pele, fica) => { const ps = []; for (const a of arqs) ps.push(...partes(await fRoupa(a), { ossos: mesmos }).map(q => enxugar({ ...q, pele }, { fica, erro: .02, solto: true }))); guardar(nome, ps); };
-        await veste(`campones-${s}`, [`${S}_Peasant.gltf`], 'campones', .34);
-        const R = p => `${S}_Ranger_${p}.gltf`;
-        await veste(`ranger-${s}`, [R('Arms'), R('Arms_Bracer'), R('Body'), R('Body_Belts'), R('Feet_Boots'), R('Legs')], 'ranger', .22);
-        await veste(`ombreira-${s}`, [s === 'm' ? R('Acc_Pauldron') : R('Acc_Pauldrons')], 'ranger', .5);
-        // O capuz cresce um pouco, para a cabeça sem cabelo caber.
-        { const q = partes(await fRoupa(R('Head_Hood')), { ossos: mesmos }).map(q => { const b = caixaDe([q]), m = [(b[0] + b[3]) / 2, b[1], (b[2] + b[5]) / 2]; return enxugar({ ...q, pele: 'ranger', pos: q.pos.map((v, i) => m[i % 3] + (v - m[i % 3]) * 1.09) }, { fica: .5, erro: .02, solto: true }); }); guardar(`capuz-${s}`, q); }
-        for (const [n, f] of s === 'm' ? [['curto', 'Hair_Buzzed'], ['repartido', 'Hair_SimpleParted'], ['barba', 'Hair_Beard'], ['longo', 'Hair_Long']] : [['curto', 'Hair_BuzzedFemale'], ['longo', 'Hair_Long'], ['coques', 'Hair_Buns']]) guardar(`${n}-${s}`, partes(await fBase(`${f}.gltf`), { ossos: mesmos }).map(q => enxugar({ ...q, pele: 'cabelo' }, { fica: .5, erro: .004 })));
-        if (s === 'f') c.indice.alturaF = +(pescoco).toFixed(4);
+        // Três rostos por sexo no mesmo esqueleto; cada um com o cabelo que lhe cabe.
+        const altura = s === 'm' ? 1.8 : 1.69, faz = o => pessoa({ sexo: s, altura, ossos, pais, G, ...o });
+        const jovem = faz({ raca: { caucasian: .8, asian: .2 }, idade: { young: 1 } });
+        c.indice[s].onde = jovem.relativo.flat().map(v => +v.toFixed(5));
+        const outros = { a: jovem, b: faz({ raca: { caucasian: 1 }, idade: { young: .35, old: .65 }, molde: jovem }), c: faz({ raca: { african: .85, asian: .15 }, idade: { young: .85, old: .15 }, molde: jovem }) };
+        const CABELO = s === 'm' ? ['short02', 'short01', 'short04', 'long01'] : ['long01', 'braid01', 'ponytail01', 'coque'];
+        const junto = (nome, ps, fica) => guardar(nome, ps.map(q => /^(la|vestido)$/.test(q.pele) ? enxugar(q, { fica: .6, erro: .004 }) : enxugar(q, { fica, erro: .006, solto: true })));
+        for (const [r, g] of Object.entries(outros)) {
+            guardar(`cabeca-${s}-${r}`, [enxugar(g.cabeca(s === 'f' && 'punkduck_medieval_dress'), { fica: .38, erro: .004 }), g.vestir('low-poly', 'olho'), g.vestir(s === 'm' ? 'eyebrow006' : 'eyebrow001', 'sobrancelha', .0006), g.vestir(s === 'm' ? 'eyelashes02' : 'eyelashes01', 'cilio')]);
+            for (const h of CABELO) guardar(`${h}-${s}-${r}`, [g.vestir(h === 'coque' ? 'elvs_50s_updo' : h, `fio-${h}`)]);
+            if (s === 'm') junto(`barba-m-${r}`, [g.vestir('rehmanpolanski_beard_viking', 'fio-barba'), g.vestir('rehmanpolanski_moustache_viking', 'fio-bigode')], .35);
+        }
+        junto(`maos-${s}`, [jovem.maos()], .35);
+        const roupa = (nome, lista, fica) => junto(`${nome}-${s}`, lista.map(([n, pele, folga]) => jovem.vestir(n, pele, folga)), fica);
+        roupa('cota', [['rehmanpolanski_viking_tunic', 'cota', .006], ['rehmanpolanski_viking_pants', 'calca'], ['culturalibre_male_boots', 'botas']], .2);
+        roupa('habito', [['donitz_monk_robe', 'habito'], ['toigo_ankle_boots_male', 'botina']], .28);
+        roupa('gorro', [['donitz_monk_robe_hood', 'habito', .004]], .5); roupa('gola', [['donitz_monk_robe_hood_off', 'habito']], .4);
+        if (s === 'm') roupa('camisa', [['toigo_fisherman_sweater', 'la', .006], ['rehmanpolanski_viking_pants', 'calca'], ['rehmanpolanski_viking_boots', 'bota-macia']], .3);
+        else roupa('vestido', [['punkduck_medieval_dress', 'vestido', .003], ['punkduck_medieval_boots', 'bota-atada']], .35);
+        if (s === 'f') c.indice.alturaF = +jovem.gola.toFixed(4);
     }
 
     // Movimentos: giros amostrados. Em cima da cintura e embaixo dela podem vir de movimentos diferentes, e quem mistura é a página.
@@ -252,10 +299,28 @@ if (quer('gente')) {
         }
         return L;
     }, f => base.pelve(f / (N - 1) * base.dura)); }
-    c.indice.peles = { 'pele-m': { aspero: .62 }, 'pele-f': { aspero: .62 }, olho: { aspero: .2 }, cabelo: { aspero: .6, normal: 0 }, campones: { aspero: .85, normal: 1 }, ranger: { aspero: .8, normal: 1 } };
+    const PECA = (...n) => join(MH, 'pecas', ...n), PELES = { 'pele-m-1': 'young_caucasian_male/young_lightskinned_male_diffuse.png', 'pele-m-2': 'toigo_light_skin_male_bronze/young_lightskinned_male_diffuse_Bronze.png', 'pele-m-3': 'middleage_caucasian_male/middleage_lightskinned_male_diffuse.png', 'pele-m-4': 'old_caucasian_male/old_lightskinned_male_diffuse.png', 'pele-m-5': 'young_african_male/young_darkskinned_male_diffuse.png', 'pele-f-1': 'onlytheghosts_young_eurasian_female/young_eurasian_female_diffuse.png', 'pele-f-2': 'toigo_light_skin_female_bronze/young_lightskinned_female_diffuse_Bronze.png', 'pele-f-3': 'middleage_caucasian_female/middleage_lightskinned_female_diffuse.png', 'pele-f-4': 'toigo_light_skin_female_ginger/young_lightskinned_female_diffuse_ginger.png', 'pele-f-5': 'young_african_female/young_darkskinned_female_diffuse.png' };
+    const FIOS = { short01: 'short01', short02: 'short02', short04: 'short04', long01: 'long01', braid01: 'braid01', ponytail01: 'ponytail01', coque: 'elvs_50s_updo', barba: 'rehmanpolanski_beard_viking', bigode: 'rehmanpolanski_moustache_viking' }, fotoDe = (p, r) => PECA(p, readdirSync(PECA(p)).find(n => /png$/.test(n) && r.test(n)));
+    const sai = (n, q = 82) => [{ quality: q, effort: 6, alphaQuality: 90 }, join(PARA, `${n}.webp`)], salvar = (i, n, q) => { const [o, a] = sai(n, q); return i.webp(o).toFile(a); };
+    c.indice.peles = { olho: { aspero: .12 }, sobrancelha: { aspero: .8, furo: .3, dupla: 1 }, cilio: { aspero: .8, furo: .35, dupla: 1 } };
+    for (const n of Object.keys(PELES)) c.indice.peles[n] = { aspero: .56 };
+    for (const n of Object.keys(FIOS)) c.indice.peles[`fio-${n}`] = { aspero: .52, furo: .42, dupla: 1 };
+    // Só a parte da folha que aparece vai para a página.
+    for (const [n, f] of Object.entries(PELES)) { const i = sharp(PECA(f)).removeAlpha(), { width: w, height: h } = await i.metadata(), pedacos = await Promise.all(FOLHA_DA_PELE.map(async ([a, b, d, e, x, y, l, t]) => ({ input: await sharp(PECA(f)).removeAlpha().extract({ left: Math.round(a * w), top: Math.round(b * h), width: Math.round((d - a) * w), height: Math.round((e - b) * h) }).resize(l, t, { fit: 'fill' }).png().toBuffer(), left: x, top: y }))); const cor = (await sharp(pedacos[1].input).stats()).channels.map(q => q.mean); await salvar(sharp({ create: { width: 1024, height: 1024, channels: 3, background: { r: cor[0], g: cor[1], b: cor[2] } } }).composite(pedacos), n, 84); }
+    // O fio vira cinza claro, para tomar a cor de cada um; por baixo do que é vazado, a cor média, para a borda não escurecer.
+    const cinza = async (arq, lado, n, meta = 150) => { const { data, info } = await sharp(arq).ensureAlpha().resize(lado, lado, { fit: 'fill' }).raw().toBuffer({ resolveWithObject: true }); let s = 0, t = 0; for (let i = 0; i < data.length; i += 4) if (data[i + 3] > 100) { s += data[i] * .3 + data[i + 1] * .55 + data[i + 2] * .15; t++; } const k = meta / Math.max(1, s / t); for (let i = 0; i < data.length; i += 4) { const v = data[i + 3] > 20 ? Math.min(255, meta + ((data[i] * .3 + data[i + 1] * .55 + data[i + 2] * .15) * k - meta) * .8) : meta; data[i] = data[i + 1] = data[i + 2] = v; } await salvar(sharp(data, { raw: { width: info.width, height: info.height, channels: info.channels } }), n, 84); };
+    for (const [n, p] of Object.entries(FIOS)) await cinza(fotoDe(p, /diffuse|Viking|^(?!.*(norm|spec))/i), /^(barba|bigode|short01|short04)$/.test(n) ? 512 : 1024, `fio-${n}`);
+    await cinza(PECA('eyebrow001', 'eyebrow001.png'), 256, 'sobrancelha', 110); await cinza(PECA('eyelashes01', 'eyelashes01.png'), 256, 'cilio', 60);
+    for (const [n, f] of [['olho', 'brown_eye'], ['olho-claro', 'bluegreen_eye']]) { await salvar(sharp(PECA('olhos', `${f}.png`)).removeAlpha().resize(256, 256), n, 88); c.indice.peles[n] = { aspero: .12 }; }
+    // As roupas: [pasta, foto, relevo, como a cor entra]. O que é cinza toma a cor de quem veste; o que já tem cor fica como veio.
+    for (const [n, p, cor, rel, modo] of [['cota', 'rehmanpolanski_viking_tunic', /TUNIC/], ['calca', 'rehmanpolanski_viking_pants', /Pants/], ['bota-macia', 'rehmanpolanski_viking_boots', /Boots/], ['botas', 'culturalibre_male_boots', /diff|png/i], ['botina', 'toigo_ankle_boots_male', /Ankle.*(?<!norm)\.png/i, /norm/i], ['habito', 'donitz_monk_robe', /diffuse/, /normal/, 'cinza'], ['la', 'toigo_fisherman_sweater', /knit\.png/, /NORM/, 'cinza'], ['vestido', 'punkduck_medieval_dress', /dress\.png/, /norm/, 'vermelho'], ['bota-atada', 'punkduck_medieval_boots', /boots\.png/, /norm/]]) {
+        const { data, info } = await sharp(fotoDe(p, cor)).removeAlpha().resize(1024, 1024, { fit: 'fill' }).raw().toBuffer({ resolveWithObject: true });
+        if (modo) { let s = 0, t = 0; const luz = i => data[i] * .3 + data[i + 1] * .55 + data[i + 2] * .15, serve = i => modo === 'cinza' ? !(data[i] > 95 && data[i] - data[i + 2] > 45 && n === 'habito') : data[i] > 90 && data[i + 1] < data[i] * .45; for (let i = 0; i < data.length; i += 3) if (serve(i) && luz(i) > 8) { s += luz(i); t++; } const k = 128 / (s / t); for (let i = 0; i < data.length; i += 3) if (serve(i)) data[i] = data[i + 1] = data[i + 2] = Math.min(255, luz(i) * k); }
+        await salvar(sharp(data, { raw: { width: info.width, height: info.height, channels: info.channels } }), n, 82);
+        if (rel) await salvar(sharp(fotoDe(p, rel)).removeAlpha().resize(1024, 1024, { fit: 'fill' }), `${n}-n`, 84);
+        c.indice.peles[n] = { aspero: { cota: .62, botas: .6, botina: .55, 'bota-atada': .6 }[n] || .9, ...(rel && { normal: 1 }), dupla: 1 };
+    }
     c.gravar('gente');
-    const B = n => achar('base-characters', n), O = n => achar('outfits', n);
-    await Promise.all([[B('T_Superhero_Male_Ligh.png'), 'pele-m', 512], [B('T_Superhero_Female_Light_BaseColor.png'), 'pele-f', 512], [B('T_Eye_Brown.png'), 'olho', 128], [B('T_Hair_1_BaseColor.png'), 'cabelo', 256], [O('T_Peasant_BaseColor.png'), 'campones', 1024], [O('T_Peasant_3_BaseColor.png'), 'campones-3', 1024], [O('T_Peasant_Normal.png'), 'campones-n', 512], [O('T_Ranger_BaseColor.png'), 'ranger', 1024], [O('T_Ranger_3_BaseColor.png'), 'ranger-3', 1024], [O('T_Ranger_Normal.png'), 'ranger-n', 512]].map(([f, n, l]) => pele(f, n, l)));
 }
 
 // ---------- as árvores dos mapas: miúdas e aos milhares. Tronco e folha numa textura só, com a copa em menos folhas e maiores.

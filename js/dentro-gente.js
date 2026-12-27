@@ -2,7 +2,7 @@
 // Sem os modelos, continua a gente desenhada em js/dentro-pecas.js. Ninguém aqui é personagem da história: quem tem nome é o ponto que a sala mostra.
 (function (raiz) {
     const A = raiz.Aedros, X = A.MATERIAS, L = A.PECAS_DE_DENTRO, tom = A.tomDe;
-    const { PI, sin, cos, min, max, floor, hypot, abs } = Math;
+    const { PI, sin, cos, min, max, floor, hypot, abs, round } = Math;
     const PELES = ['#e3b48f', '#c98f66', '#a86f4a', '#7c4e33', '#f0c9a8', '#8f5f40'], CABELOS = ['#2a1d17', '#4a2f1e', '#7a4f2a', '#8f8a85', '#b98a4a', '#1a1716', '#803c22'], PANOS = ['#8a4a42', '#4f6d84', '#6f824c', '#a8854c', '#66567e', '#9a7a5c', '#4a7066', '#b89470', '#c9bda4', '#7a5a45'];
     // Em cima da cintura e embaixo dela. pausa: segundos parado entre uma vez e outra.
     const JEITOS = {
@@ -12,23 +12,24 @@
     const antiga = L.gente;
     L.gente = (b, o = {}) => {
         if (!A.MODELOS?.gente) return antiga(b, o);
-        const senta = o.pose === 'senta', faz = o.faz || 'solta', homem = o.barba || o.bigode ? true : o.longo ? b.acaso() < .15 : b.acaso() < .5, s = homem ? 'm' : 'f', veste = Boolean(o.veste), ranger = !veste && !o.avental && (o.capuz || o.guarda || (o.roupa ? b.acaso() < .25 : b.acaso() < .35));
+        const senta = o.pose === 'senta', faz = o.faz || 'solta', homem = o.homem ?? (o.barba || o.bigode ? true : o.longo ? b.acaso() < .15 : b.acaso() < .5), s = homem ? 'm' : 'f', veste = Boolean(o.veste || o.capuz), cota = !veste && !o.avental && Boolean(o.guarda);
         let jeito = faz === 'solta' ? (senta ? 'parado' : b.um(['parado', 'conversa', 'bracos'])) : faz === 'mesa' ? b.um(['conversa', 'parado']) : faz;
         if (veste && jeito === 'conjura') jeito = 'conjura-parado';
         if (senta) jeito = `senta-${JEITOS[`senta-${jeito}`] ? jeito : 'parado'}`;
-        const pecas = [`cabeca-${s}`, ranger ? `ranger-${s}` : `campones-${s}`], cab = o.cabelo || b.um(CABELOS);
-        if (!ranger && homem) pecas.push('maos-m');
-        if (ranger && b.acaso() < .5) pecas.push(`ombreira-${s}`);
-        if (o.capuz) pecas.push(`capuz-${s}`); else pecas.push(homem ? (o.longo ? 'longo-m' : b.um(['curto-m', 'repartido-m', 'repartido-m'])) : b.um(['longo-f', 'longo-f', 'coques-f']));
-        if (o.barba && homem) pecas.push('barba-m');
+        // O rosto, a pele e o cabelo: três rostos por sexo (jovem, mais velho e negro), cinco peles, e o fio na cor pedida.
+        const cab = o.cabelo || b.um(CABELOS), n16 = (c, i) => parseInt(c.slice(i, i + 2), 16), claro = n16(cab, 1) - n16(cab, 5) > 55, tomPele = o.pele || b.um(claro ? PELES.slice(0, 3) : PELES), verde = n16(tomPele, 3) > n16(tomPele, 1), escura = !verde && n16(tomPele, 1) < 150, grisalho = abs(parseInt(cab.slice(1, 3), 16) - parseInt(cab.slice(5, 7), 16)) < 45 && parseInt(cab.slice(1, 3), 16) > 110, velho = grisalho || (!o.cabelo && b.acaso() < .25), r = escura ? 'c' : velho ? 'b' : 'a';
+        const foto = `pele-${s}-${escura ? 5 : velho ? (homem && grisalho ? 4 : 3) : homem ? b.um([1, 2]) : /^#[89a-f]/.test(cab) && parseInt(cab.slice(3, 5), 16) < 90 ? 4 : b.um([1, 2])}`;
+        const fio = homem ? (o.longo ? 'long01' : b.um(['short02', 'short01', 'short04'])) : b.um(['long01', 'braid01', 'ponytail01', 'coque']);
+        const pecas = [`cabeca-${s}-${r}`, `maos-${s}`, `${cota ? 'cota' : veste ? 'habito' : homem ? 'camisa' : 'vestido'}-${s}`];
+        if (o.capuz) pecas.push(`gorro-${s}`); else { pecas.push(`${fio}-${s}-${r}`); if (veste) pecas.push(`gola-${s}`); }
+        if ((o.barba || o.bigode || (homem && b.acaso() < .3)) && homem) pecas.push(`barba-m-${r}`);
         const e = o.s || b.entre(.96, 1.04);
         b.gente++;
         b.em({ s: e }, () => {
             const M = [[1, 0, 0], [0, 1, 0], [0, 0, 1]].map(v => b.onde(...v)), O = b.onde(0, 0, 0);
-            b.pessoas.push({ sexo: s, pecas, jeito, fase: b.acaso() * 9, roda: b.entre(.85, 1.1), pele: o.pele || b.um(PELES), cabelo: cab, roupa: o.roupa || b.um(PANOS), capuz: o.capuz || null, estampa: b.acaso(), traz: { caneca: ['Mug', .13], martelo: ['martelo'], espada: ['Sword_Bronze', 1.1], livro: ['Book_7', .3] }[faz] || null, magia: faz === 'punhos', m: [0, 1, 2].flatMap(i => [M[0][i] - O[i], M[1][i] - O[i], M[2][i] - O[i], O[i]]) });
-            // O que as roupas prontas não têm: a túnica comprida e o avental. São panos presos nos ossos, feitos em panoDaRoupa.
+            b.pessoas.push({ sexo: s, pecas, jeito, fase: b.acaso() * 9, roda: b.entre(.85, 1.1), pele: foto, olho: !escura && b.acaso() < .4 ? 'olho-claro' : 'olho', tom: verde ? '#' + [1, 3, 5].map((i, k) => min(255, round(n16(tomPele, i) * [1.15, 1.4, 1.3][k])).toString(16).padStart(2, '0')).join('') : '#ffffff', cabelo: cab, espectro: Boolean(o.espectro), roupa: o.roupa || b.um(PANOS), capuz: o.capuz || null, estampa: b.acaso(), traz: { caneca: ['Mug', .13], martelo: ['martelo'], espada: ['Sword_Bronze', 1.1], livro: ['Book_7', .3] }[faz] || null, magia: faz === 'punhos', m: [0, 1, 2].flatMap(i => [M[0][i] - O[i], M[1][i] - O[i], M[2][i] - O[i], O[i]]) });
+            // O avental não veio pronto: é um pano preso nos ossos, feito em panoDaRoupa.
             const eu = b.pessoas.at(-1);
-            if (veste) eu.panos = [['saia', eu.roupa]];
             if (o.avental) (eu.panos ||= []).push(['avental', o.avental]);
             if (faz === 'punhos') { for (const x of [-.12, .12]) { b.fogo(x, 1.42, .3, .42, 2, [.25, .6, 1]); } }
         });
@@ -94,7 +95,7 @@
         const G = A.MODELOS?.gente;
         if (!G || !pessoas.length) return null;
         const E = esqueleto(G), por = new Map(), hex = c => typeof c === 'string' ? [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)) : c;
-        pessoas.forEach((p, k) => { for (const nome of p.pecas) for (const [pele, o] of G.modelos[nome].m) { const cor = pele.startsWith('pele') ? p.pele : pele === 'cabelo' ? p.cabelo : pele === 'olho' ? '#ffffff' : nome.startsWith('capuz') ? p.capuz : p.roupa, g = por.get(pele) || por.set(pele, { pele, n: 0, t: 0, de: [] }).get(pele); g.n += o.n; g.t += o.t; g.de.push([k, G.malha(o), hex(cor)]); } });
+        pessoas.forEach((p, k) => { for (const nome of p.pecas) for (const [peca, o] of G.modelos[nome]?.m || []) { const pele = p.espectro ? 'espectro' : peca === 'pele' ? p.pele : peca === 'olho' ? p.olho : peca; if (p.espectro && /^(sobr|cilio)/.test(peca)) continue; const cor = pele.startsWith('pele') ? p.tom : pele.startsWith('olho') ? '#ffffff' : /^(fio|sobrancelha|cilio)/.test(pele) ? p.cabelo : (nome.startsWith('gorro') && p.capuz) || p.roupa, g = por.get(pele) || por.set(pele, { pele, n: 0, t: 0, de: [] }).get(pele); g.n += o.n; g.t += o.t; g.de.push([k, o.dono.malha(o), hex(cor)]); } });
         pessoas.forEach((p, k) => { for (const [qual, cor] of p.panos || []) { const o = panoDaRoupa(G, qual, p.sexo), g = por.get('pano') || por.set('pano', { pele: 'pano', n: 0, t: 0, de: [] }).get('pano'); g.n += o.n; g.t += o.t; g.de.push([k, o, hex(cor)]); } });
         const malhas = [...por.values()].map(g => {
             const pos = new Float32Array(g.n * 3), nor = new Int8Array(g.n * 4), uv = new Float32Array(g.n * 2), cor = new Uint8Array(g.n * 4), osso = new Uint8Array(g.n * 4), peso = new Uint8Array(g.n * 4), dono = new Float32Array(g.n), idx = g.n > 65535 ? new Uint32Array(g.t) : new Uint16Array(g.t);

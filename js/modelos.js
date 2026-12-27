@@ -26,7 +26,27 @@
         const r = await Promise.allSettled(familias.map(async f => { if (M[f]) return; const q = await fetch(`${PASTA}${f}.gz`); if (!q.ok) throw Error(f); A.lerModelos(f, await new Response(q.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()); }));
         return r.every(q => q.status === 'fulfilled');
     };
-    A.modelo = nome => { for (const f of ['moveis', 'natureza']) { const m = M[f]?.modelos[nome]; if (m) return { ...m, familia: f }; } return null; };
+    // Os escaneados (Poly Haven, CC0): primeiro vem só o tamanho de cada um, depois a malha dos que a sala usou.
+    A.trazerIndiceReal = async () => { const q = await fetch(`${PASTA}real.json`); if (!q.ok) throw Error('real'); const j = await q.json(); for (const [n, m] of Object.entries(j.modelos)) { m.m = []; m.arquivo = n; } M.real = { ...j, malha: o => o.dono.malha(o) }; };
+    // A gente: cada rosto, cabelo e roupa num arquivo; vem só o que a sala veste.
+    A.trazerRoupas = async b => {
+        const G = M.gente; if (!G) return;
+        await Promise.all([...new Set(b.pessoas.flatMap(p => p.pecas))].filter(n => G.modelos[n]).map(async n => {
+            const q = await fetch(`${PASTA}gente/${n}.gz`); if (!q.ok) return;
+            const d = A.lerModelos(`gente/${n}`, await new Response(q.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+            for (const [, o] of d.modelos[n].m) o.dono = d; G.modelos[n].m = d.modelos[n].m;
+        }).map(p => p.catch(() => null)));
+    };
+    A.trazerReais = async b => {
+        if (!M.real) return;
+        const nomes = [...new Set(b.modelos.map(o => o.nome))].filter(n => M.real.modelos[n]);
+        await Promise.all(nomes.map(async n => {
+            const q = await fetch(`${PASTA}real/${n}.gz`); if (!q.ok) return;
+            const d = A.lerModelos(`real/${n}`, await new Response(q.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+            M.real.modelos[n].m = d.modelos[n].m; for (const [, o] of d.modelos[n].m) o.dono = d;
+        }).map(p => p.catch(() => null)));
+    };
+    A.modelo = nome => { for (const f of ['real', 'moveis', 'natureza']) { const m = M[f]?.modelos[nome]; if (m) return { ...m, familia: f }; } return null; };
 
     // Junta tudo o que leva a mesma pele numa malha só. lista: { nome, m (3x4), cor, lava, viva, grupo }.
     // lava: a cor do modelo vira cinza antes de receber a cor pedida (a espada de bronze vira aço).
@@ -75,20 +95,42 @@
         const T = raiz.TRES, tira = !Array.isArray(fotos), n = tira ? round(fotos.height / fotos.width) : fotos.length, d = new Uint8Array(lado * lado * 4 * n), t = document.createElement('canvas'), x = t.getContext('2d', { willReadFrequently: true });
         t.width = t.height = lado;
         for (let i = 0; i < n; i++) { if (tira) x.drawImage(fotos, 0, i * fotos.width, fotos.width, fotos.width, 0, 0, lado, lado); else x.drawImage(fotos[i], 0, 0, lado, lado); d.set(x.getImageData(0, 0, lado, lado).data, i * lado * lado * 4); }
-        const q = new T.DataArrayTexture(d, lado, lado, n);
+        return emQuadros(d, lado, n, fino);
+    };
+    const emQuadros = (d, lado, n, fino) => {
+        const T = raiz.TRES, q = new T.DataArrayTexture(d, lado, lado, n);
         q.wrapS = q.wrapT = T.RepeatWrapping; q.magFilter = T.LinearFilter; q.minFilter = T.LinearMipmapLinearFilter; q.generateMipmaps = true; q.anisotropy = fino; q.needsUpdate = true;
         return q;
     };
 
     // ---------- as texturas
     const foto = nome => new Promise((ok, mal) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => mal(Error(nome)); i.src = `${PASTA}${nome}.webp`; });
-    const QUADROS = ['madeira', 'bloco', 'laje', 'reboco', 'marmore', 'terra', 'rocha', 'casca'];
-    A.trazerChao = async () => { const [j, cor, relevo] = await Promise.all([fetch(`${PASTA}chao.json`).then(r => r.json()), Promise.all(QUADROS.map(n => foto(`chao-${n}`))), Promise.all(QUADROS.map(n => foto(`chao-${n}-n`)))]); return { cor, relevo, medias: QUADROS.map(n => j.medias[j.nomes.indexOf(n)]) }; };
+    // Que fotos cada matéria aceita. Com mais de uma, a sala sorteia, sempre a mesma.
+    const FOTO_DA_MATERIA = { madeira: ['madeira'], tabua: ['tabua-1', 'tabua-2', 'tabua-3'], bloco: ['bloco-1', 'bloco-2', 'bloco-3'], laje: ['laje-1', 'laje-2', 'laje-3'], reboco: ['reboco'], marmore: ['marmore'], terra: ['terra'], rocha: ['rocha'], casca: ['casca'], pano: ['pano'], palha: ['palha'], metal: ['metal'] };
+    // Só vêm as fotos que a sala usa: cor, e uma tira com relevo, aspereza e altura.
+    A.trazerChao = async b => {
+        const usadas = new Set();
+        for (const m of Object.values(b.malhas)) for (let i = 3; i < m.cor.length; i += 4) usadas.add(round(m.cor[i]));
+        const X = A.MATERIAS, sorte = b.malhas.fixo.pos.length / 3, nomes = [], quadros = new Array(24).fill(-1);
+        for (const [m, l] of Object.entries(FOTO_DA_MATERIA)) if (usadas.has(X[m])) { quadros[X[m]] = nomes.length; nomes.push(l[sorte % l.length]); }
+        if (!nomes.length) return null;
+        const [j, cor, relevo] = await Promise.all([fetch(`${PASTA}chao.json`).then(r => r.json()), Promise.all(nomes.map(n => foto(`chao-${n}`))), Promise.all(nomes.map(n => foto(`chao-${n}-r`)))]);
+        return { cor, relevo, quadros, lados: nomes.map(n => j[n].lado), medias: nomes.map(n => j[n].media) };
+    };
+    // A tira de cada foto traz três quadrados: a normal, a aspereza e a altura. Aqui viram um só, com a normal em xy.
+    A.tiraDeRelevo = (fotos, lado, fino) => {
+        const T = raiz.TRES, d = new Uint8Array(lado * lado * 4 * fotos.length), t = document.createElement('canvas'), x = t.getContext('2d', { willReadFrequently: true });
+        t.width = lado; t.height = lado * 3;
+        fotos.forEach((f, i) => { x.drawImage(f, 0, 0, lado, lado * 3); const q = x.getImageData(0, 0, lado, lado * 3).data, n = lado * lado * 4, o = i * n; for (let k = 0; k < n; k += 4) { d[o + k] = q[k]; d[o + k + 1] = q[k + 1]; d[o + k + 2] = q[n + k]; d[o + k + 3] = q[2 * n + k]; } });
+        return emQuadros(d, lado, fotos.length, fino);
+    };
     A.trazerMapa = async () => { const [ok, folhas, casas] = await Promise.all([A.trazerModelos(['mapa']), foto('mapa'), foto('cidade')]); if (!ok) return null; const T = raiz.TRES, t = new T.Texture(folhas); t.flipY = false; t.colorSpace = T.SRGBColorSpace; t.anisotropy = 4; t.needsUpdate = true; return A.FOTOS_DO_MAPA = { folhas: t, casas, medias: M.mapa.cidade }; };
     // Cada pele é pedida uma vez, quando uma peça da sala precisa dela.
-    A.pelesDosModelos = chao => {
+    // leve: no celular as fotos entram menores, senão uma sala cheia ocupa centenas de megas de placa.
+    const encolher = async (i, nome) => { const lado = /-a$/.test(nome) ? 128 : /-n$/.test(nome) ? 256 : 512; if (i.width <= lado) return i; try { return await createImageBitmap(i, { resizeWidth: lado, resizeHeight: Math.round(i.height * lado / i.width), resizeQuality: 'high', premultiplyAlpha: 'none', colorSpaceConversion: 'none' }); } catch { return i; } };
+    A.pelesDosModelos = leve => {
         const T = raiz.TRES, feitas = new Map(), vindo = [];
-        const pele = nome => { if (feitas.has(nome)) return feitas.get(nome); const t = new T.Texture(); t.flipY = false; t.wrapS = t.wrapT = T.RepeatWrapping; t.anisotropy = 4; if (!nome.endsWith('-n')) t.colorSpace = T.SRGBColorSpace; feitas.set(nome, t); vindo.push(foto(nome).then(i => { t.image = i; t.needsUpdate = true; }, () => null)); return t; };
-        return { chao, pele, prontas: () => Promise.all(vindo) };
+        const pele = nome => { if (feitas.has(nome)) return feitas.get(nome); const t = new T.Texture(); t.flipY = false; t.wrapS = t.wrapT = T.RepeatWrapping; t.anisotropy = 4; if (!/-[na]$/.test(nome)) t.colorSpace = T.SRGBColorSpace; feitas.set(nome, t); vindo.push(foto(nome).then(i => leve ? encolher(i, nome) : i).then(i => { t.image = i; t.needsUpdate = true; }, () => null)); return t; };
+        return { chao: null, pele, prontas: () => Promise.all(vindo) };
     };
 })(typeof window === 'undefined' ? globalThis : window);

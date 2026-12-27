@@ -3,8 +3,8 @@
 export {
     AdditiveBlending, BackSide, BoxGeometry, BufferAttribute, BufferGeometry, Camera, CanvasTexture, CatmullRomCurve3, Color, ConeGeometry, CylinderGeometry, DataArrayTexture, DataTexture, DirectionalLight, DoubleSide,
     CircleGeometry, DynamicDrawUsage, Euler, ExtrudeGeometry, Float32BufferAttribute, Fog, FrontSide, Group, HemisphereLight, IcosahedronGeometry, InstancedMesh, InstancedBufferAttribute, LinearFilter, LinearMipmapLinearFilter, Line3, Matrix4, Mesh, MeshBasicMaterial, MeshLambertMaterial, MeshPhongMaterial, MeshStandardMaterial, MirroredRepeatWrapping, MOUSE, NoColorSpace, Object3D,
-    ACESFilmicToneMapping, PCFShadowMap, PerspectiveCamera, PlaneGeometry, PMREMGenerator, PointLight, Points, PointsMaterial, Quaternion, Raycaster, RepeatWrapping, RGBAFormat, RingGeometry, Scene, ShaderMaterial, Shape, Sphere, SphereGeometry, Sprite,
-    SpriteMaterial, SRGBColorSpace, Texture, TextureLoader, TorusGeometry, TOUCH, TubeGeometry, UnsignedByteType, Vector2, Vector3, Vector4, WebGLRenderer, WebGLRenderTarget
+    ACESFilmicToneMapping, DepthTexture, HalfFloatType, PCFShadowMap, PerspectiveCamera, PlaneGeometry, PMREMGenerator, PointLight, Points, PointsMaterial, Quaternion, Raycaster, RepeatWrapping, RGBAFormat, RingGeometry, Scene, ShaderMaterial, Shape, Sphere, SphereGeometry, Sprite,
+    SpriteMaterial, SRGBColorSpace, Texture, TextureLoader, TorusGeometry, TOUCH, TubeGeometry, UnsignedByteType, UnsignedIntType, Vector2, Vector3, Vector4, WebGLRenderer, WebGLRenderTarget
 } from 'three';
 export { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 export { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';

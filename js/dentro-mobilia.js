@@ -4,7 +4,11 @@
     const { PI, sin, cos, min, max, floor, round, abs } = Math;
     const tem = () => Boolean(A.MODELOS?.moveis), verde = () => Boolean(A.MODELOS?.natureza);
     const trocar = (onde, nome, faz) => { const antes = onde[nome]; onde[nome] = (b, ...a) => tem() ? (faz(b, ...a), b) : antes(b, ...a); return antes; };
-    const FOGO = '#ffb06a';
+    const FOGO = '#ffb06a', real = () => Boolean(A.MODELOS?.real);
+    // Com o objeto escaneado à mão, ele entra; sem ele, fica o modelo que havia.
+    const trocarPorReal = (onde, nome, faz) => { const antes = onde[nome]; onde[nome] = (b, ...a) => real() && faz(b, ...a) !== false ? b : antes(b, ...a); };
+    // Uma peça solta para as salas feitas à mão: sem o escaneado, não aparece.
+    L.objeto = (b, nome, o = {}, barra) => { if (real() && A.modelo(nome)) { b.modelo(nome, o); if (barra) b.em(o, () => b.barra(...barra)); } return b; };
 
     trocar(L, 'mesa', (b, l = 2.2, p = .85, c, pano) => { b.modelo('Table_Large', { l, a: .785, p }); if (pano) { b.caixa(l * .9, .012, p * .55, pano, X.pano, 0, .787); for (const s of [-1, 1]) b.caixa(l * .9, .16, .01, pano, X.pano, 0, .63, s * (p / 2 + .012)); } return b.barra(l, p); });
     trocar(L, 'banco', (b, l = 2) => { b.modelo('Bench', { l, a: .48, p: .4 }); return b.barra(l, .32); });
@@ -39,6 +43,27 @@
     trocar(N, 'velas', (b, l) => fila(b, l, .1, x => b.modelo(b.um(['Candle_1', 'Candle_2']), { x, z: b.entre(-.05, .05), a: b.entre(.1, .24), l: .062, p: .062, g: b.acaso() * 6, cor: b.um(['#ffffff', '#ffe2b8', '#f0b0a0', '#b8d8c4']) })));
     trocar(N, 'joias', (b, l) => { b.caixa(l - .1, .03, .26, '#5b2f4f', X.pano); fila(b, l - .15, .19, (x, i) => i % 3 === 0 ? b.modelo('Chalice', { x, y: .03, a: .2, cor: '#ffd98a' }) : i % 3 === 1 ? b.modelo(b.um(['Coin_Pile', 'Coin_Pile_2']), { x, y: .03, l: .16, cor: '#ffe0a0', lava: 2 }) : b.torno([[.035, 0], [.05, .012], [.035, .025], [.022, .012], [.035, 0]], 12, '#c69a4a', X.ouro, x, .035).bola(.017, b.um(['#e0506a', '#58c8a0', '#6aa8f5', '#f2c14e']), X.luz, x, .055, .035, [1, 1, 1], 6)); });
     trocar(N, 'vasos', (b, l, a) => fila(b, l, .32, x => b.modelo(b.um(['Vase_2', 'Vase_4']), { x, l: .24, p: .24, a: a * b.entre(.55, .8), cor: b.um(['#ffffff', '#8fc0c9', '#f0dfc0', '#b9a8d8', '#a8d0ac']) })));
+
+    // ---------- os escaneados, por cima dos de antes
+    const COMIDA = [['pao', .16], ['maca', .085], ['batata', .1], ['limao', .075], ['cebola', .085], ['pao', .16]];
+    const pano = (b, l, p, y, c) => { b.caixa(l * .9, .012, p * .55, c, X.pano, 0, y); for (const s of [-1, 1]) b.caixa(l * .9, .16, .01, c, X.pano, 0, y - .157, s * (p * .275)); };
+    trocarPorReal(L, 'mesa', (b, l = 2.2, p = .85, c, toalha) => { const n = max(1, round(l / 2.4)); for (let i = 0; i < n; i++) b.modelo('mesa', { x: (i - (n - 1) / 2) * l / n, l: l / n, a: .785, p }); if (toalha) pano(b, l, p, .787, toalha); b.barra(l, p); });
+    trocarPorReal(L, 'mesaRedonda', (b, r = .6) => { b.modelo('mesa-redonda', { l: r * 2, a: .78, p: r * 2 }); b.barra(r * 1.7, r * 1.7); });
+    trocarPorReal(L, 'cadeira', (b, c, alta = 1, estofo) => { if (alta > 1.2) b.modelo('trono', { l: .72, a: 1.45 * alta, p: .66 }); else b.modelo(estofo ? 'poltrona' : 'cadeira', estofo ? { l: .78, a: 1.02, p: .72 } : { l: .54, a: 1.02 * alta, p: .56 }); b.barra(.48, .48); });
+    trocarPorReal(L, 'banqueta', b => { b.modelo('banqueta', { l: .42, a: .5, p: .42, g: b.acaso() * 6 }); b.barra(.34, .34); });
+    trocarPorReal(L, 'banco', (b, l = 2) => { b.modelo('mesa', { l, a: .47, p: .38 }); b.barra(l, .32); });
+    trocarPorReal(L, 'barril', (b, s = 1) => { b.modelo('barril', { l: .72 * s, a: .92 * s, p: .72 * s, g: b.acaso() * 6 }); b.barra(.66 * s, .66 * s); });
+    trocarPorReal(L, 'barrilDeitado', (b, r = .42) => { b.em({ y: r, z: -.5, i: PI / 2 }, () => b.modelo('barril', { l: r * 2, a: 1, p: r * 2, g: b.acaso() * 6 })); b.cano([[0, r * .62, .48], [0, r * .62, .62]], .025, '#c69a4a', X.ouro, 6).cano([[0, r * .74, .58], [0, r * .5, .6]], .02, '#c69a4a', X.ouro, 6); });
+    trocarPorReal(L, 'caixote', (b, s = .8) => { const g = floor(b.acaso() * 2) * PI; b.modelo('caixote', { l: s, a: s * .5, p: s * .66, g }); b.modelo('caixote', { y: s * .5, l: s * .94, a: s * .47, p: s * .62, g: g + b.entre(-.14, .14) }); b.barra(s, s); });
+    trocarPorReal(L, 'bau', b => { b.modelo('bau', { l: .98, a: .6, p: .62 }); b.barra(.95, .5); });
+    trocarPorReal(L, 'cama', (b, manta) => { b.modelo('cama', { l: 1.35, a: 1.35, p: 2.15 }); b.barra(1.2, 2.1); });
+    trocarPorReal(L, 'caneca', (b, x, y, z) => { b.modelo(b.acaso() > .5 ? 'taca' : 'taca-2', { x, y, z, a: .15, g: b.acaso() * 6 }); });
+    trocarPorReal(L, 'prato', (b, x, y, z) => { const [n, l] = b.um(COMIDA); b.modelo('prato', { x, y, z, l: .25, g: b.acaso() * 6 }); b.modelo(n, { x, y: y + .02, z, l, g: b.acaso() * 6 }); });
+    trocarPorReal(L, 'vaso', (b, s = 1) => { b.modelo('vaso-de-barro', { l: .46 * s, p: .46 * s, a: .36 * s }); if (!verde()) return; const [n, a] = b.um([['samambaia', .5], ['samambaia-2', .45], ['folhosa', .55], ['folhosa', .5], ['arbusto', .8], ['mato', .8]]); b.modelo(n, { y: .27 * s, a: a * b.entre(.9, 1.15) * s, g: b.acaso() * 6, livre: true }); });
+    trocarPorReal(N, 'livros', (b, l, a) => { for (let x = -l / 2; x < l / 2 - .2;) { const c = min(1.05, l / 2 - x); if (c < .35) break; b.modelo('livros', { x: x + c / 2, l: c - .01, a: min(.3, a * b.entre(.8, .94)), p: .2, g: b.acaso() > .5 ? 0 : 0, cor: b.um(['#ffffff', '#e8d0c0', '#c0d0c8', '#d0c4e0']) }); x += c; } });
+    trocarPorReal(N, 'potes', (b, l, a) => fila(b, l, .27, x => b.modelo(b.um(['vaso-1', 'vaso-2', 'vaso-3', 'vaso-4', 'jarro', 'panela']), { x, a: min(.26, a * b.entre(.55, .8)), g: b.acaso() * 6 })));
+    trocarPorReal(N, 'vasos', (b, l, a) => fila(b, l, .32, x => b.modelo(b.um(['vaso-1', 'vaso-2', 'vaso-3', 'vaso-4']), { x, a: a * b.entre(.6, .85), g: b.acaso() * 6 })));
+    trocarPorReal(N, 'caixas', (b, l, a) => fila(b, l, .4, x => { const n = b.um(['cesto', 'cesto-2', 'tigela', 'caixote', 'balde']); b.modelo(n, { x, l: b.entre(.26, .34), g: n === 'caixote' ? 0 : b.acaso() * 6 }); }));
 
     // ---------- portas e janelas: o vão continua o mesmo, e a madeira é a dos modelos
     const PORTAS = [['Door_1_Flat', 'Door_1_Round'], ['Door_2_Flat', 'Door_2_Round'], ['Door_4_Flat', 'Door_4_Round'], ['Door_8_Flat', 'Door_8_Round']];

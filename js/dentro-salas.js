@@ -113,6 +113,7 @@
             b.em({ x: l * .22, z: p * .36 }, () => { b.torno([[.22, 0], [.2, .06], [.04, .12], [.04, .7], [.2, .78]], 12, '#523420', X.madeira); b.bola(.36, '#3f6f7f', X.livro, 0, 1.15, 0, [1, 1, 1], 18); b.em({ y: 1.15, r: .4 }, () => b.torno([[.4, -.02], [.42, 0], [.4, .02], [.38, 0], [.4, -.02]], 24, '#c69a4a', X.ouro)); b.barra(.8, .8); });
             if (op.gente) b.em({ x: l * .08, z: -p * .4, g: .3 }, () => L.gente(b, { faz: 'livro', veste: true, roupa: '#4b3f5e', barba: true, cabelo: '#b9b4ab' }));
             for (const z of [-p * .1, p * .25]) b.em({ z }, () => L.lustre(b, 3.4, .7, 8, op.gente ? 11 : 0, op.gente, z < 0));
+            L.objeto?.(b, 'relogio', { x: -1.75, z: -p / 2 + .3, a: 2.2 }, [.65, .5]);
             b.lugares = { dono: [l * .08, 1.95, -p * .4, 0, 1.8], oferta: [.2, 1.2, -p * .22, 1.3, .9], gancho: [-l / 2 + .4, 2, p * .1, 1.9, 0], quando: [0, 2.6, p / 2 - .3, 0, -2] };
         },
         padaria(b, e, op) {
@@ -209,10 +210,14 @@
                 b.lugares = { dono: [0, 2.1, -4.2, 0, 3.2], reputacao: [-4.2, 1.6, -1.6, 1.6, 1], gancho: [0, 3.2, -p / 2 + .3, 0, 2.6] };
             } else {
                 L.tapete(b, 2.2, p * .62, cor);
+                // Encostados no fundo e nas paredes, quando há os escaneados.
+                L.objeto?.(b, 'armario', { x: -4.35, z: -p / 2 + .5, l: 1.5, a: 2.3, p: .85 }, [1.5, .9]); L.objeto?.(b, 'comoda', { x: 4.35, z: -p / 2 + .45, l: 1.4, a: 1.15, p: .62 }, [1.4, .7]); L.objeto?.(b, 'busto', { x: 4.35, z: -p / 2 + .42, y: 1.15, a: .55 });
+                L.objeto?.(b, 'relogio', { x: l / 2 - .3, z: -p * .3, g: -PI / 2, a: 2.25 }, [.65, .5]);
+                for (const x of [-1, 1]) L.objeto?.(b, 'estatua', { x: x * 4.3, z: -p * .06, a: 1.95, g: -x * PI / 2 }, [.9, .9]);
                 b.em({ z: -p / 2 + 2 }, () => { b.caixa(7, .18, 4, tom(e.pedra, 1.1), X.bloco); b.caixa(6, .18, 3, tom(e.pedra, 1.15), X.bloco, 0, .18, -.5); b.sobe(7, 4, .18); b.sobe(6, 3, .36, 0, -.5); b.em({ y: .36, z: -.6, s: 1.25 }, () => L.cadeira(b, '#6a4428', 1.7, cor)); });
                 b.em({ z: -1.6, x: 0 }, () => { L.mesa(b, 5, 1.4, '#6a4428'); for (const s of [-1, 1]) for (const x of [-1.7, 0, 1.7]) b.em({ x, z: s * 1.15, g: s > 0 ? PI : 0 }, () => L.cadeira(b)); b.face([-.9, .785, .45], [.9, .785, .45], [.9, .785, -.45], [-.9, .785, -.45], '#e0cfa0', X.livro); for (const x of [-1.6, 1.6]) L.vela(b, x, .79, 0, .24, op.gente); b.em({ x: 1.25, y: .79, z: .3 }, () => b.caixa(.3, .05, .2, '#6b2b25', X.livro)); });
                 if (op.gente) { b.em({ z: -p / 2 + 3, x: 1.2, y: .36, g: -.25 }, () => L.gente(b, { roupa: '#3d2f4a', cabelo: '#5a5450', barba: true, faz: 'solta' })); b.em({ x: -1.7, z: -.45, g: PI }, () => L.gente(b, { pose: 'senta', faz: 'mesa' })); b.em({ x: 1.7, z: -2.75 }, () => L.gente(b, { pose: 'senta', faz: 'mesa', longo: true })); }
-                if (op.musica) b.em({ x: -3.6, z: p * .2, g: 1 }, () => { L.banqueta(b); b.em({ x: .75, z: -.2, y: .28, i: -.16 }, () => L.alaude(b)); b.barra(.5, .4, .75, -.2); });
+                if (op.musica) b.em({ x: -3.6, z: p * .2, g: 1 }, () => { L.banqueta(b); b.em({ x: .75, z: -.2, y: .04, i: -.16 }, () => L.alaude(b)); b.barra(.5, .4, .75, -.2); });
                 for (const x of [-1, 1]) b.em({ x: x * 4.2, z: p * .32 }, () => L.vaso(b, 1.5));
                 b.em({ z: -1.6 }, () => L.lustre(b, 4, 1.2, 12, 18, op.gente, true)); b.em({ z: p * .25 }, () => L.lustre(b, 4, .9, 8, 12, op.gente));
                 b.lugares = { dono: [1.2, 2.35, -p / 2 + 3, 0, 2.6], oferta: [0, 1.3, -1.6, 0, 2.2], gancho: [3.6, 3.4, -p / 2 + .3, -.6, 4.2], quando: [0, 2.6, p / 2 - .3, 0, -2] };
@@ -362,8 +367,8 @@
         });
         b.em({ x: -4.5, z: -3.6, g: .9 }, () => L.gato(b)); b.em({ x: -3.9, z: 3.7, g: -2.3 }, () => L.gente(b, { veste: true, roupa: '#4a5f3e', faz: 'conjura', longo: true })); b.fogo(-4.05, 1.55, 3.3, .5, 2, [.5, 1, .4]);
         b.luz(-5.6, 3.3, 1, '#8fb4ff', 9, { alcance: 8, treme: .5 });
-        // À direita, a porta que leva aos quartos, e um canto para sentar.
-        b.em({ ...rente(PI / 2, 1, 0, 3), g: -PI / 2 }, () => { b.caixa(1.5, 2.45, .14, '#5c3a20', X.tabua); b.caixa(2, .24, .3, '#8f8578', X.marmore, 0, 2.45); for (const x of [-.87, .87]) b.caixa(.24, 2.45, .3, '#8f8578', X.marmore, x); for (const y of [.5, 1.95]) b.caixa(1.3, .07, .04, '#3a3a3e', X.metal, 0, y, .08); b.bola(.055, LIS, X.ouro, .55, 1.1, .12); b.marca(op.simbolo, 0, 1.55, .09, .5, '#e8bd58', .4); b.ponto('quartos', 'A porta dos quartos', 'Leva aos dormitórios de quem vive na Ordem. O de **Emma** é um deles.', 0, 2.2, .2, 0, 1.9, ['surass/koryng/entrada-da-flor-de-lis/quarto-de-emma', 'Entrar no quarto de Emma']); });
+        // À direita, o estandarte da Ordem e um canto para sentar.
+        b.em({ ...rente(PI / 2, 1, 0, 3), g: -PI / 2 }, () => { L.estante(b, 1.9, 2.3, ['livros', 'rolosDePapel']); b.marca(op.simbolo, 0, 2.95, .09, .7, '#e8bd58', .4); });
         b.em({ x: 6, z: 3.1, g: -2.1 }, () => { L.tapete(b, 2.6, 2.4, '#5b3f73', LIS); L.mesaRedonda(b, .5); L.vela(b, 0, .79, 0, .16); for (const [g, o] of [[.6, { faz: 'livro', longo: true }], [2.9, { faz: 'mesa', veste: true, longo: true }], [4.7, null]]) b.em({ x: sin(g) * .95, z: cos(g) * .95, g: g + PI }, () => { L.cadeira(b, '#5a3a22', 1.2, roxo); if (o) L.gente(b, { pose: 'senta', ...o }); }); });
         b.luz(6, 3, 1.6, '#ffc890', 9, { alcance: 8, treme: .4 });
         // A porta que dá para fora, onde fica a árvore.

@@ -227,11 +227,14 @@ Plano novo pede seção no apêndice e linha em `PLANOS`; terra perdida nova tro
 
 ### Modelos prontos
 
-Móveis, gente, árvores e texturas das cenas em 3D vêm de `assets/modelos/`, feitos por Quaternius (CC0, créditos em `assets/modelos/CREDITOS.md`). Antes de desenhar peça nova à mão, procure um modelo pronto de licença livre.
+Móveis, gente, árvores e texturas das cenas em 3D vêm de `assets/modelos/` (autores e licenças em `assets/modelos/CREDITOS.md`). Antes de desenhar peça nova à mão, procure um modelo pronto de licença livre.
 
 - `ferramentas/modelos.mjs` converte os pacotes baixados: reduz a malha, junta tudo em `*.gz` e faz as texturas em webp. Modelo novo entra na lista de lá, e só o que é usado fica no repositório.
 - `js/modelos.js` lê os arquivos. Se não vierem (rede fora, navegador sem `DecompressionStream`), tudo volta às peças desenhadas em código: elas continuam valendo e são as que os testes erguem.
 - Nos interiores, `js/dentro-mobilia.js` troca cada móvel de `L` pelo modelo no mesmo lugar e com a mesma barreira, e `js/dentro-gente.js` veste, junta e move as pessoas. `b.modelo(nome, { l, a, p, cor })` põe um modelo solto numa sala. Ninguém ali é cânone.
+- `real/` guarda os móveis e plantas escaneados e `gente/` os corpos, roupas e cabelos, um arquivo por peça: cada sala baixa só o que usa. `real.json` é o índice.
+- `ferramentas/gente.mjs` tira as peças do MakeHuman; `ferramentas/folhas.py` faz as folhas da copa e da hera, e roda depois de `modelos.mjs`. Peça nova só com licença CC0 ou CC BY, com o autor nos créditos; AGPL não.
+- `js/dentro-lente.js` é o acabamento de câmera (sombra dos cantos, clarão, cor final). No celular ele é mais enxuto, as fotos entram menores e a nitidez cai se o aparelho não acompanhar. `&sem-lente` no endereço desliga.
 - Nos mapas, `A.trazerMapa()` traz as árvores e a tira que cobre as casas. A distância em que a folha detalhada aparece fica em `js/mapa3d-mundo.js`, menor no celular.
 
 ### Mapa dos planos em 3D (beta)

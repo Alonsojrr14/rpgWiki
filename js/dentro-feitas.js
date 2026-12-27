@@ -8,7 +8,14 @@
     // ---------- peças que só estas salas usam
     // A abóbada do céu, vista de dentro. Some na vista de cima, junto com o que há além dos muros.
     const ceu = (b, cor = '#7fa9d8', R = 72) => b.noTeto(() => { b.torno(Array.from({ length: 9 }, (_, i) => { const a = PI / 2 * (1 - i / 8) - .04 * (i === 8); return [cos(a) * R, sin(a) * R * .8]; }), 32, cor, X.ceu, 0, 0, 0, true); });
-    const montes = (b, cor, l) => b.noTeto(() => { for (const [g, d, r, a] of l) b.em({ x: sin(g) * d, z: cos(g) * d, g: g * 3 }, () => { b.torno([[r, -4], [r * .74, a * .24], [r * .4, a * .62], [r * .16, a * .88], [0, a]], 9, cor, X.rocha); b.torno([[r * .29, a * .755], [r * .17, a * .885], [0, a * 1.01]], 9, '#e9eef4', X.reboco); }); });
+    // Montes de verdade: cristas que descem do cume, encosta quebrada e neve só onde é alto e pouco inclinado.
+    const montes = (b, cor, l) => b.noTeto(() => { for (const [g, d, r, a] of l) b.em({ x: sin(g) * d, z: cos(g) * d, g: g * 3 }, () => {
+        const N = 44, K = 11, f = g * 7, ponta = r * .16, P = (i, k) => {
+            const t = i % N / N * 2 * PI, u = k / K, crista = abs(sin(t * 2.5 + f + u * .9)) * .5 + abs(sin(t * 5.5 + f * 2 - u * 2.1)) * .3 + abs(sin(t * 12 + f + u * 6)) * .14, q = r * u * (.72 + .52 * crista), y = a * ((1 - u) ** 1.25 * (.86 + .24 * crista * u * 2) + .035 * sin(t * 9 + u * 23 + f)) - (k === K ? 5 : 0);
+            return [sin(t) * q + sin(f) * ponta * (1 - u), k ? y : a, cos(t) * q + cos(f) * ponta * (1 - u)];
+        };
+        for (let k = 0; k < K; k++) for (let i = 0; i < N; i++) { const [p, q, v, w] = [P(i, k + 1), P(i + 1, k + 1), P(i + 1, k), P(i, k)], alto = (p[1] + v[1]) / 2 / a + .05 * sin(i * 2.7 + f), neve = alto > .7; b.face(p, q, v, w, neve ? '#e9eef4' : tom(cor, .82 + .3 * alto), neve ? X.reboco : X.rocha, false, [i / N * 2 * PI * r * .5, p[1]]); }
+    }); });
     const solAlto = (b, x, y, z, cor = '#ffe3b4', f = 2.5) => b.luz(x, y, z, cor, f, { queda: 0, alcance: 160, treme: 0, sombra: true });
     // Guarda-corpo de pedra de um ponto a outro, com o que barra a passagem.
     const guarda = (b, x0, z0, x1, z1, y, cor, barra = true) => { const d = hypot(x1 - x0, z1 - z0); return b.em({ x: (x0 + x1) / 2, z: (z0 + z1) / 2, y, g: atan2(z0 - z1, x1 - x0) }, () => { b.caixa(d, .1, .26, cor, X.marmore); b.caixa(d, .1, .3, tom(cor, 1.06), X.marmore, 0, .86); const n = max(1, Math.round(d / .42)); for (let i = 0; i < n; i++) b.torno([[.05, .1], [.095, .3], [.05, .55], [.075, .86]], 6, cor, X.marmore, -d / 2 + (i + .5) * d / n, 0, 0, true); if (barra) b.barra(d, .3); }); };
@@ -34,7 +41,7 @@
         for (const [x, z, g, v] of [[0, -M, 0, cima(5)], [-M, 0, PI / 2, cima(5)], [M, 0, -PI / 2, cima(5)], [0, M, PI, [porta(0, 2, 3, { arco: true, cor: '#5c3a20' })]]]) b.em({ x, z, g }, () => L.parede(b, M * 2, 7.6, '#a89f90', X.bloco, v));
         b.noTeto(() => { for (const [x, z, l, p] of [[0, -M - .2, M * 2 + 1, .7], [0, M + .2, M * 2 + 1, .7], [-M - .2, 0, .7, M * 2], [M + .2, 0, .7, M * 2]]) b.caixa(l, .3, p, CLARA, X.marmore, x, 7.6, z); });
         // A galeria nos três lados: arcadas embaixo, piso em cima.
-        for (const [l, p, x, z] of [[M * 2, G, 0, -M + G / 2], [G, M * 2 - G, -M + G / 2, G / 2], [G, M * 2 - G, M - G / 2, G / 2]]) { b.caixa(l, .16, p, '#bdb3a1', X.laje, x, Y - .16, z); b.sobe(l, p, Y, x, z); }
+        for (const [l, p, x, z] of [[M * 2, G, 0, -M + G / 2], [G, M * 2 - G, -M + G / 2, G / 2], [G, M * 2 - G, M - G / 2, G / 2]]) { b.caixa(l, .16, p, '#bdb3a1', X.laje, x, Y - .16, z); b.sobe(l + .1, p + .1, Y, x, z); }
         const arcos = (n, passo, pula = () => false) => Array.from({ length: n }, (_, i) => (i - (n - 1) / 2) * passo).filter(u => !pula(u)).map((u, i) => i % 2 ? janela(u, 1.5, 1.6, .7, { arco: true, cor: '#ecd59c' }) : porta(u, 1.6, 2.45, { arco: true, cor: '#4a3526' }));
         b.em({ z: -B }, () => L.parede(b, B * 2, Y, PEDRA, X.bloco, arcos(5, 2.9, u => abs(abs(u) - ex) < 2)));
         for (const s of [-1, 1]) b.em({ x: s * B, z: (M - B) / 2, g: -s * PI / 2 }, () => L.parede(b, M + B, Y, PEDRA, X.bloco, arcos(7, 3.3)));
@@ -70,7 +77,8 @@
         // Com os modelos prontos, a copa é de folha mesmo, e o canteiro e os muros ganham mato, flor e trepadeira.
         const MATO = Boolean(A.modelo?.('CommonTree_1')), moita = (x, y, z, s) => { const q = b.um(['CommonTree_1', 'CommonTree_2', 'CommonTree_5']), e = s / 2.15; b.modelo(q, { x, y: y - 4.9 * e, z, g: b.acaso() * 6, s: e, cru: true, so: 'copa', livre: true, cor: b.um(['#ffffff', '#e8f0c8', '#d0e8c8', '#f4ecb8']) }); };
         if (MATO) {
-            for (let i = 0; i < 64; i++) { const g = .5 + b.acaso() * (2 * PI - 1), r = b.entre(2.05, 3.05); b.modelo(b.um(['Grass_Common_Short', 'Grass_Wispy_Short', 'Grass_Common_Tall', 'Clover_1', 'Clover_2', 'Fern_1', 'Flower_3_Group', 'Flower_4_Group', 'Mushroom_Common']), { x: sin(g) * r, y: .1, z: cos(g) * r, a: b.entre(.22, .5), g: b.acaso() * 6, livre: true }); }
+            for (let i = 0; i < (A.modelo('arbusto') ? 24 : 64); i++) { const g = .5 + b.acaso() * (2 * PI - 1), r = b.entre(2.05, 3.05); b.modelo(b.um(['Grass_Common_Short', 'Grass_Wispy_Short', 'Grass_Common_Tall', 'Clover_1', 'Clover_2', 'Fern_1', 'Flower_3_Group', 'Flower_4_Group', 'Mushroom_Common']), { x: sin(g) * r, y: .1, z: cos(g) * r, a: b.entre(.22, .5), g: b.acaso() * 6, livre: true }); }
+            if (MATO && A.modelo('arbusto')) for (let i = 0; i < 26; i++) { const g = .55 + (i + b.acaso()) / 26 * (2 * PI - 1.1), r = b.entre(2.15, 2.95); b.modelo(b.um(['samambaia', 'samambaia-2', 'arbusto-2', 'mato', 'mato-2', 'urtiga', 'samambaia']), { x: sin(g) * r, y: .1, z: cos(g) * r, a: b.entre(.4, .75), g: b.acaso() * 6, livre: true }); }
             for (const [x, z, s] of [[-2.6, 1.9, .7], [2.75, -1.6, .8], [-.6, -3, .6]]) b.modelo(b.um(['Rock_Medium_1', 'Rock_Medium_2', 'Rock_Medium_3']), { x, y: .02, z, l: s, g: b.acaso() * 6, livre: true });
             for (const [x, z, g] of [[0, -M, 0], [-M, 0, PI / 2], [M, 0, -PI / 2], [0, M, PI]]) for (const u of [-11.4, -6.9, -2.35, 2.35, 7.2, 11.6]) if (b.acaso() < .8) b.em({ x, z, g }, () => b.modelo(b.um(['Prop_Vine1', 'Prop_Vine2', 'Prop_Vine5', 'Prop_Vine6']), { x: u, y: b.entre(5.2, 6.7), z: .05, s: b.entre(.9, 1.3), cru: true, livre: true }));
             for (const s of [-1, 1]) for (const z of [-7.4, -4.1, -.8, 2.5, 5.8, 9.1]) if (b.acaso() < .85) b.em({ x: s * (B - .02), z, g: -s * PI / 2 }, () => b.modelo(b.um(['Prop_Vine1', 'Prop_Vine2', 'Prop_Vine6']), { y: Y - .1, z: .05, s: b.entre(.7, 1), cru: true, livre: true }));
@@ -112,6 +120,9 @@
         b.ponto('escadas', 'As escadas', 'Do pátio, as escadas sobem para a galeria.', ex, 2.2, -B + 3.6, -.2, 3.6);
         // Da galeria, olhando para o pátio.
         b.pontos.push({ id: 'galeria', nome: 'A galeria', texto: 'De cima da galeria se vê o pátio inteiro, com a árvore no meio.', x: 0, y: Y + 1.4, z: -B - .3, de: [2, -B - 1.4], olha: [0, 2.6, 0], vai: null });
+        // O quarto de Emma dá para a galeria da direita.
+        b.em({ x: M - .1, y: Y, g: -PI / 2 }, () => { b.marca('fleur-de-lys', 0, 2.75, .08, .5, '#e8bd58', .4); b.caixa(1.5, .025, .8, ROXO, X.pano, 0, .015, .75); });
+        b.pontos.push({ id: 'quarto-de-emma', nome: 'A porta do quarto de Emma', texto: 'O dormitório de **Emma** abre para a galeria, em cima do pátio.', x: M - .3, y: Y + 1.4, z: 0, de: [B + .7, 0], olha: [M, Y + 1.5, 0], volta: [0, 2.8, 0], vai: ['surass/koryng/entrada-da-flor-de-lis/quarto-de-emma', 'Entrar no quarto de Emma'] });
         b.ponto('salao', 'A porta do salão', 'Volta para o salão da Ordem, dentro do monte.', 0, 1.9, M - .3, 0, -2, ['surass/koryng/entrada-da-flor-de-lis', 'Voltar ao salão']);
     };
 
@@ -120,22 +131,22 @@
         const l = 6.6, p = 7, h = 3.5, ROXO = '#5b3f73', AZUL = '#4b6a9a';
         comum(b, { parede: ['#a79c8c', X.bloco], piso: ['#7a5a3c', X.tabua], teto: ['#6a4a2e', X.tabua], vigas: '#4a2f1c' }, l, p, h, {}, { clima: { amb: .6, ceu: '#b9b6d8', chao: '#6a5244' } });
         L.tapete(b, 3, 2.4, ROXO, OURO);
-        b.em({ x: -2.35, z: -2.3 }, () => L.cama(b, AZUL)); b.em({ x: -2.6, z: .5, g: PI / 2 }, () => L.bau(b));
+        b.em({ x: -2.35, z: -2.3 }, () => L.cama(b, AZUL)); b.em({ x: -2.6, z: .5, g: PI / 2 }, () => L.bau(b)); L.objeto?.(b, 'comoda', { x: 3.0, z: -1.95, g: -PI / 2, l: 1.15, a: .95, p: .5 }, [.5, 1.1]); L.objeto?.(b, 'cavalinho', { x: 3.0, z: -2.2, y: .95, a: .22, g: -1.2 }); L.objeto?.(b, 'vaso-3', { x: 3.0, z: -1.7, y: .95, a: .28 }); L.objeto?.(b, 'mesa-baixa', { x: 1.75, z: 1.75, l: .8, a: .5, p: .8 }, [.6, .6]); L.objeto?.(b, 'xadrez', { x: 1.75, z: 1.75, y: .5, l: .5 });
         // A mesa, com os cristais que ela estuda.
         b.em({ x: .2, z: -2.95 }, () => { L.mesa(b, 1.6, .75); b.em({ y: .79 }, () => { for (const [x, a, c] of [[-.5, .3, '#7ad0ff'], [-.36, .44, '#a9e2ff'], [-.22, .26, '#5ab4f0']]) b.em({ x, r: x * .4 }, () => b.torno([[0, 0], [.05, .02], [.045, a * .7], [0, a]], 6, c, X.luz)); b.caixa(.3, .05, .22, '#6b2b25', X.livro, .3); b.caixa(.26, .04, .2, '#28483d', X.livro, .32, .05); L.vela(b, .65, 0, 0, .16); }); b.fogo(-.36, 1.05, 0, .5, 2, [.15, .32, .5]); b.em({ z: .8, g: PI }, () => L.cadeira(b, '#5a3a22', 1.1, ROXO)); });
         b.em({ x: 2.2, z: -p / 2 }, () => L.estante(b, 1.7, 2.3, ['livros', 'pocoes'])); b.em({ z: -p / 2, x: .2 }, () => L.estandarte(b, op.simbolo, '#3d2a5e', .9, 1.3, 1.75, '#f0c25a'));
         // Emma, com o cristal no peito, e o espectro de Josh.
-        b.em({ x: -.75, z: -.35, g: .75 }, () => { L.gente(b, { roupa: '#3f5f4a', longo: true, cabelo: '#7a4f2a', faz: 'solta' }); b.em({ y: 1.24, z: .19 }, () => b.torno([[0, -.1], [.06, 0], [.045, .06], [0, .12]], 6, '#8adcff', X.luz)); });
-        b.em({ x: .75, z: -.7, g: -.35 }, () => { b.gente++; const c = [38, 104, 168]; b.balanca(() => { b.torno([[.02, .25], [.16, .55], [.2, 1.1], [.22, 1.35], [.06, 1.5]], 14, c, X.luz, 0, 0, 0, true); b.bola(.11, c, X.luz, 0, 1.64, 0, [.9, 1.1, 1]); for (const x of [-1, 1]) b.cano([[x * .18, 1.36, 0], [x * .27, 1.1, .05], [x * .22, .88, .14]], [.06, .05, .03], c, X.luz); }); b.fogo(0, 1.1, .2, 1.4, 2, [.08, .2, .34]); b.barra(.5, .5); });
+        b.em({ x: -.75, z: -.35, g: .75 }, () => { L.gente(b, { homem: false, roupa: '#3f5f4a', pele: '#e3b48f', longo: true, cabelo: '#7a4f2a', faz: 'solta' }); b.em({ y: 1.2, z: .16 }, () => b.torno([[0, -.08], [.045, 0], [.034, .045], [0, .09]], 6, '#8adcff', X.luz)); });
+        b.em({ x: .75, z: -.7, g: -.35 }, () => { L.gente(b, { homem: true, espectro: true, faz: 'solta', cabelo: '#2a1d17' }); b.fogo(0, 1.1, -.25, 1.3, 2, [.05, .13, .22]); b.barra(.5, .5); });
         // James, de visita.
-        b.em({ x: 2.35, z: .75, g: -PI / 2 - .35 }, () => { L.cadeira(b, '#5a3a22', 1.1, ROXO); L.gente(b, { pose: 'senta', faz: 'mesa', roupa: '#7a3f35', cabelo: '#2a1d17' }); });
+        b.em({ x: 2.35, z: .75, g: -PI / 2 - .35 }, () => { L.cadeira(b, '#5a3a22', 1.1, ROXO); L.gente(b, { pose: 'senta', homem: true, faz: 'mesa', roupa: '#7a3f35', cabelo: '#2a1d17' }); });
         b.em({ x: l / 2, z: -.9, g: -PI / 2 }, () => L.lampiao(b, 2.1, true, 6)); b.em({ x: -l / 2, z: -.7, g: PI / 2 }, () => L.lampiao(b, 2.1, true, 6));
         b.luz(0, 2.9, .6, '#ffd2a0', 13, { alcance: 11, treme: .2, sombra: true }); b.luz(.5, 1.7, -.2, '#8fd0ff', 5, { alcance: 5, treme: .4 });
         b.olha = [0, 1.45, -1.4]; b.entrada = [.2, p / 2 - .8];
         b.ponto('emma', 'Emma', 'Leva no peito um cristal enorme: é **Josh**. Ezio a mandou para a Ordem quando a magia dele começou a sair por ela.', -.75, 1.95, -.35, .5, 1.9);
         b.ponto('josh', 'O espectro de Josh', 'Marceline salvou a vida de Josh transformando-o no cristal que Emma leva no peito. Passados alguns meses, ele achou um jeito de se materializar como espectro, ao custo de um pouco da energia dela a cada vez.', .75, 2.05, -.7, -.3, 2);
         b.ponto('james', 'James', 'Algumas semanas depois da chegada de Emma, James apareceu neste dormitório, contando que esteve com Desty. A amizade dos dois cresceu ao longo dos meses.', 2.35, 1.6, .75, -1.6, .6);
-        b.ponto('salao', 'A porta do salão', 'Volta para o salão da Ordem.', 0, 1.9, p / 2 - .15, 0, -1.6, ['surass/koryng/entrada-da-flor-de-lis', 'Voltar ao salão']);
+        b.ponto('galeria', 'A porta da galeria', 'Dá para a galeria em cima do pátio da árvore.', 0, 1.9, p / 2 - .15, 0, -1.6, ['surass/koryng/entrada-da-flor-de-lis/patio&em=quarto-de-emma', 'Sair para a galeria']);
     };
 
     // ---------- Pé do Gigante, em Erebor: a taverna das apostas
@@ -227,7 +238,7 @@
         b.em({ z: p / 2, g: PI }, () => { for (const x of [-2.4, 2.4]) b.em({ x, y: 2.9, z: .1 }, () => { b.em({ i: PI / 2 }, () => b.rolo(.36, .06, ESC, X.madeira, 0, 0, 0, 14)); b.bola(.26, '#4a3a30', X.pano, 0, 0, .28, [.9, 1, 1.2], 12); b.em({ z: .55, y: -.06, i: PI / 2 }, () => b.torno([[.14, 0], [.09, .2], [0, .21]], 9, '#6b564a', X.pano)); for (const s of [-1, 1]) { b.cano([[s * .09, -.1, .62], [s * .17, 0, .66], [s * .15, .12, .62]], [.026, .02, .005], '#efe6cb', X.liso, 6); b.bola(.02, '#1d1512', X.liso, s * .12, .08, .5, [1, 1, 1], 6); b.em({ x: s * .15, y: .22, z: .2, r: -s * .4 }, () => b.torno([[.06, 0], [0, .17]], 6, '#4a3a30', X.pano)); } }); });
         // Norki, na cadeira de rodas, com os frascos na mesa.
         b.em({ x: -4, z: 2.6, g: .35 }, () => {
-            L.mesa(b, 2, .95); b.em({ y: .785 }, () => { for (const [x, z, c] of [[-.7, -.2, '#5ad1a8'], [-.5, .1, '#f0b84a'], [-.3, -.25, '#b06af0'], [.65, -.2, '#6fd0ee']]) b.torno([[0, 0], [.05, 0], [.075, .07], [.05, .14], [.018, .17], [.018, .26], [0, .26]], 9, c, X.luz, x, 0, z); b.caixa(.5, .035, .36, '#4a2f45', X.livro, .15, 0, .05); b.caixa(.46, .02, .33, '#efe6cb', X.liso, .15, .035, .05); });
+            L.mesa(b, 2, .95); b.em({ y: .785 }, () => { for (const [x, z, c] of [[-.7, -.2, '#5ad1a8'], [-.5, .1, '#f0b84a'], [-.3, -.25, '#b06af0'], [.65, -.2, '#6fd0ee']]) if (!b.modelo('Potion_1', { x, z, a: .26, cor: c })) b.torno([[0, 0], [.05, 0], [.075, .07], [.05, .14], [.018, .17], [.018, .26], [0, .26]], 9, c, X.luz, x, 0, z); b.caixa(.5, .035, .36, '#4a2f45', X.livro, .15, 0, .05); b.caixa(.46, .02, .33, '#efe6cb', X.liso, .15, .035, .05); });
             b.em({ x: .1, z: 1, g: PI }, () => { b.caixa(.52, .08, .5, '#6a2f2a', X.pano, 0, .42); b.caixa(.54, .62, .07, '#6a2f2a', X.pano, 0, .5, -.24); for (const s of [-1, 1]) { b.em({ x: s * .34, y: .36, r: PI / 2 }, () => { b.torno([[.32, -.025], [.36, -.025], [.36, .025], [.32, .025], [.32, -.025]], 20, FERRO, X.metal); b.rolo(.04, .05, OURO, X.ouro, 0, -.025, 0, 8); for (let i = 0; i < 6; i++) b.em({ g: i * PI / 3 }, () => b.cano([[0, 0, 0], [0, 0, .33]], .008, FERRO, X.metal, 4)); }); b.bola(.06, FERRO, X.metal, s * .2, .06, .42, [.5, 1, 1], 8); b.cano([[s * .27, .72, -.2], [s * .27, .72, .2]], .022, ESC, X.madeira, 6); } L.gente(b, { pose: 'senta', faz: 'mesa', cabelo: '#b9b4ab', roupa: '#2f5f63', longo: true }); b.barra(.8, .8); });
         });
         for (const [x, z, g] of [[-1.2, 5.2, .1], [4.4, 4.6, -.2], [4.3, -3.7, .15]]) b.em({ x, z, g }, () => { L.mesa(b, 2.2, .85); L.vela(b, 0, .79, 0, .14); for (const s of [-1, 1]) b.em({ z: s * .78 }, () => L.banco(b, 2)); [[-.6, -.78, 0], [.5, .78, PI]].forEach(([a, c, q], k) => { b.em({ x: a, z: c, g: q }, () => L.gente(b, { pose: 'senta', faz: k ? 'caneca' : 'mesa', barba: b.acaso() > .5, longo: b.acaso() > .6 })); L.prato(b, a * .7, .78, c * .3); }); });

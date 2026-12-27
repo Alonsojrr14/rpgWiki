@@ -43,9 +43,11 @@ test('por dentro: dá para ir da porta a cada ponto', () => {
 });
 
 test('por dentro: porta que leva a outra sala leva a uma que existe', () => {
-    const portas = amostra.flatMap(({ caminho, b }) => b.pontos.filter(p => p.vai).map(p => [caminho, p.vai[0]]));
+    const portas = amostra.flatMap(({ caminho, b }) => b.pontos.filter(p => p.vai).map(p => [caminho, p.vai[0].split('&')[0]]));
     for (const [de, para] of portas) assert.ok(A.salaDe(para, {}, ''), `${de} abre para ${para}`);
     for (const c of Object.keys(A.SALAS_ANEXAS)) assert.ok(portas.some(([, para]) => para === c), `ninguém chega a ${c}`);
+    // O quarto de Emma se alcança pelas galerias do pátio, não pelo salão.
+    assert.deepEqual(portas.filter(([, para]) => para.endsWith('quarto-de-emma')).map(([de]) => de.split('/').pop()), ['patio']);
 });
 
 test('por dentro: peças fechadas olham para fora', () => {
@@ -72,18 +74,24 @@ test('modelos prontos: tudo o que as páginas pedem existe e abre', async () => 
     w.window = w;
     const c = vm.createContext(Object.assign(w, { console, TextDecoder }));
     for (const f of ['js/nucleo.js', 'js/modelos.js']) vm.runInContext(ler(f), c);
-    const M = {};
-    for (const f of ['moveis', 'natureza', 'gente', 'mapa']) {
+    const M = {}, real = JSON.parse(readFileSync(`${P}/real.json`, 'utf8')), soltos = d => readdirSync(`${P}/${d}`).filter(n => n.endsWith('.gz')).map(n => `${d}/${n.slice(0, -3)}`);
+    for (const f of ['moveis', 'natureza', 'gente', 'mapa', ...soltos('real'), ...soltos('gente')]) {
         const b = gunzipSync(readFileSync(`${P}/${f}.gz`));
         const q = M[f] = w.Aedros.lerModelos(f, b.buffer.slice(b.byteOffset, b.byteOffset + b.length));
-        for (const [nome, m] of Object.entries(q.modelos)) for (const [pele, o] of m.m) {
-            assert.ok(q.peles[pele], `${nome}: falta a pele ${pele}`);
+        for (const [nome, m] of Object.entries(q.modelos)) for (const [pele, o] of m.m || []) {
+            const peles = f.startsWith('real/') ? real.peles : f.startsWith('gente/') ? M.gente.peles : q.peles;
+            if (pele === 'pele') { assert.ok(M.gente.peles['pele-m-1']); continue; }
+            assert.ok(peles[pele], `${nome}: falta a pele ${pele}`);
             assert.ok(existsSync(`${P}/${pele}.webp`), `${pele}.webp`);
-            if (q.peles[pele].normal) assert.ok(existsSync(`${P}/${pele}-n.webp`), `${pele}-n.webp`);
+            if (peles[pele].normal) assert.ok(existsSync(`${P}/${pele}-n.webp`), `${pele}-n.webp`);
             const malha = q.malha(o);
             assert.ok(malha.pos.every(Number.isFinite) && malha.idx.every(i => i < malha.n), `${nome}: malha quebrada`);
         }
     }
+    // Cada peça que o índice promete tem arquivo, e cada peça que as salas pedem está no índice.
+    for (const n of Object.keys(real.modelos)) assert.ok(M[`real/${n}`], `falta real/${n}.gz`);
+    for (const n of Object.keys(M.gente.modelos)) assert.ok(M[`gente/${n}`], `falta gente/${n}.gz`);
+    for (const [, n] of ['js/dentro-mobilia.js', 'js/dentro-feitas.js', 'js/dentro-salas.js'].map(ler).join('\n').matchAll(/(?:modelo|objeto)\((?:b, )?'([a-z][a-z0-9_-]*)'/g)) assert.ok(real.modelos[n], `escaneado ${n} não existe`);
     const usados = ['js/dentro-mobilia.js', 'js/dentro-feitas.js', 'js/dentro-gente.js'].map(ler).join('\n');
     for (const [, n] of usados.matchAll(/'([A-Z][A-Za-z]+(?:_[A-Za-z0-9]+)+)'/g)) assert.ok(M.moveis.modelos[n] || M.natureza.modelos[n], `modelo ${n} não existe`);
     for (const [, n] of ler('js/dentro-gente.js').matchAll(/\['([a-z-]+)', '[a-z-]+'(?:, [\d.]+)?\]/g)) if (n !== 'martelo' || M.gente.clipes[n]) assert.ok(M.gente.clipes[n], `movimento ${n} não existe`);
