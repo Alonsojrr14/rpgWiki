@@ -15,7 +15,7 @@
             const p = somar(pedaco(Int16Array, o.p, o.n * 3), 3), u = somar(pedaco(Int16Array, o.u, o.n * 2), 2), pos = new Float32Array(o.n * 3), uv = new Float32Array(o.n * 2);
             for (let i = 0; i < p.length; i++) pos[i] = p[i] / 32767 * o.ep;
             for (let i = 0; i < u.length; i++) uv[i] = u[i] / 32767 * o.eu;
-            const r = { n: o.n, pos, uv, nor: pedaco(Int8Array, o.k, o.n * 3), idx: somar(pedaco(Uint16Array, o.i, o.t), 1), cor: o.c === undefined ? null : pedaco(Uint8Array, o.c, o.n * 3), osso: o.o === undefined ? null : pedaco(Uint8Array, o.o, o.n * 4), peso: o.w === undefined ? null : pedaco(Uint8Array, o.w, o.n * 4) };
+            const r = { n: o.n, pos, uv, nor: pedaco(Int8Array, o.k, o.n * 3), idx: somar(pedaco(Uint16Array, o.i, o.t), 1), cor: o.c === undefined ? null : pedaco(Uint8Array, o.c, o.n * 3), osso: o.o === undefined ? null : pedaco(Uint8Array, o.o, o.n * 4), peso: o.w === undefined ? null : pedaco(Uint8Array, o.w, o.n * 4), mexe: o.m === undefined ? null : pedaco(Int8Array, o.m, o.n * 6), em: o.em || 0 };
             abertas.set(o, r);
             return r;
         };

@@ -233,6 +233,8 @@ Móveis, gente, árvores e texturas das cenas em 3D vêm de `assets/modelos/` (a
 - `js/modelos.js` lê os arquivos. Se não vierem (rede fora, navegador sem `DecompressionStream`), tudo volta às peças desenhadas em código: elas continuam valendo e são as que os testes erguem.
 - Nos interiores, `js/dentro-mobilia.js` troca cada móvel de `L` pelo modelo no mesmo lugar e com a mesma barreira, e `js/dentro-gente.js` veste, junta e move as pessoas. `b.modelo(nome, { l, a, p, cor })` põe um modelo solto numa sala. Ninguém ali é cânone.
 - `real/` guarda os móveis e plantas escaneados e `gente/` os corpos, roupas e cabelos, um arquivo por peça: cada sala baixa só o que usa. `real.json` é o índice.
+- Piscar e falar vêm no atributo `mexe` do rosto (quanto cada ponto anda, em `GESTO_DO_ROSTO`), e o desenho é da placa de vídeo. Quem está de frente e perto vira a cabeça para a visita (`mover` em `dentro-gente.js`).
+- O gato da Ordem (`gato-cabeca`, `gato-corpo`) usa o esqueleto da gente. O pelo são cascas repetidas da mesma malha (26 no computador, 15 no celular), com o comprimento de cada ponto em `uv.x`.
 - `ferramentas/gente.mjs` tira as peças do MakeHuman; `ferramentas/folhas.py` faz as folhas da copa e da hera, e roda depois de `modelos.mjs`. Peça nova só com licença CC0 ou CC BY, com o autor nos créditos; AGPL não.
 - `js/dentro-lente.js` é o acabamento de câmera (sombra dos cantos, clarão, cor final). No celular ele é mais enxuto, as fotos entram menores e a nitidez cai se o aparelho não acompanhar. `&sem-lente` no endereço desliga.
 - Nos mapas, `A.trazerMapa()` traz as árvores e a tira que cobre as casas. A distância em que a folha detalhada aparece fica em `js/mapa3d-mundo.js`, menor no celular.

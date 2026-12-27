@@ -63,7 +63,7 @@ function enxugar(q, { fica = 1, erro = .004, folhas = false, solto = false } = {
     const [mapa, n] = ME.reorderMesh(new Uint32Array(idx), true, true), novo = { ...q, idx: null };
     // reorderMesh devolve a ordem nova dos vértices; os índices são refeitos a partir dela.
     novo.idx = Array.from(idx, i => mapa[i]);
-    for (const [k, t] of [['pos', 3], ['nor', 3], ['uv', 2], ['cor', 3], ['osso', 4], ['peso', 4]]) { if (!q[k].length) continue; const s = new Array(n * t).fill(0); for (let i = 0; i < mapa.length; i++) if (mapa[i] !== 0xffffffff) for (let j = 0; j < t; j++) s[mapa[i] * t + j] = q[k][i * t + j]; novo[k] = s; }
+    for (const [k, t] of [['pos', 3], ['nor', 3], ['uv', 2], ['cor', 3], ['osso', 4], ['peso', 4], ['mexe', 6]]) { if (!q[k]?.length) continue; const s = new Array(n * t).fill(0); for (let i = 0; i < mapa.length; i++) if (mapa[i] !== 0xffffffff) for (let j = 0; j < t; j++) s[mapa[i] * t + j] = q[k][i * t + j]; novo[k] = s; }
     return novo;
 }
 // ---------- o arquivo: um índice em JSON e, atrás dele, os números, cada um guardado como a diferença para o anterior.
@@ -81,6 +81,7 @@ function caderno() {
             const o = { n, t: q.idx.length, ep: +ep.toPrecision(7), eu: +eu.toPrecision(7), p: por(passo(g(q.pos, ep), 3)), k: por(Int8Array.from(q.nor, v => Math.round(v * 127))), u: por(passo(g(q.uv, eu), 2)), i: por(passo(Uint16Array.from(q.idx), 1)) };
             if (q.temCor) o.c = por(Uint8Array.from(q.cor, v => Math.round(Math.max(0, Math.min(1, v)) * 255)));
             if (q.osso.length) { o.o = por(Uint8Array.from(q.osso)); o.w = por(Uint8Array.from(q.peso, v => Math.round(v * 255))); }
+            if (q.mexe?.some(v => Math.abs(v) > 1e-5)) { const em = teto(q.mexe); o.em = +em.toPrecision(6); o.m = por(Int8Array.from(q.mexe, v => Math.round(v / em * 127))); }
             return o;
         },
         gravar(nome) {
@@ -234,6 +235,8 @@ if (quer('gente')) {
     const mesmos = { indexOf: n => ossos.indexOf(n?.replace(/_04_leaf/, '_03').replace(/^ball_leaf/, 'ball')) };
     const pais = ossos.map(n => ossos.indexOf(paiDe(nosDe(corpoM).get(n))?.getName()));
     c.indice.ossos = ossos; c.indice.pais = pais; c.indice.modelos = {};
+    // Cada penteado e a peça de onde ele vem.
+    const FIOS = { short02: 'short02', short04: 'short04', curto: 'cortu_short_messy_hair', medio: 'long01', liso: 'elvs_keylth_hair', tranca: 'elvs_braid_bun', rabo: 'ponytail01', coque: 'elvs_50s_updo', cacho: 'elvs_daisy_hair' };
     const guardar = (nome, ps) => { ps = ps.filter(q => q.idx.length); const d = caderno(); d.indice.modelos = { [nome]: { m: ps.map(q => [q.pele, d.malha(q)]) } }; d.gravar(`gente/${nome}`); c.indice.modelos[nome] = {}; };
     const recorte = (q, serve) => { const s = Array.from({ length: q.pos.length / 3 }, (_, i) => { let m = 0; for (let j = 1; j < 4; j++) if (q.peso[i * 4 + j] > q.peso[i * 4 + m]) m = j; return serve(ossos[q.osso[i * 4 + m]], q.pos[i * 3], q.pos[i * 3 + 1]); }), idx = []; for (let i = 0; i < q.idx.length; i += 3) if (s[q.idx[i]] || s[q.idx[i + 1]] || s[q.idx[i + 2]]) idx.push(q.idx[i], q.idx[i + 1], q.idx[i + 2]); return { ...q, idx }; };
     for (const [s, corpo, S] of [['m', corpoM, 'Male'], ['f', await fBase('Superhero_Female_FullBody.gltf'), 'Female']]) {
@@ -245,19 +248,23 @@ if (quer('gente')) {
         const altura = s === 'm' ? 1.8 : 1.69, faz = o => pessoa({ sexo: s, altura, ossos, pais, G, ...o });
         const jovem = faz({ raca: { caucasian: .8, asian: .2 }, idade: { young: 1 } });
         c.indice[s].onde = jovem.relativo.flat().map(v => +v.toFixed(5));
-        const outros = { a: jovem, b: faz({ raca: { caucasian: 1 }, idade: { young: .35, old: .65 }, molde: jovem }), c: faz({ raca: { african: .85, asian: .15 }, idade: { young: .85, old: .15 }, molde: jovem }) };
-        const CABELO = s === 'm' ? ['short02', 'short01', 'short04', 'long01'] : ['long01', 'braid01', 'ponytail01', 'coque'];
+        const D = { raca: { asian: .9, african: .1 }, idade: { young: .85, old: .15 }, rosto: [['mouthSmileLeft', .3], ['mouthSmileRight', .3]] }, E5 = { raca: { caucasian: .6, african: .4 }, idade: { young: .55, old: .45 }, peso: 'averageweight', rosto: s === 'm' ? [['browDownLeft', .5], ['browDownRight', .5]] : [['mouthSmileLeft', .45], ['mouthSmileRight', .4], ['browInnerUp', .3]] };
+        const outros = { d: faz({ ...D, molde: jovem }), e: faz({ ...E5, molde: jovem }), a: jovem, b: faz({ raca: { caucasian: 1 }, idade: { young: .35, old: .65 }, molde: jovem }), c: faz({ raca: { african: .85, asian: .15 }, idade: { young: .85, old: .15 }, molde: jovem }) };
+        const CABELO = s === 'm' ? ['short02', 'short04', 'curto', 'medio'] : ['liso', 'tranca', 'rabo', 'coque', 'cacho'];
         const junto = (nome, ps, fica) => guardar(nome, ps.map(q => /^(la|vestido)$/.test(q.pele) ? enxugar(q, { fica: .6, erro: .004 }) : enxugar(q, { fica, erro: .006, solto: true })));
         for (const [r, g] of Object.entries(outros)) {
-            guardar(`cabeca-${s}-${r}`, [enxugar(g.cabeca(s === 'f' && 'punkduck_medieval_dress'), { fica: .38, erro: .004 }), g.vestir('low-poly', 'olho'), g.vestir(s === 'm' ? 'eyebrow006' : 'eyebrow001', 'sobrancelha', .0006), g.vestir(s === 'm' ? 'eyelashes02' : 'eyelashes01', 'cilio')]);
-            for (const h of CABELO) guardar(`${h}-${s}-${r}`, [g.vestir(h === 'coque' ? 'elvs_50s_updo' : h, `fio-${h}`)]);
+            guardar(`cabeca-${s}-${r}`, [enxugar(g.cabeca(s === 'f' && 'punkduck_medieval_dress'), { fica: .8, erro: .0012 }), g.vestir('low-poly', 'olho'), g.vestir('eyebrow001', 'sobrancelha', s === 'm' ? .001 : .0006), g.vestir(s === 'm' ? 'eyelashes02' : 'eyelashes01', 'cilio')]);
+            for (const h of CABELO) guardar(`${h}-${s}-${r}`, [enxugar(g.vestir(FIOS[h], `fio-${h}`), { fica: 1, erro: .004, solto: true })]);
             if (s === 'm') junto(`barba-m-${r}`, [g.vestir('rehmanpolanski_beard_viking', 'fio-barba'), g.vestir('rehmanpolanski_moustache_viking', 'fio-bigode')], .35);
         }
-        junto(`maos-${s}`, [jovem.maos()], .35);
+        junto(`maos-${s}`, [jovem.maos()], .6);
         const roupa = (nome, lista, fica) => junto(`${nome}-${s}`, lista.map(([n, pele, folga]) => jovem.vestir(n, pele, folga)), fica);
-        roupa('cota', [['rehmanpolanski_viking_tunic', 'cota', .006], ['rehmanpolanski_viking_pants', 'calca'], ['culturalibre_male_boots', 'botas']], .2);
-        roupa('habito', [['donitz_monk_robe', 'habito'], ['toigo_ankle_boots_male', 'botina']], .28);
+        roupa('cota', [['rehmanpolanski_viking_tunic', 'cota', .006], ['rehmanpolanski_viking_pants', 'calca'], ['culturalibre_male_boots', 'botas']], .45);
+        roupa('habito', [['donitz_monk_robe', 'habito'], ['toigo_ankle_boots_male', 'botina']], .85);
         roupa('gorro', [['donitz_monk_robe_hood', 'habito', .004]], .5); roupa('gola', [['donitz_monk_robe_hood_off', 'habito']], .4);
+        if (s === 'm') roupa('tunica', [['elvs_male_boho_top1', 'tunica', .005], ['rehmanpolanski_viking_pants', 'calca'], ['rehmanpolanski_viking_boots', 'bota-macia']], .5);
+        else roupa('blusa', [['punkduck_lace_up_blouse', 'blusa', .004], ['elvs_gored_midi_skirt', 'saia', .003], ['punkduck_medieval_boots', 'bota-atada']], .5);
+        if (s === 'm') { const g = faz({ raca: { caucasian: 1 }, idade: { young: 1 }, molde: jovem, rosto: [['jaldmic_cat_head', 1], ['eyeWideLeft', .9], ['eyeWideRight', .9]] }).gato(); guardar('gato-cabeca', [g.cabeca, g.olhos, g.fios]); guardar('gato-corpo', [g.maos, g.cauda]); }
         if (s === 'm') roupa('camisa', [['toigo_fisherman_sweater', 'la', .006], ['rehmanpolanski_viking_pants', 'calca'], ['rehmanpolanski_viking_boots', 'bota-macia']], .3);
         else roupa('vestido', [['punkduck_medieval_dress', 'vestido', .003], ['punkduck_medieval_boots', 'bota-atada']], .35);
         if (s === 'f') c.indice.alturaF = +jovem.gola.toFixed(4);
@@ -300,22 +307,27 @@ if (quer('gente')) {
         return L;
     }, f => base.pelve(f / (N - 1) * base.dura)); }
     const PECA = (...n) => join(MH, 'pecas', ...n), PELES = { 'pele-m-1': 'young_caucasian_male/young_lightskinned_male_diffuse.png', 'pele-m-2': 'toigo_light_skin_male_bronze/young_lightskinned_male_diffuse_Bronze.png', 'pele-m-3': 'middleage_caucasian_male/middleage_lightskinned_male_diffuse.png', 'pele-m-4': 'old_caucasian_male/old_lightskinned_male_diffuse.png', 'pele-m-5': 'young_african_male/young_darkskinned_male_diffuse.png', 'pele-f-1': 'onlytheghosts_young_eurasian_female/young_eurasian_female_diffuse.png', 'pele-f-2': 'toigo_light_skin_female_bronze/young_lightskinned_female_diffuse_Bronze.png', 'pele-f-3': 'middleage_caucasian_female/middleage_lightskinned_female_diffuse.png', 'pele-f-4': 'toigo_light_skin_female_ginger/young_lightskinned_female_diffuse_ginger.png', 'pele-f-5': 'young_african_female/young_darkskinned_female_diffuse.png' };
-    const FIOS = { short01: 'short01', short02: 'short02', short04: 'short04', long01: 'long01', braid01: 'braid01', ponytail01: 'ponytail01', coque: 'elvs_50s_updo', barba: 'rehmanpolanski_beard_viking', bigode: 'rehmanpolanski_moustache_viking' }, fotoDe = (p, r) => PECA(p, readdirSync(PECA(p)).find(n => /png$/.test(n) && r.test(n)));
+    const FIO = { ...FIOS, barba: 'rehmanpolanski_beard_viking', bigode: 'rehmanpolanski_moustache_viking' }, fotoDe = (p, r) => PECA(p, readdirSync(PECA(p)).find(n => /png$/.test(n) && r.test(n)));
     const sai = (n, q = 82) => [{ quality: q, effort: 6, alphaQuality: 90 }, join(PARA, `${n}.webp`)], salvar = (i, n, q) => { const [o, a] = sai(n, q); return i.webp(o).toFile(a); };
     c.indice.peles = { olho: { aspero: .12 }, sobrancelha: { aspero: .8, furo: .3, dupla: 1 }, cilio: { aspero: .8, furo: .35, dupla: 1 } };
     for (const n of Object.keys(PELES)) c.indice.peles[n] = { aspero: .56 };
-    for (const n of Object.keys(FIOS)) c.indice.peles[`fio-${n}`] = { aspero: .52, furo: .42, dupla: 1 };
+    for (const n of Object.keys(FIO)) c.indice.peles[`fio-${n}`] = { aspero: .52, furo: .42, dupla: 1 };
     // Só a parte da folha que aparece vai para a página.
     for (const [n, f] of Object.entries(PELES)) { const i = sharp(PECA(f)).removeAlpha(), { width: w, height: h } = await i.metadata(), pedacos = await Promise.all(FOLHA_DA_PELE.map(async ([a, b, d, e, x, y, l, t]) => ({ input: await sharp(PECA(f)).removeAlpha().extract({ left: Math.round(a * w), top: Math.round(b * h), width: Math.round((d - a) * w), height: Math.round((e - b) * h) }).resize(l, t, { fit: 'fill' }).png().toBuffer(), left: x, top: y }))); const cor = (await sharp(pedacos[1].input).stats()).channels.map(q => q.mean); await salvar(sharp({ create: { width: 1024, height: 1024, channels: 3, background: { r: cor[0], g: cor[1], b: cor[2] } } }).composite(pedacos), n, 84); }
     // O fio vira cinza claro, para tomar a cor de cada um; por baixo do que é vazado, a cor média, para a borda não escurecer.
-    const cinza = async (arq, lado, n, meta = 150) => { const { data, info } = await sharp(arq).ensureAlpha().resize(lado, lado, { fit: 'fill' }).raw().toBuffer({ resolveWithObject: true }); let s = 0, t = 0; for (let i = 0; i < data.length; i += 4) if (data[i + 3] > 100) { s += data[i] * .3 + data[i + 1] * .55 + data[i + 2] * .15; t++; } const k = meta / Math.max(1, s / t); for (let i = 0; i < data.length; i += 4) { const v = data[i + 3] > 20 ? Math.min(255, meta + ((data[i] * .3 + data[i + 1] * .55 + data[i + 2] * .15) * k - meta) * .8) : meta; data[i] = data[i + 1] = data[i + 2] = v; } await salvar(sharp(data, { raw: { width: info.width, height: info.height, channels: info.channels } }), n, 84); };
-    for (const [n, p] of Object.entries(FIOS)) await cinza(fotoDe(p, /diffuse|Viking|^(?!.*(norm|spec))/i), /^(barba|bigode|short01|short04)$/.test(n) ? 512 : 1024, `fio-${n}`);
+    const cinza = async (arq, lado, n, meta = 150, forca = .8) => { const { data, info } = await sharp(arq).ensureAlpha().resize(lado, lado, { fit: 'fill' }).raw().toBuffer({ resolveWithObject: true }); let s = 0, t = 0; for (let i = 0; i < data.length; i += 4) if (data[i + 3] > 100) { s += data[i] * .3 + data[i + 1] * .55 + data[i + 2] * .15; t++; } const k = meta / Math.max(1, s / t); for (let i = 0; i < data.length; i += 4) { const v = data[i + 3] > 20 ? Math.min(255, meta + ((data[i] * .3 + data[i + 1] * .55 + data[i + 2] * .15) * k - meta) * forca) : meta; data[i] = data[i + 1] = data[i + 2] = v; } await salvar(sharp(data, { raw: { width: info.width, height: info.height, channels: info.channels } }), n, 84); };
+    for (const [n, p] of Object.entries(FIO)) await cinza(fotoDe(p, /diffuse|Viking|^(?!.*(norm|spec|nrm))/i), /^(barba|bigode|short04)$/.test(n) ? 512 : 1024, `fio-${n}`, 150, { curto: .5, medio: .35 }[n]);
     await cinza(PECA('eyebrow001', 'eyebrow001.png'), 256, 'sobrancelha', 110); await cinza(PECA('eyelashes01', 'eyelashes01.png'), 256, 'cilio', 60);
     for (const [n, f] of [['olho', 'brown_eye'], ['olho-claro', 'bluegreen_eye']]) { await salvar(sharp(PECA('olhos', `${f}.png`)).removeAlpha().resize(256, 256), n, 88); c.indice.peles[n] = { aspero: .12 }; }
+    // O olho do gato: íris larga, do amarelo ao verde, e a pupila em fenda.
+    { const raios = Array.from({ length: 90 }, (_, i) => { const g = i * 4 * Math.PI / 180, r = 34 + (i * 37 % 23); return `<line x1="${Math.cos(g) * 16}" y1="${Math.sin(g) * 16}" x2="${Math.cos(g) * (r + 26)}" y2="${Math.sin(g) * (r + 26)}" stroke="${i % 3 ? '#e8e27a' : '#3f6b2a'}" stroke-width="1.1" opacity=".38"/>`; }).join(''), um = ([x, y]) => `<g transform="translate(${x} ${y})"><circle r="92" fill="#15140f"/><circle r="84" fill="url(#i)"/>${raios}<ellipse rx="11" ry="58" fill="#050505"/></g>`;
+        await salvar(sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 500 500"><defs><radialGradient id="i"><stop offset="0" stop-color="#d8c94a"/><stop offset=".55" stop-color="#9dbb3f"/><stop offset="1" stop-color="#4c7a2c"/></radialGradient></defs><rect width="500" height="500" fill="#cfcabd"/>${um([352, 148])}${um([147, 350])}</svg>`)), 'olho-gato', 90); c.indice.peles['olho-gato'] = { aspero: .1 }; c.indice.peles.pelo = { aspero: .9 }; c.indice.peles.bigode = { aspero: .5, dupla: 1 }; }
     // As roupas: [pasta, foto, relevo, como a cor entra]. O que é cinza toma a cor de quem veste; o que já tem cor fica como veio.
-    for (const [n, p, cor, rel, modo] of [['cota', 'rehmanpolanski_viking_tunic', /TUNIC/], ['calca', 'rehmanpolanski_viking_pants', /Pants/], ['bota-macia', 'rehmanpolanski_viking_boots', /Boots/], ['botas', 'culturalibre_male_boots', /diff|png/i], ['botina', 'toigo_ankle_boots_male', /Ankle.*(?<!norm)\.png/i, /norm/i], ['habito', 'donitz_monk_robe', /diffuse/, /normal/, 'cinza'], ['la', 'toigo_fisherman_sweater', /knit\.png/, /NORM/, 'cinza'], ['vestido', 'punkduck_medieval_dress', /dress\.png/, /norm/, 'vermelho'], ['bota-atada', 'punkduck_medieval_boots', /boots\.png/, /norm/]]) {
+    for (const [n, p, cor, rel, modo] of [['cota', 'rehmanpolanski_viking_tunic', /TUNIC/], ['calca', 'rehmanpolanski_viking_pants', /Pants/], ['bota-macia', 'rehmanpolanski_viking_boots', /Boots/], ['botas', 'culturalibre_male_boots', /diff|png/i], ['botina', 'toigo_ankle_boots_male', /Ankle.*(?<!norm)\.png/i, /norm/i], ['habito', 'donitz_monk_robe', /diffuse/, /normal/, 'cinza'], ['la', 'toigo_fisherman_sweater', /knit\.png/, /NORM/, 'cinza'], ['vestido', 'punkduck_medieval_dress', /dress\.png/, /norm/, 'vermelho'], ['bota-atada', 'punkduck_medieval_boots', /boots\.png/, /norm/], ['tunica', 'elvs_male_boho_top1', /bohotop/, null, 'escuro'], ['blusa', 'punkduck_lace_up_blouse', /blouse\.png/, /norm/], ['saia', 'elvs_gored_midi_skirt', /goredskirttex/, /normals/, 'tudo']]) {
         const { data, info } = await sharp(fotoDe(p, cor)).removeAlpha().resize(1024, 1024, { fit: 'fill' }).raw().toBuffer({ resolveWithObject: true });
-        if (modo) { let s = 0, t = 0; const luz = i => data[i] * .3 + data[i + 1] * .55 + data[i + 2] * .15, serve = i => modo === 'cinza' ? !(data[i] > 95 && data[i] - data[i + 2] > 45 && n === 'habito') : data[i] > 90 && data[i + 1] < data[i] * .45; for (let i = 0; i < data.length; i += 3) if (serve(i) && luz(i) > 8) { s += luz(i); t++; } const k = 128 / (s / t); for (let i = 0; i < data.length; i += 3) if (serve(i)) data[i] = data[i + 1] = data[i + 2] = Math.min(255, luz(i) * k); }
+        if (modo) { const max3 = i => Math.max(data[i], data[i + 1], data[i + 2]), min3 = i => Math.min(data[i], data[i + 1], data[i + 2]); let s = 0, t = 0; const luz = i => data[i] * .3 + data[i + 1] * .55 + data[i + 2] * .15, serve = i => modo === 'tudo' ? true : modo === 'escuro' ? max3(i) < 70 && max3(i) - min3(i) < 26 : modo === 'cinza' ? !(data[i] > 95 && data[i] - data[i + 2] > 45 && n === 'habito') : data[i] > 90 && data[i + 1] < data[i] * .45; for (let i = 0; i < data.length; i += 3) if (serve(i) && luz(i) > 8) { s += luz(i); t++; } const k = 128 / (s / t); for (let i = 0; i < data.length; i += 3) if (serve(i)) data[i] = data[i + 1] = data[i + 2] = luz(i) > 8 ? Math.min(255, luz(i) * k) : 128; }
+        // As pregas da saia vêm pretas com brilhos: ficam um tom abaixo do pano.
+        if (n === 'saia') for (let i = 0; i < data.length; i += 3) if ((i / 3) % 1024 < 335 && i / 3 / 1024 > 60 && i / 3 / 1024 < 850 && (data[i] < 90 || (i / 3) % 1024 < 235)) data[i] = data[i + 1] = data[i + 2] = 92;
         await salvar(sharp(data, { raw: { width: info.width, height: info.height, channels: info.channels } }), n, 82);
         if (rel) await salvar(sharp(fotoDe(p, rel)).removeAlpha().resize(1024, 1024, { fit: 'fill' }), `${n}-n`, 84);
         c.indice.peles[n] = { aspero: { cota: .62, botas: .6, botina: .55, 'bota-atada': .6 }[n] || .9, ...(rel && { normal: 1 }), dupla: 1 };

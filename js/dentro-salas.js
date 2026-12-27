@@ -358,14 +358,14 @@
                 for (let i = 0; i < 8; i++) { const t = i * PI / 4 + PI / 8; b.em({ x: sin(t) * 2.05, z: cos(t) * 2.05, g: t + PI }, () => L.cadeira(b, '#5a3a22', 1.35, roxo)); }
                 b.em({ y: .81 }, () => { b.em({ g: .5 }, () => { b.torno([[0, 0], [.12, .03], [.16, .12], [.1, .24], [0, .3]], 7, '#7fd4ff', X.luz); }); b.fogo(0, .22, 0, .75, 2, [.3, .7, 1]); for (const [x, z, g] of [[.7, .3, .4], [-.65, .45, 1.1], [.2, -.8, -.4], [-.5, -.5, .2]]) b.em({ x, z, g }, () => b.caixa(.24, .006, .32, '#efe2bd', X.liso).rolo(.045, .012, LIS, X.ouro, .2, 0, 0, 12)); L.vela(b, .95, 0, -.4, .2); L.vela(b, -.95, 0, 0, .16); });
             });
-            b.em({ z: -2.75, y: .17, x: .75, g: -.15 }, () => L.gente(b, { veste: true, roupa: '#2b2440', longo: true, cabelo: '#3a241c', faz: 'solta', s: 1.02 }));
+            b.em({ z: -2.75, y: .17, x: .75, g: -.15 }, () => L.gente(b, { homem: false, rosto: 'e', penteado: 'coque', veste: true, roupa: '#2b2440', cabelo: '#3a241c', pele: '#e0ac86', faz: 'solta', s: 1.02 }));
         });
         b.luz(0, 2.4, -6.4, '#8fc8ff', 11, { alcance: 9, treme: .4 });
         // À esquerda, quem não conjura como os outros, de conversa.
         b.em({ x: -6.4, z: .6 }, () => {
-            b.em({ x: .15, z: -.1, g: PI + .62 }, () => L.gente(b, { faz: 'punhos', roupa: '#7a3f35', s: 1.04, pele: '#a86f4a' }));
+            b.em({ x: .15, z: -.1, g: PI + .62 }, () => L.gente(b, { faz: 'punhos', homem: true, traje: 'camisa', roupa: '#7a3f35', s: 1.04, pele: '#a86f4a', cabelo: '#2a1d17' }));
         });
-        b.em({ x: -4.5, z: -3.6, g: .9 }, () => L.gato(b)); b.em({ x: -3.9, z: 3.7, g: -2.3 }, () => L.gente(b, { veste: true, roupa: '#4a5f3e', faz: 'conjura', longo: true })); b.fogo(-4.05, 1.55, 3.3, .5, 2, [.5, 1, .4]);
+        b.em({ x: -4.5, z: -3.6, g: .9 }, () => L.gato(b)); b.em({ x: -3.9, z: 3.7, g: -2.3 }, () => L.gente(b, { veste: true, roupa: '#4a5f3e', faz: 'conjura', longo: true })); 
         b.luz(-5.6, 3.3, 1, '#8fb4ff', 9, { alcance: 8, treme: .5 });
         // À direita, o estandarte da Ordem e um canto para sentar.
         b.em({ ...rente(PI / 2, 1, 0, 3), g: -PI / 2 }, () => { L.estante(b, 1.9, 2.3, ['livros', 'rolosDePapel']); b.marca(op.simbolo, 0, 2.95, .09, .7, '#e8bd58', .4); });

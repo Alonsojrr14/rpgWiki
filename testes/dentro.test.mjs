@@ -82,6 +82,7 @@ test('modelos prontos: tudo o que as páginas pedem existe e abre', async () => 
             const peles = f.startsWith('real/') ? real.peles : f.startsWith('gente/') ? M.gente.peles : q.peles;
             if (pele === 'pele') { assert.ok(M.gente.peles['pele-m-1']); continue; }
             assert.ok(peles[pele], `${nome}: falta a pele ${pele}`);
+            if (/^(pelo|bigode)$/.test(pele)) continue; // cor pronta em cada ponto, sem foto
             assert.ok(existsSync(`${P}/${pele}.webp`), `${pele}.webp`);
             if (peles[pele].normal) assert.ok(existsSync(`${P}/${pele}-n.webp`), `${pele}-n.webp`);
             const malha = q.malha(o);

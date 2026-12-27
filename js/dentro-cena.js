@@ -151,7 +151,7 @@
         const peleDe = (familia, nome, foto = nome) => {
             const k = `${familia}|${foto}`;
             if (peles.has(k)) return peles.get(k);
-            const o = A.MODELOS[familia].peles[nome] || { aspero: .92, dupla: nome === 'pano' }, m = new T.MeshStandardMaterial({ color: new T.Color().setScalar(CLAREIA[nome] || 1), map: nome === 'pano' || nome === 'espectro' ? null : texturas.pele(foto), normalMap: o.normal ? texturas.pele(`${nome}-n`) : null, roughness: o.aspero ?? .8, metalness: o.metal || 0, vertexColors: true, alphaTest: o.furo || 0, ...(o.arm && { roughnessMap: texturas.pele(`${nome}-a`), metalnessMap: texturas.pele(`${nome}-a`), aoMap: texturas.pele(`${nome}-a`), roughness: 1, metalness: 1 }), side: o.dupla ? T.DoubleSide : T.FrontSide });
+            const o = A.MODELOS[familia].peles[nome] || { aspero: .92, dupla: nome === 'pano' }, m = new T.MeshStandardMaterial({ color: new T.Color().setScalar(CLAREIA[nome] || 1), map: /^(pano|espectro|pelo|bigode)$/.test(nome) ? null : texturas.pele(foto), normalMap: o.normal ? texturas.pele(`${nome}-n`) : null, roughness: o.aspero ?? .8, metalness: o.metal || 0, vertexColors: true, alphaTest: o.furo || 0, ...(o.arm && { roughnessMap: texturas.pele(`${nome}-a`), metalnessMap: texturas.pele(`${nome}-a`), aoMap: texturas.pele(`${nome}-a`), roughness: 1, metalness: 1 }), side: o.dupla ? T.DoubleSide : T.FrontSide });
             m.onBeforeCompile = s => {
                 Object.assign(s.uniforms, { tempo: U.tempo, relampago: U.relampago });
                 s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute float viva;uniform float tempo;').replace('#include <color_vertex>', CLARO)
@@ -165,7 +165,7 @@
         };
         const malhaDe = q => { const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(q.pos, 3)); g.setAttribute('normal', new T.BufferAttribute(q.nor, 4, true)); g.setAttribute('uv', new T.BufferAttribute(q.uv, 2)); g.setAttribute('color', new T.BufferAttribute(q.cor, 4, true)); if (q.viva) g.setAttribute('viva', new T.BufferAttribute(q.viva, 1)); g.setIndex(new T.BufferAttribute(q.idx, 1)); return g; };
         let gente = null, tOssos = null;
-        const nasMaos = [];
+        const nasMaos = [], magias = [];
         if (texturas) {
             for (const q of A.fundirModelos(b.modelos)) { const o = new T.Mesh(malhaDe(q), peleDe(q.familia, q.pele)); o.receiveShadow = true; o.castShadow = q.grupo !== 'teto'; o.frustumCulled = false; (q.grupo === 'fixo' ? cena : grupoTeto).add(o); }
             gente = A.juntarGente?.(b.pessoas);
@@ -173,24 +173,57 @@
         if (gente) {
             tOssos = new T.DataTexture(gente.tabela, gente.ossos * 3, gente.pessoas.length, T.RGBAFormat, 1015); tOssos.needsUpdate = true;
             for (const q of gente.malhas) {
-                const base = peleDe('gente', q.pele), m = base.clone(), ehPele = q.pele.startsWith('pele'), ehFio = /^(fio|sobrancelha|cilio)/.test(q.pele), antes = base.onBeforeCompile;
+                const base = peleDe('gente', q.pele), m = base.clone(), ehPele = q.pele.startsWith('pele'), ehFio = /^(fio|sobrancelha|cilio)/.test(q.pele), ehPelo = q.pele === 'pelo', ehOlho = q.pele.startsWith('olho'), gatoOlho = q.pele === 'olho-gato', PELOS = leve ? 15 : 26, antes = base.onBeforeCompile;
                 m.onBeforeCompile = s => {
                     antes(s);
                     s.uniforms.tOssos = { value: tOssos };
                     s.vertexShader = s.vertexShader.replace('attribute float viva;', `attribute vec4 osso,peso;attribute float dono;uniform highp sampler2D tOssos;
-                        mat4 umOsso(float i){int x=int(i+.5)*3,y=int(dono+.5);return transpose(mat4(texelFetch(tOssos,ivec2(x,y),0),texelFetch(tOssos,ivec2(x+1,y),0),texelFetch(tOssos,ivec2(x+2,y),0),vec4(0.,0.,0.,1.)));}`)
+                        mat4 umOsso(float i){int x=int(i+.5)*3,y=int(dono+.5);return transpose(mat4(texelFetch(tOssos,ivec2(x,y),0),texelFetch(tOssos,ivec2(x+1,y),0),texelFetch(tOssos,ivec2(x+2,y),0),vec4(0.,0.,0.,1.)));}${q.mexe ? 'attribute vec4 pisca,fala;' : ''}${ehPelo ? `varying vec3 vR,vRN;varying vec4 vPl;` : ''}`)
                         .replace('#include <beginnormal_vertex>', 'mat4 mO=umOsso(osso.x)*peso.x+umOsso(osso.y)*peso.y+umOsso(osso.z)*peso.z+umOsso(osso.w)*peso.w;mO/=max(.01,mO[3][3]);vec3 objectNormal=normalize(mat3(mO)*normal);')
-                        .replace(/#include <begin_vertex>[^\n]*\n[^\n]*/, 'vec3 transformed=(mO*vec4(position,1.)).xyz;');
+                        .replace(/#include <begin_vertex>[^\n]*\n[^\n]*/, `vec3 deitado=position;
+                            ${q.mexe ? `{float quem=floor(dono+.5),modo=fract(dono+.5)-.5,t=mod(tempo+quem*1.73,3.4+mod(quem*.77,2.1)),fecha=modo>.3?1.:smoothstep(0.,.07,t)*(1.-smoothstep(.1,.22,t));
+                            float voz=modo>.1&&modo<.3?max(0.,sin(tempo*9.+quem)*.5+sin(tempo*15.7+quem*2.)*.35+.25)*smoothstep(-.2,.3,sin(tempo*.9+quem*2.4)):0.;deitado+=(pisca.xyz*fecha+fala.xyz*voz)*${A.GESTO_DO_ROSTO.toFixed(4)};}` : ''}
+                            ${ehPelo ? `float camada=float(gl_InstanceID)/float(${PELOS - 1});vR=position;vRN=normal;vPl=vec4(uv.x,uv.y,camada,0.);
+                            {vec3 cai=abs(position.x)>.4?vec3(sign(position.x),-.3,0.):uv.y>0.?vec3(0.,-.4,0.):normalize(position-vec3(0.,1.62,.16))*.8+vec3(0.,-.45,-.1);cai-=normal*dot(cai,normal);deitado+=normal*uv.x*camada*.72+cai*uv.x*camada*camada*.75;}` : ''}
+                            vec3 transformed=(mO*vec4(deitado,1.)).xyz;${ehPelo ? 'transformed.x+=sin(tempo*1.4-uv.y*3.2)*.13*uv.y*uv.y;transformed.z+=cos(tempo*.9-uv.y*2.)*.05*uv.y*uv.y;' : ''}`);
+                    // O pelo: muitas cascas finas, e em cada uma só fica o fio que ainda não acabou.
+                    if (ehPelo) s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>
+                        varying vec3 vR,vRN;varying vec4 vPl;float hp(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x*7.13);}`)
+                        .replace('#include <color_fragment>', `{vec3 an=abs(vRN);vec2 g=an.z>an.x&&an.z>an.y?vR.xy:an.x>an.y?vR.zy:vR.xz;float dens=620.,nv=max(0.,floor(log2(max(1.,max(length(dFdx(g)),length(dFdy(g)))*dens*.75))));g*=dens/exp2(nv);vec2 i=floor(g),f=fract(g)-.5;float a=hp(i),b=hp(i+7.7),h=vPl.z;
+                        if(h>0.&&(vPl.x<.0012||a*.62+.38<h||length(f-(vec2(b,a)-.5)*.5)>.62*(1.-h*.72)))discard;
+                        diffuseColor.rgb=pow(vColor.rgb,vec3(1.))*mix(vPl.x<.0012?1.:.5,1.35,h)*(.78+.44*b);}`);
+                    // O brilho corre ao longo do fio, e não em volta de um ponto.
+                    if (ehFio) s.fragmentShader = s.fragmentShader.replace('#include <lights_fragment_end>', `#include <lights_fragment_end>
+                        {vec3 baixo=(viewMatrix*vec4(.12,-1.,.08,0.)).xyz,fio=normalize(baixo-normal*dot(baixo,normal)+vec3(1e-4));float mecha=texture2D(map,vMapUv).g;fio=normalize(fio+normal*(mecha-.3)*.6);vec3 soma=vec3(0.);
+                        #if NUM_POINT_LIGHTS>0
+                        for(int k=0;k<NUM_POINT_LIGHTS;k++){vec3 L=pointLights[k].position+vViewPosition;float d=length(L);L/=d;vec3 H=normalize(L+normalize(vViewPosition));float th=dot(fio,H),se=sqrt(max(0.,1.-th*th)),th2=dot(normalize(fio+normal*.18),H),se2=sqrt(max(0.,1.-th2*th2));soma+=pointLights[k].color*getDistanceAttenuation(d,pointLights[k].distance,pointLights[k].decay)*smoothstep(-.3,.6,dot(normal,L))*(pow(se,70.)*.018+pow(se2,18.)*diffuseColor.rgb*.24);}
+                        #endif
+                        reflectedLight.directSpecular=reflectedLight.directSpecular*.15+soma*(.4+mecha);reflectedLight.indirectSpecular*=.12;}`);
+                    // Olho molhado: um ponto de luz que não depende de onde a vela está, e a sombra da pálpebra em cima.
+                    if (ehOlho) s.fragmentShader = s.fragmentShader.replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
+                        {vec3 vis=normalize(vViewPosition),re=reflect(-vis,normal);float b1=pow(max(0.,dot(re,normalize(vec3(-.35,.55,.75)))),${gatoOlho ? '160.' : '240.'}),b2=pow(max(0.,dot(re,normalize(vec3(.5,.1,.85)))),60.);totalEmissiveRadiance+=vec3(1.,.96,.9)*(b1*1.5+b2*.07)+diffuseColor.rgb*${gatoOlho ? '.55' : '.10'};}`);
                     // A cor pedida entra só onde a foto é cinza: corda, couro e galão ficam como vieram.
-                    s.fragmentShader = s.fragmentShader.replace('#include <color_fragment>', q.pele === 'pano' ? 'diffuseColor.rgb=vColor.rgb*(.8+.2*vNormal.y+.12*abs(vNormal.z));' : ehFio ? 'diffuseColor.rgb=vColor.rgb*diffuseColor.rgb*2.6;' : q.pele === 'espectro' ? 'diffuseColor=vec4(.01,.03,.06,.6);' : ehPele ? 'diffuseColor.rgb*=vColor.rgb;' : q.pele.startsWith('olho') ? '' : /^(habito|la|vestido)$/.test(q.pele) ? 'float mx=max(diffuseColor.r,max(diffuseColor.g,diffuseColor.b)),mn=min(diffuseColor.r,min(diffuseColor.g,diffuseColor.b));diffuseColor.rgb=mix(vColor.rgb*diffuseColor.r*4.2,diffuseColor.rgb,smoothstep(.12,.35,(mx-mn)/max(.004,mx)));' : 'diffuseColor.rgb*=1.25;');
+                    s.fragmentShader = s.fragmentShader.replace('#include <color_fragment>', q.pele === 'pano' ? 'diffuseColor.rgb=vColor.rgb*(.8+.2*vNormal.y+.12*abs(vNormal.z));' : ehFio ? 'diffuseColor.rgb=(vColor.rgb*2.8+.018)*diffuseColor.rgb*(.55+1.5*diffuseColor.g);' : q.pele === 'espectro' ? 'diffuseColor=vec4(.01,.03,.06,.6);' : ehPele ? 'diffuseColor.rgb*=vColor.rgb;' : q.pele.startsWith('olho') || ehPelo ? '' : q.pele === 'bigode' ? 'diffuseColor.rgb=vec3(.9);' : /^(habito|la|vestido|tunica|saia)$/.test(q.pele) ? 'float mx=max(diffuseColor.r,max(diffuseColor.g,diffuseColor.b)),mn=min(diffuseColor.r,min(diffuseColor.g,diffuseColor.b));diffuseColor.rgb=mix(vColor.rgb*diffuseColor.r*4.2,diffuseColor.rgb,smoothstep(.12,.35,(mx-mn)/max(.004,mx)));' : q.pele === 'botina' ? 'diffuseColor.rgb*=vec3(.16,.085,.045);' : 'diffuseColor.rgb*=1.25;');
                     // A luz atravessa um pouco a pele: a beirada da sombra puxa para o vermelho.
                     if (q.pele === 'espectro') s.fragmentShader = s.fragmentShader.replace('#include <emissivemap_fragment>', 'float bd=1.-abs(dot(normal,normalize(vViewPosition)));totalEmissiveRadiance+=vec3(.12,.42,.95)*(.42+3.2*bd*bd)*(.8+.2*sin(vViewPosition.y*26.+tempo*3.));').replace('uniform float relampago;', 'uniform float relampago,tempo;');
-                    if (ehPele) s.fragmentShader = s.fragmentShader.replace('#include <lights_fragment_end>', '#include <lights_fragment_end>\nreflectedLight.directDiffuse+=diffuseColor.rgb*vec3(.09,.03,.015)*smoothstep(0.,.5,dot(reflectedLight.directDiffuse,vec3(1.)));');
+                    if (ehPele) s.fragmentShader = s.fragmentShader.replace('#include <lights_fragment_end>', '#include <lights_fragment_end>\nreflectedLight.directDiffuse+=diffuseColor.rgb*vec3(.09,.03,.015)*smoothstep(0.,.5,dot(reflectedLight.directDiffuse,vec3(1.)));reflectedLight.indirectDiffuse*=vec3(1.12,1.02,.96);')
+                        // Poro e ruga tirados da própria foto, só de perto; testa e nariz brilham mais que a bochecha.
+                        .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
+                        {vec2 ax=dFdx(vMapUv),ay=dFdy(vMapUv);float px=max(length(ax),length(ay))*1024.;float am=max(1.,1.6/max(px,.01));ax*=am;ay*=am;vec3 pesos=vec3(.2,.6,.2);float p0=dot(texture2D(map,vMapUv).rgb,pesos),p1=dot(texture2D(map,vMapUv+ax).rgb,pesos),p2=dot(texture2D(map,vMapUv+ay).rgb,pesos);vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition),r1=cross(sy,normal),r2=cross(normal,sx);float dt=dot(sx,r1);vec3 gr=sign(dt)*((p1-p0)*r1+(p2-p0)*r2)*.0042/am*(1.-smoothstep(1.5,5.,px));normal=normalize(abs(dt)*normal-gr);roughnessFactor=clamp(.62-.35*p0,.34,.62);}`);
                 };
-                if (ehFio) m.alphaToCoverage = true; if (q.pele === 'espectro') { m.transparent = true; m.roughness = 1; }
-                m.customProgramCacheKey = () => `gente-${q.pele}`;
+                if (ehFio) m.alphaToCoverage = true; if (ehPelo) { m.map = null; m.roughness = .85; } if (q.pele === 'espectro') { m.transparent = true; m.roughness = 1; }
+                m.customProgramCacheKey = () => `gente-${q.pele}-${Boolean(q.mexe)}`;
                 const g = malhaDe(q); g.setAttribute('osso', new T.BufferAttribute(q.osso, 4)); g.setAttribute('peso', new T.BufferAttribute(q.peso, 4, true)); g.setAttribute('dono', new T.BufferAttribute(q.dono, 1));
-                const o = new T.Mesh(g, m); o.frustumCulled = false; o.receiveShadow = true; cena.add(o);
+                if (q.mexe) { const metade = de => q.mexe.filter((_, i) => (i & 4) === de); g.setAttribute('pisca', new T.BufferAttribute(metade(0), 4, true)); g.setAttribute('fala', new T.BufferAttribute(metade(4), 4, true)); }
+                const o = ehPelo ? new T.InstancedMesh(g, m, PELOS) : new T.Mesh(g, m);
+                if (ehPelo) for (let k = 0; k < PELOS; k++) o.setMatrixAt(k, new T.Matrix4());
+                o.frustumCulled = false; o.receiveShadow = true; cena.add(o);
+            }
+            // A magia nas mãos de quem conjura: uma brasa de luz virada para quem olha.
+            for (const p of gente.pessoas) if (p.magia) for (const lado of [0, 1]) {
+                const c = lado && p.magia2 || p.magia, o = new T.Mesh(new T.PlaneGeometry(1, 1), new T.ShaderMaterial({ transparent: true, depthWrite: false, blending: T.AdditiveBlending, uniforms: { tempo: U.tempo, tNuv: U.tNuv, tinta: { value: new T.Vector3(...c) }, vez: { value: lado * 3 + p.fase } }, vertexShader: 'varying vec2 vU;void main(){vU=uv*2.-1.;gl_Position=projectionMatrix*(modelViewMatrix*vec4(0.,0.,0.,1.)+vec4(position.xy*.28,.04,0.));}',
+                    fragmentShader: `varying vec2 vU;uniform float tempo,vez;uniform vec3 tinta;${RUIDO}void main(){float r=length(vU),a=atan(vU.y,vU.x),n=nuv(vec2(a*1.6+vez,r*2.2-tempo*1.1))*.7+nuv(vU*3.+vec2(vez,-tempo*1.7))*.5,f=smoothstep(1.,.0,r+(n-.55)*.7);vec3 c=tinta*f*f*.9+(tinta*.5+.5)*smoothstep(.24,.0,r+(n-.5)*.18)*.9;gl_FragColor=vec4(c*smoothstep(1.,.75,r),1.);` + FIM + '}' }));
+                o.frustumCulled = false; o.renderOrder = 4; cena.add(o); magias.push({ p, lado, o });
             }
             const s = gente.sombra(), g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(s.pos, 3)); g.setIndex(new T.BufferAttribute(s.idx, 1));
             const o = new T.Mesh(g, new T.MeshBasicMaterial({ colorWrite: false, depthWrite: false })); o.castShadow = true; o.frustumCulled = false; cena.add(o);
@@ -206,7 +239,8 @@
         const PEGA = A.PEGA_DA_MAO = { Mug: [[0, .09, .035], [0, 0, 0]], martelo: [[0, .085, .03], [0, 0, 0]], Sword_Bronze: [[0, .085, .03], [0, 0, 0]], Book_7: [[0, .1, .06], [0, 0, 0]] };
         function moverGente(t) {
             if (!gente) return;
-            gente.mover(t);
+            gente.mover(t, false, [cam.position.x, cam.position.y, cam.position.z]);
+            for (const { p, lado, o } of magias) if (p.maos) o.position.set(...p.maos[lado]);
             tOssos.needsUpdate = true;
             for (const { p, grupo, nome } of nasMaos) {
                 const [d, r] = PEGA[nome], m = p.m;
