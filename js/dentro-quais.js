@@ -19,7 +19,15 @@
         'gawic/gawic/casa-de-ezio': ['salao', { musica: true }],
         'haubergeron/haubergeron/salao-do-machado': ['salao', { circulo: true }],
         'lasthope/lasthope/templo-de-desty': ['templo', { deus: 'desty', cor: '#6d4fa8' }],
-        'lasthope/lasthope/grande-templo-de-wisz': ['templo', { deus: 'wisz', cor: '#2f6f8d', grande: true }],
+        'lasthope/lasthope/grande-templo-de-wisz': ['wisz', { deus: 'wisz' }],
+        'lasthope/lasthope/torres-do-ceu': ['torre', {}],
+        'montehara/erebor/taverna-pe-do-gigante': ['pe-do-gigante', {}],
+        'surass/cais-velho/taverna-casa-do-bill': ['casa-do-bill', {}],
+        'surass/surass/taverna-espadas-e-javalis': ['espadas-e-javalis', {}],
+        'surass/surass/casa-do-parlamento': ['parlamento', { deus: 'lecas' }],
+        'edimos/edimos/boca-dos-portais': ['portais', {}],
+        'persoutez/persoutez/arena-maior': ['arena', {}],
+        'salar/salar/os-bem-guardados': ['sal', {}],
         'gawic/gawic/casa-dos-fieis-contratos': ['templo', { deus: 'elrond', cor: '#8a6a24', mesa: true }],
         'surass/surass/templo-do-mar-aberto': ['templo', { deus: 'kyrion', cor: '#1f7f8f' }],
         'thalassa/thalassa/templo-da-mare': ['templo', { deus: 'kyrion', cor: '#1f7f8f', grande: true, agua: true }],
@@ -29,11 +37,16 @@
         'surass/surass/banhos-do-arco': ['banho', { tanques: 6 }],
         'lasthope/lasthope/banhos-da-terceira-agua': ['banho', { tanques: 3 }]
     };
+    // Salas a que se chega por dentro de outra: o caminho leva um pedaço a mais.
+    const ANEXAS = A.SALAS_ANEXAS = {
+        'surass/koryng/entrada-da-flor-de-lis/patio': { sala: 'patio', op: {}, nome: 'O pátio da árvore', sub: 'Ordem da Flor de Lis', desc: 'Do lado de fora da sede há um pátio com uma árvore gigante. Ela serve de transporte para as classes que conseguem andar pelas árvores. Dois bancos ficam ao redor do tronco, e as escadas sobem para uma galeria de onde se vê o pátio inteiro.', volta: 'Voltar ao salão' }
+    };
     const NA_RUA = /ar livre|céu aberto|sem parede|sem teto|caçamba|emborcad|lona estendida|barraca|beira da estrada|telheiro|debaixo de telha|\bpátios?\b|tabuleiro|carrinho|carrocinha|de porta em porta|passarela|não tem (porta|balcão|parede|mesa)|submers|flutua/i;
     const RUINA = /^(Ruína|Cidade perdida)$/;
 
     // caminho: reino/localidade/lugar. l: o lugar, com tipo, nome e desc. Devolve { sala, op } ou null.
     A.salaDe = (caminho, l, tipoDaLocalidade) => {
+        if (ANEXAS[caminho]) return ANEXAS[caminho];
         const feita = FEITAS[caminho];
         if (feita) return { sala: feita[0], op: feita[1] };
         if (RUINA.test(tipoDaLocalidade || '') || NA_RUA.test(`${l.nome} ${l.desc}`)) return null;

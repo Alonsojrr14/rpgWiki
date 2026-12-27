@@ -7,9 +7,11 @@
     // ---------- sem lugar escolhido: as portas
     async function mostrarPortas(aviso = '') {
         await A.script('gerado/interiores.js');
-        const ESPECIAIS = [['gawic/gawic/templo-de-laxus', 'O templo que Ezio ergueu com os fiéis'], ['surass/koryng/entrada-da-flor-de-lis', 'A sede, pela entrada de Koryng', 'Ordem da Flor de Lis'], ['lasthope/lasthope/taverna-de-khrogan', 'O balcão de Khrogan, em Lasthope'], ['gawic/gawic/casa-de-ezio', 'De onde saiu a convocação urgente'], ['ambare/ambare/a-fornalha-comum', 'Acesa desde a fundação de Ambare'], ['thalassa/thalassa/templo-da-mare', 'A maré entra e sai duas vezes por dia']];
+        const ESPECIAIS = [['gawic/gawic/templo-de-laxus', 'O templo que Ezio ergueu com os fiéis'], ['surass/koryng/entrada-da-flor-de-lis', 'A sede, pela entrada de Koryng', 'Ordem da Flor de Lis'], ['surass/koryng/entrada-da-flor-de-lis/patio', 'A árvore gigante, do lado de fora da Ordem'], ['montehara/erebor/taverna-pe-do-gigante', 'Aposta e jogo rolando sempre, em Erebor'], ['surass/surass/taverna-espadas-e-javalis', 'A casa de Timonthe, em Surass'], ['surass/cais-velho/taverna-casa-do-bill', 'Onde Carlisle bebia'],
+            ['lasthope/lasthope/torres-do-ceu', 'A lente dos astrólogos'], ['lasthope/lasthope/grande-templo-de-wisz', 'O maior templo de Aedros'], ['edimos/edimos/boca-dos-portais', 'No fundo da cratera de Edimos'], ['persoutez/persoutez/arena-maior', 'Paga-se, luta-se'], ['surass/surass/casa-do-parlamento', 'Vinte e um assentos'], ['salar/salar/os-bem-guardados', 'Os mortos deitados no sal']];
         const L = A.interiores.map(([c, nome, tipo, onde]) => ({ c, nome, tipo, onde, busca: A.semAcento(`${nome} ${tipo} ${onde}`) })), por = new Map(L.map(v => [v.c, v]));
-        const simbolo = v => A.simbolo(v.c === ESPECIAIS[1][0] ? 'delapouite/fleur-de-lys' : v.c === ESPECIAIS[0][0] ? 'lorc/lightning-storm' : A.simboloDoServico(v.tipo));
+        for (const [c, a] of Object.entries(A.SALAS_ANEXAS)) por.set(c, { c, nome: a.nome, tipo: 'Pátio', onde: a.sub });
+        const simbolo = v => A.simbolo(v.c === ESPECIAIS[1][0] ? 'delapouite/fleur-de-lys' : A.SALAS_ANEXAS[v.c] ? 'lorc/oak' : v.c === ESPECIAIS[0][0] ? 'lorc/lightning-storm' : A.simboloDoServico(v.tipo));
         const cartao = (v, sub, nome) => `<li><a href="${A.urlDeDentro(v.c)}">${simbolo(v)}<b>${A.esc(nome || v.nome)}</b><small>${A.esc(sub || `${v.tipo}, ${v.onde}`)}</small></a></li>`;
         const tipos = [...new Set(L.map(v => v.tipo))].sort((a, b) => a.localeCompare(b, 'pt'));
         portas.hidden = false;
@@ -31,37 +33,42 @@
     }
     const partes = caminho.split('/');
     if (!caminho) return mostrarPortas();
-    if (partes.length !== 3 || !partes.every(p => /^[a-z0-9-]+$/.test(p)) || !A.porChave().has(`reino/${partes[0]}`)) return mostrarPortas('Esse lugar não existe. Escolha outra porta.');
+    const anexa = A.SALAS_ANEXAS[caminho];
+    if (partes.length !== 3 && !anexa || !partes.every(p => /^[a-z0-9-]+$/.test(p)) || !A.porChave().has(`reino/${partes[0]}`)) return mostrarPortas('Esse lugar não existe. Escolha outra porta.');
 
     // ---------- a sala
     document.body.classList.add('na-sala');
     pagina.hidden = false;
     const [slug, id, qual] = partes;
-    const sair = `mapa-3d.html?reino=${slug}&em=${id}&ver=${qual}`;
+    const doLugar = partes.slice(0, 3).join('/'), sair = anexa ? A.urlDeDentro(doLugar) : `mapa-3d.html?reino=${slug}&em=${id}&ver=${qual}`;
     document.getElementById('sair').href = sair;
+    if (anexa) document.getElementById('sair').textContent = anexa.volta;
     const falhar = (titulo, texto) => { espera.innerHTML = `<h2>${titulo}</h2><p>${texto}</p><a class="botao forte" href="${A.url(`lugar/${caminho}`)}">Ler sobre o lugar</a>`; espera.classList.add('erro'); espera.classList.remove('saiu'); pagina.classList.remove('pronto'); };
     try {
         await Promise.all(['assets/tres/tres.js', 'js/dentro-pecas.js', `gerado/ruas/${slug}.js`].map(A.script));
         await Promise.all(['js/dentro-salas.js', 'js/dentro-cena.js'].map(A.script));
+        await A.script('js/dentro-feitas.js');
     } catch { return falhar('A porta não abriu', 'Verifique a conexão e recarregue a página.'); }
     const cidade = A.PLANTA_DE[slug].locais[id], lugar = cidade?.lugares.find(l => l.id === qual), qualSala = lugar && A.salaDe(caminho, lugar, cidade.tipo);
     if (!qualSala) { pagina.hidden = true; document.body.classList.remove('na-sala'); return mostrarPortas(lugar ? `${A.esc(lugar.nome)} não tem sala para entrar. Escolha outra porta.` : 'Esse lugar não existe. Escolha outra porta.'); }
 
-    const daOrdem = qualSala.sala === 'flor-de-lis', nome = daOrdem ? 'Ordem da Flor de Lis' : lugar.nome;
+    const daOrdem = qualSala.sala === 'flor-de-lis' || Boolean(anexa), nome = anexa ? anexa.nome : daOrdem ? 'Ordem da Flor de Lis' : lugar.nome, desc = anexa ? anexa.desc : lugar.desc;
     document.title = `${nome} por dentro | Aedros`;
     const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches, estreito = matchMedia('(max-width: 62rem)');
     const leve = matchMedia('(pointer: coarse)').matches || (navigator.deviceMemory || 8) < 4;
     const limpo = txt => A.linhaMd(txt || '');
 
     // Os símbolos entram como imagem, pintados da cor pedida.
-    const DEUS = { laxus: 'lightning-storm', desty: 'hourglass', wisz: 'owl', elrond: 'scroll-quill', kyrion: 'trident', orm: 'crowned-skull', bessemer: 'anvil' };
+    const DEUS = { laxus: 'lightning-storm', desty: 'hourglass', wisz: 'owl', elrond: 'scroll-quill', kyrion: 'trident', orm: 'crowned-skull', bessemer: 'anvil', lecas: 'scales' };
     const simbolo = daOrdem ? 'fleur-de-lys' : DEUS[qualSala.op.deus] || (A.simboloDe(`reino/${slug}`) || '').split('/').pop(), imagens = new Map();
-    await new Promise(ok => { const i = new Image(); i.onload = () => { imagens.set(simbolo, i); ok(); }; i.onerror = ok; i.src = `assets/simbolos/${simbolo}.svg`; });
+    const trazer = s => imagens.has(s) ? null : new Promise(ok => { const i = new Image(); i.onload = () => { imagens.set(s, i); ok(); }; i.onerror = ok; i.src = `assets/simbolos/${s}.svg`; });
     const imagem = (s, cor) => { const t = document.createElement('canvas'), x = t.getContext('2d'); t.width = t.height = 512; const i = imagens.get(s); if (i) { x.drawImage(i, 24, 24, 464, 464); x.globalCompositeOperation = 'source-in'; x.fillStyle = cor; x.fillRect(0, 0, 512, 512); } return t; };
     // Deixa o aviso aparecer antes da conta pesada.
     await new Promise(f => setTimeout(f, 30));
     const eixo = Object.keys(A.EIXOS).find(e => A.reinoDoEixo(e) === A.porChave().get(`reino/${slug}`).s);
-    const S = A.erguerSala(qualSala, caminho, lugar, eixo, simbolo), C = A.cenaDeDentro({ tela, calmo, leve, sala: S, imagem });
+    const S = A.erguerSala(qualSala, caminho, lugar, eixo, simbolo);
+    await Promise.all([...new Set(S.marcas.map(m => m.simbolo))].map(trazer));
+    const C = A.cenaDeDentro({ tela, calmo, leve, sala: S, imagem });
     if (!C) return falhar('Este aparelho não abre salas em 3D', 'O navegador está sem WebGL. O texto do lugar está inteiro na wiki.');
     C.ao.perder = () => falhar('A sala em 3D parou', 'O aparelho ficou sem memória de vídeo. Recarregue a página para continuar.');
     A.salaAberta = { S, C };
@@ -69,11 +76,11 @@
     // ---------- painel
     let ativo = null;
     const pintarPainel = () => {
-        painel.innerHTML = `<h2>${A.esc(nome)}</h2><p class="painel-sub">${daOrdem ? 'A sede, dentro do Monte Koryng' : `${A.esc(lugar.tipo)}, ${A.esc(cidade.nome)}`}</p>
-            ${ativo ? `<div class="aqui-dentro" aria-live="polite"><h3>${A.esc(ativo.nome)}</h3><p>${limpo(ativo.texto)}</p></div>` : `<p>${limpo(lugar.desc)}</p>`}
+        painel.innerHTML = `<h2>${A.esc(nome)}</h2><p class="painel-sub">${anexa ? anexa.sub : daOrdem ? 'A sede, dentro do Monte Koryng' : `${A.esc(lugar.tipo)}, ${A.esc(cidade.nome)}`}</p>
+            ${ativo ? `<div class="aqui-dentro" aria-live="polite"><h3>${A.esc(ativo.nome)}</h3><p>${limpo(ativo.texto)}</p>${ativo.vai ? `<a class="botao forte" href="${A.urlDeDentro(ativo.vai[0])}">${ativo.vai[1]}</a>` : ''}</div>` : `<p>${limpo(desc)}</p>`}
             ${S.pontos.length ? `<h3>Na sala</h3><ul class="lista-pontos">${S.pontos.map(p => `<li><button type="button" data-ponto="${p.id}"${p === ativo ? ' aria-current="true"' : ''}>${A.esc(p.nome)}</button></li>`).join('')}</ul>` : ''}
-            ${ativo ? `<h3>Sobre o lugar</h3><p>${limpo(lugar.desc)}</p>` : ''}
-            <div class="acoes"><a class="botao" href="${A.url(`lugar/${caminho}`)}">Abrir o verbete</a>${daOrdem ? `<a class="botao" href="${A.url('organizacao/ordem-da-flor-de-lis')}">Ler sobre a Ordem</a>` : ''}<a class="botao" href="por-dentro.html">Escolher outra porta</a></div>
+            ${ativo ? `<h3>Sobre o lugar</h3><p>${limpo(desc)}</p>` : ''}
+            <div class="acoes"><a class="botao" href="${A.url(`lugar/${doLugar}`)}">Abrir o verbete</a>${daOrdem ? `<a class="botao" href="${A.url('organizacao/ordem-da-flor-de-lis')}">Ler sobre a Ordem</a>` : ''}<a class="botao" href="por-dentro.html">Escolher outra porta</a></div>
             <p class="painel-sub nota3d">A forma e a arrumação da sala, e quem está nela sem nome, são desenho desta página. Os textos são os da wiki.</p>`;
         painel.scrollTop = 0;
     };
@@ -88,7 +95,7 @@
     function escolher(p, andar = true) {
         ativo = p;
         pintarPainel();
-        if (p) { abrirFolha(true); if (andar) { if (C.deCima()) verDeCima(false); C.irPara(...p.de, [p.x, p.y - .15, p.z]); } }
+        if (p) { abrirFolha(true); if (andar) { if (C.deCima()) verDeCima(false); C.irPara(...p.de, p.olha || [p.x, p.y - .15, p.z]); } }
         for (const q of S.pontos) q.el.classList.toggle('ativo', q === p);
         sabe();
     }

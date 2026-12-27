@@ -50,7 +50,9 @@
         else if(mat<15.5){float n=nuv(vec2(q.x*4.,q.y*40.));c*=.6+.7*n;alt=n*.006;}
         else if(mat<16.5){float n=nuv(q*11.);c*=.8+.3*n;brilha=1.2;}
         else if(mat<17.5)aceso=1.;
-        else{float n=nuv(vM.xz*.22+vec2(tempo*.02,0.)),k=smoothstep(.42,.72,n);c=mix(mix(c,vec3(.95,.97,1.),k*.8),vec3(.09,.11,.17)*(.5+n*1.3),molhado);aceso=.5;}
+        else if(mat>19.5){float n=nuv(vec2(q.x*3.4+nuv(q*1.3)*1.6,q.y*.55)),m=nuv(vec2(q.x*11.,q.y*2.6)),r=smoothstep(.28,.62,n*.7+m*.4);c*=.34+.95*r;c=mix(c,vec3(.13,.2,.06),smoothstep(.55,.8,nuv(q*.9+9.))*.5);alt=r*.05+m*.008;}
+        else if(mat>18.5){vec2 g=q*5.5;float n=nuv(g*1.7),m=nuv(g*.45+3.),b=abs(dot(normalize(cameraPosition-vM),normalize(vN)));if(b<.16+.55*smoothstep(.7,.3,n))discard;c*=.45+.8*n+.35*m;c+=vec3(.07,.09,.0)*smoothstep(.55,.8,n);alt=n*.05;brilha=.05;aceso=.09;}
+        else{float n=nuv(vM.xz*6./(8.+abs(vM.y))+vec2(tempo*.02,0.)),k=smoothstep(.42,.72,n);c=mix(mix(c,vec3(.95,.97,1.),k*.8),vec3(.09,.11,.17)*(.5+n*1.3),molhado);aceso=.5;}
         // Perto das quinas da sala a luz chega menos.
         vec3 nm=normalize(vN);
         if(caixa.x>0.){vec3 w=abs(nm);float a=1.;float dx=caixa.x-abs(vM.x),dz=caixa.z-abs(vM.z),dy=min(vM.y,caixa.y>0.?caixa.y-vM.y:9.);if(w.x<.7)a*=mix(.62,1.,smoothstep(0.,1.1,dx));if(w.z<.7)a*=mix(.62,1.,smoothstep(0.,1.1,dz));if(w.y<.7)a*=mix(.6,1.,smoothstep(-.1,.8,dy));if(aceso<.1)c*=a;}
@@ -102,9 +104,9 @@
             g.setIndex(new T.BufferAttribute(m.pos.length / 3 > 65535 ? new Uint32Array(m.idx) : new Uint16Array(m.idx), 1));
             const o = new T.Mesh(g, material);
             o.receiveShadow = true;
-            o.castShadow = nome === 'fixo';
+            o.castShadow = nome !== 'teto';
             o.frustumCulled = false;
-            (nome === 'teto' ? grupoTeto : cena).add(o);
+            (nome === 'fixo' ? cena : grupoTeto).add(o);
         }
         const chao = b.malhas.fixo;
 
@@ -113,7 +115,7 @@
         cena.add(meia);
         // As mais fortes primeiro: cada luz custa em todo ponto da tela.
         const luzes = [...b.luzes].filter(l => l.f > 0).sort((p, q) => q.sombra - p.sombra || q.f - p.f).slice(0, leve ? 5 : 7).map(l => {
-            const o = new T.PointLight(l.cor, l.f, l.alcance, 1.75);
+            const o = new T.PointLight(l.cor, l.f, l.alcance, l.queda ?? 1.75);
             o.position.set(l.x, l.y, l.z);
             if (l.sombra) { o.castShadow = true; o.shadow.mapSize.set(leve ? 512 : 1024, leve ? 512 : 1024); o.shadow.camera.near = .12; o.shadow.camera.far = l.alcance * 1.4; o.shadow.bias = -.004; o.shadow.normalBias = .03; o.shadow.radius = 3; o.shadow.intensity = .85; }
             cena.add(o);
@@ -237,7 +239,7 @@
             deCima: () => deCima,
             verDeCima(sim) {
                 deCima = sim; ctl.enabled = sim; grupoTeto.visible = !sim; cena.fog = sim ? null : nevoa; caminho = []; mira = null;
-                if (sim) { const { l, p } = b.sala, d = max(l / (2 * Math.tan(cam.fov * PI / 360) * cam.aspect), p / (2 * Math.tan(cam.fov * PI / 360)) * .85) * 1.02 + 3; ctl.target.set(0, .6, 0); cam.position.set(0, d * .86, d * .62); ctl.update(); }
+                if (sim) { const { l, p } = b.sala, d = max(l / (2 * Math.tan(cam.fov * PI / 360) * cam.aspect), p / (2 * Math.tan(cam.fov * PI / 360)) * .85) * 1.02 + 3; ctl.maxDistance = max(60, d * 1.2); ctl.target.set(0, .6, 0); cam.position.set(0, d * .86, d * .62); ctl.update(); }
                 material.needsUpdate = true;
             },
             temporal(sim) { querTemporal = sim; if (sim) proximo = 1.6; },

@@ -34,6 +34,7 @@ body.na-sala #espera { background: radial-gradient(circle at 50% 55%, #3a2413, #
 .aqui-dentro { margin: .8rem 0; padding: .75rem .9rem .85rem; background: #0b131999; border: 1px solid var(--moldura); border-radius: 8px; }
 .mundo3d .painel .aqui-dentro h3 { margin: 0 0 .25rem; }
 .aqui-dentro p { margin: 0; }
+.aqui-dentro .botao { margin-top: .7rem; }
 
 /* A escolha da porta, quando se abre a página sem lugar. */
 #portas > header { max-width: 46rem; }

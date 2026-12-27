@@ -375,8 +375,13 @@
             b.em({ x: -.45, z: .35, g: .9 }, () => { L.gente(b, { roupa: '#3f5f4a', longo: true, cabelo: '#7a4f2a', faz: 'solta' }); b.em({ y: 1.24, z: .19 }, () => b.torno([[0, -.1], [.06, 0], [.045, .06], [0, .12]], 6, '#8adcff', X.luz)); });
             b.luz(0, 2.1, -.6, '#8fd0ff', 9, { alcance: 7, treme: .4 });
         });
+        // A porta que dá para fora, onde fica a árvore.
+        b.em({ ...rente(-PI * .72, 1.25, 0, 3), g: PI * .28 }, () => { const tela = (z, c, pts) => b.leque(pts.map(([x, y]) => [x, y, z]), c, X.luz);
+            tela(.05, '#6f9cc6', [[-1.05, 0], [1.05, 0], [1.05, 2.7], [-1.05, 2.7]]); tela(.06, '#857c6b', [[-1.05, 0], [1.05, 0], [1.05, 1.45], [-1.05, 1.45]]); for (const x of [-.85, -.5, .5, .85]) tela(.065, '#4f4030', [[x - .1, .55], [x + .1, .55], [x + .1, .95], [x, 1.06], [x - .1, .95]]); tela(.07, '#a0957f', [[-1.05, 0], [1.05, 0], [.8, .5], [-.8, .5]]);
+            b.em({ z: .16 }, () => { b.torno([[.5, 0], [.36, .25], [.27, .7], [.23, 1.3], [.2, 2.2]], 16, '#8a6a4a', X.casca, 0, 0, 0, true); for (const [x, y] of [[-.7, 2.45], [.7, 2.5], [-.3, 2.6]]) b.cano([[0, 1.8, 0], [x * .5, 2.15, 0], [x, y, 0]], [.13, .09, .04], '#8a6a4a', X.casca, 7); });
+            for (let i = 0; i < 15; i++) b.bola(b.entre(.26, .42), b.um(['#5f8a3a', '#7a9f45', '#6f9a44']), X.folha, (i / 14 - .5) * 1.6, b.entre(2, 2.45), b.entre(.12, .22), [1, .7, .3], 10); b.fogo(0, .75, .45, .4, 2, [.1, .3, .12]); b.fogo(0, 1.9, .5, 2.4, 2, [.1, .1, .08]); L.escora(b, 2, 2.65, '#7a6a4e'); for (let i = 0; i < 16; i++) b.bola(b.entre(.12, .24), b.um(['#5f8a3a', '#7a9f45', '#4a7332']), X.folha, (i % 2 ? 1 : -1) * b.entre(.8, 1.2), b.entre(1.2, 2.9), b.entre(.1, .3), [1, .8, .7], 8); b.ponto('patio', 'A porta do pátio', 'Dá para fora, num pátio aberto. É lá que fica a árvore gigante.', 0, 1.9, .3, 0, 2.2, ['surass/koryng/entrada-da-flor-de-lis/patio', 'Sair para o pátio']); });
         // As outras entradas, fechadas.
-        for (const t of [PI * .72, -PI * .72]) b.em({ ...rente(t, 1.25, 0, 3), g: t + PI }, () => { b.face([-1.05, 0, .06], [1.05, 0, .06], [1.05, 2.7, .06], [-1.05, 2.7, .06], '#14100f', X.rocha); L.escora(b, 2, 2.65); b.marca(op.simbolo, 0, 1.6, .1, .8, '#b58cff', 1); });
+        for (const t of [PI * .72]) b.em({ ...rente(t, 1.25, 0, 3), g: t + PI }, () => { b.face([-1.05, 0, .06], [1.05, 0, .06], [1.05, 2.7, .06], [-1.05, 2.7, .06], '#14100f', X.rocha); L.escora(b, 2, 2.65); b.marca(op.simbolo, 0, 1.6, .1, .8, '#b58cff', 1); });
         // Livros, e as luzes que flutuam sozinhas.
         for (const t of [PI * .86, -PI * .86, PI * .3, -PI * .3]) b.em({ ...rente(t, 1.1, 0, 2.6), g: t + PI }, () => L.estante(b, 1.9, 2.5, 'livros'));
         for (let i = 0; i < 26; i++) { const t = i * 2.4, r = 1.2 + (i % 9) * .75, y = 4 + (i * 7 % 10) * .24; b.em({ x: sin(t) * r, z: cos(t) * r }, () => L.vela(b, 0, y, 0, .22)); }
@@ -402,13 +407,15 @@
     // caminho: reino/localidade/lugar. Devolve a obra pronta: malhas, luzes, pontos e por onde se anda.
     A.erguerSala = ({ sala, op }, caminho, lugar, eixo, simbolo) => {
         const b = A.obraDeDentro(caminho), e = ESTILOS[eixo] || ESTILOS.Capital;
-        SALAS[sala](b, e, { ...op, gente: !op.vazia, simbolo });
-        if (!b.pontos.length) {
+        SALAS[sala](b, e, { ...op, gente: !op.vazia, simbolo, lugar });
+        if (b.lugares) {
             const ROTULO = { dono: 'Quem responde', oferta: 'O que tem', gancho: 'Um gancho', reputacao: 'O que dizem', quando: 'Quando' };
             for (const [k, q] of Object.entries(b.lugares)) if (lugar[k]) b.ponto(k, ROTULO[k], lugar[k], ...q);
         }
         b.andar = A.andavel(b);
         return b;
     };
+    // Para js/dentro-feitas.js, com as outras salas feitas à mão.
+    A.OFICINA_DE_SALAS = { SALAS, ESTILOS, comum, sol, barda, janela, porta };
     A.SALAS_DE_DENTRO = Object.keys(SALAS);
 })(typeof window === 'undefined' ? globalThis : window);

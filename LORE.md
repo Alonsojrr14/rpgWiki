@@ -334,6 +334,7 @@ As sessões dessa campanha estão na pasta **arquivos de sessoes/**: Sessão 1 a
 - ✦ **O Multiverso virou mito.** Parte das pessoas acredita que existiu, parte não.
 - ✦ **O culto de Marceline se dividiu.** Se não há Multiverso, ou se nunca houve, para que existiria uma deusa dele? A força dela é questionada, e ela está **desaparecida**.
 - ✦ **Koryng vive de portas abertas.** Depois do sumiço das crianças a vila se trancou e quase acabou; por veredito do Parlamento de Surass teve de mudar, e escolheu o contrário de se trancar.
+- **O pátio da Ordem da Flor de Lis** (dito pelo autor): do lado de fora da sede há um pátio com uma **árvore gigante** que serve de transporte para algumas classes que conseguem andar pelas árvores. Dois bancos ficam ao redor dela, e escadas sobem para uma galeria de onde se vê o pátio.
 - ✦ **A Ordem da Flor de Lis convoca de outro jeito.** Em 1736 as moedas chegaram pela coruja de Z. Agora a moeda e a carta aparecem entre as coisas de cada um, sem entregador.
 
 ### 13.8 O mundo de baixo

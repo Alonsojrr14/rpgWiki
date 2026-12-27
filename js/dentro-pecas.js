@@ -4,7 +4,7 @@
 (function (raiz) {
     const A = raiz.Aedros;
     const { PI, sin, cos, min, max, hypot, floor, sqrt, abs } = Math;
-    const X = A.MATERIAS = { liso: 0, madeira: 1, bloco: 2, reboco: 3, marmore: 4, laje: 5, pano: 6, rocha: 7, metal: 8, brasa: 9, vidro: 10, livro: 11, terra: 12, azulejo: 13, tabua: 14, palha: 15, ouro: 16, luz: 17, ceu: 18 };
+    const X = A.MATERIAS = { liso: 0, madeira: 1, bloco: 2, reboco: 3, marmore: 4, laje: 5, pano: 6, rocha: 7, metal: 8, brasa: 9, vidro: 10, livro: 11, terra: 12, azulejo: 13, tabua: 14, palha: 15, ouro: 16, luz: 17, ceu: 18, folha: 19, casca: 20 };
     const cores = new Map(), rgb = c => { if (typeof c !== 'string') return c; if (!cores.has(c)) cores.set(c, [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16))); return cores.get(c); };
     const tom = A.tomDe = (c, k) => rgb(c).map(v => max(0, min(255, v * k)));
 
@@ -13,7 +13,8 @@
         for (const c of texto) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
         const acaso = () => { h = Math.imul(h ^ h >>> 15, 2246822507); h = Math.imul(h ^ h >>> 13, 3266489909); h ^= h >>> 16; return (h >>> 0) / 4294967296; };
         const nova = () => ({ pos: [], nor: [], cor: [], jan: [], viva: [], idx: [] });
-        const malhas = { fixo: nova(), teto: nova() };
+        // copa: o que some de cima, como o teto, mas faz sombra no chão.
+        const malhas = { fixo: nova(), teto: nova(), copa: nova() };
         let G = malhas.fixo, viva = 0, m = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0];
         const b = { malhas, acaso, entre: (a, c) => a + (c - a) * acaso(), um: l => l[floor(acaso() * l.length)], luzes: [], fogos: [], feixes: [], marcas: [], aguas: [], barras: [], pisos: [], pontos: [], chuva: null, gente: 0 };
 
@@ -31,6 +32,7 @@
             return b;
         };
         b.noTeto = f => { G = malhas.teto; f(); G = malhas.fixo; };
+        b.naCopa = f => { G = malhas.copa; f(); G = malhas.fixo; };
         b.balanca = f => { viva = .1 + acaso() * 6; f(); viva = 0; };
 
         // ---------- faces
@@ -97,7 +99,7 @@
                 const f = e[0] * ref[0] + e[1] * ref[1] + e[2] * ref[2], s = ref.map((w, j) => w - e[j] * f), q = hypot(...s) || 1, a = lado = s.map(w => w / q), o = [e[1] * a[2] - e[2] * a[1], e[2] * a[0] - e[0] * a[2], e[0] * a[1] - e[1] * a[0]];
                 if (i) v += hypot(...menos(p, pts[i - 1]));
                 const anel = [];
-                for (let j = 0; j <= n; j++) { const w = j / n * 2 * PI, nn = [0, 1, 2].map(z => a[z] * cos(w) + o[z] * sin(w)); anel.push(vert(p.map((z, y) => z + nn[y] * raio(i)), nn, c, mat, v, j / n * 2 * PI * raio(i))); }
+                for (let j = 0; j <= n; j++) { const w = j / n * 2 * PI, nn = [0, 1, 2].map(z => a[z] * cos(w) + o[z] * sin(w)); anel.push(vert(p.map((z, y) => z + nn[y] * raio(i)), nn, c, mat, ...(mat === X.casca ? [j / n * 2 * PI * raio(i), v] : [v, j / n * 2 * PI * raio(i)]))); }
                 k.push(anel);
             });
             for (let i = 1; i < k.length; i++) for (let j = 0; j < n; j++) G.idx.push(k[i - 1][j], k[i - 1][j + 1], k[i][j + 1], k[i - 1][j], k[i][j + 1], k[i][j]);
@@ -106,7 +108,7 @@
         };
 
         // ---------- o que não é malha
-        b.luz = (x, y, z, cor, f, o = {}) => { const [px, py, pz] = ponto(x, y, z); b.luzes.push({ x: px, y: py, z: pz, cor, f, alcance: o.alcance || 14, treme: o.treme ?? 1, sombra: Boolean(o.sombra), nome: o.nome }); return b; };
+        b.luz = (x, y, z, cor, f, o = {}) => { const [px, py, pz] = ponto(x, y, z); b.luzes.push({ x: px, y: py, z: pz, cor, f, alcance: o.alcance || 14, treme: o.treme ?? 1, sombra: Boolean(o.sombra), nome: o.nome, queda: o.queda }); return b; };
         // tipo: 0 chama, 1 vapor, 2 magia.
         b.fogo = (x, y, z, tam, tipo = 0, cor = [1, .55, .16]) => { const [px, py, pz] = ponto(x, y, z); b.fogos.push({ x: px, y: py, z: pz, tam, tipo, cor, sorte: acaso() }); return b; };
         // Um feixe de luz que cai de um retângulo (de) até outro (ate).
@@ -118,7 +120,7 @@
         const base = (l, p, x, z) => { const [cx, , cz] = ponto(x, 0, z); return { x: cx, z: cz, l, p, g: Math.atan2(m[2], m[0]) }; };
         b.barra = (l, p, x = 0, z = 0) => { b.barras.push(base(l, p, x, z)); return b; };
         b.sobe = (l, p, h, x = 0, z = 0) => { b.pisos.push({ ...base(l, p, x, z), h: ponto(x, h, z)[1] }); return b; };
-        b.ponto = (id, nome, texto, x, y, z, dx = 0, dz = 1.8) => { const p = ponto(x, y, z), d = ponto(x + dx, 0, z + dz); b.pontos.push({ id, nome, texto, x: p[0], y: p[1], z: p[2], de: [d[0], d[2]] }); return b; };
+        b.ponto = (id, nome, texto, x, y, z, dx = 0, dz = 1.8, vai = null) => { const p = ponto(x, y, z), d = ponto(x + dx, 0, z + dz); b.pontos.push({ id, nome, texto, x: p[0], y: p[1], z: p[2], de: [d[0], d[2]], vai }); return b; };
         return b;
     };
 
@@ -234,7 +236,7 @@
     // Um tanque no chão, com degrau em volta.
     L.tanque = (b, l, p, cor, pedra = '#b9ab92') => { const e = .3, a = .48; for (const s of [-1, 1]) { b.caixa(l + e * 2, a, e, pedra, X.marmore, 0, 0, s * (p / 2 + e / 2)); b.caixa(e, a, p, pedra, X.marmore, s * (l / 2 + e / 2)); } b.agua(l, p, 0, a - .1, 0, cor); for (let i = 0; i < 3; i++) b.fogo(b.entre(-l, l) * .3, a + .55, b.entre(-p, p) * .3, 1.5, 1, [.1, .1, .095]); return b.barra(l + e * 2, p + e * 2); };
 
-    // ---------- gente, sem nome. pose: 'pe' ou 'senta'. As mãos fazem o que se pede: 'solta', 'mesa', 'martelo', 'livro', 'caneca', 'punhos', 'conjura', 'reza'.
+    // ---------- gente, sem nome. pose: 'pe' ou 'senta'. As mãos fazem o que se pede: 'solta', 'mesa', 'martelo', 'espada', 'livro', 'caneca', 'punhos', 'conjura', 'reza'.
     const PELES = ['#e3b48f', '#c98f66', '#a86f4a', '#7c4e33', '#f0c9a8', '#8f5f40'], CABELOS = ['#2a1d17', '#4a2f1e', '#7a4f2a', '#8f8a85', '#b98a4a', '#1a1716', '#803c22'], PANOS = ['#6b3a34', '#3d5566', '#5b6b3e', '#8a6b3c', '#4b3f5e', '#7a5a45', '#35504a', '#9a7a58'];
     L.gente = (b, o = {}) => b.balanca(() => {
         const pele = o.pele || b.um(PELES), cab = o.cabelo || b.um(CABELOS), roupa = o.roupa || b.um(PANOS), calca = o.calca || b.um(['#3a2f28', '#4a4038', '#2f3338']), senta = o.pose === 'senta', faz = o.faz || 'solta', s = o.s || b.entre(.95, 1.05);
@@ -254,13 +256,15 @@
                 for (const x of [-1, 1]) { b.bola(.0105, '#1d1512', X.liso, x * .037, 1.672, .107, [1, 1.25, .5], 6); b.bola(.022, pele, X.liso, x * .1, 1.65, .01, [.5, 1.1, .9], 6); }
                 if (o.capuz) { b.bola(.15, o.capuz, X.pano, 0, 1.675, -.035, [.95, 1.12, .95], 12); b.torno([[.24, 1.36], [.19, 1.47], [.1, 1.54]], 12, o.capuz, X.pano, 0, 0, 0, true); }
                 else { b.bola(.13, cab, X.liso, 0, 1.712, -.03, [.93, .95, .98], 14); if (o.longo) b.cano([[0, 1.66, -.08], [0, 1.45, -.13], [0, 1.22, -.15]], [.1, .085, .03], cab, X.liso, 8); }
+                if (o.bigode) for (const x of [-1, 1]) b.cano([[0, 1.615, .125], [x * .04, 1.61, .128], [x * .075, 1.625, .1]], [.018, .02, .008], cab, X.liso, 6);
                 if (o.barba) b.bola(.075, cab, X.liso, 0, 1.575, .065, [.95, 1.1, .7], 9);
-                const mao = { solta: [[-.28, 1.1, .02], [-.27, .86, .09]], mesa: [[-.27, 1.1, .12], [-.14, 1.04, .38]], caneca: [[-.29, 1.12, .12], [-.12, 1.26, .33]], martelo: [[-.33, 1.25, .1], [-.27, 1.42, .34]], livro: [[-.26, 1.1, .12], [-.08, 1.14, .32]], punhos: [[-.3, 1.17, .16], [-.13, 1.36, .4]], conjura: [[-.36, 1.24, .16], [-.36, 1.44, .4]], reza: [[-.25, 1.12, .16], [-.025, 1.27, .26]] };
+                const mao = { solta: [[-.28, 1.1, .02], [-.27, .86, .09]], mesa: [[-.27, 1.1, .12], [-.14, 1.04, .38]], caneca: [[-.29, 1.12, .12], [-.12, 1.26, .33]], martelo: [[-.33, 1.25, .1], [-.27, 1.42, .34]], espada: [[-.33, 1.2, .1], [-.27, 1.34, .36]], livro: [[-.26, 1.1, .12], [-.08, 1.14, .32]], punhos: [[-.3, 1.17, .16], [-.13, 1.36, .4]], conjura: [[-.36, 1.24, .16], [-.36, 1.44, .4]], reza: [[-.25, 1.12, .16], [-.025, 1.27, .26]] };
                 for (const x of [-1, 1]) {
-                    const par = faz === 'martelo' && x > 0 ? mao.mesa : faz === 'caneca' && x > 0 ? mao.mesa : mao[faz], [c, t] = par.map(p => [p[0] * -x, p[1], p[2]]);
+                    const par = (faz === 'martelo' || faz === 'espada') && x > 0 ? mao.mesa : faz === 'caneca' && x > 0 ? mao.mesa : mao[faz], [c, t] = par.map(p => [p[0] * -x, p[1], p[2]]);
                     b.cano([[x * .185, 1.38, 0], c, t], [.068, .056, .042], roupa, X.pano, 8); b.bola(.045, pele, X.liso, t[0], t[1], t[2] + .02, [.9, 1, 1.1], 8);
                     if (faz === 'martelo' && x < 0) b.em({ x: t[0], y: t[1], z: t[2], i: .5 }, () => b.rolo(.016, .34, MAD, X.madeira, 0, -.06, 0, 6).caixa(.07, .08, .17, '#5d5f66', X.metal, 0, .24));
                     if (faz === 'caneca' && x < 0) L.caneca(b, t[0], t[1] - .05, t[2] + .06);
+                    if (faz === 'espada' && x < 0) b.em({ x: t[0], y: t[1], z: t[2], i: .75 }, () => b.em({ y: -.13 }, () => L.espada(b, 1.05)));
                     if (faz === 'punhos') { b.bola(.075, '#7fd4ff', X.luz, t[0], t[1], t[2] + .03, [1, 1, 1], 9); b.fogo(...[t[0], t[1], t[2] + .03], .42, 2, [.25, .6, 1]); }
                 }
                 if (faz === 'livro') b.em({ y: 1.15, z: .37, i: -.5 }, () => b.caixa(.3, .025, .2, '#6b2b25', X.livro).caixa(.27, .012, .18, '#efe6cb', X.liso, 0, .025));

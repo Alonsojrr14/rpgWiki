@@ -7,7 +7,7 @@ import { RAIZ, existe, ler } from '../ferramentas/carregar.mjs';
 const w = { console };
 w.window = w;
 vm.createContext(w);
-for (const f of ['js/nucleo.js', 'js/dentro-quais.js', 'js/dentro-pecas.js', 'js/dentro-salas.js', 'gerado/mapa-reinos.js', 'gerado/interiores.js', ...readdirSync(`${RAIZ}/gerado/ruas`).map(f => `gerado/ruas/${f}`)]) vm.runInContext(ler(f), w, { filename: f });
+for (const f of ['js/nucleo.js', 'js/dentro-quais.js', 'js/dentro-pecas.js', 'js/dentro-salas.js', 'js/dentro-feitas.js', 'gerado/mapa-reinos.js', 'gerado/interiores.js', ...readdirSync(`${RAIZ}/gerado/ruas`).map(f => `gerado/ruas/${f}`)]) vm.runInContext(ler(f), w, { filename: f });
 const A = w.Aedros;
 
 const comSala = Object.entries(A.PLANTA_DE).flatMap(([r, p]) => Object.entries(p.locais).flatMap(([c, l]) => (l.lugares || []).map(x => {
@@ -15,7 +15,8 @@ const comSala = Object.entries(A.PLANTA_DE).flatMap(([r, p]) => Object.entries(p
     return sala && { caminho, lugar: x, sala, eixo: A.MAPA_REINOS.reinos[r].eixo };
 }))).filter(Boolean);
 // Duas de cada tipo, e sempre as feitas à mão.
-const vistas = {}, amostra = comSala.filter(x => A.SALAS_FEITAS.includes(x.caminho) || (vistas[x.sala.sala] = (vistas[x.sala.sala] || 0) + 1) <= 2)
+const anexas = Object.entries(A.SALAS_ANEXAS).map(([caminho, sala]) => ({ caminho, lugar: { nome: sala.nome }, sala, eixo: 'Capital' }));
+const vistas = {}, amostra = [...comSala, ...anexas].filter(x => A.SALAS_FEITAS.includes(x.caminho) || A.SALAS_ANEXAS[x.caminho] || (vistas[x.sala.sala] = (vistas[x.sala.sala] || 0) + 1) <= 2)
     .map(x => ({ ...x, b: A.erguerSala(x.sala, x.caminho, x.lugar, x.eixo, 'x') }));
 
 test('por dentro: a lista de portas é a mesma que o mapa oferece', () => {
@@ -26,7 +27,7 @@ test('por dentro: a lista de portas é a mesma que o mapa oferece', () => {
 test('por dentro: toda sala se ergue com medida certa e tem alguém ou algo para ver', () => {
     assert.ok(amostra.length > 20);
     for (const { caminho, b } of amostra) {
-        for (const m of [b.malhas.fixo, b.malhas.teto]) assert.ok(m.pos.every(Number.isFinite) && m.nor.every(Number.isFinite), `${caminho} com ponto perdido`);
+        for (const m of Object.values(b.malhas)) assert.ok(m.pos.every(Number.isFinite) && m.nor.every(Number.isFinite), `${caminho} com ponto perdido`);
         assert.ok(b.pontos.length > 0, `${caminho} sem nada para tocar`);
         assert.ok(b.luzes.length > 0 && b.luzes.length <= 6, `${caminho} com ${b.luzes.length} luzes`);
         assert.ok(b.luzes.filter(l => l.sombra).length <= 1, `${caminho} com sombra demais`);
@@ -39,6 +40,12 @@ test('por dentro: dá para ir da porta a cada ponto', () => {
         const f = b.andar.rota(b.entrada, p.de).at(-1) || b.entrada;
         assert.ok(Math.hypot(f[0] - p.de[0], f[1] - p.de[1]) < .6, `${caminho}: não se chega a ${p.nome}`);
     }
+});
+
+test('por dentro: porta que leva a outra sala leva a uma que existe', () => {
+    const portas = amostra.flatMap(({ caminho, b }) => b.pontos.filter(p => p.vai).map(p => [caminho, p.vai[0]]));
+    for (const [de, para] of portas) assert.ok(A.salaDe(para, {}, ''), `${de} abre para ${para}`);
+    for (const c of Object.keys(A.SALAS_ANEXAS)) assert.ok(portas.some(([, para]) => para === c), `ninguém chega a ${c}`);
 });
 
 test('por dentro: peças fechadas olham para fora', () => {
