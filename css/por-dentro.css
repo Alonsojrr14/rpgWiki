@@ -1,0 +1,60 @@
+/* Os lugares por dentro, em 3D, em beta. A moldura é a de css/mapa-3d.css; aqui fica só o que é das salas. */
+body[data-pagina='por-dentro'] { overscroll-behavior: none; }
+body.na-sala { display: flex; flex-direction: column; background: #0b0a0c; }
+body.na-sala .pagina { flex: 1; max-width: none; width: 100%; margin: 0; padding: 0; }
+body.na-sala .rodape { display: none; }
+body.na-sala .mundo3d { background: #0b0a0c; }
+body.na-sala #espera { background: radial-gradient(circle at 50% 55%, #3a2413, #0b0a0c 70%); }
+.mundo3d[hidden], #portas[hidden] { display: none; }
+
+/* Pontos para tocar dentro da sala. */
+.ponto { position: absolute; left: 0; top: 0; display: flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; padding: 0; background: none; border: 0; pointer-events: auto; opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s; will-change: transform; }
+.ponto.vista { opacity: 1; visibility: visible; }
+.ponto i { width: 1.05rem; height: 1.05rem; border-radius: 50%; background: #ffd684; border: 3px solid #2b1b0b; box-shadow: 0 0 0 2px #ffd684, 0 0 14px 3px #ffb84d99; }
+.ponto b { position: absolute; bottom: calc(50% + 1rem); left: 50%; transform: translateX(-50%); padding: .1rem .7rem; font: 700 1.02rem/1.45 var(--ui); white-space: nowrap; color: var(--tinta); background: #0b1319e0; border: 1px solid var(--moldura); border-radius: 99px; opacity: 0; transition: opacity .2s; }
+.ponto:is(.perto, .ativo, :hover, :focus-visible) b { opacity: 1; }
+.ponto.ativo b { color: #221503; background: #ffd684; }
+.ponto.ativo { z-index: 1; }
+
+.barra-sala { position: absolute; z-index: 2; top: 1rem; right: 1rem; display: flex; padding: .3rem; font-family: var(--ui); background: #0b1319e6; border: 1px solid var(--moldura); border-radius: 99px; box-shadow: var(--sombra); }
+.barra-sala > * { display: grid; place-items: center; min-height: 2.75rem; padding: 0 1.05rem; font: 700 1.08rem/1 var(--ui); color: var(--tinta-2); text-decoration: none; white-space: nowrap; background: none; border: 0; border-radius: 99px; }
+.barra-sala > [hidden] { display: none; }
+.barra-sala > :hover { color: var(--ouro-claro); }
+.barra-sala button[aria-pressed='true'] { color: #221503; background: linear-gradient(#ffd684, #d99a35); }
+.barra-sala button[data-faz='temporal'][aria-pressed='true'] { color: #fff; background: linear-gradient(#5b7fc4, #2c4372); }
+.passos button { touch-action: none; -webkit-user-select: none; user-select: none; }
+.passos .icone { transform: rotate(90deg); }
+.passos button + button .icone { transform: rotate(-90deg); }
+.passos button { display: grid; place-items: center; }
+.de-cima .passos { visibility: hidden; }
+
+.mundo3d .painel .lista-pontos { list-style: none; margin: .3rem 0 0; padding: 0; }
+.mundo3d .painel .lista-pontos button { width: 100%; min-height: 2.75rem; font-weight: 700; text-align: left; }
+.mundo3d .painel .lista-pontos button[aria-current] { color: var(--ouro-claro); }
+.aqui-dentro { margin: .8rem 0; padding: .75rem .9rem .85rem; background: #0b131999; border: 1px solid var(--moldura); border-radius: 8px; }
+.mundo3d .painel .aqui-dentro h3 { margin: 0 0 .25rem; }
+.aqui-dentro p { margin: 0; }
+
+/* A escolha da porta, quando se abre a página sem lugar. */
+#portas > header { max-width: 46rem; }
+.portas { list-style: none; margin: 1.6rem 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr)); gap: .8rem; }
+.portas a { display: grid; grid-template-columns: auto 1fr; gap: .1rem .9rem; align-items: center; height: 100%; padding: .85rem 1rem; color: var(--tinta); text-decoration: none; background: linear-gradient(#1a2934, #121c24); border: 1px solid var(--linha); border-radius: 8px; }
+.portas a:hover { border-color: var(--ouro); }
+.portas .simbolo { grid-row: span 2; width: 2rem; height: 2rem; margin: 0; color: var(--ouro); }
+.portas b { font: 700 1.2rem/1.2 var(--titulo); }
+.portas small { font: 400 1rem/1.3 var(--ui); color: var(--tinta-2); }
+.portas.feitas a { padding: 1.2rem 1.2rem; border-color: color-mix(in srgb, var(--ouro) 45%, var(--linha)); }
+.portas.feitas .simbolo { width: 2.8rem; height: 2.8rem; }
+.portas.feitas b { font-size: 1.4rem; color: var(--ouro-claro); }
+
+@media (max-width: 62rem) {
+    .barra-sala { top: .7rem; right: auto; left: 50%; transform: translateX(-50%); }
+    .barra-sala > * { padding: 0 .95rem; }
+    .mundo3d .mapa-zoom.passos { top: auto; right: .8rem; bottom: 8.6rem; }
+    .passos button { width: 3.3rem; height: 3.3rem; }
+    [data-folha='alta'] .passos { visibility: hidden; }
+    body.na-sala .mundo3d .lado { grid-template-rows: auto minmax(0, 1fr); }
+    body.na-sala .dica3d { max-width: calc(100% - 6.5rem); left: .8rem; transform: none; }
+}
+@media (max-width: 62rem) and (max-height: 30rem) { .mundo3d .mapa-zoom.passos { bottom: 1rem; } .barra-sala { left: auto; right: .8rem; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ponto, .ponto b { transition: none; } }

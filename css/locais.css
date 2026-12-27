@@ -25,6 +25,7 @@
 .lugar[data-nivel='especial'] { --cor: var(--c-organizacao); border-color: color-mix(in srgb, var(--cor) 55%, var(--linha)); }
 .lugar[data-nivel='importante'] { --cor: var(--ouro); border-color: color-mix(in srgb, var(--cor) 45%, var(--linha)); }
 .lugar.achado { border-color: var(--ouro-claro); box-shadow: 0 0 0 2px var(--ouro-claro), 0 0 40px -6px var(--ouro); }
+.lugar > .entrar { margin-top: .9rem; }
 .lugar h4, .rota h4 { font-size: 1.4rem; margin: 0; }
 .lugar h4 a { color: inherit; text-decoration: none; }
 .lugar h4 a:hover { color: var(--ouro-claro); text-decoration: underline; text-decoration-thickness: 1px; }

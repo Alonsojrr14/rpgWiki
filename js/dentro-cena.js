@@ -1,0 +1,342 @@
+// A cena de um interior em 3D: materiais, luz, fogo, água, chuva, e o andar de quem está dentro. Não sabe de textos nem de painel.
+// A sala vem pronta de js/dentro-salas.js. Uma luz só faz sombra, e a sombra é tirada uma vez: por isso cabe no celular.
+(function () {
+    const A = window.Aedros, T = window.TRES;
+    const { PI, sin, cos, min, max, abs, hypot, exp, atan2, floor } = Math;
+    const FIM = '\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n';
+    // O ruído vem pronto numa textura: feito em conta, o material levava segundos para abrir.
+    const RUIDO = `uniform sampler2D tNuv;float hh(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x*7.13);}
+        float rr(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hh(i),hh(i+vec2(1,0)),f.x),mix(hh(i+vec2(0,1)),hh(i+vec2(1,1)),f.x),f.y);}
+        float nuv(vec2 p){return textureLod(tNuv,p*.0625,0.).r;}`;
+    function texturaDeRuido() {
+        const N = 512, V = 16, tabela = Float32Array.from({ length: 6400 }, (_, i) => { const s = sin(i * 127.1 + 3.7) * 43758.5453; return s - floor(s); }), d = new Uint16Array(N * N);
+        const meio = v => { if (v < 6.2e-5) return 0; const e = floor(Math.log2(v)); return e + 15 << 10 | min(1023, Math.round((v / 2 ** e - 1) * 1024)); };
+        const oitava = (x, y, k) => { const n = V * k, i = floor(x * k), j = floor(y * k), a = x * k - i, b = y * k - j, u = a * a * (3 - 2 * a), v = b * b * (3 - 2 * b), t = (p, q) => tabela[(p % n + q % n * n + k * 71) % 6400]; return (t(i, j) * (1 - u) + t(i + 1, j) * u) * (1 - v) + (t(i, j + 1) * (1 - u) + t(i + 1, j + 1) * u) * v; };
+        for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) { const p = x / N * V, q = y / N * V; d[y * N + x] = meio(oitava(p, q, 1) * .55 + oitava(p, q, 2) * .3 + oitava(p, q, 5) * .15); }
+        const t = new T.DataTexture(d, N, N, 1028, 1016);
+        t.wrapS = t.wrapT = T.RepeatWrapping; t.minFilter = t.magFilter = T.LinearFilter; t.needsUpdate = true;
+        return t;
+    }
+
+    // O desenho de cada matéria (MATERIAS, em js/dentro-pecas.js). alt é o relevo, em metros, e brilha quanto a face reflete.
+    const PINTAR = `
+        diffuseColor.rgb=pow(vC.rgb,vec3(2.2));
+        float mat=floor(vC.a+.5),alt=0.,brilha=.06,aceso=0.;vec2 q=vJ;
+        float pm=max(max(fwidth(q.x),fwidth(q.y)),.0002),perto=1.-smoothstep(.01,.05,pm),meio=1.-smoothstep(.05,.22,pm);
+        vec3 c=diffuseColor.rgb;
+        if(mat<.5){c*=.95+.1*nuv(q*9.);}
+        else if(mat<1.5||(mat>13.5&&mat<14.5)){
+            float L=mat>10.?.19:9.,fi=floor(q.y/L),fy=fract(q.y/L),s=hh(vec2(fi,3.1));
+            float u=q.x+s*7.,comp=2.3+s,ci=floor(u/comp),fu=fract(u/comp)*comp;
+            float veio=nuv(vec2(u*.9,q.y*26.+s*40.)+nuv(vec2(u*.6,q.y*5.))*2.4);
+            c*=mix(1.,.72+.56*veio,meio);
+            if(mat>10.){float t=hh(vec2(fi,ci));c*=.8+.4*t;float j=max(smoothstep(.06+pm*4.,.0,min(fy,1.-fy)),smoothstep(.012+pm,0.,min(fu,comp-fu)));c*=1.-.72*j*meio;alt=-.006*j;float prego=smoothstep(.012,.007,length(vec2(min(fu,comp-fu)-.05,(fy-.5)*L)));c*=1.-.6*prego*perto;}
+            alt+=veio*.0016;brilha=.16;
+        }else if(mat<2.5){
+            vec2 t=vec2(.72,.34),g=q/t;g.x+=floor(g.y)*.5+.12*hh(vec2(floor(g.y),1.));vec2 i=floor(g),f=fract(g);float n=nuv(q*7.);
+            vec2 d=min(f,1.-f)*t;float j=smoothstep(.03,.006,min(d.x,d.y)+(n-.5)*.018);
+            c*=(.78+.44*hh(i))*(.82+.36*n);c=mix(c,vec3(.17,.155,.14)*(.7+.5*n),j*.8*meio);alt=-j*.02+n*.009;brilha=.05;
+        }else if(mat<3.5){float n=nuv(q*2.2),m=nuv(q*21.);c*=.84+.2*n+.12*m*meio;c=mix(c,c*vec3(.72,.66,.58),smoothstep(.62,.8,nuv(q*.8+4.))*.4);alt=m*.0035+n*.006;brilha=.03;}
+        else if(mat<4.5){float v=nuv(q*1.3+nuv(q*2.7)*1.7),w=1.-abs(v*2.-1.);w=pow(w,16.);float n=nuv(q*9.);c*=.92+.1*n;c=mix(c,c*vec3(.55,.55,.6),w*.5);brilha=.42;alt=n*.0004;}
+        else if(mat<5.5){vec2 g=q/.82;g.x+=floor(g.y)*.37;vec2 i=floor(g),f=fract(g);vec2 d=min(f,1.-f)*.82;float n=nuv(q*5.),j=smoothstep(.022,.004,min(d.x,d.y)+(n-.5)*.012);c*=(.76+.42*hh(i))*(.8+.36*n);c=mix(c,vec3(.09,.08,.07),j*.75*meio);alt=-j*.014+n*.005;brilha=.2;}
+        else if(mat<6.5){vec2 t=q*150.;float tr=(sin(t.x)*.5+.5)*(sin(t.y)*.5+.5);c*=.88+.2*nuv(q*6.)+.14*(tr-.3)*(1.-smoothstep(.002,.008,pm));brilha=.02;alt=nuv(q*5.)*.006;}
+        else if(mat<7.5){float n=nuv(q*1.1),m=nuv(q*4.3+n*2.),o=nuv(q*15.);c*=.5+.5*n+.42*m+.18*o*meio;c=mix(c,c*vec3(1.12,1.,.82),smoothstep(.5,.75,n));alt=n*.1+m*.022+o*.0022;brilha=.05;}
+        else if(mat<8.5){float n=nuv(vec2(q.x*3.,q.y*40.));c*=.85+.3*n;brilha=.85;}
+        else if(mat<9.5){float n=nuv(q*7.+vec2(0.,tempo*.12)),m=nuv(q*3.-tempo*.05);float b=smoothstep(.34,.72,n*.6+m*.5);c=mix(vec3(.05,.012,.006),vec3(1.,.24,.03),b)+vec3(1.,.7,.2)*smoothstep(.62,.85,n)*b;aceso=1.;}
+        else if(mat<10.5){vec2 g=q/.23;g.x+=mod(floor(g.y),2.)*.5;vec2 f=fract(g);float j=smoothstep(.09,.03,min(min(f.x,1.-f.x),min(f.y,1.-f.y)));c*=(.72+.4*hh(floor(g)))*(1.-.6*j*meio);aceso=.95;brilha=.5;}
+        else if(mat<11.5){float r=sin(q.x*31.)*sin(q.x*13.+1.);c*=.86+.2*nuv(q*30.);c=mix(c,vec3(.55,.36,.1),smoothstep(.9,.97,r)*.6*meio);brilha=.12;}
+        else if(mat<12.5){float n=nuv(q*2.),m=nuv(q*13.);c*=.62+.4*n+.34*m;alt=n*.02+m*.012;brilha=.02;}
+        else if(mat<13.5){vec2 g=q/.3,i=floor(g),f=fract(g);vec2 d=min(f,1.-f)*.3;float j=smoothstep(.009,.002,min(d.x,d.y));float e=mod(i.x+i.y,2.);c*=.86+.2*hh(i)-.1*e;float fl=length(f-.5);c=mix(c,c*vec3(.55,.72,.78),smoothstep(.03,.0,abs(fl-.3)-.02)*.45*meio);c=mix(c,vec3(.5,.47,.42),j*.6*meio);alt=-j*.005;brilha=.5;}
+        else if(mat<15.5){float n=nuv(vec2(q.x*4.,q.y*40.));c*=.6+.7*n;alt=n*.006;}
+        else if(mat<16.5){float n=nuv(q*11.);c*=.8+.3*n;brilha=1.2;}
+        else if(mat<17.5)aceso=1.;
+        else{float n=nuv(vM.xz*.22+vec2(tempo*.02,0.)),k=smoothstep(.42,.72,n);c=mix(mix(c,vec3(.95,.97,1.),k*.8),vec3(.09,.11,.17)*(.5+n*1.3),molhado);aceso=.5;}
+        // Perto das quinas da sala a luz chega menos.
+        vec3 nm=normalize(vN);
+        if(caixa.x>0.){vec3 w=abs(nm);float a=1.;float dx=caixa.x-abs(vM.x),dz=caixa.z-abs(vM.z),dy=min(vM.y,caixa.y>0.?caixa.y-vM.y:9.);if(w.x<.7)a*=mix(.62,1.,smoothstep(0.,1.1,dx));if(w.z<.7)a*=mix(.62,1.,smoothstep(0.,1.1,dz));if(w.y<.7)a*=mix(.6,1.,smoothstep(-.1,.8,dy));if(aceso<.1)c*=a;}
+        else if(aceso<.1&&abs(nm.y)<.7)c*=mix(.6,1.,smoothstep(-.1,.9,vM.y));
+        diffuseColor.rgb=c;`;
+
+    A.cenaDeDentro = ({ tela, calmo, leve, sala: b, imagem }) => {
+        let R;
+        try { R = new T.WebGLRenderer({ canvas: tela, antialias: true, powerPreference: 'high-performance' }); } catch { return null; }
+        R.shadowMap.enabled = true;
+        R.shadowMap.type = T.PCFShadowMap;
+        R.shadowMap.autoUpdate = false;
+        R.toneMapping = T.ACESFilmicToneMapping;
+        R.toneMappingExposure = 1.12;
+        const cena = new T.Scene(), cam = new T.PerspectiveCamera(66, 1, .06, 160), ao = {}, clima = b.clima;
+        cena.background = new T.Color('#0b0a0c');
+        const nevoa = clima.neblina ? new T.Fog(clima.neblina[0], clima.neblina[1], clima.neblina[2]) : null;
+        cena.fog = nevoa;
+        const U = { tNuv: { value: texturaDeRuido() }, tempo: { value: 0 }, caixa: { value: new T.Vector3(b.sala.l / 2, b.chuva ? 0 : b.sala.h, b.sala.p / 2) }, molhado: { value: 0 }, relampago: { value: 0 } };
+        if (b.sala.livre) U.caixa.value.set(0, 0, 0);
+
+        // ---------- a malha
+        const material = new T.MeshPhongMaterial({ specular: '#ffffff', shininess: 46 });
+        material.onBeforeCompile = s => {
+            Object.assign(s.uniforms, U);
+            s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 cor;attribute vec2 jan;attribute float viva;varying vec4 vC;varying vec2 vJ;varying vec3 vM,vN;uniform float tempo;')
+                .replace('#include <begin_vertex>', '#include <begin_vertex>\nvC=vec4(cor.rgb/255.,cor.a);vJ=jan;vN=normal;if(viva>0.){float k=max(0.,transformed.y-.5);transformed.x+=sin(tempo*1.1+viva*9.)*.012*k;transformed.z+=cos(tempo*.8+viva*7.)*.01*k;transformed.y+=sin(tempo*1.7+viva*5.)*.003*k;}vM=transformed;');
+            s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>\nvarying vec4 vC;varying vec2 vJ;varying vec3 vM,vN;uniform float tempo,molhado,relampago;uniform vec3 caixa;${RUIDO}`)
+                .replace('#include <color_fragment>', PINTAR)
+                .replace('#include <specularmap_fragment>', 'float specularStrength=brilha*(1.+molhado);')
+                .replace('#include <normal_fragment_maps>', `{vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition);vec3 r1=cross(sy,normal),r2=cross(normal,sx);float dt=dot(sx,r1);vec2 dh=vec2(dFdx(alt),dFdy(alt))*(1.-smoothstep(.012,.07,pm));vec3 gr=sign(dt)*(dh.x*r1+dh.y*r2);normal=normalize(abs(dt)*normal-gr);}`)
+                .replace('#include <emissivemap_fragment>', `totalEmissiveRadiance+=diffuseColor.rgb*aceso*(mat>17.5?1.7:mat>16.5?1.3:mat>9.5?1.15:2.1);if(aceso>.1)diffuseColor.rgb*=.2;
+                    // Metal, ouro e pedra polida devolvem um pouco do que há em volta.
+                    if(brilha>.3&&aceso<.1){vec3 v=normalize(vViewPosition);float fr=pow(1.-max(0.,dot(v,normal)),4.);vec3 rf=reflect(-v,normal);float ceu=smoothstep(-.4,.9,rf.y)*.5+.5*nuv(rf.xy*2.+3.);totalEmissiveRadiance+=(mat>7.5&&mat<8.5||mat>15.5?diffuseColor.rgb*.5*ceu:vec3(0.))+vec3(.5,.42,.34)*fr*.22*min(brilha,1.)*ceu;}
+                    totalEmissiveRadiance+=diffuseColor.rgb*relampago*vec3(.55,.65,.9);`);
+        };
+        // De três em três bytes a placa lê torto: a normal vai de quatro em quatro.
+        const quatro = n => { const s = new Int8Array(n.length / 3 * 4); for (let i = 0, j = 0; i < n.length; i += 3, j += 4) for (let k = 0; k < 3; k++) s[j + k] = Math.round(n[i + k] * 127); return s; };
+        const grupoTeto = new T.Group();
+        cena.add(grupoTeto);
+        for (const [nome, m] of Object.entries(b.malhas)) {
+            if (!m.idx.length) continue;
+            const g = new T.BufferGeometry();
+            g.setAttribute('position', new T.BufferAttribute(new Float32Array(m.pos), 3));
+            g.setAttribute('normal', new T.BufferAttribute(quatro(m.nor), 4, true));
+            g.setAttribute('cor', new T.BufferAttribute(Uint8Array.from(m.cor, v => Math.round(v)), 4));
+            g.setAttribute('jan', new T.BufferAttribute(new Float32Array(m.jan), 2));
+            g.setAttribute('viva', new T.BufferAttribute(new Float32Array(m.viva), 1));
+            g.setIndex(new T.BufferAttribute(m.pos.length / 3 > 65535 ? new Uint32Array(m.idx) : new Uint16Array(m.idx), 1));
+            const o = new T.Mesh(g, material);
+            o.receiveShadow = true;
+            o.castShadow = nome === 'fixo';
+            o.frustumCulled = false;
+            (nome === 'teto' ? grupoTeto : cena).add(o);
+        }
+        const chao = b.malhas.fixo;
+
+        // ---------- luz
+        const meia = new T.HemisphereLight(clima.ceu, clima.chao, clima.amb * 2.1);
+        cena.add(meia);
+        // As mais fortes primeiro: cada luz custa em todo ponto da tela.
+        const luzes = [...b.luzes].filter(l => l.f > 0).sort((p, q) => q.sombra - p.sombra || q.f - p.f).slice(0, leve ? 5 : 7).map(l => {
+            const o = new T.PointLight(l.cor, l.f, l.alcance, 1.75);
+            o.position.set(l.x, l.y, l.z);
+            if (l.sombra) { o.castShadow = true; o.shadow.mapSize.set(leve ? 512 : 1024, leve ? 512 : 1024); o.shadow.camera.near = .12; o.shadow.camera.far = l.alcance * 1.4; o.shadow.bias = -.004; o.shadow.normalBias = .03; o.shadow.radius = 3; o.shadow.intensity = .85; }
+            cena.add(o);
+            return { o, l, fase: b.acaso() * 90 };
+        });
+        R.shadowMap.needsUpdate = true;
+
+        // ---------- sombra de contato: o que pisa no chão escurece em volta
+        if (b.barras.length) {
+            const pos = [], uv = [], med = [], idx = [];
+            for (const q of b.barras) { const f = .42, h = A.chaoDe({ pisos: b.pisos.filter(o => o.l > q.l + .2 && o.p > q.p + .2) }, q.x, q.z) + .022, n = pos.length / 3; for (const [i, j] of [[-1, 1], [1, 1], [1, -1], [-1, -1]]) { const u = i * (q.l / 2 + f), v = j * (q.p / 2 + f); pos.push(q.x + u * cos(q.g) + v * sin(q.g), h, q.z - u * sin(q.g) + v * cos(q.g)); uv.push(u, v); med.push(q.l / 2, q.p / 2); } idx.push(n, n + 1, n + 2, n, n + 2, n + 3); }
+            const g = new T.BufferGeometry();
+            g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new T.Float32BufferAttribute(uv, 2)); g.setAttribute('med', new T.Float32BufferAttribute(med, 2)); g.setIndex(idx);
+            const o = new T.Mesh(g, new T.ShaderMaterial({ transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2, vertexShader: 'attribute vec2 med;varying vec2 vU,vT;void main(){vU=uv;vT=med;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec2 vU,vT;void main(){vec2 d=max(abs(vU)-vT*.82,0.);float a=smoothstep(.46,0.,length(d));gl_FragColor=vec4(0.,0.,0.,a*a*.5);}' }));
+            o.renderOrder = 1;
+            cena.add(o);
+        }
+
+        // ---------- símbolos pintados
+        for (const m of b.marcas) {
+            const tex = new T.CanvasTexture(imagem(m.simbolo, m.cor));
+            tex.colorSpace = T.SRGBColorSpace; tex.anisotropy = 8;
+            const g = new T.BufferGeometry();
+            g.setAttribute('position', new T.Float32BufferAttribute(m.cantos.flat(), 3)); g.setAttribute('uv', new T.Float32BufferAttribute([0, 0, 1, 0, 1, 1, 0, 1], 2)); g.setIndex([0, 1, 2, 0, 2, 3]); g.computeVertexNormals();
+            const mt = new T.MeshLambertMaterial({ map: tex, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -3, polygonOffsetUnits: -3, emissive: '#ffffff', emissiveMap: tex, emissiveIntensity: m.brilho * .8 });
+            const o = new T.Mesh(g, mt); o.renderOrder = 2; cena.add(o);
+        }
+        // A marca do raio no degrau de Laxus.
+        if (b.silhueta) {
+            const t = document.createElement('canvas'), x = t.getContext('2d'); t.width = t.height = 512;
+            const risco = (l, a) => { x.lineWidth = l; x.strokeStyle = `rgba(28,20,18,${a})`; x.lineCap = x.lineJoin = 'round'; };
+            x.filter = 'blur(5px)';
+            const corpo = () => { x.beginPath(); x.arc(256, 120, 40, 0, 7); x.stroke(); x.beginPath(); x.moveTo(256, 165); x.lineTo(256, 318); x.moveTo(256, 318); x.lineTo(188, 340); x.lineTo(176, 462); x.moveTo(256, 318); x.lineTo(324, 340); x.lineTo(338, 462); x.moveTo(230, 196); x.lineTo(180, 262); x.lineTo(196, 332); x.moveTo(284, 196); x.lineTo(338, 268); x.lineTo(284, 156); x.stroke(); };
+            risco(66, .32); corpo(); risco(40, .75); corpo();
+            x.filter = 'none';
+            for (let i = 0; i < 16; i++) { let px = 256, py = 250, g = i / 16 * 2 * PI; risco(3, .55); x.beginPath(); x.moveTo(px + cos(g) * 90, py + sin(g) * 110); for (let k = 0; k < 6; k++) { g += (b.acaso() - .5) * 1.3; px += cos(g) * 34; py += sin(g) * 34; x.lineTo(px + cos(g) * 90, py + sin(g) * 110); } x.stroke(); }
+            const tex = new T.CanvasTexture(t), g = new T.BufferGeometry(); tex.colorSpace = T.SRGBColorSpace;
+            g.setAttribute('position', new T.Float32BufferAttribute(b.silhueta.cantos.flat(), 3)); g.setAttribute('uv', new T.Float32BufferAttribute([0, 0, 1, 0, 1, 1, 0, 1], 2)); g.setIndex([0, 1, 2, 0, 2, 3]);
+            const o = new T.Mesh(g, new T.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -3, polygonOffsetUnits: -3 })); o.renderOrder = 2; cena.add(o);
+        }
+
+        // ---------- feixes de luz, com a poeira dentro
+        if (b.feixes.length) {
+            const pos = [], uv = [], cor = [], idx = [];
+            for (const f of b.feixes) for (let i = 0; i < 4; i++) { const j = (i + 1) % 4, n = pos.length / 3; pos.push(...f.de[i], ...f.de[j], ...f.ate[j], ...f.ate[i]); uv.push(0, 0, 1, 0, 1, 1, 0, 1); for (let k = 0; k < 4; k++) cor.push(...f.cor, f.f); idx.push(n, n + 1, n + 2, n, n + 2, n + 3); }
+            const g = new T.BufferGeometry();
+            g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new T.Float32BufferAttribute(uv, 2)); g.setAttribute('cor', new T.Float32BufferAttribute(cor, 4)); g.setIndex(idx);
+            const o = new T.Mesh(g, new T.ShaderMaterial({ transparent: true, depthWrite: false, side: T.DoubleSide, blending: T.AdditiveBlending, uniforms: { tNuv: U.tNuv, tempo: U.tempo, molhado: U.molhado }, vertexShader: 'attribute vec4 cor;varying vec2 vU;varying vec4 vC;varying vec3 vM;varying float vD;void main(){vU=uv;vC=cor;vM=position;vec4 m=modelViewMatrix*vec4(position,1.);vD=-m.z;gl_Position=projectionMatrix*m;}', fragmentShader: `varying vec2 vU;varying vec4 vC;varying vec3 vM;varying float vD;uniform float tempo,molhado;${RUIDO}void main(){float a=vC.a*pow(1.-vU.y,1.1)*smoothstep(0.,.12,vU.x)*smoothstep(1.,.88,vU.x)*(.65+.6*nuv(vM.xz*1.4+vec2(tempo*.05,vM.y)))*smoothstep(.2,2.2,vD)*(1.-molhado*.75);gl_FragColor=vec4(vC.rgb*a,1.);}` }));
+            o.renderOrder = 5; cena.add(o);
+        }
+        const quadro = new T.PlaneGeometry(1, 1), solto = (dados, n) => { const g = quadro.clone(); for (const [nome, k, l] of dados) g.setAttribute(nome, new T.InstancedBufferAttribute(new Float32Array(l), k)); return (mt, ordem) => { const o = new T.InstancedMesh(g, mt, n); const I = new T.Matrix4(); for (let i = 0; i < n; i++) o.setMatrixAt(i, I); o.frustumCulled = false; o.renderOrder = ordem; cena.add(o); return o; }; };
+        // ---------- chama, vapor, magia e o halo de cada um
+        if (b.fogos.length) {
+            const L = b.fogos;
+            solto([['onde', 4, L.flatMap(f => [f.x, f.y, f.z, f.tam])], ['jeito', 4, L.flatMap(f => [...f.cor, f.tipo + f.sorte * .9])]], L.length)(new T.ShaderMaterial({
+                transparent: true, depthWrite: false, blending: T.AdditiveBlending, uniforms: { tNuv: U.tNuv, tempo: U.tempo },
+                vertexShader: `attribute vec4 onde,jeito;varying vec2 vQ;varying vec3 vC;varying float vT,vS,vD;uniform float tempo;
+                    void main(){vQ=position.xy*2.;vC=jeito.rgb;vT=floor(jeito.a);vS=fract(jeito.a)/.9;vec3 p=onde.xyz;float t=onde.w;vec2 tam=vec2(t*1.5);
+                    if(vT<.5){tam=vec2(t*2.6);}else if(vT<1.5){tam=vec2(t*1.7,t*1.9);p.y+=sin(tempo*.3+vS*30.)*.08;}else{p+=vec3(sin(tempo*.6+vS*40.),sin(tempo*.8+vS*70.)*1.3,cos(tempo*.5+vS*55.))*.07;tam=vec2(t*2.);}
+                    vec4 m=viewMatrix*vec4(p,1.);m.xy+=position.xy*tam;vD=-m.z;gl_Position=projectionMatrix*m;}`,
+                fragmentShader: `varying vec2 vQ;varying vec3 vC;varying float vT,vS,vD;uniform float tempo;${RUIDO}
+                    void main(){vec3 c;float r=length(vQ);
+                    if(vT<.5){vec2 p=vQ*1.3;p.y+=.08;float sobe=clamp(p.y+.5,0.,1.6),t=tempo*2.3+vS*50.;p.x+=(rr(vec2(p.y*2.6-t,vS*20.))-.5)*.42*sobe+(rr(vec2(p.y*6.-t*1.8,vS*9.))-.5)*.16*sobe;
+                        float larg=.34*sqrt(max(0.,1.-sobe/1.15))*smoothstep(-.06,.26,sobe),f=smoothstep(larg,larg*.15,abs(p.x))*step(.001,larg)*smoothstep(-.56,-.42,p.y);float nucleo=smoothstep(larg*.6,0.,abs(p.x))*smoothstep(.75,.05,sobe);
+                        c=mix(vec3(1.,.2,.02),vec3(1.,.62,.16),f)*f*1.25+vec3(1.,.9,.6)*nucleo*f*1.1;c+=vC*pow(max(0.,1.-r),2.6)*.42*(.9+.1*sin(t*3.));}
+                    else if(vT<1.5){float n=nuv(vQ*1.4+vec2(vS*9.,-tempo*.16)),m=nuv(vQ*2.6+vec2(tempo*.05,-tempo*.28+vS*5.));c=vC*smoothstep(1.,.1,r)*smoothstep(.36,.85,n*.65+m*.45)*.7*smoothstep(.4,2.,vD);}
+                    else{float n=nuv(vQ*2.+tempo*.25+vS*20.);c=vC*(pow(max(0.,1.-r),2.2)*(.55+.6*n)+pow(max(0.,1.-r*1.6),7.)*1.8);}
+                    gl_FragColor=vec4(c,1.);${FIM}}`
+            }), 7);
+        }
+        // Poeira que boia no ar.
+        const POEIRA = leve ? 90 : 170, { l: sl, p: sp, h: sh } = b.sala;
+        solto([['onde', 4, Array.from({ length: POEIRA }, () => [(b.acaso() - .5) * sl * .8, .3 + b.acaso() * min(sh, 5), (b.acaso() - .5) * sp * .8, b.acaso()]).flat()]], POEIRA)(new T.ShaderMaterial({ transparent: true, depthWrite: false, blending: T.AdditiveBlending, uniforms: { tempo: U.tempo, molhado: U.molhado }, vertexShader: 'attribute vec4 onde;varying vec2 vQ;varying float vA;uniform float tempo;void main(){vQ=position.xy*2.;float s=onde.w*60.;vec3 p=onde.xyz+vec3(sin(tempo*.11+s),sin(tempo*.17+s*1.7)*.6,cos(tempo*.13+s*.6))*.7;vec4 m=viewMatrix*vec4(p,1.);vA=(.4+.6*sin(tempo*.7+s*3.))*smoothstep(.5,1.6,-m.z)*smoothstep(14.,6.,-m.z);m.xy+=position.xy*(.012+.014*onde.w);gl_Position=projectionMatrix*m;}', fragmentShader: 'varying vec2 vQ;varying float vA;uniform float molhado;void main(){gl_FragColor=vec4(vec3(1.,.86,.62)*max(0.,vA)*smoothstep(1.,.1,length(vQ))*.42*(1.-molhado),1.);}' }), 6);
+
+        // ---------- água parada
+        for (const a of b.aguas) {
+            const g = new T.BufferGeometry();
+            g.setAttribute('position', new T.Float32BufferAttribute(a.cantos.flat(), 3)); g.setIndex([0, 1, 2, 0, 2, 3]);
+            const o = new T.Mesh(g, new T.ShaderMaterial({ transparent: true, uniforms: { tNuv: U.tNuv, tempo: U.tempo, cor: { value: new T.Color(a.cor) } }, vertexShader: 'varying vec3 vM;void main(){vM=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: `varying vec3 vM;uniform float tempo;uniform vec3 cor;${RUIDO}
+                float onda(vec2 p){return nuv(p*1.7+vec2(tempo*.16,tempo*.1))+nuv(p*2.9-vec2(tempo*.12,-tempo*.17));}
+                void main(){vec2 p=vM.xz;float e=.06,h=onda(p);vec3 n=normalize(vec3((h-onda(p+vec2(e,0.)))*1.1,1.,(h-onda(p+vec2(0.,e)))*1.1));vec3 v=normalize(cameraPosition-vM),r=reflect(-v,n);float f=.05+.95*pow(1.-max(0.,dot(v,n)),4.);
+                float risca=pow(1.-abs(nuv(p*2.1+vec2(tempo*.12,-tempo*.09))*2.-1.),9.);vec3 c=cor*(.42+.22*h)+cor*risca*.7+vec3(1.,.82,.58)*f*(.22+.4*smoothstep(.2,.95,r.y))+vec3(1.,.8,.5)*pow(max(0.,dot(r,normalize(vec3(.2,1.,-.3)))),70.)*.8;gl_FragColor=vec4(c,.72+.28*f);${FIM}}` }));
+            o.renderOrder = 3; cena.add(o);
+        }
+
+        // ---------- o temporal, onde o teto é aberto
+        let chuva = null, respingo = null, temporal = 0, querTemporal = false, clarao = 0, proximo = 3, raio = null;
+        if (b.chuva) {
+            const q = b.chuva, N = leve ? 420 : 800, comum = { tempo: U.tempo, molhado: U.molhado };
+            chuva = solto([['onde', 4, Array.from({ length: N }, () => [q.x + (b.acaso() - .5) * q.l, b.acaso(), q.z + (b.acaso() - .5) * q.p, b.acaso()]).flat()]], N)(new T.ShaderMaterial({ transparent: true, depthWrite: false, blending: T.AdditiveBlending, uniforms: { ...comum, faixa: { value: new T.Vector2(q.chao, q.alto) } }, vertexShader: 'attribute vec4 onde;varying vec2 vQ;varying float vA;uniform float tempo,molhado;uniform vec2 faixa;void main(){vQ=position.xy*2.;float v=fract(onde.y+tempo*(1.05+onde.w*.35));vec3 p=vec3(onde.x,mix(faixa.y,faixa.x,v),onde.z);vec4 m=viewMatrix*vec4(p,1.);vA=step(onde.w,molhado)*smoothstep(.6,2.,-m.z);m.xy+=vec2(position.x*.014,position.y*.62);gl_Position=projectionMatrix*m;}', fragmentShader: 'varying vec2 vQ;varying float vA;void main(){gl_FragColor=vec4(vec3(.62,.74,.95)*vA*.42*(1.-abs(vQ.x))*(1.-vQ.y*vQ.y),1.);}' }), 8);
+            respingo = solto([['onde', 4, Array.from({ length: 150 }, () => { const x = q.x + (b.acaso() - .5) * q.l, z = q.z + (b.acaso() - .5) * q.p; return [x, A.chaoDe(b, x, z) + .035, z, b.acaso()]; }).flat()]], 150)(new T.ShaderMaterial({ transparent: true, depthWrite: false, blending: T.AdditiveBlending, uniforms: comum, vertexShader: 'attribute vec4 onde;varying vec2 vQ;varying float vA;uniform float tempo,molhado;void main(){vQ=position.xy*2.;float v=fract(tempo*1.7+onde.w*17.);vA=(1.-v)*molhado;gl_Position=projectionMatrix*viewMatrix*vec4(onde.xyz+vec3(position.x,0.,position.y)*(.05+v*.34),1.);}', fragmentShader: 'varying vec2 vQ;varying float vA;void main(){float r=length(vQ);gl_FragColor=vec4(vec3(.7,.8,1.)*vA*.5*smoothstep(.22,0.,abs(r-.75)),1.);}' }), 6);
+            respingo.material.side = T.DoubleSide;
+            const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(new Float32Array(3 * 80), 3)); g.setIndex(Array.from({ length: 19 }, (_, i) => [i * 4, i * 4 + 1, i * 4 + 2, i * 4 + 1, i * 4 + 3, i * 4 + 2]).flat());
+            raio = new T.Mesh(g, new T.MeshBasicMaterial({ color: new T.Color(3, 3.4, 4.4), side: T.DoubleSide, transparent: true, depthWrite: false, fog: false })); raio.visible = false; raio.frustumCulled = false; raio.renderOrder = 9; cena.add(raio);
+        }
+        const cairRaio = () => {
+            clarao = 1; proximo = 4 + Math.random() * 6; ao.trovao?.();
+            const q = b.chuva, p = raio.geometry.attributes.position, lado = [cos(olho.az), 0, -sin(olho.az)]; let x = q.x + (Math.random() - .5) * 1.4, z = q.z - .8;
+            for (let i = 0; i < 20; i++) { const y = q.alto + 1 + (q.chao + .45 - q.alto - 1) * i / 19, w = .05 * (1 - i / 30); if (i && i < 19) { x += (Math.random() - .5) * .7; z += (Math.random() - .5) * .35; } else if (i) { x = q.x; } for (const s of [0, 1]) { p.setXYZ(i * 4 + s, x - lado[0] * w * (s ? -1 : 1), y, z - lado[2] * w * (s ? -1 : 1)); if (i) p.setXYZ(i * 4 - 2 + s, x - lado[0] * w * (s ? -1 : 1), y, z - lado[2] * w * (s ? -1 : 1)); } }
+            p.needsUpdate = true;
+        };
+
+        // ---------- quem olha: em pé na sala, ou de cima, com o teto fora
+        const ALTURA = 1.62, olho = { x: b.entrada[0], z: b.entrada[1], y: ALTURA, az: 0, el: 0 }, chaoEm = (x, z) => A.chaoDe(b, x, z);
+        const mirar = p => { const dx = p[0] - olho.x, dz = p[2] - olho.z; return [atan2(-dx, -dz), atan2(p[1] - olho.y, max(.4, hypot(dx, dz)))]; };
+        [olho.az, olho.el] = mirar(b.olha);
+        olho.y = ALTURA + chaoEm(olho.x, olho.z);
+        let caminho = [], mira = null, deCima = false, passada = 0, anda = [0, 0], gira = [0, 0], meioPainel = [0, 0];
+        const ctl = new T.OrbitControls(cam, tela);
+        Object.assign(ctl, { enabled: false, enableDamping: !calmo, dampingFactor: .08, maxPolarAngle: 1.2, minDistance: 4, maxDistance: 60, rotateSpeed: .7 });
+        const difer = (a, c) => atan2(sin(a - c), cos(a - c));
+
+        const C = {
+            ao, U, R, cena, olho, cam, luzes: luzes.length,
+            irPara(x, z, olharPara) { if (deCima) return; caminho = b.andar.rota([olho.x, olho.z], [x, z]); mira = olharPara || null; if (calmo) { const u = caminho.pop(); if (u) [olho.x, olho.z] = u; caminho = []; olho.y = ALTURA + chaoEm(olho.x, olho.z); if (mira) [olho.az, olho.el] = mirar(mira); mira = null; } },
+            andar(x, z) { anda = [x, z]; if (x || z) { caminho = []; mira = null; } },
+            girar(x, y) { gira = [x, y]; },
+            olhar(dx, dy) { olho.az += dx; olho.el = max(-1.25, min(1.3, olho.el + dy)); mira = null; },
+            avancar(d) { if (deCima) return; caminho = []; mover(-sin(olho.az) * d, -cos(olho.az) * d); },
+            parado: () => !caminho.length && !mira,
+            deCima: () => deCima,
+            verDeCima(sim) {
+                deCima = sim; ctl.enabled = sim; grupoTeto.visible = !sim; cena.fog = sim ? null : nevoa; caminho = []; mira = null;
+                if (sim) { const { l, p } = b.sala, d = max(l / (2 * Math.tan(cam.fov * PI / 360) * cam.aspect), p / (2 * Math.tan(cam.fov * PI / 360)) * .85) * 1.02 + 3; ctl.target.set(0, .6, 0); cam.position.set(0, d * .86, d * .62); ctl.update(); }
+                material.needsUpdate = true;
+            },
+            temporal(sim) { querTemporal = sim; if (sim) proximo = 1.6; },
+            temTemporal: Boolean(b.chuva),
+            // Onde um ponto da sala cai na tela, e se há algo na frente.
+            projetar(x, y, z, P) { V.set(x, y, z).project(cam); P.x = (V.x * .5 + .5) * tela.clientWidth; P.y = (.5 - V.y * .5) * tela.clientHeight; P.d = V.z < 1 ? hypot(x - cam.position.x, y - cam.position.y, z - cam.position.z) : -1; return P; },
+            // O chão (ou a coisa) debaixo do toque, em metros.
+            tocado(px, py) { V2.set(px / tela.clientWidth * 2 - 1, 1 - py / tela.clientHeight * 2); mirada.setFromCamera(V2, cam); return acertar(mirada.ray); },
+            tapado(p) { V.set(p.x, p.y, p.z).sub(cam.position); const d = V.length(); mirada.ray.origin.copy(cam.position); mirada.ray.direction.copy(V.normalize()); const h = acertar(mirada.ray, d - .45); return Boolean(h); },
+            deslocar(x, y) { meioPainel = [x, y]; medir(true); },
+            foto: () => { quadro1(0); return tela.toDataURL(); }
+        };
+        const V = new T.Vector3(), V2 = new T.Vector2(), mirada = new T.Raycaster();
+
+        // Raio contra a malha, em caixotes de um metro: uma conta por toque, sem a Three.js percorrer tudo.
+        const GRADE = 1.5, casas = new Map(), P = chao.pos, I = chao.idx;
+        for (let t = 0; t < I.length; t += 3) { const [a, c, d] = [I[t] * 3, I[t + 1] * 3, I[t + 2] * 3], x0 = floor(min(P[a], P[c], P[d]) / GRADE), x1 = floor(max(P[a], P[c], P[d]) / GRADE), z0 = floor(min(P[a + 2], P[c + 2], P[d + 2]) / GRADE), z1 = floor(max(P[a + 2], P[c + 2], P[d + 2]) / GRADE); for (let i = x0; i <= x1; i++) for (let j = z0; j <= z1; j++) { const k = i * 4096 + j; let l = casas.get(k); if (!l) casas.set(k, l = []); l.push(t); } }
+        function acertar({ origin: o, direction: d }, ate = 80) {
+            let perto = ate, achou = null, visto = -1;
+            for (let s = 0; s < ate; s += GRADE * .45) {
+                const k = floor((o.x + d.x * s) / GRADE) * 4096 + floor((o.z + d.z * s) / GRADE);
+                if (k === visto) continue; visto = k;
+                if (s > perto + GRADE) break;
+                for (const t of casas.get(k) || []) {
+                    const a = I[t] * 3, b1 = I[t + 1] * 3, c = I[t + 2] * 3, e1x = P[b1] - P[a], e1y = P[b1 + 1] - P[a + 1], e1z = P[b1 + 2] - P[a + 2], e2x = P[c] - P[a], e2y = P[c + 1] - P[a + 1], e2z = P[c + 2] - P[a + 2];
+                    const px = d.y * e2z - d.z * e2y, py = d.z * e2x - d.x * e2z, pz = d.x * e2y - d.y * e2x, det = e1x * px + e1y * py + e1z * pz;
+                    if (det < 1e-7) continue;
+                    const tx = o.x - P[a], ty = o.y - P[a + 1], tz = o.z - P[a + 2], u = (tx * px + ty * py + tz * pz) / det; if (u < 0 || u > 1) continue;
+                    const qx = ty * e1z - tz * e1y, qy = tz * e1x - tx * e1z, qz = tx * e1y - ty * e1x, v = (d.x * qx + d.y * qy + d.z * qz) / det; if (v < 0 || u + v > 1) continue;
+                    const r = (e2x * qx + e2y * qy + e2z * qz) / det; if (r > .02 && r < perto) { perto = r; achou = { x: o.x + d.x * r, y: o.y + d.y * r, z: o.z + d.z * r, d: r }; }
+                }
+            }
+            return achou;
+        }
+
+        function mover(dx, dz) {
+            const y = chaoEm(olho.x, olho.z), pode = (x, z) => b.andar.podeIr(x, z) && abs(chaoEm(x, z) - y) < .45;
+            if (pode(olho.x + dx, olho.z + dz)) { olho.x += dx; olho.z += dz; return true; }
+            if (pode(olho.x + dx, olho.z)) { olho.x += dx; return true; }
+            if (pode(olho.x, olho.z + dz)) { olho.z += dz; return true; }
+            return false;
+        }
+
+        // ---------- tamanho, com a nitidez que o aparelho aguenta
+        let nitidez = min(window.devicePixelRatio || 1, 2), larg = 0, alto = 0;
+        function medir(forca) {
+            const l = tela.clientWidth, a = tela.clientHeight;
+            if (!l || !a || !forca && l === larg && a === alto) return;
+            larg = l; alto = a;
+            R.setPixelRatio(nitidez); R.setSize(l, a, false);
+            cam.aspect = l / a; cam.fov = l < a ? 74 : 62;
+            if (meioPainel[0] || meioPainel[1]) cam.setViewOffset(l, a, meioPainel[0], meioPainel[1], l, a); else cam.clearViewOffset();
+            cam.updateProjectionMatrix();
+        }
+
+        function quadro1(dt) {
+            medir();
+            U.tempo.value += dt;
+            const t = U.tempo.value;
+            if (!deCima) {
+                if (caminho.length) {
+                    const [ax, az] = caminho[0], dx = ax - olho.x, dz = az - olho.z, d = hypot(dx, dz), v = min(1, .25 + passada) * 4 * dt;
+                    if (d <= v || d < .02) { olho.x = ax; olho.z = az; caminho.shift(); } else { olho.x += dx / d * v; olho.z += dz / d * v; }
+                    passada = min(1, passada + dt * 2.4);
+                    // Vira para onde vai, e para o que foi pedido nos últimos passos.
+                    const falta = caminho.reduce((s, p, i) => s + (i ? hypot(p[0] - caminho[i - 1][0], p[1] - caminho[i - 1][1]) : hypot(p[0] - olho.x, p[1] - olho.z)), 0);
+                    if (d > .3) { const [g, e] = mira && falta < 3.2 ? mirar(mira) : [atan2(-dx, -dz), -.04], k = 1 - exp(-dt * 2.8); if (mira || falta > 1.2) { olho.az += difer(g, olho.az) * k; olho.el += (e - olho.el) * k; } }
+                } else if (mira) { const [g, e] = mirar(mira), k = 1 - exp(-dt * 4), dg = difer(g, olho.az); olho.az += dg * k; olho.el += (e - olho.el) * k; if (abs(dg) < .004 && abs(e - olho.el) < .004) mira = null; passada = 0; }
+                else if (anda[0] || anda[1]) { passada = min(1, passada + dt * 4); const v = 3.1 * dt * passada, s = sin(olho.az), c = cos(olho.az); mover((anda[0] * c - anda[1] * s) * v, (-anda[0] * s - anda[1] * c) * v); }
+                else passada = max(0, passada - dt * 5);
+                if (gira[0] || gira[1]) { olho.az += gira[0] * dt * 1.7; olho.el = max(-1.2, min(1.2, olho.el + gira[1] * dt * 1.2)); }
+                const y = ALTURA + chaoEm(olho.x, olho.z); olho.y += (y - olho.y) * (1 - exp(-dt * 9));
+                cam.position.set(olho.x, olho.y + (calmo ? 0 : sin(t * 8.4) * .014 * passada), olho.z);
+                cam.rotation.set(olho.el, olho.az, 0, 'YXZ');
+            } else ctl.update();
+            for (const q of luzes) if (q.l.treme && !calmo) q.o.intensity = q.l.f * (1 + (sin(t * 7.3 + q.fase) * .5 + sin(t * 12.7 + q.fase * 2) * .3 + sin(t * 23 + q.fase) * .2) * .11 * q.l.treme);
+            if (b.chuva) {
+                temporal += ((querTemporal ? 1 : 0) - temporal) * (1 - exp(-dt * 1.1)); if (temporal < .002) temporal = 0;
+                U.molhado.value = temporal; clarao = max(0, clarao - dt * 2.6);
+                if (querTemporal && (proximo -= dt) < 0) cairRaio();
+                const pisca = calmo ? clarao * .3 : clarao * (.55 + .45 * sin(t * 60)); U.relampago.value = pisca * .9; raio.visible = clarao > .45; raio.material.opacity = min(1, clarao * 1.3);
+                meia.intensity = clima.amb * 2.1 * (1 - temporal * .62);
+                for (const q of luzes) if (q.l.nome === 'ceu') { q.o.intensity = q.l.f * (1 - temporal * .8 + pisca * 3.2); q.o.color.setStyle(temporal > .5 ? '#a9c0ff' : '#dfe9ff'); }
+            }
+            R.render(cena, cam);
+        }
+        let antes = 0, vivo = true, soma = 0, conta = 0;
+        function laco(agora) {
+            if (!vivo) return;
+            requestAnimationFrame(laco);
+            if (document.hidden) { antes = agora; return; }
+            const ms = agora - antes, dt = min(.05, ms / 1000); antes = agora;
+            // Se o aparelho não acompanha, perde nitidez antes de perder o passo.
+            if (ms < 200) { soma += ms; if (++conta === 50) { const m = soma / 50; if (m > 24 && nitidez > 1) { nitidez = max(1, nitidez - .3); medir(true); } soma = conta = 0; } }
+            quadro1(dt);
+            ao.quadro?.(dt);
+        }
+        tela.addEventListener('webglcontextlost', e => { e.preventDefault(); vivo = false; ao.perder?.(); });
+        C.comecar = async () => { medir(true); await R.compileAsync(cena, cam).catch(() => null); quadro1(0); requestAnimationFrame(t => { antes = t; laco(t); }); };
+        return C;
+    };
+})();

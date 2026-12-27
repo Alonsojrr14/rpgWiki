@@ -3,7 +3,7 @@
     const raiz = document.querySelector('main');
     raiz.innerHTML = '<p class="carregando">Abrindo os reinos…</p>';
     try {
-        await Promise.all(['locais.js', 'gerado/ligacoes.js', 'gerado/subterraneo.js', 'dados/cronologia.js'].map(A.script));
+        await Promise.all(['locais.js', 'gerado/ligacoes.js', 'gerado/subterraneo.js', 'dados/cronologia.js', 'js/dentro-quais.js'].map(A.script));
         await Promise.allSettled(['dados/personagens.js', 'dados/organizacoes.js'].map(A.script));
     } catch {
         raiz.innerHTML = '<div class="vazio"><h1>Os reinos não carregaram</h1><p>Verifique a conexão e recarregue a página.</p></div>';
@@ -33,7 +33,7 @@
         const l = x.reg;
         return `<article class="lugar" data-tipo="lugar" data-nivel="${A.slug(l.nivel || '')}" id="${idDe(x.chave)}">
             <header><h4><a href="${A.url(x.chave)}">${A.esc(l.nome)}</a></h4><p>${A.esc(l.tipo)}${l.nivel && l.nivel !== 'Comum' ? ` <span class="nivel">${A.esc(l.nivel)}</span>` : ''}${onde}</p></header>
-            <p>${fmt(l.desc)}</p>${comRotulo(LINHAS_LUGAR, l)}</article>`;
+            <p>${fmt(l.desc)}</p>${comRotulo(LINHAS_LUGAR, l)}${A.salaDe(x.chave.slice(6), l, x.local.tipo) ? `<p class="entrar"><a class="botao" href="${A.urlDeDentro(x.chave.slice(6))}">Entrar em 3D</a></p>` : ''}</article>`;
     }
     function genteHtml(x, onde = '') {
         const n = x.reg;

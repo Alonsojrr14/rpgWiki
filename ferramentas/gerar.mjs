@@ -174,6 +174,8 @@ export function gerar(A = carregar()) {
         arquivos: {
             'gerado/indice.js': emJs('indice', principal),
             'gerado/indice-locais.js': emJs('indiceLocais', locais),
+            'gerado/interiores.js': emJs('interiores', territorio.filter(x => x.tipo === 'lugar').map(x => [x.chave.slice(6), x]).filter(([c, x]) => A.salaDe(c, x.reg, x.local.tipo))
+                .map(([c, x]) => [c, x.reg.nome, x.reg.tipo, x.local.nome])),
             'gerado/mapa-reinos.js': emJs('MAPA_REINOS', mapaReinos),
             'gerado/travessias.js': emJs('TRAVESSIAS', travessias),
             'gerado/subterraneo.js': emJs('SUBTERRANEO', { ...embaixo, descritos: undefined }),

@@ -11,7 +11,7 @@
     const falhar = (titulo, texto) => { espera.innerHTML = `<h2>${titulo}</h2><p>${texto}</p><a class="botao forte" href="mapa.html${location.search}">Abrir o mapa de sempre</a>`; espera.classList.add('erro'); pagina.classList.remove('pronto'); };
 
     try {
-        await Promise.all(['assets/tres/tres.js', 'js/mapa3d-forma.js', 'gerado/indice-locais.js', 'gerado/mapa-reinos.js', 'gerado/subterraneo.js', 'gerado/relevo-3d.js', 'dados/territorios.js', 'dados/tuneis.js', 'dados/fundos.js', 'dados/estradas.js'].map(A.script));
+        await Promise.all(['assets/tres/tres.js', 'js/mapa3d-forma.js', 'gerado/indice-locais.js', 'gerado/mapa-reinos.js', 'gerado/subterraneo.js', 'gerado/relevo-3d.js', 'dados/territorios.js', 'dados/tuneis.js', 'dados/fundos.js', 'dados/estradas.js', 'js/dentro-quais.js'].map(A.script));
         await Promise.all(['js/mapa3d-pecas.js', 'js/mapa3d-vida.js'].map(A.script));
         await Promise.all(['js/mapa3d-cena.js', 'js/mapa3d-mundo.js', 'js/mapa3d-cidade.js'].map(A.script));
     } catch { return falhar('O mapa não carregou', 'Verifique a conexão e recarregue a página.'); }
@@ -388,9 +388,10 @@
         },
         pino(p, c) {
             const l = c.lugar, chave = l.sede && !c.dados.baixo ? `reino/${l.reino}` : l.chave, r = p.reg, cat = A.PLANTAS.categorias.find(x => x.id === p.cat);
-            const verbete = p.comum || c.dados.baixo ? '' : `<a class="botao forte" href="${A.url(`lugar/${l.reino}/${l.id}/${p.id}`)}">Abrir o verbete</a>`;
+            const caminho = `${l.reino}/${l.id}/${p.id}`, entra = !p.comum && !c.dados.baixo && A.salaDe(caminho, { nome: p.nome, tipo: p.tipo, desc: r.desc }, T.reinos[l.reino] && D.reinos[l.reino].locais[l.id]?.[0]);
+            const verbete = p.comum || c.dados.baixo ? '' : `<a class="botao${entra ? '' : ' forte'}" href="${A.url(`lugar/${caminho}`)}">Abrir o verbete</a>`;
             const ruas = c.dados.baixo ? `?nivel=subterraneo&cidade=${l.chave.split('/')[1]}&ruas=sim` : `?reino=${l.reino}&em=${l.id}&ruas=sim`;
-            return `${volta(A.esc(l.nome), chave)}<div class="cartao-topo"><i class="lacre" data-cat="${p.cat}">${A.simbolo(A.simboloDoServico(p.tipo))}</i><div><h2>${A.esc(p.nome)}</h2><p class="painel-sub">${A.esc(p.comum ? cat.nome : p.tipo)}</p></div></div><p>${limpo(r.desc)}</p>
+            return `${volta(A.esc(l.nome), chave)}<div class="cartao-topo"><i class="lacre" data-cat="${p.cat}">${A.simbolo(A.simboloDoServico(p.tipo))}</i><div><h2>${A.esc(p.nome)}</h2><p class="painel-sub">${A.esc(p.comum ? cat.nome : p.tipo)}</p></div></div>${entra ? `<div class="acoes"><a class="botao forte" href="${A.urlDeDentro(caminho)}">Entrar</a></div>` : ''}<p>${limpo(r.desc)}</p>
                 ${dados([['Quando', limpo(r.quando)], ['O que tem', limpo(r.oferta)], ['Quem responde', limpo(r.dono)]])}<div class="acoes">${verbete}${no2D(`${ruas}${p.comum ? '' : `&ver=${p.id}`}`)}</div>`;
         }
     };

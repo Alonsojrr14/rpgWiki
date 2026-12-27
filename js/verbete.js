@@ -48,6 +48,7 @@
             <div class="verbete">
                 <div class="verbete-corpo prosa">
                     <p class="abre">${md(v.resumo || '')}</p>
+                    ${chave === 'organizacao/ordem-da-flor-de-lis' ? '<p><a class="botao" href="por-dentro.html?lugar=surass/koryng/entrada-da-flor-de-lis">Entrar na sede em 3D</a></p>' : ''}
                     ${v.texto ? bloco(Array.isArray(v.texto) ? v.texto.join('\n\n') : v.texto) : ''}
                     ${(v.trechos || []).map((t, i) => `<section class="trecho" data-i="${i}" id="trecho-${i + 1}"><h2>${A.esc(t.titulo || 'Nos livros')}</h2><p class="carregando">Abrindo o texto…</p></section>`).join('')}
                     ${A.secoesLigadas(chave)}

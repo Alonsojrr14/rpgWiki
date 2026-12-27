@@ -26,7 +26,8 @@
         ]],
         ['Beta', [
             ['mapa-3d.html', 'mapa-3d', 'tipo/mapa', 'Mapa em 3D'],
-            ['planos-3d.html', 'planos-3d', 'conceito/multiverso', 'Planos em 3D']
+            ['planos-3d.html', 'planos-3d', 'conceito/multiverso', 'Planos em 3D'],
+            ['por-dentro.html', 'por-dentro', 'tipo/local', 'Lugares por dentro']
         ]]
     ];
 
