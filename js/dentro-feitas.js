@@ -70,7 +70,7 @@
         // O canteiro e a árvore.
         b.torno([[3.5, 0], [3.5, .2], [3.2, .2], [3.2, .1]], 48, CLARA, X.marmore); b.torno([[3.22, .1], [.001, .14]], 40, '#4d5a2c', X.terra);
         const CASCA = '#8a6a4a', n = 40, alt = [.05, .3, .7, 1.2, 1.9, 2.8, 4, 5.4, 7, 8.6], raio = (t, y) => (1.42 + .85 * exp(-y * 1.9) + .28 * max(0, y - 6) / 2.6) * (1 + (.05 + .16 * exp(-y * 1.1)) * sin(t * 7 + .5 * sin(y * .8)) + .04 * sin(t * 13 + y)), tr = (t, y) => [sin(t) * raio(t, y), y, cos(t) * raio(t, y)];
-        for (let k = 1; k < alt.length; k++) for (let i = 0; i < n; i++) { const [t0, t1] = [i, i + 1].map(j => j / n * 2 * PI); b.face(tr(t0, alt[k - 1]), tr(t1, alt[k - 1]), tr(t1, alt[k]), tr(t0, alt[k]), CASCA, X.casca, false, [t0 * 1.6, alt[k - 1]], v => [v[0] * 3, v[1], v[2] * 3]); }
+        for (let k = 1; k < alt.length; k++) for (let i = 0; i < n; i++) { if (k < 8 && (i < 3 || i > n - 4)) continue; const [t0, t1] = [i, i + 1].map(j => j / n * 2 * PI); b.face(tr(t0, alt[k - 1]), tr(t1, alt[k - 1]), tr(t1, alt[k]), tr(t0, alt[k]), CASCA, X.casca, false, [t0 * 1.6, alt[k - 1]], v => [v[0] * 3, v[1], v[2] * 3]); }
         for (let i = 0; i < 11; i++) { const g = .45 + i * (2 * PI - .9) / 10, r = b.entre(2.7, 3.15), d = b.entre(-.25, .25); b.cano([[sin(g) * 1.5, .62, cos(g) * 1.5], [sin(g + d * .5) * 2.1, .3, cos(g + d * .5) * 2.1], [sin(g + d) * r, .06, cos(g + d) * r]], [.34, .24, .1], CASCA, X.casca, 8); }
         b.torno([[1.72, 8.6], [1.45, 8.62], [1.4, 8.6], [.9, 8.62], [.85, 8.6], [.001, 8.62]], 30, '#c9a26a', X.madeira);
         b.barra(4.1, 4.1); b.barra(3.1, 5.1); b.barra(5.1, 3.1);
@@ -95,15 +95,35 @@
             if (MATO) for (let k = 0; k < 8; k++) { const h = k * 2.4, r = 1.2 + k * .5; moita(sin(h) * r, b.entre(12.4, 14.4), cos(h) * r, b.entre(2.7, 3.4)); }
             else for (let k = 0; k < 16; k++) { const h = b.acaso() * 2 * PI, r = b.entre(0, 4.6); b.balanca(() => b.bola(b.entre(1.5, 2.3), b.um(VERDES), X.folha, sin(h) * r, b.entre(12.2, 14.6), cos(h) * r, [1.25, .75, 1.25], 11)); }
         });
-        // A passagem no tronco, e quem acaba de chegar por ela.
-        b.em({ z: 2.05 }, () => {
-            const arco = (l, a) => Array.from({ length: 13 }, (_, i) => { const t = i / 12 * PI; return [cos(t) * l, .15 + (i === 0 || i === 12 ? 0 : 1.1 + sin(t) * (a - 1.1)), 0]; });
-            b.leque(arco(.78, 2.35).map(([x, y]) => [x, y, .1]), '#2f7a45', X.luz);
-            b.cano(arco(.92, 2.5).map(([x, y]) => [x, y, .12]), .26, CASCA, X.casca, 9); b.cano(arco(1.02, 2.6).map(([x, y]) => [x, y, -.25]), .34, CASCA, X.casca, 9);
-            for (const [x, y, t] of [[0, 1.3, 2], [-.3, .8, 1.1], [.35, 1.9, 1.2], [.2, .5, .9]]) b.fogo(x, y, .3, t * .7, 2, [.12, .4, .17]);
-            b.luz(0, 2.9, 1.9, '#c4ffb8', 2.6, { alcance: 7, treme: .4 });
-            b.em({ z: .62, y: .12, x: .05, g: .1 }, () => L.gente(b, { veste: true, roupa: '#4a6b3a', capuz: '#3d5a30', faz: 'solta', s: 1.02 })); b.barra(1.6, 1, 0, .5);
-        });
+        // A rachadura: o tronco se abriu de baixo para cima, torto, e a luz vem de dentro.
+        const FIM = 4.9, LADO = 3 / n * 2 * PI, quebra = (y, s) => { const v = y * 3.1 + s * 5.3, i = floor(v), f = v - i, h = k => { const q = sin(k * 91.7 + s * 17.3) * 4375.85; return q - floor(q) - .5; }; return h(i) * (1 - f) + h(i + 1) * f; };
+        const meio = y => .2 * sin(y * 1.5 + .4) * min(1, y / 1.2) + .3 * quebra(y * .8, 3) * min(1, max(0, FIM - y)), aberta = (y, s) => y >= FIM ? 0 : max(.012, (.5 * (1 - y / FIM) ** .8 * (.72 + .28 * min(1, y / .7)) + (.2 * quebra(y, s) + .2 * quebra(y * 2.6, s + 4)) * min(1, (1 - y / FIM) * 1.6)));
+        const naCasca = (x, y, f = 0) => { const a = x / 1.75, r = raio(a, y) + f; return [sin(a) * r, y, cos(a) * r]; }, costura = (a, y) => { const k = max(1, alt.findIndex(v => v >= y - 1e-6)), u = (y - alt[k - 1]) / (alt[k] - alt[k - 1]), [p, q] = [tr(a, alt[k - 1]), tr(a, alt[k])]; return p.map((v, i) => v + (q[i] - v) * u); };
+        const linhas = [...new Set([...alt.slice(0, 8), ...Array.from({ length: 52 }, (_, i) => .05 + (i + 1) * .095)])].sort((p, q) => p - q);
+        const fileira = y => {
+            const fim = y >= FIM ? 0 : 1, c = meio(y) * fim, e = c - aberta(y, 1) * fim, d = c + aberta(y, 2) * fim, S = LADO * 1.75, beico = .13 * fim * min(1, (d - e) * 3);
+            const lado = (s, borda) => [costura(s * LADO, y), ...[1 / 3, 2 / 3, .9, 1].map((u, i) => naCasca(s * S + (borda - s * S) * (fim ? u : min(1, u)), y, [0, .25, 1, .75][i] * beico))];
+            const dentro = (x, f) => naCasca(c + (x - c) * f * (f > .7 ? 1 : 1 + 1.1 * quebra(y * 3.3, x > c ? 6 : 7)), y, -(d - e) * (f > .7 ? .4 : .95) - .02);
+            return [...lado(-1, e), dentro(e, .82), dentro(e, .45), dentro(d, .45), dentro(d, .82), ...lado(1, d).reverse()];
+        };
+        for (let k = 1; k < linhas.length; k++) {
+            const [p, q] = [fileira(linhas[k - 1]), fileira(linhas[k])];
+            for (let i = 1; i < p.length; i++) {
+                const fundo = i === 7, brilho = i === 6 || i === 8, parede = i === 5 || i === 9;
+                b.face(p[i - 1], p[i], q[i], q[i - 1], fundo ? tom('#c4f7b0', .95 + .2 * quebra(linhas[k] * 1.1, 9)) : brilho ? '#6f8a4a' : parede ? '#4a3322' : CASCA, fundo ? X.luz : X.casca, false, [(i - 7) * .22, linhas[k - 1]], fundo || brilho || parede ? null : v => [v[0] * 3, v[1], v[2] * 3]);
+            }
+        }
+        // Fiapos de madeira que ficaram presos de um lado ao outro.
+        for (const [y, h, s] of [[.55, .5, 1], [1.05, -.42, 1], [1.5, .55, -1], [2.05, .4, 1], [2.6, -.45, -1], [3.2, .35, 1]]) { const p = naCasca(meio(y) - s * (aberta(y, 1) + .05), y, -.04), q = naCasca(meio(y + h) + s * aberta(y + h, 2) * .55, y + h, -.1); b.cano([p, p.map((v, i) => (v + q[i]) / 2 + (i === 2 ? .05 : 0)), q], [.045, .03, .006], '#5d422b', X.casca, 5); }
+        // Lascas finas que correm da fenda pela casca, também acesas.
+        for (const [y0, s, l, sobe] of [[1.15, 1, .62, .75], [2.2, -1, .55, .8], [3.1, 1, .42, .7], [.75, -1, .5, .3]]) {
+            const N = 7, eixo = i => { const u = i / N, y = y0 + sobe * u + .1 * quebra(u * 2.2 + y0, 4), x = meio(y0) + s * (aberta(y0, s > 0 ? 2 : 1) + l * u); return [x, y]; };
+            for (let i = 0; i < N; i++) { const [x0, a0] = eixo(i), [x1, a1] = eixo(i + 1), g0 = .032 * (1 - i / N), g1 = .032 * (1 - (i + 1) / N), q = [naCasca(x0, a0 - g0, .03), naCasca(x1, a1 - g1, .03), naCasca(x1, a1 + g1, .03), naCasca(x0, a0 + g0, .03)]; b.face(...(s > 0 ? q : [q[1], q[0], q[3], q[2]]), '#5fae66', X.luz); }
+        }
+        for (const [y, f] of [[.6, 1.1], [1.3, 1.3], [2.1, 1], [3, .7]]) { const [x, , z] = naCasca(meio(y), y, .12); b.fogo(x, y, z, f * 1.15, 2, [.07, .2, .08]); }
+        b.luz(0, 1.5, 3, '#b4ffa8', 3.4, { alcance: 7, treme: .4 }); b.barra(1.6, 1, 0, 2.55);
+        // Quem acaba de chegar, já do lado de fora.
+        b.em({ x: 1.15, z: 2.62, y: .12, g: .3 }, () => L.gente(b, { veste: true, roupa: '#4a6b3a', capuz: '#3d5a30', faz: 'solta', s: 1.02 }));
         for (let i = 0; i < 22; i++) { const g = b.acaso() * 2 * PI, r = b.entre(1.8, 5); b.fogo(sin(g) * r, b.entre(.6, 6.5), cos(g) * r, b.entre(.08, .18), 2, b.um([[.6, 1, .4], [1, .9, .4], [.4, .9, .6]])); }
         // Os dois bancos ao redor da árvore, um de cada lado.
         for (const s of [-1, 1]) for (let i = 0; i < 9; i++) { const g = s * PI / 2 + (i - 4) * .235; b.em({ g }, () => { b.caixa(1.06, .08, .52, '#7d5834', X.tabua, 0, .42, 4.25); if (i % 2 === 0) b.caixa(.24, .42, .44, CLARA, X.marmore, 0, 0, 4.25); b.barra(1.04, .5, 0, 4.25); if (i === 2 && s > 0) b.em({ z: 4.3 }, () => L.gente(b, { pose: 'senta', faz: 'livro', veste: false, longo: true, roupa: '#4b3f7e' })); if (i === 5 && s < 0) b.em({ z: 4.3 }, () => L.gente(b, { pose: 'senta', faz: 'mesa', barba: true })); if (i === 3 && s < 0) b.em({ z: 4.3 }, () => L.gente(b, { pose: 'senta', faz: 'conjura', roupa: '#6b3a5a' })); }); }
@@ -114,8 +134,8 @@
         ceu(b, '#7fb0e2'); montes(b, '#7d7a80', [[2.7, 50, 26, 34], [3.5, 56, 30, 42], [4.5, 52, 24, 30], [1.6, 54, 26, 33], [.4, 58, 24, 27], [5.6, 56, 26, 31]]);
         solAlto(b, 13, 27, 12);
         b.entrada = [0, M - 1.3]; b.olha = [0, 4.4, 0]; b.clima = { ceu: '#bcd2f0', chao: '#7a7a58', amb: .62 };
-        b.ponto('arvore', 'A árvore gigante', 'A árvore serve de transporte: as classes que conseguem andar pelas árvores entram por este tronco e saem por outro. Para o resto, é só uma árvore muito grande.', 0, 3.1, 2.3, .2, 3.6);
-        b.ponto('chegada', 'Quem acaba de chegar', '✦ Um druida da Ordem, com folha presa no capuz e barro de outro reino na bota. ✦ Quem espera alguém pela árvore espera sentado: não há sino nem aviso.', .05, 2.15, 2.7, 1.5, 2.4);
+        b.ponto('arvore', 'A árvore gigante', 'A árvore serve de transporte: as classes que conseguem andar pelas árvores entram pela rachadura do tronco, de onde sai a luz, e saem por outra árvore. Para o resto, é só uma árvore muito grande.', 0, 3.1, 2.3, .2, 3.6);
+        b.ponto('chegada', 'Quem acaba de chegar', '✦ Um druida da Ordem, com folha presa no capuz e barro de outro reino na bota. ✦ Quem espera alguém pela árvore espera sentado: não há sino nem aviso.', 1.15, 2.15, 2.65, 1.5, 2.4);
         b.ponto('bancos', 'Os dois bancos', 'Dois bancos ficam ao redor da árvore, um de cada lado do tronco.', 4.3, 1.2, 0, 1.9, 1.4);
         b.ponto('escadas', 'As escadas', 'Do pátio, as escadas sobem para a galeria.', ex, 2.2, -B + 3.6, -.2, 3.6);
         // Da galeria, olhando para o pátio.

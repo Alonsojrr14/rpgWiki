@@ -39,7 +39,7 @@
     };
     // Salas a que se chega por dentro de outra: o caminho leva um pedaço a mais.
     const ANEXAS = A.SALAS_ANEXAS = {
-        'surass/koryng/entrada-da-flor-de-lis/patio': { sala: 'patio', op: {}, nome: 'O pátio da árvore', sub: 'Ordem da Flor de Lis', desc: 'Do lado de fora da sede há um pátio com uma árvore gigante. Ela serve de transporte para as classes que conseguem andar pelas árvores. Dois bancos ficam ao redor do tronco, e as escadas sobem para uma galeria de onde se vê o pátio inteiro.', volta: 'Voltar ao salão' },
+        'surass/koryng/entrada-da-flor-de-lis/patio': { sala: 'patio', op: {}, nome: 'O pátio da árvore', sub: 'Ordem da Flor de Lis', desc: 'Do lado de fora da sede há um pátio com uma árvore gigante. Ela serve de transporte para as classes que conseguem andar pelas árvores: a passagem é uma rachadura no tronco, de onde sai luz. Dois bancos ficam ao redor do tronco, e as escadas sobem para uma galeria de onde se vê o pátio inteiro.', volta: 'Voltar ao salão' },
         'surass/koryng/entrada-da-flor-de-lis/quarto-de-emma': { sala: 'emma', op: {}, nome: 'O quarto de Emma', sub: 'Ordem da Flor de Lis', tipo: 'Dormitório', desc: 'Ezio mandou Emma para a Ordem quando a magia de Josh começou a sair por ela. Este é o dormitório dela na sede, com a porta para a galeria do pátio.', volta: 'Voltar à galeria', para: 'surass/koryng/entrada-da-flor-de-lis/patio&em=quarto-de-emma' }
     };
     const NA_RUA = /ar livre|céu aberto|sem parede|sem teto|caçamba|emborcad|lona estendida|barraca|beira da estrada|telheiro|debaixo de telha|\bpátios?\b|tabuleiro|carrinho|carrocinha|de porta em porta|passarela|não tem (porta|balcão|parede|mesa)|submers|flutua/i;
