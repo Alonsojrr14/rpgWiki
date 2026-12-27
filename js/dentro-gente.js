@@ -116,7 +116,7 @@
             let v = 0, t = 0;
             for (const [k, o, c, gola] of g.de) { pos.set(o.pos, v * 3); uv.set(o.uv, v * 2); osso.set(o.osso, v * 4); peso.set(o.peso, v * 4); dono.fill(k, v, v + o.n); for (let i = 0; i < o.n; i++) { nor.set([o.nor[i * 3], o.nor[i * 3 + 1], o.nor[i * 3 + 2], 0], (v + i) * 4); if (o.cor) cor.set([o.cor[i * 3], o.cor[i * 3 + 1], o.cor[i * 3 + 2], 255], (v + i) * 4); else cor.set([...c, 255], (v + i) * 4); if (o.mexe) for (let j = 0; j < 6; j++) mexe[(v + i) * 8 + j + (j > 2 ? 1 : 0)] = max(-127, min(127, o.mexe[i * 6 + j] * o.em / GESTO)); } for (let i = 0; i < o.idx.length; i++) idx[t + i] = v + o.idx[i];
                 // O hábito é fechado no pescoço: a pele que fica embaixo dele não se desenha, senão fura o pano quando o braço levanta.
-                if (gola) for (let i = 0; i < o.idx.length; i += 3) if (max(o.pos[o.idx[i] * 3 + 1], o.pos[o.idx[i + 1] * 3 + 1], o.pos[o.idx[i + 2] * 3 + 1]) < gola) idx[t + i + 1] = idx[t + i + 2] = idx[t + i];
+                if (gola) for (let i = 0; i < o.idx.length; i += 3) if ([0, 1, 2].every(j => { const a = o.idx[i + j] * 3; return o.pos[a + 1] < gola + .036 * min(1, abs(o.pos[a]) / .07); })) idx[t + i + 1] = idx[t + i + 2] = idx[t + i];
                 v += o.n; t += o.idx.length; }
             return { pele: g.pele, pos, nor, uv, cor, osso, peso, dono, mexe, idx };
         });
