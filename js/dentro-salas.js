@@ -402,6 +402,7 @@
     A.erguerSala = ({ sala, op }, caminho, lugar, eixo, simbolo) => {
         const b = A.obraDeDentro(caminho), e = ESTILOS[eixo] || ESTILOS.Capital;
         SALAS[sala](b, e, { ...op, gente: !op.vazia, simbolo, lugar });
+        if (b.textos) lugar = b.textos;
         if (b.lugares) {
             const ROTULO = { dono: 'Quem responde', oferta: 'O que tem', gancho: 'Um gancho', reputacao: 'O que dizem', quando: 'Quando' };
             for (const [k, q] of Object.entries(b.lugares)) if (lugar[k]) b.ponto(k, ROTULO[k], lugar[k], ...q);

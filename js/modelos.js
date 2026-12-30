@@ -46,7 +46,7 @@
             M.real.modelos[n].m = d.modelos[n].m; for (const [, o] of d.modelos[n].m) o.dono = d;
         }).map(p => p.catch(() => null)));
     };
-    A.modelo = nome => { for (const f of ['real', 'moveis', 'natureza']) { const m = M[f]?.modelos[nome]; if (m) return { ...m, familia: f }; } return null; };
+    A.modelo = nome => { for (const f of ['real', 'moveis', 'natureza', 'vila']) { const m = M[f]?.modelos[nome]; if (m) return { ...m, familia: f }; } return null; };
 
     // Junta tudo o que leva a mesma pele numa malha só. lista: { nome, m (3x4), cor, lava, viva, grupo }.
     // lava: a cor do modelo vira cinza antes de receber a cor pedida (a espada de bronze vira aço).

@@ -67,6 +67,6 @@
 
     // ---------- portas e janelas: o vão continua o mesmo, e a madeira é a dos modelos
     const PORTAS = [['Door_1_Flat', 'Door_1_Round'], ['Door_2_Flat', 'Door_2_Round'], ['Door_4_Flat', 'Door_4_Round'], ['Door_8_Flat', 'Door_8_Round']];
-    L.folhaDaPorta = (b, v, F) => tem() && (b.modelo(PORTAS[b.sorteDaPorta ??= floor(b.acaso() * 4)][v.arco ? 1 : 0], { x: v.u, y: v.y, z: -F + .06, l: v.l + .02, a: v.a, p: .14, cor: v.cor && '#e8dccf' }), b.modelo(v.arco ? 'DoorFrame_Round_WoodDark' : 'DoorFrame_Flat_WoodDark', { x: v.u, y: v.y, z: -.1, l: v.l + .34, a: v.a + .16, p: .32 }), true);
-    L.folhaDaJanela = (b, v, F) => { if (!tem() || v.l < .6 || v.l > 2.6 || v.a / v.l > 2.4) return false; b.modelo(v.arco ? (v.l < 1 ? 'Window_Thin_Round1' : 'Window_Wide_Round1') : v.l < 1 ? 'Window_Thin_Flat1' : 'Window_Wide_Flat1', { x: v.u, y: v.y - .06, z: -.1, l: v.l + .2, a: v.a + .16, p: .36 }); return true; };
+    L.folhaDaPorta = (b, v, F) => tem() && !v.bico && (b.modelo(PORTAS[b.sorteDaPorta ??= floor(b.acaso() * 4)][v.arco ? 1 : 0], { x: v.u, y: v.y, z: -F + .06, l: v.l + .02, a: v.a, p: .14, cor: v.cor && '#e8dccf' }), b.modelo(v.arco ? 'DoorFrame_Round_WoodDark' : 'DoorFrame_Flat_WoodDark', { x: v.u, y: v.y, z: -.1, l: v.l + .34, a: v.a + .16, p: .32 }), true);
+    L.folhaDaJanela = (b, v, F) => { if (!tem() || v.bico || v.l < .6 || v.l > 2.6 || v.a / v.l > 2.4) return false; b.modelo(v.arco ? (v.l < 1 ? 'Window_Thin_Round1' : 'Window_Wide_Round1') : v.l < 1 ? 'Window_Thin_Flat1' : 'Window_Wide_Flat1', { x: v.u, y: v.y - .06, z: -.1, l: v.l + .2, a: v.a + .16, p: .36 }); return true; };
 })(typeof window === 'undefined' ? globalThis : window);

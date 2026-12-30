@@ -4,7 +4,7 @@
 (function (raiz) {
     const A = raiz.Aedros;
     const { PI, sin, cos, min, max, hypot, floor, sqrt, abs } = Math;
-    const X = A.MATERIAS = { liso: 0, madeira: 1, bloco: 2, reboco: 3, marmore: 4, laje: 5, pano: 6, rocha: 7, metal: 8, brasa: 9, vidro: 10, livro: 11, terra: 12, azulejo: 13, tabua: 14, palha: 15, ouro: 16, luz: 17, ceu: 18, folha: 19, casca: 20 };
+    const X = A.MATERIAS = { liso: 0, madeira: 1, bloco: 2, reboco: 3, marmore: 4, laje: 5, pano: 6, rocha: 7, metal: 8, brasa: 9, vidro: 10, livro: 11, terra: 12, azulejo: 13, tabua: 14, palha: 15, ouro: 16, luz: 17, ceu: 18, folha: 19, casca: 20, moedas: 21, relva: 22 };
     const cores = new Map(), rgb = c => { if (typeof c !== 'string') return c; if (!cores.has(c)) cores.set(c, [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16))); return cores.get(c); };
     const tom = A.tomDe = (c, k) => rgb(c).map(v => max(0, min(255, v * k)));
 
@@ -16,7 +16,7 @@
         // copa: o que some de cima, como o teto, mas faz sombra no chão.
         const malhas = { fixo: nova(), teto: nova(), copa: nova() };
         let G = malhas.fixo, viva = 0, m = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0];
-        const b = { malhas, acaso, entre: (a, c) => a + (c - a) * acaso(), um: l => l[floor(acaso() * l.length)], luzes: [], fogos: [], feixes: [], marcas: [], aguas: [], barras: [], pisos: [], pontos: [], chuva: null, gente: 0, modelos: [], pessoas: [] };
+        const b = { malhas, acaso, semear: n => { h = n; }, entre: (a, c) => a + (c - a) * acaso(), um: l => l[floor(acaso() * l.length)], luzes: [], fogos: [], feixes: [], marcas: [], aguas: [], barras: [], pisos: [], pontos: [], chuva: null, segredos: [], moedas: [], relva: [], gente: 0, modelos: [], pessoas: [] };
 
         // ---------- posição
         const ponto = b.onde = (x, y, z) => [m[0] * x + m[1] * y + m[2] * z + m[3], m[4] * x + m[5] * y + m[6] * z + m[7], m[8] * x + m[9] * y + m[10] * z + m[11]];
@@ -150,7 +150,9 @@
         for (const v of [...vaos].sort((p, q) => p.u - q.u)) {
             const u0 = v.u - v.l / 2, u1 = v.u + v.l / 2, y0 = v.y, y1 = v.y + v.a, r = v.l / 2, n = 10;
             pano(u, u0, 0, alt); pano(u0, u1, 0, y0); pano(u0, u1, y1, alt);
-            const curva = v.arco ? Array.from({ length: n + 1 }, (_, i) => [v.u + cos(i / n * PI) * r, y1 - r + sin(i / n * PI) * r]) : [[u1, y1], [u0, y1]];
+            // bico: o arco em ponta, de duas curvas que se encontram no alto.
+            const H = r * 1.5, Q = (r * r + H * H) / (2 * r), T = Math.asin(H / Q), alto = v.bico ? H : r;
+            const curva = v.bico ? Array.from({ length: n + 1 }, (_, i) => { const k = i / n * 2, d = k <= 1 ? 1 : -1, t = (k <= 1 ? k : 2 - k) * T; return [v.u + d * (r - Q + cos(t) * Q), y1 - H + sin(t) * Q]; }) : v.arco ? Array.from({ length: n + 1 }, (_, i) => [v.u + cos(i / n * PI) * r, y1 - r + sin(i / n * PI) * r]) : [[u1, y1], [u0, y1]];
             if (v.arco) { b.leque([[u1, y1, 0], ...curva.slice(0, n / 2 + 1).reverse().map(p => [...p, 0])], cor, mat); b.leque([[u0, y1, 0], ...curva.slice(n / 2).reverse().map(p => [...p, 0])], cor, mat); }
             const volta = [[u1, y0], ...curva, [u0, y0]];
             for (let i = 1; i < volta.length; i++) { const [p, q] = [volta[i - 1], volta[i]]; if (hypot(p[0] - q[0], p[1] - q[1]) > 1e-3) b.face([...q, 0], [...q, -F], [...p, -F], [...p, 0], moldura, mat); }
@@ -158,7 +160,7 @@
             if (v.tipo === 'porta') {
                 if (L.folhaDaPorta?.(b, v, F)) { u = u1; continue; }
                 b.caixa(v.l, v.a, .08, v.cor || '#5c3a20', X.tabua, v.u, y0, -F + .04);
-                for (const y of [.35, v.a - (v.arco ? r + .1 : .4)]) b.caixa(v.l * .92, .09, .03, '#2e2c2b', X.metal, v.u, y0 + y, -F + .09);
+                for (const y of [.35, v.a - (v.arco ? alto + .1 : .4)]) b.caixa(v.l * .92, .09, .03, '#2e2c2b', X.metal, v.u, y0 + y, -F + .09);
                 b.bola(.045, '#c69a4a', X.ouro, v.u + v.l * .36, y0 + 1.02, -F + .13);
             } else if (v.tipo !== 'vazio') {
                 b.face([u0, y0, -F + .02], [u1, y0, -F + .02], [u1, y1, -F + .02], [u0, y1, -F + .02], v.cor || '#cfe2ee', X.vidro);
@@ -303,7 +305,7 @@
     // ---------- andar: uma grade de um palmo, com folga para o corpo
     const PALMO = A.PALMO = .25, FOLGA = .27;
     const noRetangulo = (q, x, z, f) => { const dx = x - q.x, dz = z - q.z, u = dx * cos(q.g) - dz * sin(q.g), v = dx * sin(q.g) + dz * cos(q.g); return abs(u) < q.l / 2 + f && abs(v) < q.p / 2 + f; };
-    A.chaoDe = (b, x, z) => { let h = 0; for (const q of b.pisos) if (q.h > h && noRetangulo(q, x, z, 0)) h = q.h; return h; };
+    A.chaoDe = (b, x, z) => { let h = b.relevo ? b.relevo(x, z) : 0; for (const q of b.pisos) if (q.h > h && noRetangulo(q, x, z, 0)) h = q.h; return h; };
     A.andavel = b => {
         const { l, p, dentro } = b.sala, nx = Math.ceil(l / PALMO) + 1, nz = Math.ceil(p / PALMO) + 1, x0 = -(nx - 1) * PALMO / 2, z0 = -(nz - 1) * PALMO / 2, livre = new Uint8Array(nx * nz), alto = new Float32Array(nx * nz);
         const cabe = (x, z) => [[FOLGA, 0], [-FOLGA, 0], [0, FOLGA], [0, -FOLGA]].every(([i, j]) => dentro(x + i, z + j)) && !b.barras.some(q => noRetangulo(q, x, z, FOLGA));

@@ -9,7 +9,9 @@ import { basename, join } from 'node:path';
 const pede = createRequire(join(process.cwd(), 'x.js')), traz = async n => import('file:///' + pede.resolve(n).replace(/\\/g, '/'));
 const { NodeIO, Logger } = await traz('@gltf-transform/core'), { ALL_EXTENSIONS } = await traz('@gltf-transform/extensions'), { MeshoptSimplifier: MS, MeshoptEncoder: ME } = await traz('meshoptimizer'), sharp = (await traz('sharp')).default;
 await MS.ready; await ME.ready;
-const [, , DE, PARA, ...quais] = process.argv, quer = f => !quais.length || quais.includes(f);
+const [, , DE, PARA, ...quais] = process.argv, quer = f => !quais.length || quais.some(q => q.split(':')[0] === f);
+// reais:escudo,katana refaz só esses e deixa os outros como estão.
+const soEstes = quais.find(q => q.startsWith('reais:'))?.slice(6).split(',');
 mkdirSync(PARA, { recursive: true });
 
 // ---------- achar e ler, sem as texturas (elas vão à parte)
@@ -132,8 +134,8 @@ const V = n => achar('medieval-village', n), Pr = n => achar('fantasy-props', n)
 if (quer('moveis')) await familia('moveis', [
     ['fantasy-props', lista(`Anvil_Log Bag Barrel Bed_Twin1 Bed_Twin2 Bench BookGroup_Medium_1 BookGroup_Medium_2 BookGroup_Medium_3 BookGroup_Small_1 BookGroup_Small_2 BookGroup_Small_3 Book_7 Book_Stack_1 Book_Stack_2 Bottle_1 CandleStick_Stand Candle_1 Candle_2 Cauldron
         Chair_1 Chalice Chandelier Chest_Wood Coin_Pile Coin_Pile_2 Crate_Metal Crate_Wooden FarmCrate_Empty Lantern_Wall Mug Pot_1_Lid Potion_1 Potion_2 Potion_4 Pouch_Large Scroll_1 Scroll_2 Shield_Wooden SmallBottles_1 Stool Sword_Bronze Table_Fork Table_Knife Table_Large
-        Table_Plate Table_Spoon Vase_2 Vase_4`)],
-    ['medieval-village', lista(`DoorFrame_Flat_WoodDark DoorFrame_Round_WoodDark Door_1_Flat Door_1_Round Door_2_Flat Door_2_Round Door_4_Flat Door_4_Round Door_8_Flat Door_8_Round Prop_Crate Prop_Vine1 Prop_Vine2 Prop_Vine5 Prop_Vine6 Window_Thin_Flat1 Window_Thin_Round1
+        Table_Plate Table_Spoon Vase_2 Vase_4 Dummy WeaponStand Peg_Rack Workbench Workbench_Drawers BookStand Cage_Small Chain_Coil Rope_1 Axe_Bronze Pickaxe_Bronze Torch_Metal Key_Gold Barrel_Apples`)],
+    ['medieval-village', lista(`DoorFrame_Flat_WoodDark DoorFrame_Round_WoodDark Door_1_Flat Door_1_Round Door_2_Flat Door_2_Round Door_4_Flat Door_4_Round Door_8_Flat Door_8_Round Prop_Crate Prop_Wagon Prop_Vine1 Prop_Vine2 Prop_Vine5 Prop_Vine6 Window_Thin_Flat1 Window_Thin_Round1
         Window_Wide_Flat1 Window_Wide_Round1`)]
 ], {
     movel: { de: ['MI_Trim_Furniture'], cor: Pr('T_Trim_Furniture_BaseColor.png'), normal: Pr('T_Trim_Furniture_Normal.png'), o: { aspero: .72 } },
@@ -148,6 +150,16 @@ if (quer('moveis')) await familia('moveis', [
     hera: { de: ['MI_Vine'], cor: V('T_VineLeaf.png'), lado: 512, o: { aspero: .8, furo: .4, dupla: 1 } }
 }, (n, q) => /^(Scroll|Bottle|Candle_|Potion|SmallBottle|Vase_4|Coin|Chalice|Table_)/.test(n) ? { fica: .38, erro: /Scroll/.test(n) ? .025 : .05, solto: true } : ({ fica: q.pos.length / 3 > 900 ? .5 : q.pos.length / 3 > 350 ? .7 : 1, erro: .006, folhas: /Vine|Banner/.test(q.material) }));
 
+// O que cobre as casas vistas de fora: telhado, chaminé, cerca e balcão. Vem à parte porque só uma cena usa.
+if (quer('vila')) await familia('vila', [['medieval-village', lista(`Roof_RoundTiles_4x6 Roof_RoundTiles_6x8 Roof_RoundTiles_6x10 Roof_RoundTiles_8x10 Roof_Tower_RoundTiles Roof_Dormer_RoundTile Prop_Chimney Prop_Chimney2 Prop_WoodenFence_Single Prop_WoodenFence_Extension1 Balcony_Cross_Straight Prop_Support`)]], {
+    viga: { de: ['MI_WoodTrim', 'MI_WoodTrim_Wear'], cor: V('T_WoodTrim_BaseColor.png'), normal: V('T_WoodTrim_Normal.png'), o: { aspero: .75 } },
+    cantaria: { de: ['MI_RockTrim'], cor: V('T_RockTrim_BaseColor.png'), normal: V('T_RockTrim_Normal.png'), o: { aspero: .85 } },
+    telha: { de: ['MI_RoundTiles'], cor: V('T_RoundTiles_BaseColor.png'), normal: V('T_RoundTiles_Normal.png'), o: { aspero: .8 } },
+    tijolinho: { de: ['MI_Brick', 'MI_UnevenBrick'], cor: V('T_UnevenBrick_BaseColor.png'), normal: V('T_UnevenBrick_Normal.png'), lado: 512, o: { aspero: .9 } },
+    reboquinho: { de: ['MI_Plaster'], cor: V('T_Plaster_BaseColor.png'), lado: 512, o: { aspero: .92 } },
+    ferro: { de: ['MI_MetalOrnaments'], cor: Pr('T_Trim_Metal_BaseColor.png'), lado: 256, o: { aspero: .5, metal: .7 } }
+}, (n, q) => ({ fica: /Tiles|Brick/.test(q.material) ? .5 : .7, erro: .012 }));
+
 // Móveis e objetos escaneados de Poly Haven (CC0), em DE/polyhaven/mod/<id>/m.gltf. Cada um vai num arquivo, com as fotos dele, e a sala só pede os que usa.
 // nome: [id, triângulos, lado da foto de cor, só os nós que casam]
 const REAIS = {
@@ -159,13 +171,16 @@ const REAIS = {
     balde: ['wooden_bucket_01', 1500, 512], tina: ['wooden_bucket_02', 1800, 512], cesto: ['wicker_basket_01', 2400, 512], 'cesto-2': ['wicker_basket_02', 2200, 512], vassoura: ['wooden_broom', 1200, 512], roca: ['spinning_wheel_01', 6000, 1024], xadrez: ['chess_set', 9000, 1024],
     pao: ['croissant', 500, 256], maca: ['food_apple_01', 400, 256], batata: ['sweet_potato', 400, 256], limao: ['lemon', 400, 256], cebola: ['yellow_onion', 400, 256], busto: ['marble_bust_01', 4000, 1024], estatua: ['gothic_statue', 9000, 1024], cavalinho: ['horse_statue_01', 2500, 512],
     'cabeca-de-touro': ['bull_head', 3500, 512], leao: ['lion_head', 4500, 512], quadro: ['fancy_picture_frame_02', 2500, 512], pedra: ['boulder_01', 1800, 1024], 'pedras-com-musgo': ['rock_moss_set_01', 6000, 1024], toco: ['tree_stump_01', 3000, 1024], fogueira: ['stone_fire_pit', 2600, 1024],
-    rato: ['street_rat', 2200, 512], martelo: ['cross_pein_hammer', 700, 512], machado: ['wooden_axe', 800, 512], maca_de_guerra: ['ornate_medieval_mace', 2400, 512], 'martelo-de-guerra': ['ornate_war_hammer', 1700, 512], adaga: ['ornate_medieval_dagger', 1300, 512], estoque: ['antique_estoc', 2200, 512], lanterna: ['wooden_lantern_01', 2600, 512]
+    rato: ['street_rat', 2200, 512], martelo: ['cross_pein_hammer', 700, 512], machado: ['wooden_axe', 800, 512], maca_de_guerra: ['ornate_medieval_mace', 2400, 512], 'martelo-de-guerra': ['ornate_war_hammer', 1700, 512], adaga: ['ornate_medieval_dagger', 1300, 512], estoque: ['antique_estoc', 2200, 512], lanterna: ['wooden_lantern_01', 2600, 512],
+    escudo: ['kite_shield', 1800, 512], katana: ['antique_katana_01', 1800, 512], 'suporte-de-katana': ['katana_stand_01', 900, 512], sabre: ['wooden_handle_saber', 1400, 512], lousa: ['standing_chalkboard_01', 1500, 1024], espelho: ['ornate_mirror_01', 3500, 512], canhao: ['cannon_01', 6000, 1024], bussola: ['seadogs_compass', 2400, 512],
+    quimica: ['chemistry_set', 6000, 512], 'cabeca-de-cavalo': ['horse_head', 2600, 512], elefante: ['carved_wooden_elephant', 1500, 512], escada: ['wooden_ladder', 1600, 512, 0], 'relogio-de-bolso': ['vintage_pocket_watch', 2600, 512], cavaquinho: ['Ukulele_01', 2000, 512], 'gato-de-pedra': ['concrete_cat_statue', 2200, 512]
 };
 const comRecorte = async (cor, recorte) => { const l = 1024, c = await sharp(cor).removeAlpha().resize(l, l).raw().toBuffer(), a = await sharp(recorte).toColourspace('b-w').resize(l, l).raw({ depth: 'uchar' }).toBuffer(), k = a.length / (l * l), d = Buffer.alloc(l * l * 4); for (let i = 0; i < l * l; i++) { d[i * 4] = c[i * 3]; d[i * 4 + 1] = c[i * 3 + 1]; d[i * 4 + 2] = c[i * 3 + 2]; d[i * 4 + 3] = a[i * k]; } return sharp(d, { raw: { width: l, height: l, channels: 4 } }).png().toBuffer(); };
 if (quer('reais')) {
-    const indice = { modelos: {}, peles: {} };
+    const indice = soEstes ? JSON.parse(readFileSync(join(PARA, 'real.json'), 'utf8')) : { modelos: {}, peles: {} };
     mkdirSync(join(PARA, 'real'), { recursive: true });
     for (const [nome, [id, tri, lado, so]] of Object.entries(REAIS)) {
+        if (soEstes && !soEstes.includes(nome)) continue;
         const pasta = join(DE, 'polyhaven/mod', id), j = JSON.parse(readFileSync(join(pasta, 'm.gltf'), 'utf8')), doc = await abrir(join(pasta, 'm.gltf'));
         if (so !== undefined) { let n = 0; for (const no of doc.getRoot().listNodes()) if (no.getMesh() && n++ !== so) no.setMesh(null); }
         const cru = partes(doc), total = conta(cru)[1], c = caderno(), ps = cru.map(q => enxugar(q, { fica: Math.min(1, tri / total), erro: .03, solto: tri / total < .3 }));

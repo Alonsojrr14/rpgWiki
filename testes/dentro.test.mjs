@@ -9,6 +9,8 @@ w.window = w;
 vm.createContext(w);
 for (const f of ['js/nucleo.js', 'js/dentro-quais.js', 'js/dentro-pecas.js', 'js/dentro-salas.js', 'js/dentro-feitas.js', 'gerado/mapa-reinos.js', 'gerado/interiores.js', ...readdirSync(`${RAIZ}/gerado/ruas`).map(f => `gerado/ruas/${f}`)]) vm.runInContext(ler(f), w, { filename: f });
 const A = w.Aedros;
+const semBolsa = Object.keys(A.SALAS_ANEXAS);
+for (const f of ['js/bolsa-quais.js', 'js/bolsa-salas.js', 'js/bolsa-tesouros.js']) vm.runInContext(ler(f), w, { filename: f });
 
 const comSala = Object.entries(A.PLANTA_DE).flatMap(([r, p]) => Object.entries(p.locais).flatMap(([c, l]) => (l.lugares || []).map(x => {
     const caminho = `${r}/${c}/${x.id}`, sala = A.salaDe(caminho, x, l.tipo);
@@ -43,11 +45,27 @@ test('por dentro: dá para ir da porta a cada ponto', () => {
 });
 
 test('por dentro: porta que leva a outra sala leva a uma que existe', () => {
-    const portas = amostra.flatMap(({ caminho, b }) => b.pontos.filter(p => p.vai).map(p => [caminho, p.vai[0].split('&')[0]]));
+    const portas = amostra.flatMap(({ caminho, b }) => [...b.pontos.filter(p => p.vai).map(p => p.vai[0]), ...b.segredos.map(s => s.vai)].map(v => [caminho, v.split('&')[0]]));
     for (const [de, para] of portas) assert.ok(A.salaDe(para, {}, ''), `${de} abre para ${para}`);
     for (const c of Object.keys(A.SALAS_ANEXAS)) assert.ok(portas.some(([, para]) => para === c), `ninguém chega a ${c}`);
     // O quarto de Emma se alcança pelas galerias do pátio, não pelo salão.
     assert.deepEqual(portas.filter(([, para]) => para.endsWith('quarto-de-emma')).map(([de]) => de.split('/').pop()), ['patio']);
+});
+
+test('bolsa de Marceline: só se entra tocando nela', () => {
+    const taverna = 'surass/surass/taverna-espadas-e-javalis', b = amostra.find(x => x.caminho === taverna).b, dentro = Object.keys(A.SALAS_ANEXAS).filter(c => A.SALAS_ANEXAS[c].segredo);
+    assert.equal(dentro.length, 19);
+    // Sem o arquivo da bolsa, nenhuma sala, porta ou ponto fala dela.
+    assert.ok(!semBolsa.some(c => c.includes('/bolsa')) && !A.interiores.some(x => x[0].includes('/bolsa')));
+    assert.ok(!b.pontos.some(p => /bolsa|marceline/i.test(`${p.id} ${p.nome} ${p.texto} ${p.vai || ''}`)), 'a taverna entrega o segredo');
+    assert.equal(amostra.flatMap(x => x.b.segredos).length, 1);
+    assert.equal(b.segredos[0].vai, A.BOLSA);
+    const js = ler('js/pagina-por-dentro.js');
+    assert.ok(js.indexOf("getItem('aedros:bolsa')") < js.indexOf("A.script('js/bolsa-quais.js')"), 'a lista carrega sem a chave');
+    for (const f of ['por-dentro.html', 'js/pagina-mapa-3d.js', 'js/casca.js', 'gerado/indice.js', 'gerado/interiores.js']) if (existe(f)) assert.ok(!/bolsa-quais|javalis\/bolsa/.test(ler(f)), `${f} aponta para a bolsa`);
+    // Quem sai de um quarto volta para a porta dele.
+    for (const c of dentro) { const [para, em] = (A.SALAS_ANEXAS[c].para || taverna).split('&em='); if (em) { const p = amostra.find(x => x.caminho === para).b.pontos.find(p => p.id === em); assert.ok(p?.volta, `${c}: ${em} não recebe quem volta`); } }
+    assert.equal(A.TESOUROS_SAGRADOS.length, 7);
 });
 
 test('por dentro: peças fechadas olham para fora', () => {
@@ -75,7 +93,7 @@ test('modelos prontos: tudo o que as páginas pedem existe e abre', async () => 
     const c = vm.createContext(Object.assign(w, { console, TextDecoder }));
     for (const f of ['js/nucleo.js', 'js/modelos.js']) vm.runInContext(ler(f), c);
     const M = {}, real = JSON.parse(readFileSync(`${P}/real.json`, 'utf8')), soltos = d => readdirSync(`${P}/${d}`).filter(n => n.endsWith('.gz')).map(n => `${d}/${n.slice(0, -3)}`);
-    for (const f of ['moveis', 'natureza', 'gente', 'mapa', ...soltos('real'), ...soltos('gente')]) {
+    for (const f of ['moveis', 'natureza', 'vila', 'gente', 'mapa', ...soltos('real'), ...soltos('gente')]) {
         const b = gunzipSync(readFileSync(`${P}/${f}.gz`));
         const q = M[f] = w.Aedros.lerModelos(f, b.buffer.slice(b.byteOffset, b.byteOffset + b.length));
         for (const [nome, m] of Object.entries(q.modelos)) for (const [pele, o] of m.m || []) {
@@ -92,9 +110,9 @@ test('modelos prontos: tudo o que as páginas pedem existe e abre', async () => 
     // Cada peça que o índice promete tem arquivo, e cada peça que as salas pedem está no índice.
     for (const n of Object.keys(real.modelos)) assert.ok(M[`real/${n}`], `falta real/${n}.gz`);
     for (const n of Object.keys(M.gente.modelos)) assert.ok(M[`gente/${n}`], `falta gente/${n}.gz`);
-    for (const [, n] of ['js/dentro-mobilia.js', 'js/dentro-feitas.js', 'js/dentro-salas.js'].map(ler).join('\n').matchAll(/(?:modelo|objeto)\((?:b, )?'([a-z][a-z0-9_-]*)'/g)) assert.ok(real.modelos[n], `escaneado ${n} não existe`);
-    const usados = ['js/dentro-mobilia.js', 'js/dentro-feitas.js', 'js/dentro-gente.js'].map(ler).join('\n');
-    for (const [, n] of usados.matchAll(/'([A-Z][A-Za-z]+(?:_[A-Za-z0-9]+)+)'/g)) assert.ok(M.moveis.modelos[n] || M.natureza.modelos[n], `modelo ${n} não existe`);
+    for (const [, n] of ['js/dentro-mobilia.js', 'js/dentro-feitas.js', 'js/dentro-salas.js', 'js/bolsa-salas.js', 'js/bolsa-tesouros.js'].map(ler).join('\n').matchAll(/(?:modelo|objeto)\((?:b, )?'([a-z][a-z0-9_-]*)'/g)) assert.ok(real.modelos[n], `escaneado ${n} não existe`);
+    const usados = ['js/dentro-mobilia.js', 'js/dentro-feitas.js', 'js/bolsa-salas.js', 'js/bolsa-tesouros.js', 'js/dentro-gente.js'].map(ler).join('\n');
+    for (const [, n] of usados.matchAll(/'([A-Z][A-Za-z]+(?:_[A-Za-z0-9]+)+)'/g)) assert.ok(M.moveis.modelos[n] || M.natureza.modelos[n] || M.vila.modelos[n], `modelo ${n} não existe`);
     for (const [, n] of ler('js/dentro-gente.js').matchAll(/\['([a-z-]+)', '[a-z-]+'(?:, [\d.]+)?\]/g)) if (n !== 'martelo' || M.gente.clipes[n]) assert.ok(M.gente.clipes[n], `movimento ${n} não existe`);
     assert.ok(readFileSync(`${P}/CREDITOS.md`, 'utf8').includes('CC0'));
 });

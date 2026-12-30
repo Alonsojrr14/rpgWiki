@@ -33,7 +33,9 @@
     }
     const partes = caminho.split('/');
     if (!caminho) return mostrarPortas();
-    const anexa = A.SALAS_ANEXAS[caminho];
+    // O que há dentro da bolsa só existe para quem tocou nela nesta visita.
+    if (/\/bolsa(-|$)/.test(caminho)) { let achou = false; try { achou = sessionStorage.getItem('aedros:bolsa'); } catch { } if (achou) await A.script('js/bolsa-quais.js').catch(() => null); }
+    const anexa = A.SALAS_ANEXAS[caminho], segredo = Boolean(anexa?.segredo);
     if (partes.length !== 3 && !anexa || !partes.every(p => /^[a-z0-9-]+$/.test(p)) || !A.porChave().has(`reino/${partes[0]}`)) return mostrarPortas('Esse lugar não existe. Escolha outra porta.');
 
     // ---------- a sala
@@ -49,14 +51,15 @@
         await Promise.all(['assets/tres/tres.js', 'js/dentro-pecas.js', `gerado/ruas/${slug}.js`].map(A.script));
         await Promise.all(['js/dentro-salas.js', 'js/dentro-cena.js', 'js/modelos.js'].map(A.script));
         // Os modelos prontos: se não vierem, a sala usa a mobília desenhada.
-        const comModelos = Promise.all([A.trazerModelos(['moveis', 'natureza', 'gente']), A.trazerIndiceReal().catch(() => null)]).then(r => r[0], () => false);
+        const comModelos = Promise.all([A.trazerModelos(['moveis', 'natureza', 'gente', ...anexa?.vila ? ['vila'] : []]), A.trazerIndiceReal().catch(() => null)]).then(r => r[0], () => false);
         await Promise.all(['js/dentro-feitas.js', 'js/dentro-mobilia.js', 'js/dentro-gente.js', 'js/dentro-lente.js'].map(A.script));
+        if (segredo) { await A.script('js/bolsa-salas.js'); await A.script('js/bolsa-tesouros.js'); }
         if (await comModelos) texturas = A.pelesDosModelos(matchMedia('(pointer: coarse)').matches); else for (const k of Object.keys(A.MODELOS)) delete A.MODELOS[k];
     } catch { return falhar('A porta não abriu', 'Verifique a conexão e recarregue a página.'); }
     const cidade = A.PLANTA_DE[slug].locais[id], lugar = cidade?.lugares.find(l => l.id === qual), qualSala = lugar && A.salaDe(caminho, lugar, cidade.tipo);
     if (!qualSala) { pagina.hidden = true; document.body.classList.remove('na-sala'); return mostrarPortas(lugar ? `${A.esc(lugar.nome)} não tem sala para entrar. Escolha outra porta.` : 'Esse lugar não existe. Escolha outra porta.'); }
 
-    const daOrdem = qualSala.sala === 'flor-de-lis' || Boolean(anexa), nome = anexa ? anexa.nome : daOrdem ? 'Ordem da Flor de Lis' : lugar.nome, desc = anexa ? anexa.desc : lugar.desc;
+    const daOrdem = qualSala.sala === 'flor-de-lis' || Boolean(anexa) && !segredo, nome = anexa ? anexa.nome : daOrdem ? 'Ordem da Flor de Lis' : lugar.nome, desc = anexa ? anexa.desc : lugar.desc;
     document.title = `${nome} por dentro | Aedros`;
     const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches, estreito = matchMedia('(max-width: 62rem)');
     const leve = matchMedia('(pointer: coarse)').matches || (navigator.deviceMemory || 8) < 4;
@@ -64,7 +67,7 @@
 
     // Os símbolos entram como imagem, pintados da cor pedida.
     const DEUS = { laxus: 'lightning-storm', desty: 'hourglass', wisz: 'owl', elrond: 'scroll-quill', kyrion: 'trident', orm: 'crowned-skull', bessemer: 'anvil', lecas: 'scales' };
-    const simbolo = daOrdem ? 'fleur-de-lys' : DEUS[qualSala.op.deus] || (A.simboloDe(`reino/${slug}`) || '').split('/').pop(), imagens = new Map();
+    const simbolo = segredo ? 'ringed-planet' : daOrdem ? 'fleur-de-lys' : DEUS[qualSala.op.deus] || (A.simboloDe(`reino/${slug}`) || '').split('/').pop(), imagens = new Map();
     const trazer = s => imagens.has(s) ? null : new Promise(ok => { const i = new Image(); i.onload = () => { imagens.set(s, i); ok(); }; i.onerror = ok; i.src = `assets/simbolos/${s}.svg`; });
     const imagem = (s, cor) => { const t = document.createElement('canvas'), x = t.getContext('2d'); t.width = t.height = 512; const i = imagens.get(s); if (i) { x.drawImage(i, 24, 24, 464, 464); x.globalCompositeOperation = 'source-in'; x.fillStyle = cor; x.fillRect(0, 0, 512, 512); } return t; };
     // Deixa o aviso aparecer antes da conta pesada.
@@ -84,11 +87,11 @@
     let ativo = null;
     const pintarPainel = () => {
         painel.innerHTML = `<h2>${A.esc(nome)}</h2><p class="painel-sub">${anexa ? anexa.sub : daOrdem ? 'A sede, dentro do Monte Koryng' : `${A.esc(lugar.tipo)}, ${A.esc(cidade.nome)}`}</p>
-            ${ativo ? `<div class="aqui-dentro" aria-live="polite"><h3>${A.esc(ativo.nome)}</h3><p>${limpo(ativo.texto)}</p>${ativo.vai ? `<a class="botao forte" href="${A.urlDeDentro(ativo.vai[0])}">${ativo.vai[1]}</a>` : ''}</div>` : `<p>${limpo(desc)}</p>`}
+            ${ativo ? `<div class="aqui-dentro" aria-live="polite"><h3>${A.esc(ativo.nome)}</h3><p>${limpo(ativo.texto)}</p>${ativo.vai ? `<a class="botao forte" href="${A.urlDeDentro(ativo.vai[0])}">${ativo.vai[1]}</a>` : ''}${ativo.faz ? `<button class="botao forte" type="button" data-acao="${ativo.faz[0]}">${ativo.faz[1]}</button>` : ''}</div>` : `<p>${limpo(desc)}</p>`}
             ${S.pontos.length ? `<h3>Na sala</h3><ul class="lista-pontos">${S.pontos.map(p => `<li><button type="button" data-ponto="${p.id}"${p === ativo ? ' aria-current="true"' : ''}>${A.esc(p.nome)}</button></li>`).join('')}</ul>` : ''}
             ${ativo ? `<h3>Sobre o lugar</h3><p>${limpo(desc)}</p>` : ''}
-            <div class="acoes"><a class="botao" href="${A.url(`lugar/${doLugar}`)}">Abrir o verbete</a>${daOrdem ? `<a class="botao" href="${A.url('organizacao/ordem-da-flor-de-lis')}">Ler sobre a Ordem</a>` : ''}<a class="botao" href="por-dentro.html">Escolher outra porta</a></div>
-            <p class="painel-sub nota3d">A forma e a arrumação da sala, e quem está nela sem nome, são desenho desta página. Os textos são os da wiki.</p>`;
+            <div class="acoes"><a class="botao" href="${A.url(segredo ? 'personagem/marceline-abadeer' : `lugar/${doLugar}`)}">${segredo ? 'Ler sobre Marceline' : 'Abrir o verbete'}</a>${daOrdem ? `<a class="botao" href="${A.url('organizacao/ordem-da-flor-de-lis')}">Ler sobre a Ordem</a>` : ''}<a class="botao" href="por-dentro.html">Escolher outra porta</a></div>
+            <p class="painel-sub nota3d">A forma e a arrumação da sala, e quem está nela sem nome, são desenho desta página. ${segredo ? 'O que leva ✦ foi inventado aqui.' : 'Os textos são os da wiki.'}</p>`;
         painel.scrollTop = 0;
     };
     const ajustar = () => estreito.matches ? C.deslocar(0, pagina.dataset.folha === 'alta' ? tela.clientHeight * .21 : 0) : C.deslocar(-(folha.offsetWidth + 16) / 2, 0);
@@ -102,10 +105,11 @@
     function escolher(p, andar = true) {
         ativo = p;
         pintarPainel();
-        if (p) { abrirFolha(true); if (andar) { if (C.deCima()) verDeCima(false); C.irPara(...p.de, p.olha || [p.x, p.y - .15, p.z]); } }
+        if (p) { abrirFolha(true); if (andar) { if (C.deCima()) verDeCima(false); const k = C.copia(p.z), o = p.olha || [p.x, p.y - .15, p.z]; C.irPara(p.de[0], p.de[1] + k, [o[0], o[1], o[2] + k]); } }
         for (const q of S.pontos) q.el.classList.toggle('ativo', q === p);
         sabe();
     }
+    painel.addEventListener('click', e => { if (e.target.closest('[data-acao="mergulhar"]')) { abrirFolha(!estreito.matches); return C.mergulhar(); } });
     painel.addEventListener('click', e => { const b = e.target.closest('[data-ponto]'); if (b) { const p = S.pontos.find(q => q.id === b.dataset.ponto); escolher(p); painel.focus({ preventScroll: true }); } });
 
     // ---------- pontos sobre a sala
@@ -124,6 +128,21 @@
         });
     };
 
+    // ---------- o que não está na lista: só responde a quem toca bem em cima
+    const segredoEm = (x, y) => (S.segredos || []).find(s => { const q = C.projetar(s.x, s.y, s.z, {}) || P, d = q.d; if (!(d > 0) || d > 14) return false; const real = s.r / d * tela.clientHeight * .8; return hypot(q.x - x, q.y - y) < max(real, d < 5 ? 22 : 9) && !C.tapado({ x: s.x, y: s.y + s.r * .5, z: s.z }); });
+    let entrando = false;
+    function entrarNo(s) {
+        if (entrando) return;
+        entrando = true; soltar(); escolher(null);
+        try { sessionStorage.setItem('aedros:bolsa', '1'); } catch { }
+        const de = { ...C.olho }, dx = s.x - de.x, dz = s.z - de.z, az = Math.atan2(-dx, -dz), giro = Math.atan2(Math.sin(az - de.az), Math.cos(az - de.az)), h = hypot(dx, dz) || 1, mix = (a, b, k) => a + (b - a) * k, liso = k => k * k * (3 - 2 * k);
+        const x1 = s.x - dx / h * .12, z1 = s.z - dz / h * .12, veu = document.createElement('div'); veu.className = 'veu-da-bolsa'; pagina.append(veu);
+        setTimeout(() => veu.classList.add('fecha'), calmo ? 0 : 1050);
+        C.voar(u => { const k = liso(Math.min(1, u / .62)), q = liso(max(0, (u - .62) / .38)); return { x: mix(mix(de.x, s.x - dx / h * .55, k), x1, q), y: mix(mix(de.y, s.y + 1, k), s.y + .12, q), z: mix(mix(de.z, s.z - dz / h * .55, k), z1, q), az: de.az + giro * k, el: mix(mix(de.el, -.95, k), -1.45, q) }; }, 1.7, () => setTimeout(() => { location.href = A.urlDeDentro(s.vai); }, calmo ? 350 : 250));
+    }
+    // Quem volta pelo botão do navegador encontra a taverna sem o véu.
+    window.addEventListener('pageshow', e => { if (e.persisted && entrando) location.reload(); });
+
     // ---------- gestos: arrastar olha, tocar anda
     const sabe = () => pagina.classList.add('sabe'), dedos = new Map();
     let toque = null, vao = 0;
@@ -131,7 +150,7 @@
     tela.addEventListener('pointerdown', e => { dedos.set(e.pointerId, [e.clientX, e.clientY]); tela.setPointerCapture(e.pointerId); toque = dedos.size === 1 && e.button === 0 ? { x: e.clientX, y: e.clientY, t: performance.now() } : null; vao = 0; });
     tela.addEventListener('pointermove', e => {
         const d = dedos.get(e.pointerId);
-        if (!d) return;
+        if (!d) { if (S.segredos?.length && e.pointerType === 'mouse' && !C.deCima()) { const o = tela.getBoundingClientRect(); tela.classList.toggle('acha', Boolean(segredoEm(e.clientX - o.left, e.clientY - o.top))); } return; }
         const dx = e.clientX - d[0], dy = e.clientY - d[1];
         dedos.set(e.pointerId, [e.clientX, e.clientY]);
         if (toque && hypot(e.clientX - toque.x, e.clientY - toque.y) > 9) { toque = null; sabe(); }
@@ -144,14 +163,17 @@
         if (!toque || n !== 'pointerup' || performance.now() - toque.t > 600) { toque = null; return; }
         toque = null;
         if (C.deCima()) return;
-        const o = tela.getBoundingClientRect(), h = C.tocado(e.clientX - o.left, e.clientY - o.top);
+        const o = tela.getBoundingClientRect(), achado = segredoEm(e.clientX - o.left, e.clientY - o.top), h = !achado && C.tocado(e.clientX - o.left, e.clientY - o.top);
         sabe();
+        if (achado) return entrarNo(achado);
         if (pagina.dataset.folha === 'alta' && estreito.matches) abrirFolha(false);
         if (h) C.irPara(h.x, h.z);
     });
     tela.addEventListener('wheel', e => { if (C.deCima()) return; e.preventDefault(); C.avancar(-e.deltaY * .004); }, { passive: false });
     const TECLAS = { ArrowUp: [0, 1], KeyW: [0, 1], ArrowDown: [0, -1], KeyS: [0, -1], KeyA: [-1, 0], KeyD: [1, 0] }, VIRAR = { ArrowLeft: 1, KeyQ: 1, ArrowRight: -1, KeyE: -1 }, descidas = new Set();
     const andarPelasTeclas = () => { let x = 0, z = 0, g = 0; for (const k of descidas) { if (TECLAS[k]) { x += TECLAS[k][0]; z += TECLAS[k][1]; } g += VIRAR[k] || 0; } C.andar(x, z); C.girar(g, 0); };
+    // No teclado, Enter com a bolsa perto e bem no meio da vista vale o toque.
+    tela.addEventListener('keydown', e => { if (e.code !== 'Enter' || C.deCima()) return; const s = (S.segredos || []).find(s => { C.projetar(s.x, s.y, s.z, P); return P.d > 0 && P.d < 3.2 && abs(P.x - tela.clientWidth / 2) < tela.clientWidth * .3 && P.y > 0 && P.y < tela.clientHeight; }); if (s) entrarNo(s); });
     tela.addEventListener('keydown', e => { if (!TECLAS[e.code] && !VIRAR[e.code] || e.ctrlKey || e.metaKey || e.altKey) return; e.preventDefault(); descidas.add(e.code); andarPelasTeclas(); sabe(); });
     const soltar = () => { descidas.clear(); C.andar(0, 0); C.girar(0, 0); };
     tela.addEventListener('keyup', e => { if (descidas.delete(e.code)) andarPelasTeclas(); });
@@ -169,6 +191,7 @@
     const deCima = document.querySelector('[data-faz="cima"]'), temporal = document.querySelector('[data-faz="temporal"]');
     function verDeCima(sim) { C.verDeCima(sim); deCima.setAttribute('aria-pressed', sim); pagina.classList.toggle('de-cima', sim); }
     deCima.onclick = () => { verDeCima(!C.deCima()); sabe(); };
+    deCima.hidden = Boolean(S.volta);
     temporal.hidden = !C.temTemporal;
     temporal.onclick = () => { const sim = temporal.getAttribute('aria-pressed') !== 'true'; temporal.setAttribute('aria-pressed', sim); C.temporal(sim); };
 

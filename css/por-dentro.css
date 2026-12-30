@@ -59,3 +59,11 @@ body.na-sala #espera { background: radial-gradient(circle at 50% 55%, #3a2413, #
 }
 @media (max-width: 62rem) and (max-height: 30rem) { .mundo3d .mapa-zoom.passos { bottom: 1rem; } .barra-sala { left: auto; right: .8rem; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .ponto, .ponto b { transition: none; } }
+
+/* A entrada na bolsa: a boca fecha por cima da vista. */
+.mundo3d canvas.acha { cursor: pointer; }
+.veu-da-bolsa { position: absolute; inset: 0; z-index: 30; pointer-events: none; background: radial-gradient(circle at 50% 55%, transparent 0 12%, #1a0f24 46%, #0b0610 70%); opacity: 0; transform: scale(2.6); transition: opacity .5s ease-in, transform .75s ease-in; }
+.veu-da-bolsa.fecha { opacity: 1; transform: scale(1); }
+.veu-da-bolsa::after { content: ''; position: absolute; inset: 0; background: #0b0610; opacity: 0; transition: opacity .3s .5s; }
+.veu-da-bolsa.fecha::after { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .veu-da-bolsa, .veu-da-bolsa::after { transition: opacity .25s; transform: none; } }

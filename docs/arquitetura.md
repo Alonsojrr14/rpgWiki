@@ -239,6 +239,16 @@ Móveis, gente, árvores e texturas das cenas em 3D vêm de `assets/modelos/` (a
 - `js/dentro-lente.js` é o acabamento de câmera (sombra dos cantos, clarão, cor final). No celular ele é mais enxuto, as fotos entram menores e a nitidez cai se o aparelho não acompanhar. `&sem-lente` no endereço desliga.
 - Nos mapas, `A.trazerMapa()` traz as árvores e a tira que cobre as casas. A distância em que a folha detalhada aparece fica em `js/mapa3d-mundo.js`, menor no celular.
 
+### A bolsa de Marceline
+
+É um segredo do site: não ponha link, menção em texto público nem ponto que leve até ela.
+
+- A entrada é a bolsa largada ao lado dos barris no Espadas e Javalis (`b.segredos`, em `js/dentro-feitas.js`). Não tem rótulo e não aparece na lista da sala. Só o toque nela, ou Enter com ela perto e no meio da vista, abre.
+- O toque grava `aedros:bolsa` na sessão. Sem isso, `js/pagina-por-dentro.js` não carrega `js/bolsa-quais.js`, e o endereço direto cai em "Esse lugar não existe".
+- `js/bolsa-quais.js` lista as 19 salas. `js/bolsa-salas.js` ergue a planície, a oficina, a escola, o chalé e as casas. `js/bolsa-tesouros.js` ergue a casa Bolsa e os quartos.
+- `b.relevo(x, z)` dá a altura do chão. `b.volta = P` faz a sala se repetir de P em P metros: ela precisa ser igual nas três cópias (`b.semear` antes de cada uma). `b.moedas` e `b.relva` são listas de peças soltas, e o celular leva só o começo delas, então embaralhe. `b.firmamento` é o céu da planície. `C.voar` e `C.mergulhar` movem a câmera.
+- Nos Tesouros Sagrados, só o Gideon tem medida publicada (9,15 m e 998 kg). As outras são proporção, e a placa de cada peça diz isso.
+
 ### Mapa dos planos em 3D (beta)
 
 `planos-3d.html`, também no menu Beta, mostra o mesmo desenho de `planos.html`, com os mesmos dados (`dados/planos.js`), textos (`livros/apendice-planos.md`) e endereços. Não muda nada em `planos.html`.
